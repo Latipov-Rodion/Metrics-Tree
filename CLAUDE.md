@@ -40,8 +40,8 @@ the 12-step "add a metric" checklist and the CI gates. Short version:
 
 - `app.js` — the app: `metricsData`, i18n tables, benchmarks, goal-mode, deep content.
 - `build.mjs` — generates 69 per-metric pages (`<id>.html`, `en/<id>.html`, `uz/<id>.html`),
-  `sitemap.xml`, `benchmarks.html` from its `META` map + `metricsData` read from `app.js`.
-  Generated pages, `blog/*.html`, `sitemap.xml`, `benchmarks.html` are artifacts — never hand-edit.
+  `sitemap.xml`, `benchmarks.html`, `llms.txt` from its `META` map + `metricsData` read from `app.js`.
+  Generated pages, `blog/*.html`, `sitemap.xml`, `benchmarks.html`, `llms.txt` are artifacts — never hand-edit.
 - Hand-authored pages: `admin.html`, `press.html`, `embed.html`, `changelog.html`,
   `api-docs.html`, `vs-*.html`, `tree.html`, `report.html`, `quiz.html` etc.
 - `api/` — Vercel Edge Functions (`calc.js`, `lead.js`, `leads.js`, `insight.js`).
