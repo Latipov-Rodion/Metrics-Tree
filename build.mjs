@@ -89,7 +89,7 @@ const L10N = {
     descTail: 'Free online calculator with industry benchmarks and interpretation.',
     formulaLabel: 'Formula',
     whatIs: n => `What is ${n}`, howCalc: n => `How to calculate ${n}`,
-    bench: 'Industry benchmarks', faq: n => `${n} FAQ`, related: 'Related metrics',
+    bench: 'Industry benchmarks', faq: n => `${n} FAQ`, related: 'Related metrics', peers: 'More metrics in this section',
     aboutAria: n => `About ${n}`,
     qWhat: n => `What is ${n}?`, qHow: n => `How do you calculate ${n}?`,
     qBench: n => `What is a good ${n}?`,
@@ -113,7 +113,7 @@ const L10N = {
     descTail: 'Soha benchmarklari va natija talqini bilan bepul onlayn kalkulyator.',
     formulaLabel: 'Formula',
     whatIs: n => `${n} nima`, howCalc: n => `${n} qanday hisoblanadi`,
-    bench: 'Soha benchmarklari', faq: n => `${n} bo‘yicha savollar`, related: 'Bog‘liq metrikalar',
+    bench: 'Soha benchmarklari', faq: n => `${n} bo‘yicha savollar`, related: 'Bog‘liq metrikalar', peers: 'Bo‘limdagi boshqa metrikalar',
     aboutAria: n => `${n} haqida`,
     qWhat: n => `${n} nima?`, qHow: n => `${n} qanday hisoblanadi?`,
     qBench: n => `Qanday ${n} yaxshi hisoblanadi?`,
@@ -464,7 +464,31 @@ ${thresholdHtml}
 ${faqHtml}
       </div>
 ${relHtml}
+${(() => { const p = sectionPeers(dataSrc, id); return p.sec ? renderPeers(`Другие метрики раздела «${p.sec.name}»`, p.ids, k => `/${k}`, k => SHORT_NAME[k] || k) : ''; })()}
     </section>`;
+}
+
+// Crawlable links to the rest of the metric's section (beyond the 3 RELATED ones).
+// The in-app metric list is JS-rendered <div role=button>, so without this a crawler
+// saw only ~10 links per page and many of the 69 pages were reachable only via sitemap.
+// Also gives a human who landed on one metric an obvious next click (lower bounce).
+let _secOf = null;
+function sectionPeers(dataSrc, id) {
+  if (!_secOf) _secOf = sectionOfMetric(dataSrc);
+  const sec = _secOf(id);
+  if (!sec) return { sec: null, ids: [] };
+  const skip = new Set([id, ...(RELATED[id] || []).map(r => r.id)]);
+  const ids = Object.keys(META)
+    .filter(k => !skip.has(k) && _secOf(k) && _secOf(k).key === sec.key)
+    .map(k => ({ k, at: dataSrc.indexOf(`id: '${k}', name: '`) }))
+    .sort((a, b) => a.at - b.at).map(x => x.k);
+  return { sec, ids };
+}
+function renderPeers(heading, ids, href, name) {
+  if (!ids.length) return '';
+  return `      <h3>${esc(heading)}</h3>\n      <ul class="seo-related">\n` +
+    ids.map(k => `        <li><a href="${href(k)}">${esc(name(k))}</a></li>`).join('\n') +
+    `\n      </ul>`;
 }
 
 // Localized head/FAQ/visible-section data for an EN/UZ metric page, built from
@@ -492,7 +516,7 @@ function localizedMeta(dataSrc, id, lang, i18n) {
   };
 }
 
-function renderSeoSectionLocalized(id, lang, loc, i18n) {
+function renderSeoSectionLocalized(id, lang, loc, i18n, dataSrc) {
   const L = L10N[lang];
   const faqHtml = loc.faq
     .map(f => `        <details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`)
@@ -519,6 +543,7 @@ ${thresholdHtml}
 ${faqHtml}
       </div>
 ${relHtml}
+${renderPeers(L.peers, sectionPeers(dataSrc, id).ids, k => `/${lang}/${k}`, relName)}
     </section>`;
 }
 
@@ -628,7 +653,7 @@ ${hreflangLinks(urlFor)}
   // Visible per-metric SEO content (formula, benchmarks, FAQ, related links) injected
   // before </main>. Replaces the old JS-hidden "See also" block: this content stays
   // visible after hydration, matches the FAQ JSON-LD, and gives each clone unique prose.
-  const seoSection = loc ? renderSeoSectionLocalized(id, lang, loc, i18n) : renderSeoSection(dataSrc, id, meta);
+  const seoSection = loc ? renderSeoSectionLocalized(id, lang, loc, i18n, dataSrc) : renderSeoSection(dataSrc, id, meta);
   if (seoSection) {
     html = html.replace('</main>', seoSection + '\n    </main>');
   }
@@ -966,6 +991,7 @@ function generateLlmsTxt(dataSrc, i18n) {
     '',
     '## Optional',
     '',
+    `- [Полная версия для LLM](${SITE_URL}/llms-full.txt): все метрики с формулой, описанием, нормами и FAQ в одном файле.`,
     `- [Блог](${SITE_URL}/blog): разборы метрик и бенчмарков.`,
     `- [English version](${SITE_URL}/en)`,
     `- [Oʻzbekcha versiya](${SITE_URL}/uz)`,
@@ -973,6 +999,45 @@ function generateLlmsTxt(dataSrc, i18n) {
   );
   fs.writeFileSync(path.join(ROOT, 'llms.txt'), parts.join('\n'));
   return count;
+}
+
+// llms-full.txt — the long form of llms.txt: every metric with formula, definition,
+// benchmark and the same FAQ the page shows, so an assistant can answer (and cite us)
+// from one fetch. Same sources as the pages → no drift. Deterministic: no dates.
+function generateLlmsFullTxt(dataSrc, i18n) {
+  const secOf = sectionOfMetric(dataSrc);
+  const ids = Object.keys(META)
+    .map(id => ({ id, d: extractMetricData(dataSrc, id), sec: secOf(id), at: dataSrc.indexOf(`id: '${id}', name: '`) }))
+    .filter(x => x.d && x.sec)
+    .sort((a, b) => SECTION_ORDER.indexOf(a.sec.key) - SECTION_ORDER.indexOf(b.sec.key) || a.at - b.at);
+  const out = [
+    '# MetricTree — полный справочник метрик',
+    '',
+    `> ${ids.length} продуктовых, SaaS и финансовых метрик: формула, определение, отраслевая норма и ответы на частые вопросы. ` +
+      `Источник: ${SITE_URL} (калькулятор на каждой странице). Краткий индекс: ${SITE_URL}/llms.txt.`,
+    '',
+  ];
+  let lastSec = null;
+  for (const { id, d, sec } of ids) {
+    if (sec.key !== lastSec) { out.push(`## Раздел: ${sec.name}`, ''); lastSec = sec.key; }
+    const meta = META[id];
+    const en = (i18n.I18N_M[id] || {}).en || {};
+    const name = SHORT_NAME[id] || d.name;
+    out.push(`### ${name}`, '');
+    out.push(`- Калькулятор: ${SITE_URL}/${id} (EN: ${SITE_URL}/en/${id}, UZ: ${SITE_URL}/uz/${id})`);
+    out.push(`- Формула: ${d.formula.replace(/\.$/, '')}`);
+    if (en.formula) out.push(`- Formula (EN): ${en.formula.replace(/\.$/, '')}`);
+    out.push(`- Определение: ${d.description}`);
+    if (en.description) out.push(`- Definition (EN): ${en.description}`);
+    if (d.threshold) out.push(`- Норма: ${d.threshold}`);
+    const rel = (RELATED[id] || []).map(r => `${SHORT_NAME[r.id] || r.id} (${r.note})`);
+    if (rel.length) out.push(`- Связанные метрики: ${rel.join('; ')}`);
+    const faq = (meta.faq && meta.faq.length ? meta.faq : [{ q: meta.q, a: meta.a }]).filter(f => f && f.q && f.a);
+    if (faq.length) { out.push('', ...faq.flatMap(f => [`**${f.q}**`, f.a, ''])); }
+    else out.push('');
+  }
+  fs.writeFileSync(path.join(ROOT, 'llms-full.txt'), out.join('\n').replace(/\n+$/, '\n'));
+  return ids.length;
 }
 
 function main() {
@@ -1001,6 +1066,8 @@ function main() {
 
   const llmsCount = generateLlmsTxt(dataSrc, i18n);
   console.log(`✓ Generated llms.txt (${llmsCount} metrics)`);
+  const llmsFullCount = generateLlmsFullTxt(dataSrc, i18n);
+  console.log(`✓ Generated llms-full.txt (${llmsFullCount} metrics)`);
 
   const sitemapUrls = generateSitemap();
   console.log(`✓ Generated sitemap.xml with ${sitemapUrls} URLs`);

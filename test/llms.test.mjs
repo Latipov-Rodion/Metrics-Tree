@@ -33,3 +33,13 @@ test('llms.txt links stay on the site', () => {
   assert.ok(urls.length > 0);
   for (const u of urls) assert.ok(u.startsWith(SITE), `external link: ${u}`);
 });
+
+test('llms-full.txt covers every metric listed in llms.txt with formula and calculator link', () => {
+  const full = fs.readFileSync(path.join(ROOT, 'llms-full.txt'), 'utf8');
+  assert.ok(full.startsWith('# MetricTree'));
+  assert.ok(txt.includes(`${SITE}/llms-full.txt`), 'llms.txt must link llms-full.txt');
+  const ids = [...txt.matchAll(/^- \[[^\]]+\]\(https:\/\/metricstree\.vercel\.app\/([A-Za-z_0-9]+)\):/gm)].map(m => m[1])
+    .filter(id => !['tree', 'benchmarks', 'industries', 'glossary', 'api-docs', 'blog'].includes(id));
+  for (const id of ids) assert.ok(full.includes(`- Калькулятор: ${SITE}/${id} `), `${id} missing in llms-full.txt`);
+  assert.equal((full.match(/^- Формула: /gm) || []).length, ids.length);
+});

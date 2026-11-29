@@ -104,6 +104,7 @@ Free calculator for product, SaaS and unit-economics metrics with formulas and i
 
 ## Optional
 
+- [Полная версия для LLM](https://metricstree.vercel.app/llms-full.txt): все метрики с формулой, описанием, нормами и FAQ в одном файле.
 - [Блог](https://metricstree.vercel.app/blog): разборы метрик и бенчмарков.
 - [English version](https://metricstree.vercel.app/en)
 - [Oʻzbekcha versiya](https://metricstree.vercel.app/uz)

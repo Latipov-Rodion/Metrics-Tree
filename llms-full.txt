@@ -1,0 +1,1022 @@
+# MetricTree — полный справочник метрик
+
+> 69 продуктовых, SaaS и финансовых метрик: формула, определение, отраслевая норма и ответы на частые вопросы. Источник: https://metricstree.vercel.app (калькулятор на каждой странице). Краткий индекс: https://metricstree.vercel.app/llms.txt.
+
+## Раздел: B2C
+
+### DAU
+
+- Калькулятор: https://metricstree.vercel.app/dau (EN: https://metricstree.vercel.app/en/dau, UZ: https://metricstree.vercel.app/uz/dau)
+- Формула: Уникальные пользователи за день
+- Formula (EN): Unique users per day
+- Определение: Daily Active Users — количество уникальных пользователей, взаимодействовавших с продуктом за сутки.
+- Definition (EN): Daily Active Users — number of unique users who interacted with the product during the day.
+- Норма: Метрика-счётчик. Оценивайте динамику MoM и через Stickiness
+- Связанные метрики: MAU (нужен для расчёта Stickiness); Stickiness (Stickiness = DAU / MAU)
+
+**Что такое DAU?**
+Daily Active Users — уникальные пользователи продукта за сутки. Сама по себе DAU — счётчик; оценивать стоит через Stickiness (DAU/MAU) и MoM-рост.
+
+### MAU
+
+- Калькулятор: https://metricstree.vercel.app/mau (EN: https://metricstree.vercel.app/en/mau, UZ: https://metricstree.vercel.app/uz/mau)
+- Формула: Уникальные пользователи за месяц
+- Formula (EN): Unique users per month
+- Определение: Monthly Active Users — количество уникальных пользователей за последние 30 дней.
+- Definition (EN): Monthly Active Users — number of unique users in the last 30 days.
+- Норма: Метрика-счётчик. Оценивайте динамику MoM и через Stickiness
+- Связанные метрики: Stickiness (Stickiness = DAU / MAU); ARPU (ARPU считается по активным)
+
+**Что такое MAU?**
+Monthly Active Users — уникальные пользователи за 30 дней. Здоровье считается через Stickiness и YoY-рост.
+
+### Stickiness
+
+- Калькулятор: https://metricstree.vercel.app/stickiness (EN: https://metricstree.vercel.app/en/stickiness, UZ: https://metricstree.vercel.app/uz/stickiness)
+- Формула: (DAU / MAU) × 100%
+- Formula (EN): (DAU / MAU) × 100%
+- Определение: Показывает, какая доля месячной аудитории возвращается ежедневно. Чем выше — тем более «липкий» продукт.
+- Definition (EN): Shows what share of the monthly audience returns daily. Higher = stickier product.
+- Норма: Плохо: <10%, Средне: 10–25%, Хорошо: >25%
+- Связанные метрики: DAU (числитель формулы); MAU (знаменатель формулы); Retention (связана с удержанием)
+
+**Что такое Stickiness?**
+Stickiness = DAU / MAU × 100% — доля месячной базы, возвращающейся ежедневно. Норма >20%, отлично >50% для SaaS.
+
+### Retention
+
+- Калькулятор: https://metricstree.vercel.app/retention (EN: https://metricstree.vercel.app/en/retention, UZ: https://metricstree.vercel.app/uz/retention)
+- Формула: (Пользователи на конец периода / Пользователи на начало) × 100%
+- Formula (EN): (Users at end / Users at start) × 100%
+- Определение: Доля пользователей, оставшихся активными через заданный промежуток времени (когортный анализ).
+- Definition (EN): Share of users still active after a given period (cohort analysis).
+- Норма: Плохо: <30%, Средне: 30–60%, Хорошо: >60%
+- Связанные метрики: Churn Rate (Churn = 1 − Retention); LTV (Retention напрямую влияет на LTV)
+
+**Как считать Retention?**
+Retention = Активные на конец / Активные на начало периода × 100%. Для SaaS норма D30 >70%, для mobile D30 >15%.
+
+### LTV
+
+- Калькулятор: https://metricstree.vercel.app/ltv (EN: https://metricstree.vercel.app/en/ltv, UZ: https://metricstree.vercel.app/uz/ltv)
+- Формула: AOV × Частота покупок в год × Время жизни (лет)
+- Formula (EN): AOV × purchases per year × lifetime (years)
+- Определение: Lifetime Value — сколько денег приносит клиент за всё время.
+- Definition (EN): Lifetime Value — how much money a customer brings over their entire lifetime.
+- Норма: Главное — соотношение к CAC: LTV:CAC > 3 норма, > 5 отлично
+- Связанные метрики: CAC (LTV должен быть > 3× CAC); LTV:CAC (LTV:CAC — ключевое соотношение); ARPU (ARPU — компонент LTV)
+
+**Какая формула расчёта LTV?**
+LTV = AOV (средний чек) × Частота покупок в год × Срок жизни клиента (лет). Для SaaS: ARPU / Churn. Пример: $2500 × 4 × 3 = $30 000.
+
+**Какое соотношение LTV к CAC считается здоровым?**
+LTV:CAC ≥ 3 — здоровая unit-экономика. 1–3 — слабая, теряете деньги на росте. >5 — отлично, но возможно недоинвестируете в маркетинг. Top SaaS — 3–6×.
+
+**Как увеличить LTV?**
+Три рычага: (1) повысить AOV через апселы/бандлы, (2) увеличить частоту покупок (cross-sell, email-flows), (3) снизить Churn (onboarding, customer success). Каждый +10% даёт мультипликативный эффект.
+
+**Чем LTV отличается от CLV?**
+LTV (Lifetime Value) и CLV (Customer Lifetime Value) — синонимы. Иногда CLV считают с дисконтированием будущих cash flows (NPV). Для оперативных решений достаточно простой формулы.
+
+### CAC
+
+- Калькулятор: https://metricstree.vercel.app/cac (EN: https://metricstree.vercel.app/en/cac, UZ: https://metricstree.vercel.app/uz/cac)
+- Формула: Затраты на маркетинг / Количество новых клиентов
+- Formula (EN): Marketing & sales spend / new customers
+- Определение: Customer Acquisition Cost — стоимость привлечения одного платящего клиента.
+- Definition (EN): Customer Acquisition Cost — cost of acquiring one paying customer.
+- Норма: Плохо: >$800, Средне: $300–$800, Хорошо: <$300
+- Связанные метрики: LTV (LTV должен быть > 3× CAC); LTV:CAC (LTV:CAC — ключевое соотношение); CAC Payback (Payback Period по этому CAC)
+
+**Какая формула CAC?**
+CAC = (Маркетинговые расходы + Sales расходы) / Число новых платящих клиентов за период. Включайте все затраты: реклама, зарплаты sales и marketing, инструменты, contractor fees.
+
+**Какой CAC считается нормальным?**
+Норма зависит от LTV: LTV:CAC ≥ 3×. SaaS B2B: $100–$1000+ для SMB, $3000–$30000+ для enterprise. E-commerce: $10–$50. Mobile B2C: $1–$20. Главное — payback <12–18 мес для SaaS.
+
+**В чём разница Blended CAC и Paid CAC?**
+Blended CAC = все затраты / все новые клиенты (включая органику). Paid CAC = только paid-каналы / только paid-клиенты. Paid CAC показывает реальную unit-экономику платных каналов — он всегда выше Blended.
+
+**Как снизить CAC?**
+Рычаги: (1) органические каналы (SEO, content, sharing), (2) referral-программы, (3) улучшение конверсии воронки, (4) брендовая узнаваемость (снижает CPC), (5) self-serve onboarding (убирает sales-затраты для SMB).
+
+### LTV:CAC
+
+- Калькулятор: https://metricstree.vercel.app/ltv_cac (EN: https://metricstree.vercel.app/en/ltv_cac, UZ: https://metricstree.vercel.app/uz/ltv_cac)
+- Формула: LTV / CAC
+- Formula (EN): LTV / CAC
+- Определение: Соотношение ценности клиента к стоимости его привлечения. Норма >3:1. При <1:1 бизнес убыточен.
+- Definition (EN): Ratio of customer value to acquisition cost. Norm > 3:1. < 1:1 means the business loses money.
+- Норма: Плохо: <1, Средне: 1–3, Хорошо: >3
+- Связанные метрики: LTV (числитель соотношения); CAC (знаменатель соотношения)
+
+**Что показывает LTV:CAC?**
+Сколько долларов lifetime-выручки приносит каждый доллар, потраченный на привлечение клиента. Базовый показатель устойчивости юнит-экономики и масштабируемости.
+
+**Какая норма LTV:CAC для SaaS?**
+<1 — теряете деньги на каждом клиенте. 1–3 — слабая экономика (есть только если рост важнее). ≥3 — здоровая SaaS-норма. >5 — отлично, но возможно недоинвестируете в маркетинг. Top SaaS: 3–6×.
+
+**Что делать, если LTV:CAC меньше 3?**
+(1) снизить CAC: органика, referrals, конверсия воронки; (2) повысить LTV: апселы, снизить Churn, поднять цены; (3) переориентироваться на ICP с лучшей экономикой. Не наращивайте маркетинг с плохой unit-экономикой — это масштабирует убытки.
+
+**Когда LTV:CAC может быть слишком высоким?**
+Если LTV:CAC >5–6, обычно вы недоинвестируете в рост — конкуренты захватят рынок. Исключения: bootstrap-бизнес или low-growth nische. Высокий LTV:CAC + низкий рост = пора нанимать sales/marketing.
+
+### ARPU
+
+- Калькулятор: https://metricstree.vercel.app/arpu (EN: https://metricstree.vercel.app/en/arpu, UZ: https://metricstree.vercel.app/uz/arpu)
+- Формула: Выручка / Активные пользователи
+- Formula (EN): Revenue / Active users
+- Определение: Average Revenue Per User — средняя выручка на одного пользователя.
+- Definition (EN): Average Revenue Per User — average revenue per single user.
+- Норма: Плохо: <$10, Средне: $10–$50, Хорошо: >$50
+- Связанные метрики: LTV (ARPU × частота × срок = LTV); MRR (MRR — B2B-аналог ARPU)
+
+**Что такое ARPU?**
+Average Revenue Per User — средняя выручка с пользователя. ARPU × срок жизни ≈ LTV. Сравнивайте с CAC.
+
+### ARPDAU
+
+- Калькулятор: https://metricstree.vercel.app/arpdau (EN: https://metricstree.vercel.app/en/arpdau, UZ: https://metricstree.vercel.app/uz/arpdau)
+- Формула: Дневная выручка / DAU
+- Formula (EN): Daily revenue / DAU
+- Определение: Average Revenue Per Daily Active User — выручка с одного дневного активного. Ключевая метрика mobile F2P-игр и медиа.
+- Definition (EN): Average Revenue Per Daily Active User — revenue per single daily active. Key metric for mobile F2P games and media.
+- Норма: Free-to-play: $0.05–$5, Premium: $0.5–$20
+- Связанные метрики: DAU (DAU — знаменатель); ARPU (ARPU — месячный аналог); LTV (ARPDAU × срок × 30 ≈ LTV)
+
+**Что такое ARPDAU?**
+Average Revenue Per Daily Active User = Дневная выручка / DAU. Ключевая метрика mobile F2P-игр. Top tier: $0.30–$1, mid: $0.10–$0.30.
+
+### AOV
+
+- Калькулятор: https://metricstree.vercel.app/aov (EN: https://metricstree.vercel.app/en/aov, UZ: https://metricstree.vercel.app/uz/aov)
+- Формула: Выручка за период / Количество заказов
+- Formula (EN): Revenue in period / Number of orders
+- Определение: Average Order Value — средний чек. Базовая метрика e-commerce и розницы.
+- Definition (EN): Average Order Value — the average basket. A foundational e-commerce and retail metric.
+- Норма: E-com средний: $50–$150, Премиум: >$200, Маркетплейс: $20–$80
+- Связанные метрики: ARPU (AOV ≠ ARPU; AOV / частота = ARPU); LTV (AOV — компонент LTV); Repeat Purchase Rate (высокий RPR делает AOV важнее)
+
+**Что такое AOV?**
+AOV = Total Revenue / Number of Orders. Средний чек — базовая метрика e-commerce. Низкий AOV → апселы, бандлы, free-shipping threshold.
+
+### Repeat Purchase Rate
+
+- Калькулятор: https://metricstree.vercel.app/repeatPurchaseRate (EN: https://metricstree.vercel.app/en/repeatPurchaseRate, UZ: https://metricstree.vercel.app/uz/repeatPurchaseRate)
+- Формула: Клиенты с ≥2 заказами / Все клиенты × 100%
+- Formula (EN): Customers with ≥2 orders / All customers × 100%
+- Определение: Repeat Purchase Rate (RPR) — доля клиентов, сделавших хотя бы 2 покупки. Главный индикатор лояльности e-com.
+- Definition (EN): Repeat Purchase Rate (RPR) — the share of customers who made at least 2 purchases. The key e-commerce loyalty indicator.
+- Норма: Плохо: <10%, Норма: 20–30%, Хорошо: 30–50%, Отлично: >50%
+- Связанные метрики: AOV (AOV × RPR ≈ выручка с клиента); Retention (RPR ≈ Retention для e-com); LTV (высокий RPR → высокий LTV)
+
+**Как рассчитать Repeat Purchase Rate?**
+RPR = Customers with 2+ orders / Total customers × 100%. Лояльность e-com. Норма 20–30%, премиум-бренды 30–50%, Amazon-уровень >50%.
+
+### Churn Rate
+
+- Калькулятор: https://metricstree.vercel.app/churn (EN: https://metricstree.vercel.app/en/churn, UZ: https://metricstree.vercel.app/uz/churn)
+- Формула: (Ушедшие / Всего пользователей) × 100%
+- Formula (EN): (Lost / Total users) × 100%
+- Определение: Процент пользователей, переставших пользоваться продуктом за период.
+- Definition (EN): Percentage of users who stopped using the product during the period.
+- Норма: Плохо: >10%, Средне: 5–10%, Хорошо: <5%
+- Связанные метрики: Retention (Retention = 1 − Churn); NRR (высокий Churn снижает NRR); LTV (Churn сокращает LTV)
+
+**Чем Customer Churn отличается от Revenue Churn?**
+Customer Churn — % ушедших клиентов. Revenue Churn — % потерянного MRR. Если уходят малые клиенты, Customer Churn высокий, а Revenue Churn низкий. Enterprise SaaS — наоборот.
+
+**Какая норма Churn для SaaS?**
+B2B SaaS: <1% monthly = отлично, 1–2% — норма, >3% — критично. Annual churn <10% = top decile. SMB: 3–7% monthly. Mobile B2C: 5–15% monthly норма (короткий lifecycle).
+
+**Как снизить Churn?**
+(1) onboarding (первая неделя — 80% будущего churn), (2) health-scoring и proactive outreach, (3) убрать billing-friction (auto-renewal, dunning), (4) feature adoption через product tours, (5) annual prepay контракты.
+
+**Как считать когортный Churn?**
+Группируете когорту по дате регистрации. Считаете % оставшихся через 1, 3, 6, 12 мес. Когортный анализ показывает, улучшается ли retention новых когорт vs старых. Главный инструмент product-команды.
+
+### WAU
+
+- Калькулятор: https://metricstree.vercel.app/wau (EN: https://metricstree.vercel.app/en/wau, UZ: https://metricstree.vercel.app/uz/wau)
+- Формула: Уникальные пользователи за неделю
+- Formula (EN): Unique users in the last 7 days
+- Определение: Weekly Active Users — уникальные пользователи, взаимодействовавшие с продуктом за последние 7 дней. Промежуточное звено между DAU и MAU.
+- Definition (EN): Weekly Active Users — unique users active in the last 7 days. The middle ground between DAU and MAU.
+- Норма: Метрика-счётчик. Оценивайте через DAU/WAU и WAU/MAU
+- Связанные метрики: DAU (DAU/WAU — внутринедельная липкость); MAU (WAU/MAU — недельное удержание); Stickiness (родственная метрика)
+
+**Что такое WAU?**
+Weekly Active Users — уникальные пользователи за последние 7 дней. Для рабочих инструментов WAU ближе к MAU, для соцсетей — к DAU.
+
+### ARPPU
+
+- Калькулятор: https://metricstree.vercel.app/arppu (EN: https://metricstree.vercel.app/en/arppu, UZ: https://metricstree.vercel.app/uz/arppu)
+- Формула: Выручка / Платящие пользователи
+- Formula (EN): Revenue / Paying users
+- Определение: Average Revenue Per Paying User — средняя выручка с одного платящего пользователя. В отличие от ARPU считается только по платящим и не размывается бесплатной аудиторией. Ключевая метрика для free-to-play и freemium.
+- Definition (EN): Average Revenue Per Paying User — revenue per paying user only, not diluted by free audience. A key metric for free-to-play and freemium.
+- Норма: Сравнивайте с ARPU и LTV; для F2P — ключевая метрика монетизации
+- Связанные метрики: ARPU (ARPU считается по всем активным); LTV (ARPPU — компонент LTV платящих); ARPDAU (ARPDAU — дневной аналог)
+
+**Что такое ARPPU?**
+ARPPU = Выручка / Платящие пользователи. Считается только по платящим, поэтому всегда выше ARPU. Для F2P смотрите вместе с долей платящих (PUR) и LTV.
+
+### Feature Adoption
+
+- Калькулятор: https://metricstree.vercel.app/featureAdoption (EN: https://metricstree.vercel.app/en/featureAdoption, UZ: https://metricstree.vercel.app/uz/featureAdoption)
+- Формула: (Пользователи фичи / Активные пользователи) × 100%
+- Formula (EN): (Feature users / Active users) × 100%
+- Определение: Доля активных пользователей, начавших использовать конкретную фичу. Показывает, насколько новая функциональность находит спрос и оправдывает вложенную разработку.
+- Definition (EN): Share of active users who started using a specific feature. Shows whether new functionality finds demand and justifies its build cost.
+- Норма: Плохо: <20%, Средне: 20–40%, Хорошо: >40%
+- Связанные метрики: Activation (адопция — после активации); Retention (адопция фич растит Retention); Stickiness (фичи усиливают липкость)
+
+**Что такое Feature Adoption Rate?**
+Feature Adoption Rate = (Пользователи фичи / Активные пользователи) × 100%. Показывает, находит ли новая функциональность спрос. Норма 20–40%, хорошо >40%.
+
+## Раздел: B2B
+
+### MRR
+
+- Калькулятор: https://metricstree.vercel.app/mrr (EN: https://metricstree.vercel.app/en/mrr, UZ: https://metricstree.vercel.app/uz/mrr)
+- Формула: Сумма месячной выручки с подписок
+- Formula (EN): Sum of monthly subscription revenue
+- Определение: Monthly Recurring Revenue — регулярная месячная выручка.
+- Definition (EN): Monthly Recurring Revenue — recurring monthly revenue.
+- Норма: Главное — MoM-рост: норма >5%, хорошо >10%, отлично >20%
+- Связанные метрики: ARR (ARR = MRR × 12); NRR (NRR показывает рост MRR); GRR (GRR — удержание без роста)
+
+**Как считать MRR?**
+MRR = сумма всех активных подписок, нормализованная по месяцу. Annual contract $12000 = $1000 MRR. Не включайте one-time fees, setup-платежи, transactional revenue.
+
+**Чем MRR отличается от ARR?**
+ARR = MRR × 12. ARR используется для отчётности перед инвесторами и enterprise-сделок. MRR — для еженедельного/месячного operating-цикла команды. Compounded growth обычно меряют через MRR.
+
+**Какие компоненты MRR Movement важно отслеживать?**
+New MRR (новые клиенты), Expansion MRR (апселы существующих), Churned MRR (отток), Contraction MRR (downgrade). Net New MRR = New + Expansion − Churned − Contraction. Это база для Quick Ratio и Burn Multiple.
+
+**Какой MoM рост MRR здоровый?**
+Seed/early: 15–20% MoM. Series A: 10–15%. Growth: 5–10%. T2D3 (3× за 2 года) — стандарт для top-tier VC-фондированных SaaS. YC бенчмарк: 5–7% MoM минимум.
+
+### ARR
+
+- Калькулятор: https://metricstree.vercel.app/arr (EN: https://metricstree.vercel.app/en/arr, UZ: https://metricstree.vercel.app/uz/arr)
+- Формула: MRR × 12
+- Formula (EN): MRR × 12
+- Определение: Annual Recurring Revenue — годовая регулярная выручка.
+- Definition (EN): Annual Recurring Revenue — annual recurring revenue.
+- Норма: Главное — YoY-рост и NRR. Молодой SaaS: T2D3 — 3x, 3x, затем 2x, 2x, 2x
+- Связанные метрики: MRR (MRR — ежемесячный источник); NRR (NRR определяет рост ARR)
+
+**Как считать ARR?**
+ARR = MRR × 12. Здоровье определяется YoY-ростом и Rule of 40 (рост + маржа ≥ 40%). T2D3 — рост 3× за 2 года для молодых SaaS.
+
+### ACV
+
+- Калькулятор: https://metricstree.vercel.app/acv (EN: https://metricstree.vercel.app/en/acv, UZ: https://metricstree.vercel.app/uz/acv)
+- Формула: Сумма контракта / Длительность (лет)
+- Formula (EN): Contract value / duration (years)
+- Определение: Annual Contract Value — средняя годовая стоимость контракта.
+- Definition (EN): Annual Contract Value — average annual contract value.
+- Норма: Плохо: <$5k, Средне: $5k–$20k, Хорошо: >$20k
+- Связанные метрики: MRR (MRR vs ACV: разные модели); CAC Payback (ACV определяет Payback Period)
+
+**Что такое ACV?**
+Annual Contract Value — средняя годовая стоимость контракта. Enterprise: >$20k, SMB: $5–20k.
+
+### GRR
+
+- Калькулятор: https://metricstree.vercel.app/grr (EN: https://metricstree.vercel.app/en/grr, UZ: https://metricstree.vercel.app/uz/grr)
+- Формула: (Начальный MRR − Отток) / Начальный MRR × 100%
+- Formula (EN): (Start MRR − Churn) / Start MRR × 100%
+- Определение: Gross Revenue Retention — удержание выручки без учёта апселов.
+- Definition (EN): Gross Revenue Retention — revenue retention without upsells.
+- Норма: Плохо: <80%, Средне: 80–95%, Хорошо: >95%
+- Связанные метрики: NRR (NRR = GRR + апселы); MRR (GRR считается от MRR); Churn Rate (Churn — обратная сторона GRR)
+
+**Что такое GRR?**
+Gross Revenue Retention — удержание выручки без учёта апселов. Только потери. SaaS норма >95%, отлично >97%.
+
+### NRR
+
+- Калькулятор: https://metricstree.vercel.app/nrr (EN: https://metricstree.vercel.app/en/nrr, UZ: https://metricstree.vercel.app/uz/nrr)
+- Формула: (Начальный MRR + Апселы − Отток) / Начальный MRR × 100%
+- Formula (EN): (Start MRR + Upsell − Churn) / Start MRR × 100%
+- Определение: Net Revenue Retention — удержание с учётом расширения.
+- Definition (EN): Net Revenue Retention — revenue retention including expansion.
+- Норма: Плохо: <100%, Средне: 100–120%, Хорошо: >120%
+- Связанные метрики: GRR (GRR без учёта апселов); MRR (NRR считается от MRR); Churn Rate (Churn снижает NRR)
+
+**Как считать NRR?**
+NRR = (MRR начала + Expansion − Churn − Contraction) / MRR начала × 100%. Берётся когорта на дату T, сравнивается их выручка через 12 мес.
+
+**Чем NRR отличается от GRR?**
+GRR (Gross Retention) — только потери, без учёта апселов. NRR (Net Retention) — с апселами. NRR может быть >100%, GRR — никогда. GRR показывает здоровье продукта, NRR — здоровье account-команды.
+
+**Какая норма NRR для SaaS?**
+PLG B2B: 110–130%. Mid-market: 100–115%. Enterprise: 110–140%. Top decile (Snowflake, Datadog) — 150%+. <100% — компания теряет выручку даже без новых клиентов.
+
+**Как улучшить NRR?**
+(1) Expansion-flows (seat-based pricing, usage-based), (2) success-managers для high-ARR клиентов, (3) reducing churn через onboarding и health-scores, (4) tiered pricing с upgrade-paths.
+
+### Burn Multiple
+
+- Калькулятор: https://metricstree.vercel.app/burnMultiple (EN: https://metricstree.vercel.app/en/burnMultiple, UZ: https://metricstree.vercel.app/uz/burnMultiple)
+- Формула: Net Burn / Net New ARR
+- Formula (EN): Net Burn / Net New ARR
+- Определение: Сколько $ сжигаем, чтобы сгенерировать $1 новой годовой выручки. Метрика капитальной эффективности SaaS (David Sacks). Отрицательный burn = компания cash-flow positive.
+- Definition (EN): Capital efficiency metric (David Sacks): how many $ burned to generate $1 of new annual revenue. Negative burn = cash-flow positive.
+- Норма: Отлично: <1, Хорошо: 1–1.5, Норма: 1.5–2, Плохо: 2–3, Ужасно: >3
+- Связанные метрики: Magic Number (Magic Number — об эффективности S&M); Rule of 40 (Rule of 40 — баланс роста и маржи); ARR (Net New ARR — знаменатель формулы)
+
+**Кто придумал Burn Multiple?**
+David Sacks (Craft Ventures, бывший COO PayPal, основатель Yammer) — концепция популяризирована в 2020 в его эссе. Стандартная метрика капитальной эффективности post-ZIRP эпохи.
+
+**Какая норма Burn Multiple?**
+<1× — Amazing (PayPal-уровень). 1–1.5× — Great. 1.5–2× — Good. 2–3× — Suspect. >3× — Bad (компания сжигает капитал неэффективно).
+
+**Чем Burn Multiple лучше Magic Number?**
+Magic Number мерит только эффективность S&M. Burn Multiple — всю компанию: продукт, маркетинг, sales, ops. Это финальный показатель: насколько эффективно превращаете капитал в рост ARR.
+
+**Как улучшить Burn Multiple?**
+(1) сократить burn (увольнения, ефактеры R&D), (2) ускорить New ARR через высоко-конверсионные каналы, (3) повысить Expansion ARR (NRR), (4) пересмотреть pricing. Цель — <1.5× до Series B/C.
+
+### Magic Number
+
+- Калькулятор: https://metricstree.vercel.app/magicNumber (EN: https://metricstree.vercel.app/en/magicNumber, UZ: https://metricstree.vercel.app/uz/magicNumber)
+- Формула: Net New ARR за квартал / S&M расходы за квартал
+- Formula (EN): Quarterly Net New ARR / quarterly S&M spend
+- Определение: Эффективность Sales & Marketing: сколько $ нового ARR в год даёт каждый $, потраченный на S&M (Scale Venture Partners).
+- Definition (EN): S&M efficiency: how much annual ARR each $1 of S&M generates (Scale Venture Partners).
+- Норма: Плохо: <0.5, Норма: 0.5–1, Хорошо: 1–1.5, Отлично: >1.5
+- Связанные метрики: Burn Multiple (Burn Multiple — обратная сторона); CAC Payback (CAC Payback — как быстро S&M окупается); CAC (CAC — компонент Magic Number)
+
+**Что такое Magic Number?**
+Magic Number = (Net New ARR за квартал × 4) / S&M расходы (Scale Venture Partners). Эффективность Sales & Marketing. >1 — масштабируйте.
+
+### Rule of 40
+
+- Калькулятор: https://metricstree.vercel.app/ruleOf40 (EN: https://metricstree.vercel.app/en/ruleOf40, UZ: https://metricstree.vercel.app/uz/ruleOf40)
+- Формула: Темп роста выручки YoY (%) + Маржа EBITDA (%)
+- Formula (EN): YoY revenue growth (%) + EBITDA margin (%)
+- Определение: Здоровье SaaS: сумма роста и прибыльности. ≥ 40% — компания привлекательна для инвесторов независимо от соотношения growth vs profit.
+- Definition (EN): SaaS health: sum of growth and profitability. ≥ 40% means the company is attractive regardless of growth-vs-profit balance.
+- Норма: Плохо: <20%, Норма: 20–40%, Хорошо: ≥40%, Отлично: >60%
+- Связанные метрики: ARR (ARR-рост — половина формулы); Burn Multiple (Burn Multiple — также про эффективность); Quick Ratio (Quick Ratio — устойчивость роста)
+
+**Как считать Rule of 40?**
+Rule of 40 = Темп роста YoY (%) + Маржа EBITDA или FCF (%). Пример: рост 30% + маржа 15% = 45% — здоровый бизнес. Считается обычно по ARR-росту, не Revenue-росту (для SaaS точнее).
+
+**Какую маржу использовать — EBITDA или FCF?**
+Public SaaS обычно отчитывает FCF margin (наиболее консервативный). Private — Operating Margin или Adjusted EBITDA. Главное — последовательно использовать одну метрику во всех периодах.
+
+**Почему именно 40%?**
+Эмпирический порог от Brad Feld (Foundry Group, 2015). Анализ public SaaS показал: компании с R40 ≥ 40 торгуются с премией multiples. Это компромисс «рост vs прибыльность».
+
+**Какая норма Rule of 40 в 2024?**
+Top decile public SaaS: >60% (Adobe, ServiceNow, CrowdStrike). Median: 25–35% — Rule of 40 теперь сложнее достичь после ZIRP-эпохи. Private growth-stage: 40–55% — лучший mix.
+
+### Quick Ratio
+
+- Калькулятор: https://metricstree.vercel.app/quickRatio (EN: https://metricstree.vercel.app/en/quickRatio, UZ: https://metricstree.vercel.app/uz/quickRatio)
+- Формула: (New MRR + Expansion MRR) / (Churned MRR + Contraction MRR)
+- Formula (EN): (New + Expansion MRR) / (Churned + Contraction MRR)
+- Определение: SaaS Quick Ratio (Mamoon Hamid): сколько новой выручки приходится на каждый $ потерянной. Показатель устойчивости роста.
+- Definition (EN): SaaS Quick Ratio (Mamoon Hamid): how many $ of new revenue per $1 of lost revenue. Growth resilience indicator.
+- Норма: Плохо: <1, Норма: 1–2, Хорошо: 2–4, Отлично: >4
+- Связанные метрики: NRR (NRR — другой угол на удержание); MRR (все компоненты — изменения MRR); GRR (GRR — обратная сторона потерь)
+
+**Что такое SaaS Quick Ratio?**
+Quick Ratio (Mamoon Hamid) = (New MRR + Expansion MRR) / (Churned MRR + Contraction MRR). Устойчивость роста: на каждый $ потерь — сколько $ нового. Норма >2.
+
+### CAC Payback
+
+- Калькулятор: https://metricstree.vercel.app/cacPayback (EN: https://metricstree.vercel.app/en/cacPayback, UZ: https://metricstree.vercel.app/uz/cacPayback)
+- Формула: CAC / (MRR на клиента × Маржинальность)
+- Formula (EN): CAC / (MRR per customer × Margin)
+- Определение: Время (месяцев) для возврата затрат на привлечение клиента.
+- Definition (EN): Months needed to recoup customer acquisition cost.
+- Норма: Плохо: >24 мес, Средне: 12–24 мес, Хорошо: <12 мес
+- Связанные метрики: CAC (CAC — числитель Payback); MRR (MRR на клиента — знаменатель)
+
+**Что такое CAC Payback?**
+CAC Payback Period — месяцы до возврата затрат на привлечение клиента. CAC / (MRR × Gross Margin). Норма для SaaS — до 12–18 мес.
+
+### Net New MRR
+
+- Калькулятор: https://metricstree.vercel.app/netNewMrr (EN: https://metricstree.vercel.app/en/netNewMrr, UZ: https://metricstree.vercel.app/uz/netNewMrr)
+- Формула: New + Expansion − Churned − Contraction MRR
+- Formula (EN): New + Expansion − Churned − Contraction MRR
+- Определение: Чистый прирост MRR за месяц: новые + расширение минус отток и даунгрейды. Главный пульс роста подписочной выручки.
+- Definition (EN): Net monthly change in MRR: new + expansion minus churn and downgrades. The core pulse of subscription growth.
+- Норма: Должен быть положительным и расти MoM. Отрицательный = выручка сжимается
+- Связанные метрики: MRR (компоненты — изменения MRR); MRR Growth Rate (Net New MRR определяет рост); Quick Ratio (те же компоненты New/Expansion/Churn)
+
+**Что такое Net New MRR?**
+Net New MRR = New + Expansion − Churned − Contraction MRR — чистое изменение MRR за месяц. Должен быть положительным и расти MoM; высокая доля Expansion удешевляет рост.
+
+### Lead Velocity Rate
+
+- Калькулятор: https://metricstree.vercel.app/leadVelocityRate (EN: https://metricstree.vercel.app/en/leadVelocityRate, UZ: https://metricstree.vercel.app/uz/leadVelocityRate)
+- Формула: ((Лиды тек. месяца − Лиды пред. месяца) / Лиды пред. месяца) × 100%
+- Formula (EN): ((Leads this month − Leads last month) / Leads last month) × 100%
+- Определение: LVR — темп роста числа квалифицированных лидов месяц к месяцу. Опережающий индикатор будущей выручки: лиды сегодня превращаются в сделки и ARR через цикл продажи.
+- Definition (EN): LVR — month-over-month growth in qualified leads. A leading indicator of future revenue: today’s leads become deals and ARR after the sales cycle.
+- Норма: Плохо: <0%, Средне: 0–10%, Хорошо: >10%
+- Связанные метрики: MRR Growth Rate (лиды → будущий рост MRR); Pipeline Coverage (лиды наполняют pipeline); Sales Velocity (скорость закрытия лидов)
+
+**Что такое Lead Velocity Rate?**
+LVR = ((Лиды текущего − Лиды прошлого месяца) / Лиды прошлого месяца) × 100% — темп роста квал. лидов MoM. Опережающий индикатор роста ARR; норма >10%.
+
+### Cash Conversion Score
+
+- Калькулятор: https://metricstree.vercel.app/cashConversionScore (EN: https://metricstree.vercel.app/en/cashConversionScore, UZ: https://metricstree.vercel.app/uz/cashConversionScore)
+- Формула: Текущий ARR / Чистый сожжённый капитал
+- Formula (EN): Current ARR / Net capital consumed
+- Определение: CCS (Bessemer) — сколько ARR компания построила на каждый сожжённый доллар. Измеряет капиталоэффективность: чем выше, тем меньше денег нужно для построения выручки.
+- Definition (EN): CCS (Bessemer) — how much ARR a company built per dollar of capital burned. Measures capital efficiency: higher means less money to build revenue.
+- Норма: Плохо: <0.5, Средне: 0.5–1, Хорошо: >1 (elite)
+- Связанные метрики: Burn Multiple (Burn Multiple — обратный угол); Magic Number (эффективность роста); Runway (burn определяет runway)
+
+**Что такое Cash Conversion Score?**
+CCS (Bessemer) = Текущий ARR / Чистый сожжённый капитал. Измеряет капиталоэффективность: <0.5 слабо, 0.5–1 норма, >1 — уровень elite.
+
+## Раздел: AARRR
+
+### Acquisition
+
+- Калькулятор: https://metricstree.vercel.app/acquisition (EN: https://metricstree.vercel.app/en/acquisition, UZ: https://metricstree.vercel.app/uz/acquisition)
+- Формула: Количество новых пользователей за период
+- Formula (EN): New users per period
+- Определение: Сколько новых посетителей/клиентов привлечено.
+- Definition (EN): How many new visitors / customers were acquired.
+- Норма: Метрика-счётчик. Оценивайте через CAC, конверсии и MoM-динамику
+- Связанные метрики: Activation (Activation Rate из пришедших); Conversion Rate (CR влияет на Acquisition)
+
+**Что такое Acquisition?**
+Acquisition — число привлечённых новых пользователей за период. Качество важнее количества: смотрите Activation Rate и CAC.
+
+### Activation
+
+- Калькулятор: https://metricstree.vercel.app/activation (EN: https://metricstree.vercel.app/en/activation, UZ: https://metricstree.vercel.app/uz/activation)
+- Формула: (Достигшие Aha-момента / Все новые) × 100%
+- Formula (EN): (Reached Aha / All new) × 100%
+- Определение: Доля новых пользователей, дошедших до ключевого события (Aha!-момента).
+- Definition (EN): Share of new users who reached the key event (Aha! moment).
+- Норма: Плохо: <30%, Средне: 30–60%, Хорошо: >60%
+- Связанные метрики: Acquisition (Acquisition даёт базу); Cohort Retention (следующий шаг воронки)
+
+**Что такое Activation?**
+Activation Rate — доля новых пользователей, дошедших до Aha-момента (ключевого события). Норма >30%, для SaaS >40%.
+
+### Cohort Retention
+
+- Калькулятор: https://metricstree.vercel.app/retention_aarrr (EN: https://metricstree.vercel.app/en/retention_aarrr, UZ: https://metricstree.vercel.app/uz/retention_aarrr)
+- Формула: (Вернувшиеся через N дней / Новые в когорте) × 100%
+- Formula (EN): (Returned after N days / Cohort) × 100%
+- Определение: Процент пользователей когорты, которые возвращаются через заданный период.
+- Definition (EN): Percentage of users from a cohort who return after a defined period.
+- Норма: Плохо: <30%, Средне: 30–60%, Хорошо: >60%
+- Связанные метрики: Retention (Retention в B2C-модели); Activation (Activation предшествует)
+
+**Что такое когортный Retention?**
+Cohort Retention — процент пользователей когорты, возвращающихся через N дней (D1, D7, D30). Базовая метрика виральности и удержания.
+
+### K-factor
+
+- Калькулятор: https://metricstree.vercel.app/referral (EN: https://metricstree.vercel.app/en/referral, UZ: https://metricstree.vercel.app/uz/referral)
+- Формула: Приглашённые пользователи / Активные (отправившие приглашения)
+- Formula (EN): Invited / Active inviters
+- Определение: Коэффициент виральности — сколько новых пользователей приводит один существующий. >1 = вирусный рост.
+- Definition (EN): Viral coefficient — how many new users one existing user brings. > 1 = viral growth.
+- Норма: Плохо: <0.5, Средне: 0.5–1, Хорошо: >1
+- Связанные метрики: Acquisition (Referral усиливает Acquisition)
+
+**Что такое K-factor?**
+K-factor (referral viral coefficient) = Приглашённые пользователи / Активные пригласившие. >1 означает вирусный рост.
+
+### Revenue
+
+- Калькулятор: https://metricstree.vercel.app/revenue (EN: https://metricstree.vercel.app/en/revenue, UZ: https://metricstree.vercel.app/uz/revenue)
+- Формула: Общая выручка за период
+- Formula (EN): Total revenue per period
+- Определение: Денежный поток от всех источников за период.
+- Definition (EN): Cash flow from all sources during the period.
+- Норма: Метрика-счётчик. Контекст: рост MoM/YoY, маржа, Rule of 40
+- Связанные метрики: ARPU (ARPU = Revenue / Users); MRR (MRR — основной B2B-аналог)
+
+**Что такое Revenue?**
+Revenue — общая выручка от всех источников. Сама по себе — счётчик; оценивайте через рост, маржу, unit-экономику.
+
+### Time to Value
+
+- Калькулятор: https://metricstree.vercel.app/timeToValue (EN: https://metricstree.vercel.app/en/timeToValue, UZ: https://metricstree.vercel.app/uz/timeToValue)
+- Формула: Среднее время от регистрации до Aha-моменту
+- Formula (EN): Average time from signup to Aha moment
+- Определение: Сколько времени нужно новому пользователю, чтобы получить первую ценность от продукта. Один из главных driver-ов Activation.
+- Definition (EN): How long a new user takes to get the first value from the product. One of the main drivers of Activation.
+- Норма: Мгновенно: <1 день, быстро: 1–7 дней, норма: 7–30 дней, медленно: >30
+- Связанные метрики: Activation (TtV напрямую влияет на Activation); Retention (чем быстрее ценность — выше Retention); Churn Rate (долгая TtV → ранний Churn)
+
+**Что такое Time to Value?**
+TtV — медианное время от регистрации до Aha-моменту. PLG <1 день, B2B 1–14 дней. Долгая TtV убивает Activation и Retention.
+
+## Раздел: Finance
+
+### Gross Margin
+
+- Калькулятор: https://metricstree.vercel.app/grossMargin (EN: https://metricstree.vercel.app/en/grossMargin, UZ: https://metricstree.vercel.app/uz/grossMargin)
+- Формула: (Выручка − COGS) / Выручка × 100%
+- Formula (EN): (Revenue − COGS) / Revenue × 100%
+- Определение: Валовая маржа — доля выручки, оставшаяся после прямых затрат на доставку продукта (cost of goods sold).
+- Definition (EN): Gross margin — share of revenue left after direct costs of delivering the product.
+- Норма: SaaS: >75%, E-com: >40%, Hardware: >30%
+- Связанные метрики: Burn Multiple (высокая маржа — низкий Burn Multiple); Rule of 40 (маржа — половина Rule of 40); Runway (маржа влияет на скорость burn)
+
+**Что такое Gross Margin?**
+Валовая маржа = (Выручка − COGS) / Выручка × 100%. Прямые издержки на доставку продукта. SaaS норма >75%, отлично >85%.
+
+### Runway
+
+- Калькулятор: https://metricstree.vercel.app/runway (EN: https://metricstree.vercel.app/en/runway, UZ: https://metricstree.vercel.app/uz/runway)
+- Формула: Кэш / Среднемесячное сжигание
+- Formula (EN): Cash / Average monthly burn
+- Определение: Сколько месяцев компания проживёт на текущем уровне сжигания. Ключевая метрика для стартапов и pre-IPO.
+- Definition (EN): How many months a company can keep operating at the current burn rate. Key metric for startups and pre-IPO.
+- Норма: <6 мес критично, 6–12 рискованно, 12–18 норма, >18 здорово
+- Связанные метрики: Burn Rate (знаменатель формулы); Burn Multiple (Burn Multiple — эффективность burn); ARR (рост ARR продлевает runway)
+
+**Как считать Runway?**
+Runway (мес) = Кэш на балансе / Net Burn в месяц. Net Burn = Расходы − Выручка. Берите средний burn за последние 3 месяца, не один последний — он volatile.
+
+**Когда начинать фандрейзинг?**
+Standard: ставьте на стол ≥ 6 мес runway. SaaS fundraise обычно занимает 3–6 мес. Если runway <9 мес — начинайте уже. <6 мес — слабая переговорная позиция (term sheet hostage).
+
+**Какой runway считается здоровым?**
+<6 мес — критично, экстренные cost-cuts. 6–12 мес — фандрейзинг. 12–18 мес — норма для seed/Series A. 18–24 мес — отличная позиция. >24 мес — раунд был «лишним».
+
+**Как продлить Runway?**
+(1) сокращение расходов (хедкаунт — 70% бюджета SaaS), (2) ускорение revenue (annual prepay, ценообразование), (3) bridge от existing инвесторов, (4) venture debt (Brex, SVB, Silicon Valley Bridge). Cut + grow одновременно.
+
+### Burn Rate
+
+- Калькулятор: https://metricstree.vercel.app/burnRate (EN: https://metricstree.vercel.app/en/burnRate, UZ: https://metricstree.vercel.app/uz/burnRate)
+- Формула: Расходы за месяц − Доходы за месяц
+- Formula (EN): Monthly expenses − Monthly revenue
+- Определение: Чистое денежное сжигание за месяц. Положительное число — компания тратит больше, чем зарабатывает.
+- Definition (EN): Net cash burn per month. Positive number = the company spends more than it earns.
+- Норма: Контекст: соотношение с Runway и Net New ARR (см. Burn Multiple)
+- Связанные метрики: Runway (Burn Rate определяет Runway); Burn Multiple (эффективность сжигания); Gross Margin (маржа уменьшает burn)
+
+**Что такое Burn Rate?**
+Burn Rate — чистое денежное сжигание за месяц. Положительное число — компания тратит больше, чем зарабатывает. Контекст важен — см. Runway и Burn Multiple.
+
+### Sales Velocity
+
+- Калькулятор: https://metricstree.vercel.app/salesVelocity (EN: https://metricstree.vercel.app/en/salesVelocity, UZ: https://metricstree.vercel.app/uz/salesVelocity)
+- Формула: (Opps × ACV × Win Rate) / Длина цикла (дней)
+- Formula (EN): (Opps × ACV × Win Rate) / Cycle (days)
+- Определение: Скорость генерации выручки B2B-воронки в день. Ключевая метрика sales performance.
+- Definition (EN): B2B revenue generation speed: how many $ per day the funnel produces.
+- Норма: Контекст: сравнивайте период к периоду; рост важнее абсолюта
+- Связанные метрики: Win Rate (Win rate — фактор формулы); ACV (ACV — фактор формулы); Pipeline Coverage (Pipeline питает скорость)
+
+**Что такое Sales Velocity?**
+Sales Velocity = (Активные opportunities × ACV × Win Rate) / Длина цикла в днях. Скорость генерации выручки B2B-воронки. Ускоряйте через 4 рычага.
+
+### Win Rate
+
+- Калькулятор: https://metricstree.vercel.app/winRate (EN: https://metricstree.vercel.app/en/winRate, UZ: https://metricstree.vercel.app/uz/winRate)
+- Формула: Closed Won / Всего закрытых opps × 100%
+- Formula (EN): Closed Won / All closed × 100%
+- Определение: Доля сделок, закрытых в выигрыш. Базовая метрика квалификации B2B-воронки.
+- Definition (EN): Share of deals closed in win. Basic B2B funnel quality metric.
+- Норма: B2B SaaS: <15% плохо, 15–25% норма, 25–35% хорошо, >35% отлично
+- Связанные метрики: Sales Velocity (влияет на Sales Velocity); Pipeline Coverage (низкий win rate — нужно больше pipeline); CAC (низкий win rate растит CAC)
+
+**Что такое Win Rate?**
+Win Rate = Closed Won / (Won + Lost) × 100%. B2B SaaS норма 20–25%, SMB 25–35%, отлично >35%.
+
+### Pipeline Coverage
+
+- Калькулятор: https://metricstree.vercel.app/pipelineCoverage (EN: https://metricstree.vercel.app/en/pipelineCoverage, UZ: https://metricstree.vercel.app/uz/pipelineCoverage)
+- Формула: Pipeline Value / Целевая выручка периода
+- Formula (EN): Pipeline value / Period quota
+- Определение: Сколько раз воронка покрывает план продаж. Стандарт >3x для B2B SaaS.
+- Definition (EN): How many times the pipeline covers the sales target. Standard > 3× for B2B SaaS.
+- Норма: Плохо: <2x, Норма: 2–3x, Хорошо: 3–4x, Отлично: >4x
+- Связанные метрики: Sales Velocity (Pipeline + cycle = velocity); Win Rate (Win rate определяет нужное coverage); ARR (Pipeline закрывается в ARR)
+
+**Какое Pipeline Coverage нужно?**
+Pipeline Coverage = Pipeline Value / Quota. B2B SaaS стандарт — 3–4× от плана. <2× критически мало, >4× безопасный запас.
+
+### Sales Cycle Length
+
+- Калькулятор: https://metricstree.vercel.app/salesCycleLength (EN: https://metricstree.vercel.app/en/salesCycleLength, UZ: https://metricstree.vercel.app/uz/salesCycleLength)
+- Формула: Среднее число дней от opportunity-created до closed-won
+- Formula (EN): Average days from opportunity-created to closed-won
+- Определение: Среднее время закрытия B2B-сделки. Короче — выше Sales Velocity, ниже CAC Payback.
+- Definition (EN): The average time to close a B2B deal. Shorter → higher Sales Velocity, lower CAC Payback.
+- Норма: B2B SMB: <30 дней, Mid-market: 30–90, Enterprise: 90–180+
+- Связанные метрики: Sales Velocity (цикл — знаменатель Sales Velocity); Pipeline Coverage (длинный цикл — нужно больше pipeline); CAC Payback (влияет на CAC Payback)
+
+**Что такое Sales Cycle Length?**
+Sales Cycle Length = Total days from opportunity-created to closed-won / Number of won deals. PLG <14 дней, SMB 14–60, Enterprise 120–365.
+
+### MRR Growth Rate
+
+- Калькулятор: https://metricstree.vercel.app/mrrGrowthRate (EN: https://metricstree.vercel.app/en/mrrGrowthRate, UZ: https://metricstree.vercel.app/uz/mrrGrowthRate)
+- Формула: (MRR конец − MRR начало) / MRR начало × 100%
+- Formula (EN): (End MRR − Start MRR) / Start MRR × 100%
+- Определение: Темп роста MRR за период. Главная метрика здоровья SaaS — важнее абсолютного MRR.
+- Definition (EN): The MRR growth rate over a period. The key SaaS health metric — more important than absolute MRR.
+- Норма: MoM: норма >5%, хорошо >10%, отлично >20%; YoY: норма >50%, T2D3 >100%
+- Связанные метрики: MRR (числитель и знаменатель); ARR (ARR Growth = MRR Growth); Rule of 40 (половина Rule of 40)
+
+**Как считать MRR Growth Rate?**
+MoM Growth = (MRR_end − MRR_start) / MRR_start × 100%. Например: $80k → $88k = +10% MoM. Cumulative MoM = (1+r)¹² − 1. 10% MoM → 213% YoY роста.
+
+**Какой MRR Growth Rate здоровый по стадиям?**
+Pre-PMF: variable, важна абсолютная цифра. Seed (post-PMF): 15–20% MoM. Series A: 10–15%. Series B+: 5–10%. T2D3 — стандарт top-tier VC: 3× → 3× → 2× → 2× → 2× YoY.
+
+**Что такое правило Y Combinator о MRR-росте?**
+YC рекомендует 5–7% WoW для pre-seed (excellent) или 5–7% MoM (good). Paul Graham: "стартап = компания, делающая 5–7% в неделю". Это main metric YC office hours.
+
+**Как ускорить MRR Growth?**
+(1) канал-маркет фит: один лидирующий канал, не 5 средних; (2) контракты на год вместо месяц (мгновенно поднимает MRR); (3) Expansion-flows (seat-based, usage-based); (4) ICP-фокус: один сегмент, потом расширение.
+
+### Contribution Margin
+
+- Калькулятор: https://metricstree.vercel.app/contributionMargin (EN: https://metricstree.vercel.app/en/contributionMargin, UZ: https://metricstree.vercel.app/uz/contributionMargin)
+- Формула: (Выручка − Переменные затраты) / Выручка × 100%
+- Formula (EN): (Revenue − Variable costs) / Revenue × 100%
+- Определение: Маржинальная прибыль — доля выручки, остающаяся после переменных затрат. Показывает, сколько каждый доллар продаж даёт на покрытие постоянных расходов и прибыль.
+- Definition (EN): Share of revenue left after variable costs — how much each sale contributes to fixed costs and profit.
+- Норма: Плохо: <20%, Средне: 20–40%, Хорошо: 40–60%, Отлично: >60%
+- Связанные метрики: Gross Margin (родственная маржа); Runway (маржа влияет на burn); LTV:CAC (маржа входит в окупаемость)
+
+**Что такое Contribution Margin?**
+Контрибуционная маржа = (Выручка − Переменные затраты) / Выручка × 100%. Норма 20–40%, для SaaS — 70–85%. База для точки безубыточности.
+
+### GMV
+
+- Калькулятор: https://metricstree.vercel.app/gmv (EN: https://metricstree.vercel.app/en/gmv, UZ: https://metricstree.vercel.app/uz/gmv)
+- Формула: Кол-во заказов × Средний чек (AOV)
+- Formula (EN): Orders × Average Order Value
+- Определение: Gross Merchandise Value — суммарная стоимость всех проданных товаров/услуг за период до вычета комиссий и возвратов. Метрика масштаба для маркетплейсов и e-commerce.
+- Definition (EN): Gross Merchandise Value — total value of goods sold over a period before fees and returns. Scale metric for marketplaces and e-commerce.
+- Норма: Счётчик масштаба. Важна динамика MoM/YoY и связка с Take Rate
+- Связанные метрики: Take Rate (выручка = GMV × Take Rate); AOV (GMV = заказы × AOV); Revenue (GMV ≠ выручка платформы)
+
+**Что такое GMV?**
+Gross Merchandise Value — оборот всех продаж до комиссий и возвратов = Заказы × AOV. Это не выручка: реальный доход платформы = GMV × Take Rate.
+
+### Take Rate
+
+- Калькулятор: https://metricstree.vercel.app/takeRate (EN: https://metricstree.vercel.app/en/takeRate, UZ: https://metricstree.vercel.app/uz/takeRate)
+- Формула: (Выручка платформы / GMV) × 100%
+- Formula (EN): (Platform revenue / GMV) × 100%
+- Определение: Доля оборота (GMV), которую маркетплейс оставляет себе как выручку: комиссии, реклама, подписки, платёжные сборы. Главный рычаг монетизации платформы.
+- Definition (EN): Share of GMV a marketplace keeps as revenue (commissions, ads, subscriptions, payment fees). The platform’s main monetization lever.
+- Норма: Маркетплейсы: 10–20% норма, 20–30% сильно; >30% риск оттока продавцов
+- Связанные метрики: GMV (знаменатель формулы); Gross Margin (take rate влияет на маржу); Revenue (выручка платформы — числитель)
+
+**Что такое Take Rate?**
+Take Rate = (Выручка платформы / GMV) × 100% — доля оборота, которую платформа берёт себе (комиссии, реклама, подписки). Норма 10–20%, сильно 20–30%.
+
+### Quota Attainment
+
+- Калькулятор: https://metricstree.vercel.app/quotaAttainment (EN: https://metricstree.vercel.app/en/quotaAttainment, UZ: https://metricstree.vercel.app/uz/quotaAttainment)
+- Формула: (Факт продаж / Квота) × 100%
+- Formula (EN): (Actual sales / Quota) × 100%
+- Определение: Процент выполнения плана продаж репом или командой. Базовый показатель здоровья sales-организации и реалистичности квот.
+- Definition (EN): Percentage of a sales rep or team hitting their target. Core health and quota-realism indicator for a sales org.
+- Норма: Реп: >100% отлично; команда: 60–70% репов выполняют квоту — норма
+- Связанные метрики: Sales Velocity (скорость закрытия квоты); Win Rate (win rate влияет на attainment); Pipeline Coverage (мало pipeline — недобор квоты)
+
+**Что такое Quota Attainment?**
+Quota Attainment = (Факт продаж / Квота) × 100%. Если 60–70% репов выполняют квоту — планка здоровая. Если >90% перевыполняют — квоты занижены.
+
+## Раздел: Growth
+
+### Conversion Rate
+
+- Калькулятор: https://metricstree.vercel.app/cr (EN: https://metricstree.vercel.app/en/cr, UZ: https://metricstree.vercel.app/uz/cr)
+- Формула: (Конверсии / Посетители) × 100%
+- Formula (EN): (Conversions / Visitors) × 100%
+- Определение: Коэффициент конверсии — доля посетителей, совершивших целевое действие.
+- Definition (EN): Conversion rate — share of visitors who completed a target action.
+- Норма: Плохо: <1%, Средне: 1–3%, Хорошо: >3%
+- Связанные метрики: ROAS (CR влияет на итоговый ROAS); CPC (CPC × CR = стоимость клиента); Bounce Rate (высокий Bounce снижает CR)
+
+**Как рассчитать Conversion Rate?**
+Conversion Rate = Целевые действия / Всего посетителей × 100%. E-commerce норма 1–4%, SaaS lead-to-trial 2–8%.
+
+### ROAS
+
+- Калькулятор: https://metricstree.vercel.app/roas (EN: https://metricstree.vercel.app/en/roas, UZ: https://metricstree.vercel.app/uz/roas)
+- Формула: Выручка от рекламы / Затраты на рекламу
+- Formula (EN): Ad revenue / Ad spend
+- Определение: Return on Ad Spend — возврат с рекламных расходов. Сколько выручки приносит каждый вложенный рубль/доллар.
+- Definition (EN): Return on Ad Spend — revenue per $1 of ad spend.
+- Норма: Плохо: <2x, Средне: 2–4x, Хорошо: >4x
+- Связанные метрики: Conversion Rate (CR — компонент ROAS); CPC (CPC влияет на ROAS); CAC (CAC = CPC / CR)
+
+**Чем ROAS отличается от ROI?**
+ROAS = Выручка / Ad Spend. ROI = (Прибыль − Затраты) / Затраты. ROAS — gross, до маржи. ROI — net, после COGS. ROAS быстрее для тактики, ROI точнее для стратегии.
+
+**Какой ROAS считается хорошим?**
+E-commerce: >4× норма, >6× отлично (с учётом 60–70% маржи). SaaS: >3× (длинный LTV компенсирует). Mobile gaming: >1.5× (быстрая монетизация). Главное — break-even ROAS = 1 / Gross Margin.
+
+**Что такое break-even ROAS?**
+Break-even ROAS = 1 / Gross Margin. При 70% марже break-even ROAS = 1.43×. Ниже этого — каждая кампания убыточна. Это floor, target должен быть в 2–3× выше break-even.
+
+**Как повысить ROAS?**
+(1) creatives — A/B-тесты, 80% улучшений идёт оттуда; (2) landing page conversion (CR×ROAS); (3) audience targeting (lookalikes от high-LTV); (4) AOV-апселы; (5) убрать broad-match low-intent keywords.
+
+### CPC
+
+- Калькулятор: https://metricstree.vercel.app/cpc (EN: https://metricstree.vercel.app/en/cpc, UZ: https://metricstree.vercel.app/uz/cpc)
+- Формула: Затраты на рекламу / Количество кликов
+- Formula (EN): Ad spend / Clicks
+- Определение: Cost Per Click — стоимость одного клика по рекламному объявлению.
+- Definition (EN): Cost Per Click — average cost of one ad click.
+- Норма: SaaS: <$5 хорошо, e-com: <$1 хорошо
+- Связанные метрики: CTR (CTR определяет CPC); ROAS (CPC влияет на ROAS)
+
+**Что такое CPC?**
+Cost Per Click — средняя стоимость клика. SaaS: $2–8 норма, e-com: $0.3–1.2.
+
+### CTR
+
+- Калькулятор: https://metricstree.vercel.app/ctr (EN: https://metricstree.vercel.app/en/ctr, UZ: https://metricstree.vercel.app/uz/ctr)
+- Формула: (Клики / Показы) × 100%
+- Formula (EN): (Clicks / Impressions) × 100%
+- Определение: Click-Through Rate — кликабельность объявления или контента.
+- Definition (EN): Click-Through Rate — clickability of an ad or content.
+- Норма: Email: >3% хорошо (клики / доставленные). Баннеры: >0.1%. Поиск: >2%
+- Связанные метрики: CPC (CTR определяет CPC); Bounce Rate (CTR и Bounce — пара)
+
+**Что такое CTR?**
+Click-Through Rate — кликабельность. Поиск: >2%, баннеры: >0.1%, email: >3% (клики / доставленные).
+
+### Bounce Rate
+
+- Калькулятор: https://metricstree.vercel.app/bounceRate (EN: https://metricstree.vercel.app/en/bounceRate, UZ: https://metricstree.vercel.app/uz/bounceRate)
+- Формула: (Сессии с 1 страницей / Все сессии) × 100%
+- Formula (EN): (Single-page sessions / All sessions) × 100%
+- Определение: Процент сессий, когда пользователь просмотрел только одну страницу и ушёл.
+- Definition (EN): Percentage of sessions where the user viewed only one page and left.
+- Норма: Плохо: >70%, Средне: 40–70%, Хорошо: <40%
+- Связанные метрики: Conversion Rate (Bounce влияет на CR); CTR (CTR и Bounce — пара)
+
+**Что такое Bounce Rate?**
+Bounce Rate — процент сессий с одной страницей. E-com норма <55%, SaaS <60%, медиа <80%.
+
+### Engagement Rate
+
+- Калькулятор: https://metricstree.vercel.app/engagementRate (EN: https://metricstree.vercel.app/en/engagementRate, UZ: https://metricstree.vercel.app/uz/engagementRate)
+- Формула: (Активные взаимодействия / Достигшие охвата) × 100%
+- Formula (EN): (Active interactions / Reach) × 100%
+- Определение: Engagement Rate — доля аудитории, которая активно взаимодействовала (лайк / коммент / шер / клик). Главная метрика SMM и контент-маркетинга.
+- Definition (EN): Engagement Rate — the share of the audience that actively interacted (like / comment / share / click). The key SMM and content-marketing metric.
+- Норма: Соцсети: <1% плохо, 1–3% норма, 3–6% хорошо, >6% отлично
+- Связанные метрики: Stickiness (Engagement ≠ Stickiness, но связаны); CTR (CTR — engagement рекламы); CSAT (high engagement → high satisfaction)
+
+**Что такое Engagement Rate?**
+ER = (Likes + Comments + Shares + Clicks) / Reach × 100%. Главная метрика SMM. Менее 1% — плохо, 3–6% — хорошо, >6% — top-tier.
+
+### CPM
+
+- Калькулятор: https://metricstree.vercel.app/cpm (EN: https://metricstree.vercel.app/en/cpm, UZ: https://metricstree.vercel.app/uz/cpm)
+- Формула: (Затраты на рекламу / Показы) × 1000
+- Formula (EN): (Ad spend / Impressions) × 1000
+- Определение: Cost Per Mille — стоимость 1000 показов рекламы. Базовая метрика стоимости охвата в медийной и соцсетевой рекламе.
+- Definition (EN): Cost Per Mille — cost of 1000 ad impressions. Core reach-cost metric for display and social advertising.
+- Норма: Дисплей $1–5, соцсети $5–15, видео/OLV $10–30 (зависит от гео и таргета)
+- Связанные метрики: CPC (CPM и CPC — пара по стоимости); CTR (CPM / CTR определяет CPC); ROAS (дешёвый охват ≠ дешёвый результат)
+
+**Что такое CPM?**
+CPM (Cost Per Mille) = (Затраты на рекламу / Показы) × 1000 — стоимость тысячи показов. Оценивайте вместе с CTR и CR: дешёвый CPM ≠ дешёвый клиент.
+
+### Cart Abandonment
+
+- Калькулятор: https://metricstree.vercel.app/cartAbandonment (EN: https://metricstree.vercel.app/en/cartAbandonment, UZ: https://metricstree.vercel.app/uz/cartAbandonment)
+- Формула: (1 − Покупки / Корзины) × 100%
+- Formula (EN): (1 − Purchases / Carts) × 100%
+- Определение: Доля созданных корзин, не завершившихся покупкой. Один из главных индикаторов трения на чекауте в e-commerce.
+- Definition (EN): Share of created carts that did not end in a purchase. A key checkout-friction indicator in e-commerce.
+- Норма: Средне по индустрии ~70%. Хорошо: <60%, Тревожно: >75%
+- Связанные метрики: Conversion Rate (брошенные корзины снижают CR); Bounce Rate (трение → выше bounce); AOV (возврат корзин растит выручку)
+
+**Что такое Cart Abandonment Rate?**
+Доля созданных корзин без покупки = (1 − Покупки / Корзины) × 100%. Средне ~70%. Снижают: гость-чекаут, прозрачная доставка, email-возвраты.
+
+### MER
+
+- Калькулятор: https://metricstree.vercel.app/mer (EN: https://metricstree.vercel.app/en/mer, UZ: https://metricstree.vercel.app/uz/mer)
+- Формула: Общая выручка / Общие маркетинговые затраты
+- Formula (EN): Total revenue / Total marketing spend
+- Определение: Blended-эффективность маркетинга: сколько выручки приносит каждый доллар суммарных рекламных затрат. В отличие от ROAS считается по всему бизнесу, а не по кампании.
+- Definition (EN): Blended marketing efficiency — revenue per $1 of total ad spend across the whole business, not a single campaign.
+- Норма: DTC-ориентир: <2 слабо, 2–3 норма, 3–5 хорошо, >5 отлично
+- Связанные метрики: ROAS (MER — blended-версия ROAS); CAC (MER ↑ при низком CAC); LTV:CAC (связан с unit-экономикой)
+
+**Что такое MER?**
+MER (Marketing Efficiency Ratio) = Общая выручка / Общие маркетинговые затраты. В отличие от ROAS считается по всему бизнесу. DTC: <2 слабо, 3–5 хорошо.
+
+### CPA
+
+- Калькулятор: https://metricstree.vercel.app/cpa (EN: https://metricstree.vercel.app/en/cpa, UZ: https://metricstree.vercel.app/uz/cpa)
+- Формула: Затраты / Целевые действия (конверсии)
+- Formula (EN): Spend / Target actions (conversions)
+- Определение: Cost Per Action — стоимость одного целевого действия (покупка, регистрация, заявка). В отличие от CPC учитывает только результаты, а не клики.
+- Definition (EN): Cost Per Action — cost of one target action (purchase, signup, request). Unlike CPC it counts results, not clicks. Judge it with CR and LTV.
+- Норма: Оценивайте вместе с CR и LTV; «дешёвый» CPA ≠ качественный трафик
+- Связанные метрики: CPC (CPC × CR ≈ CPA); Conversion Rate (CR превращает клики в действия); CAC (CAC — стоимость платящего клиента)
+
+**Что такое CPA?**
+CPA (Cost Per Action) = Затраты / Число целевых действий. В отличие от CPC учитывает результаты, а не клики. Дешёвый CPA при плохом качестве лидов дороже в пересчёте на клиента.
+
+### CPL
+
+- Калькулятор: https://metricstree.vercel.app/cpl (EN: https://metricstree.vercel.app/en/cpl, UZ: https://metricstree.vercel.app/uz/cpl)
+- Формула: Затраты / Количество лидов
+- Formula (EN): Spend / Number of leads
+- Определение: Cost Per Lead — стоимость привлечения одного лида. Базовая метрика эффективности лидогенерации; имеет смысл только вместе с качеством лидов и конверсией в сделку.
+- Definition (EN): Cost Per Lead — cost of acquiring one lead. Only meaningful together with lead quality and lead-to-customer conversion.
+- Норма: Оценивайте с CR лида в клиента и CAC; дешёвый CPL ≠ дешёвый клиент
+- Связанные метрики: CPA (CPL и CPA — пара по воронке); CAC (лиды конвертируются в CAC); Conversion Rate (CR лида в клиента)
+
+**Что такое CPL?**
+CPL (Cost Per Lead) = Затраты / Количество лидов. Оценивайте вместе с конверсией лида в клиента и итоговым CAC: дешёвый CPL при низком качестве раздувает CAC.
+
+### CPI
+
+- Калькулятор: https://metricstree.vercel.app/cpi (EN: https://metricstree.vercel.app/en/cpi, UZ: https://metricstree.vercel.app/uz/cpi)
+- Формула: Затраты на привлечение / Установки
+- Formula (EN): Acquisition spend / Installs
+- Определение: Cost Per Install — стоимость одной установки приложения. Базовая метрика mobile UA; сравнивается с LTV и ARPPU, чтобы установки окупались.
+- Definition (EN): Cost Per Install — cost of one app install. A core mobile UA metric; compare with LTV/ARPPU so installs pay back.
+- Норма: Оценивайте вместе с LTV/ARPPU и retention; дешёвая установка ≠ платящий пользователь
+- Связанные метрики: CPA (CPI — install-версия CPA); CAC (install ≠ платящий клиент); ARPU (CPI окупается через ARPU/ARPPU)
+
+**Что такое CPI?**
+CPI (Cost Per Install) = Затраты / Установки приложения. Имеет смысл только в связке с LTV/ARPPU и retention: дешёвая установка без монетизации убыточна.
+
+### Open Rate
+
+- Калькулятор: https://metricstree.vercel.app/openRate (EN: https://metricstree.vercel.app/en/openRate, UZ: https://metricstree.vercel.app/uz/openRate)
+- Формула: (Открытия / Доставлено) × 100%
+- Formula (EN): (Opens / Delivered) × 100%
+- Определение: Доля доставленных писем, которые были открыты. Базовая метрика email-маркетинга; зависит от темы письма, отправителя и репутации домена.
+- Definition (EN): Share of delivered emails that were opened. A basic email metric driven by subject line, sender and domain reputation.
+- Норма: Плохо: <15%, Средне: 15–25%, Хорошо: >25% («чистый» OR; с Apple MPP отчётные 35–45%)
+- Связанные метрики: CTOR (CTOR — следующий шаг после открытия); CTR (CTR письма по доставленным); Conversion Rate (открытия ведут к конверсии)
+
+**Что такое Open Rate?**
+Email Open Rate = (Открытия / Доставлено) × 100% — доля открытых писем. Норма 15–25%, хорошо >25%. Следите дальше за CTOR, а не только за открытиями.
+
+### CTOR
+
+- Калькулятор: https://metricstree.vercel.app/ctor (EN: https://metricstree.vercel.app/en/ctor, UZ: https://metricstree.vercel.app/uz/ctor)
+- Формула: (Уникальные клики / Уникальные открытия) × 100%
+- Formula (EN): (Unique clicks / Unique opens) × 100%
+- Определение: Click-To-Open Rate — доля открывших письмо, которые кликнули по ссылке. В отличие от обычного CTR не зависит от Open Rate и точнее измеряет качество контента письма.
+- Definition (EN): Click-To-Open Rate — share of openers who clicked a link. Unlike plain CTR it does not depend on Open Rate and better measures email content.
+- Норма: Плохо: <10%, Средне: 10–20%, Хорошо: >20%
+- Связанные метрики: Open Rate (знаменатель — открытия письма); CTR (CTOR vs CTR письма); Conversion Rate (клики ведут к конверсии)
+
+**Что такое CTOR?**
+CTOR (Click-To-Open Rate) = (Уникальные клики / Уникальные открытия) × 100%. В отличие от CTR не зависит от Open Rate. Норма 10–20%, хорошо >20%.
+
+## Раздел: QA
+
+### Bug Rate
+
+- Калькулятор: https://metricstree.vercel.app/bugRate (EN: https://metricstree.vercel.app/en/bugRate, UZ: https://metricstree.vercel.app/uz/bugRate)
+- Формула: Количество багов / Размер (KLOC или спринт)
+- Formula (EN): Bugs / Size (KLOC or sprint)
+- Определение: Частота обнаружения дефектов. Можно считать на 1000 строк кода или на спринт.
+- Definition (EN): Defect detection rate. Can be per 1000 lines of code or per sprint.
+- Норма: Плохо: >5, Средне: 1–5, Хорошо: <1
+- Связанные метрики: Test Coverage (Coverage снижает Bug Rate); Defect Density (Defect Density — схожая метрика)
+
+**Что такое Bug Rate?**
+Bug Rate — плотность дефектов на 1000 строк кода или на спринт. Норма <2/KLOC, хорошо <1/KLOC.
+
+### Test Coverage
+
+- Калькулятор: https://metricstree.vercel.app/testCoverage (EN: https://metricstree.vercel.app/en/testCoverage, UZ: https://metricstree.vercel.app/uz/testCoverage)
+- Формула: (Покрытые требования / Всего требований) × 100%
+- Formula (EN): (Covered requirements / Total) × 100%
+- Определение: Доля требований или строк кода, покрытых автотестами.
+- Definition (EN): Share of requirements or code lines covered by automated tests.
+- Норма: Плохо: <50%, Средне: 50–80%, Хорошо: >80%
+- Связанные метрики: Bug Rate (Coverage снижает Bug Rate); Defect Density (Coverage снижает дефекты)
+
+**Что такое Test Coverage?**
+Test Coverage — доля кода или требований, покрытых автотестами. SaaS норма >85%, mobile >75%.
+
+### Defect Density
+
+- Калькулятор: https://metricstree.vercel.app/defectDensity (EN: https://metricstree.vercel.app/en/defectDensity, UZ: https://metricstree.vercel.app/uz/defectDensity)
+- Формула: Количество дефектов / KLOC
+- Formula (EN): Defects / KLOC
+- Определение: Плотность дефектов на тысячу строк кода.
+- Definition (EN): Density of defects per thousand lines of code.
+- Норма: Плохо: >5, Средне: 1–5, Хорошо: <1
+- Связанные метрики: Test Coverage (Coverage снижает дефекты); Bug Rate (Bug Rate — схожая метрика)
+
+**Что такое Defect Density?**
+Defect Density — плотность дефектов на 1000 строк кода. Норма <2, хорошо <1.
+
+## Раздел: Support
+
+### CSAT
+
+- Калькулятор: https://metricstree.vercel.app/csat (EN: https://metricstree.vercel.app/en/csat, UZ: https://metricstree.vercel.app/uz/csat)
+- Формула: (Оценки 4–5 / Всего оценок) × 100%
+- Formula (EN): (Ratings 4–5 / Total) × 100%
+- Определение: Customer Satisfaction Score — доля довольных клиентов (оценки 4–5 из 5).
+- Definition (EN): Customer Satisfaction Score — share of happy customers (ratings 4–5 out of 5).
+- Норма: Плохо: <70%, Средне: 70–85%, Хорошо: >85%
+- Связанные метрики: NPS (NPS — долгосрочный CSAT); FCR (FCR напрямую влияет на CSAT)
+
+**Как считать CSAT?**
+CSAT = Положительные оценки (4–5 из 5) / Всего оценок × 100%. SaaS норма >85%.
+
+### NPS
+
+- Калькулятор: https://metricstree.vercel.app/nps (EN: https://metricstree.vercel.app/en/nps, UZ: https://metricstree.vercel.app/uz/nps)
+- Формула: (% Промоутеров − % Детракторов) = (Пром. − Детр.) / Всего × 100
+- Formula (EN): % Promoters − % Detractors
+- Определение: Net Promoter Score — готовность рекомендовать продукт. Диапазон: −100 до +100.
+- Definition (EN): Net Promoter Score — willingness to recommend. Range: −100 to +100.
+- Норма: Плохо: <0, Средне: 0–30, Хорошо: >30, Отлично: >50
+- Связанные метрики: CSAT (CSAT — краткосрочный аналог); Churn Rate (низкий NPS предсказывает Churn)
+
+**Какая формула NPS?**
+NPS = % Промоутеров (оценки 9–10) − % Детракторов (0–6). Нейтралы (7–8) не считаются. Результат: число от −100 до +100. Не процент.
+
+**Какой NPS считается хорошим?**
+<0 — критично, пользователи активно отговаривают. 0–30 — есть куда расти. 30–50 — хорошо. 50–70 — отлично (Slack, Netflix). >70 — мирового уровня (Apple, Tesla).
+
+**Как часто опрашивать NPS?**
+B2C SaaS: ежеквартально + после ключевых событий (onboarding+30 дней, churn-моменты). B2B: 2× в год + post-renewal. Не чаще — иначе survey fatigue. Транзакционный NPS (после support ticket) — отдельная метрика.
+
+**Как улучшить NPS?**
+(1) close-the-loop с детракторами (личный звонок CEO/CSM в первые 48 ч), (2) систематический анализ комментариев, (3) фичи из топ-3 жалоб промоутеров, (4) бенчмарк по сегментам — иногда low NPS концентрирован в одном.
+
+### FCR
+
+- Калькулятор: https://metricstree.vercel.app/fcr (EN: https://metricstree.vercel.app/en/fcr, UZ: https://metricstree.vercel.app/uz/fcr)
+- Формула: (Решённые с первого обращения / Всего тикетов) × 100%
+- Formula (EN): (Resolved on first contact / All tickets) × 100%
+- Определение: First Contact Resolution — процент обращений, решённых с первого контакта.
+- Definition (EN): First Contact Resolution — percentage of tickets resolved on the first contact.
+- Норма: Плохо: <60%, Средне: 60–80%, Хорошо: >80%
+- Связанные метрики: CSAT (FCR определяет CSAT); SLA (SLA и FCR — пара)
+
+**Что такое FCR?**
+First Contact Resolution — процент тикетов, решённых с первого контакта. SaaS норма >82%, e-com >75%.
+
+### SLA
+
+- Калькулятор: https://metricstree.vercel.app/sla (EN: https://metricstree.vercel.app/en/sla, UZ: https://metricstree.vercel.app/uz/sla)
+- Формула: (Тикеты обработаны в срок / Всего тикетов) × 100%
+- Formula (EN): (Tickets within SLA / All) × 100%
+- Определение: Service Level Agreement — доля обращений, обработанных в оговорённые сроки.
+- Definition (EN): Service Level Agreement — share of tickets handled within agreed-upon timeframes.
+- Норма: Плохо: <90%, Средне: 90–98%, Хорошо: >98%
+- Связанные метрики: FCR (FCR и SLA — пара); CSAT (SLA влияет на CSAT)
+
+**Что такое SLA?**
+Service Level Agreement — доля тикетов, обработанных в срок. Норма >98%, enterprise >99.9%.
+
+### CES
+
+- Калькулятор: https://metricstree.vercel.app/ces (EN: https://metricstree.vercel.app/en/ces, UZ: https://metricstree.vercel.app/uz/ces)
+- Формула: Сумма оценок лёгкости / Кол-во ответов (шкала 1–7, где 7 — «было легко»)
+- Formula (EN): Sum of effort ratings / Responses (1–7)
+- Определение: Customer Effort Score — насколько легко клиенту было решить свой вопрос. Респонденты оценивают утверждение «компания упростила решение» по шкале 1–7. Сильный предиктор лояльности.
+- Definition (EN): Customer Effort Score — how easy it was for the customer to resolve their issue (1–7 scale). Strong loyalty predictor.
+- Норма: Шкала 1–7: <5 высокое трение, 5–6 норма, >6 отлично
+- Связанные метрики: CSAT (низкое усилие → высокий CSAT); NPS (усилие предсказывает лояльность); FCR (FCR снижает усилие клиента)
+
+**Что такое CES?**
+Customer Effort Score — средняя оценка усилия клиента по шкале 1–7. <5 — высокое трение, >6 — отлично. Низкое усилие удерживает лучше «восторга».
+
+### Avg Resolution Time
+
+- Калькулятор: https://metricstree.vercel.app/avgResolutionTime (EN: https://metricstree.vercel.app/en/avgResolutionTime, UZ: https://metricstree.vercel.app/uz/avgResolutionTime)
+- Формула: Суммарное время решения / Решённые тикеты
+- Formula (EN): Total resolution time / Resolved tickets
+- Определение: Среднее время полного решения тикета (от создания до закрытия). Чем меньше — тем лучше. Норма сильно зависит от приоритета: P1/critical решают быстрее, чем общие запросы.
+- Definition (EN): Average time to fully resolve a ticket (creation to close). Lower is better; norms depend heavily on priority — P1/critical resolve faster.
+- Норма: Меньше — лучше. Зависит от приоритета: P1 быстрее, рутинные запросы дольше
+- Связанные метрики: FCR (FCR снижает время решения); SLA (SLA задаёт целевые сроки); CSAT (быстрое решение растит CSAT)
+
+**Что такое Avg Resolution Time?**
+Среднее время решения = Суммарное время решения / Число решённых тикетов. Меньше — лучше, но оценивайте по приоритетам: P1 решают быстрее. Смотрите с FCR, SLA, CSAT.
