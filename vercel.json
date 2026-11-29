@@ -185,6 +185,7 @@
     { "source": "/salesCycleLength", "destination": "/salesCycleLength.html" },
     { "source": "/engagementRate", "destination": "/engagementRate.html" },
     { "source": "/tree", "destination": "/tree.html" },
+    { "source": "/unit", "destination": "/unit.html" },
     { "source": "/m/:metricId", "destination": "/index.html" },
     { "source": "/en/dau", "destination": "/en/dau.html" },
     { "source": "/en/mau", "destination": "/en/mau.html" },

@@ -813,6 +813,10 @@ function generateSitemap() {
   if (fs.existsSync(path.join(ROOT, 'tree.html'))) {
     urls.push(urlNode(`${SITE}/tree`, { priority: '0.9', changefreq: 'weekly', src: ['tree.html'] }));
   }
+  // Flagship «Юнит-экономика за 5 минут» (/unit) — main entry point since 2026-11.
+  if (fs.existsSync(path.join(ROOT, 'unit.html'))) {
+    urls.push(urlNode(`${SITE}/unit`, { priority: '0.9', changefreq: 'weekly', src: ['unit.html'] }));
+  }
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
@@ -993,6 +997,7 @@ function generateLlmsTxt(dataSrc, i18n) {
   parts.push(
     '## Инструменты',
     '',
+    `- [Юнит-экономика за 5 минут](${SITE_URL}/unit): 5 цифр → LTV, CAC, LTV:CAC, окупаемость клиента, вердикт и 3 рекомендации.`,
     `- [Дерево метрик](${SITE_URL}/tree): интерактивное driver-дерево — как метрики влияют друг на друга.`,
     `- [Бенчмарки](${SITE_URL}/benchmarks): шпаргалка всех формул и норм на одной странице.`,
     `- [Отраслевые нормы](${SITE_URL}/industries): бенчмарки по индустриям.`,
