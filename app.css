@@ -2049,3 +2049,19 @@
         .template-card:focus-visible { border-color: var(--accent); background: var(--accent-dim); }
         .site-footer-news:focus-within { border-color: var(--accent); }
         .metric-item:focus-visible, .metric-chip:focus-visible { outline-offset: -2px; } /* inside overflow scrollers */
+
+        /* ===================== UI CLEANUP 2026-11 ===================== */
+        /* SEO-блок на страницах метрик стоял в первой (215px) колонке сетки .metrics-area */
+        .metrics-area > .metric-seo { grid-column: 1 / -1; width: 100%; }
+        /* Инсайт — главная ценность расчёта: показываем целиком, отдельной строкой над кнопками */
+        .result-main { flex-direction: column; align-items: stretch; gap: 0.7rem; }
+        .result-right { width: 100%; flex: none; justify-content: flex-start; gap: 0.45rem; }
+        .insight-message { flex: 1 1 100%; max-width: 100%; order: -1; white-space: normal; overflow: visible; line-height: 1.5; }
+        /* Пороги-«пилюли» не ломаются в три строки */
+        .benchmarks { flex-wrap: wrap; flex-shrink: 1; max-width: 55%; }
+        .bench { white-space: nowrap; }
+        @media (max-width: 768px) { .benchmarks { max-width: 100%; } }
+        /* Подвал: основные ссылки, ниже — второстепенные мелким шрифтом */
+        .footer-leadmagnet { order: 2; }
+        .site-footer-links-minor { order: 3; width: 100%; justify-content: center; gap: 0.85rem; font-size: 0.72rem; }
+        .site-footer-links-minor a { color: var(--text-3); font-weight: 400; }

@@ -84,7 +84,7 @@
       "inLanguage": "ru"
     }
     </script>
-    <link rel="stylesheet" href="/app.css?v=117d6f2f">
+    <link rel="stylesheet" href="/app.css?v=ce17ab47">
     <!-- Vercel Web Analytics — first-party route. Requires Web Analytics to be
          ENABLED for the project in the Vercel dashboard; until then it 404s and
          no data is collected. Served same-origin, so it satisfies the existing
@@ -371,7 +371,6 @@
             <div class="subtitle">
                 <span data-t="header.creator">Создатель:</span>
                 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank" rel="noopener">Родион Латыпов</a>
-                <span data-t="header.subtitle_role">· BizDev, Sales, Product, Troubleshooter, Advisor, Consultant</span>
             </div>
         </div>
         <div class="header-right">
@@ -702,7 +701,7 @@
     </div>
 </div>
 
-<script src="/app.js?v=4a949037"></script>
+<script src="/app.js?v=44851a1b"></script>
 
 <!-- CSV Import modal -->
 <div class="modal-overlay" id="csvImportOverlay" role="dialog" aria-labelledby="csvImportTitle" aria-modal="true">
@@ -895,21 +894,24 @@
         MetricTree · 69 product metrics calculator
     </div>
     <div class="site-footer-links">
-        <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="/blog/">Blog</a>
-        <a href="/quiz">Quiz</a>
-        <a href="/glossary">Glossary</a>
-        <a href="/industries/">Industries</a>
+        <a href="/tree" data-t="btn.tree">Дерево метрик</a>
+        <a href="/benchmarks" data-t="footer.cheatsheet">PDF-шпаргалка</a>
+        <a href="/blog/" data-t="footer.blog">Блог</a>
+        <a href="/glossary" data-t="footer.glossary">Глоссарий</a>
+        <a href="/industries/" data-t="footer.industries">Отрасли</a>
+        <a href="/quiz" data-t="footer.quiz">Квиз</a>
+        <a href="#" id="footerHelp" data-t="footer.help">Справка</a>
+        <a href="#" id="footerAbout" data-t="footer.about">О продукте</a>
+    </div>
+    <div class="site-footer-links site-footer-links-minor">
         <a href="/api-docs">API</a>
         <a href="/embed">Embed</a>
-        <a href="/vs-profitwell">vs Profitwell</a>
-        <a href="/press">Press kit</a>
         <a href="/changelog">Changelog</a>
-        <a href="#" id="footerAbout" data-t="footer.about">О продукте</a>
+        <a href="/press">Press kit</a>
+        <a href="/vs-profitwell">vs Profitwell</a>
         <a href="#" id="footerPricing" data-t="footer.pricing">Pro / Team</a>
-        <a href="#" id="footerHelp" data-t="footer.help">Справка</a>
-        <a href="/benchmarks" data-t="footer.cheatsheet">PDF-шпаргалка</a>
+        <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank" rel="noopener">LinkedIn</a>
     </div>
     <div class="footer-leadmagnet" style="width:100%;max-width:560px;margin:0.5rem auto 0;text-align:center;">
         <strong style="display:block;font-size:0.9rem;color:var(--text-1);margin-bottom:0.5rem;" data-t="cheatsheet.title">📥 Бесплатная PDF-шпаргалка: 69 метрик с формулами и порогами</strong>
@@ -923,12 +925,6 @@
             <span data-t="cheatsheet.success">✓ Готово!</span> <a href="/benchmarks" target="_blank" rel="noopener" style="color:var(--accent-text);" data-t="cheatsheet.open">Открыть шпаргалку и сохранить в PDF →</a>
         </div>
     </div>
-    <form action="/api/lead" method="POST" id="newsletterFormFooter" class="site-footer-news">
-        <input type="hidden" name="_subject" value="MetricTree Newsletter signup (footer)">
-        <input type="hidden" name="source" value="footer">
-        <input type="email" name="email" placeholder="📬 Метрика недели — email" data-t-attr-placeholder="footer.newsletter_ph" aria-label="Email" required autocomplete="email">
-        <button type="submit" data-t="footer.subscribe">Подписаться</button>
-    </form>
 </footer>
 </body>
 </html>
