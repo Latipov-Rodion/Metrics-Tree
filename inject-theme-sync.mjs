@@ -46,6 +46,8 @@ const SKIP_FILES = new Set([
 // files, also directly under en/ and uz/ (en/ltv.html, uz/index.html, …).
 const APP_SHELL_DIR = /^(?:(?:en|uz)\/)?[^/]+$/;
 
+const VERIFICATION_FILE = /^(?:google[0-9a-f]{16}|yandex_[0-9a-f]{16})\.html$/;
+
 const INJECTION = '\n<script src="/theme-sync.js" defer></script>';
 
 const VERSIONED_ASSETS = ['app.js', 'app.css', 'theme-sync.js', 'ab-test.js'];
@@ -75,6 +77,8 @@ function processFile(file) {
   const original = fs.readFileSync(file, 'utf8');
   let html = original;
   let theme;
+  // Search-engine ownership files (Google Search Console, Yandex.Webmaster) must stay byte-exact.
+  if (VERIFICATION_FILE.test(rel)) return null;
   if (SKIP_FILES.has(base) && APP_SHELL_DIR.test(rel)) theme = 'skipped';
   else if (html.includes('/theme-sync.js')) theme = 'already';
   else if (!html.includes('</head>')) theme = 'no-head';
@@ -93,6 +97,7 @@ function main() {
   let restamped = 0;
   for (const file of all) {
     const r = processFile(file);
+    if (!r) continue;
     counts[r.theme]++;
     restamped += r.versioned;
   }

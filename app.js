@@ -5258,11 +5258,23 @@ window._tGoal = function(ruText) {
         // (and anyone they shared the link with) to the Russian page on reload.
         // Also runs on a language switch (via renderMetricCard), so the URL follows it.
         const path = langPrefix() + '/' + currentMetricId;
-        const search = window.location.search;
-        const newUrl = path + search + window.location.hash;
-        // \u041E\u0431\u043D\u043E\u0432\u043B\u044F\u0435\u043C \u0442\u043E\u043B\u044C\u043A\u043E \u0435\u0441\u043B\u0438 \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0442\u0435\u043B\u044C\u043D\u043E \u043E\u0442\u043B\u0438\u0447\u0430\u0435\u0442\u0441\u044F, \u0447\u0442\u043E\u0431\u044B \u043D\u0435 \u043F\u043B\u043E\u0434\u0438\u0442\u044C history-\u0437\u0430\u043F\u0438\u0441\u0438
-        if (window.location.pathname !== path) {
-            try { window.history.replaceState(null, '', newUrl); } catch (e) {}
+        if (window.location.pathname === path) { window.__mtUrlSynced = true; return; }
+        const prevMetric = window.location.pathname
+            .replace(/^\/(en|uz)(\/|$)/, '/').replace(/^\//, '').replace(/\.html$/i, '');
+        // A user switching to another metric is a real page view: pushState lets the
+        // analytics script count it (replaceState is invisible to Vercel Analytics, so
+        // every in-app visit used to look like a one-page bounce) and makes Back work.
+        // The first sync after load and a language switch only rewrite the address.
+        const isNavigation = !!window.__mtUrlSynced && prevMetric !== '' && prevMetric !== currentMetricId;
+        // Query parameters belong to the previous metric's inputs; keep them only on replace.
+        const newUrl = path + (isNavigation ? '' : window.location.search) + window.location.hash;
+        try {
+            if (isNavigation) window.history.pushState(null, '', newUrl);
+            else window.history.replaceState(null, '', newUrl);
+        } catch (e) {}
+        window.__mtUrlSynced = true;
+        if (isNavigation && typeof window.ym === 'function' && window.YM_ID) {
+            try { window.ym(window.YM_ID, 'hit', window.location.href, { title: document.title }); } catch (e) {}
         }
     }
 
