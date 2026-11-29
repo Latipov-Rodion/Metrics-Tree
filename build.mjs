@@ -567,7 +567,7 @@ function applyHead(html, { title, desc, url, lang }) {
     html = html.replace(/<meta property="og:image:alt" content="[^"]*">/, `<meta property="og:image:alt" content="${escAttr(L.imageAlt)}">`);
     // Russian keyword list; search engines ignore keywords, but a RU list on an EN page is noise.
     html = html.replace(/\n[ \t]*<meta name="keywords"[^>]*>/, '');
-    html = html.replace(/<h1>MetricTree — [^<]*<\/h1>/, `<h1>${esc(L.h1)}</h1>`);
+    html = html.replace(/<h1( data-t="header\.h1")?>MetricTree — [^<]*<\/h1>/, (_, attr) => `<h1${attr || ''}>${esc(L.h1)}</h1>`);
     html = html.replace(/"inLanguage": "ru"/, `"inLanguage": "${lang}"`);
     // Footer "Blog" link → the localized blog index (/en/blog/, /uz/blog/).
     html = html.replace('<a href="/blog/">Blog</a>', `<a href="/${lang}/blog/">Blog</a>`);
@@ -594,6 +594,16 @@ function buildHtml(template, dataSrc, id, meta, lang = 'ru', i18n = null) {
 
   let html = template.replace(HOME_HREFLANG_RE, '').replace(HOME_FAQ_RE, '');
   html = applyHead(html, { title, desc, url, lang });
+  // Per-metric H1 ("Калькулятор LTV — …") instead of the generic site heading on all 69
+  // pages. data-metric-h1 (not data-t) so the UI i18n pass leaves it alone; app.js
+  // updatePageTitle() rewrites it when the user switches metric in-app.
+  {
+    const h1Name = loc ? loc.name : (SHORT_NAME[id] || (extractMetricData(dataSrc, id) || {}).name || id);
+    const h1 = lang === 'en' ? `${h1Name} Calculator — formula and benchmarks`
+      : lang === 'uz' ? `${h1Name} kalkulyatori — formula va benchmarklar`
+      : `Калькулятор ${h1Name} — формула и нормы`;
+    html = html.replace(/<h1( data-t="header\.h1")?>[^<]*<\/h1>/, `<h1 data-metric-h1="${escAttr(lang)}">${esc(h1)}</h1>`);
+  }
   // og:image — static PNG, Telegram/Slack/iMessage friendly
   html = html.replace(/<meta property="og:image"[^>]*>/, `<meta property="og:image" content="${ogImg}">`);
   html = html.replace(/<meta property="og:image:type"[^>]*>/, `<meta property="og:image:type" content="image/png">`);
