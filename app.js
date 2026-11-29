@@ -215,6 +215,9 @@ window.I18N_UI = {
     'header.h1': 'MetricTree — Product Metrics Calculator',
     'skip.to_calc': 'Skip to calculator',
     'btn.tree': 'Metric Tree',
+    'btn.unit': 'Unit economics',
+    'btn.unit_tt': 'Unit economics in 5 minutes: LTV, CAC, payback and what to fix (in Russian)',
+    'onboard.cta_unit': '🧮 Check unit economics in 5 minutes',
     'btn.tree_tt': 'Metric Tree — interactive driver tree',
     'footer.newsletter_ph': '📬 Metric of the week — email',
     'tooltip.field_hint': 'Field hint',
@@ -280,12 +283,12 @@ window.I18N_UI = {
     'verdict.good': 'good',
     'verdict.warn': 'average',
     'verdict.bad': 'poor',
-    'postcalc.text': '📑 PDF reports of your metrics and saved calculation history are coming in Pro. Leave your email for early access.',
-    'postcalc.open': 'Get early access',
+    'postcalc.text': '🧮 Free review of your numbers: the author of MetricTree will look at your calculation and suggest 1-2 growth levers.',
+    'postcalc.open': 'Request a review',
     'postcalc.dismiss': 'Dismiss',
     'postcalc.placeholder': 'you@company.com',
     'postcalc.submit': 'Send',
-    'postcalc.success': '✓ Done! We will email you as soon as PDF reports are live.'
+    'postcalc.success': '✓ Request received. We will reply within 1-2 days.'
   },
   uz: {
     'header.subtitle_role': 'BizDev, Sales, Product, Troubleshooter, Advisor, Consultant',
@@ -498,6 +501,9 @@ window.I18N_UI = {
     'header.h1': 'MetricTree — Mahsulot metrikalari kalkulyatori',
     'skip.to_calc': 'Kalkulyatorga o‘tish',
     'btn.tree': 'Metrikalar daraxti',
+    'btn.unit': 'Unit-iqtisodiyot',
+    'btn.unit_tt': '5 daqiqada unit-iqtisodiyot: LTV, CAC, qoplanish va nimani yaxshilash (rus tilida)',
+    'onboard.cta_unit': '🧮 Unit-iqtisodiyotni 5 daqiqada tekshirish',
     'btn.tree_tt': 'Metrikalar daraxti — interaktiv driver-tree',
     'footer.newsletter_ph': '📬 Hafta metrikasi — email',
     'tooltip.field_hint': 'Maydon bo‘yicha izoh',
@@ -563,12 +569,12 @@ window.I18N_UI = {
     'verdict.good': 'yaxshi',
     'verdict.warn': 'o‘rtacha',
     'verdict.bad': 'yomon',
-    'postcalc.text': '📑 Metrikalaringiz bo‘yicha PDF-hisobot va hisoblar tarixi — tez orada Pro’da. Erta kirish uchun email qoldiring.',
-    'postcalc.open': 'Erta kirish olish',
+    'postcalc.text': '🧮 Raqamlaringizni bepul tahlil qilish: MetricTree muallifi hisobingizni ko‘rib, o‘sishning 1-2 dastagini taklif qiladi.',
+    'postcalc.open': 'Tahlil so‘rash',
     'postcalc.dismiss': 'Yopish',
     'postcalc.placeholder': 'siz@kompaniya.uz',
     'postcalc.submit': 'Yuborish',
-    'postcalc.success': '✓ Tayyor! PDF-hisobotlar ishga tushishi bilan xabar beramiz.'
+    'postcalc.success': '✓ So‘rov qabul qilindi. 1-2 kun ichida javob beramiz.'
   }
 };
 

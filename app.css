@@ -2065,3 +2065,6 @@
         .footer-leadmagnet { order: 2; }
         .site-footer-links-minor { order: 3; width: 100%; justify-content: center; gap: 0.85rem; font-size: 0.72rem; }
         .site-footer-links-minor a { color: var(--text-3); font-weight: 400; }
+        /* Главный вход «Юнит-экономика за 5 минут» */
+        .dashboard-btn.unit-btn { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+        .dashboard-btn.unit-btn:hover { filter: brightness(1.1); color: #fff; }

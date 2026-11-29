@@ -42,6 +42,8 @@ async function sendTelegram(token, chatId, lead) {
     lead.tier ? `💎 <b>Tier:</b> ${escapeHtml(lead.tier)}` : null,
     lead.role ? `👤 <b>Role:</b> ${escapeHtml(lead.role)}` : null,
     lead.company ? `🏢 <b>Company:</b> ${escapeHtml(lead.company)}` : null,
+    lead.contact ? `💬 <b>Contact:</b> ${escapeHtml(lead.contact)}` : null,
+    lead.summary ? `📊 <b>Summary:</b> ${escapeHtml(lead.summary)}` : null,
     ``,
     `🌐 <code>${escapeHtml(lead.url || '')}</code>`,
     `🕒 ${new Date().toISOString()}`,

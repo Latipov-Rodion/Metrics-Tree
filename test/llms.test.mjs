@@ -17,7 +17,7 @@ test('llms.txt starts with an H1 and a summary blockquote', () => {
 
 test('llms.txt lists every metric page exactly once', () => {
   const ids = [...txt.matchAll(/^- \[[^\]]+\]\(https:\/\/metricstree\.vercel\.app\/([A-Za-z_0-9]+)\):/gm)].map(m => m[1]);
-  const metricIds = ids.filter(id => !['tree', 'benchmarks', 'industries', 'glossary', 'api-docs', 'blog'].includes(id));
+  const metricIds = ids.filter(id => !['tree', 'unit', 'benchmarks', 'industries', 'glossary', 'api-docs', 'blog'].includes(id));
   assert.equal(new Set(metricIds).size, metricIds.length, 'duplicate metric in llms.txt');
   const m = txt.match(/калькулятор (\d+) продуктовых метрик/);
   assert.ok(m, 'metric count missing from summary');
@@ -39,7 +39,7 @@ test('llms-full.txt covers every metric listed in llms.txt with formula and calc
   assert.ok(full.startsWith('# MetricTree'));
   assert.ok(txt.includes(`${SITE}/llms-full.txt`), 'llms.txt must link llms-full.txt');
   const ids = [...txt.matchAll(/^- \[[^\]]+\]\(https:\/\/metricstree\.vercel\.app\/([A-Za-z_0-9]+)\):/gm)].map(m => m[1])
-    .filter(id => !['tree', 'benchmarks', 'industries', 'glossary', 'api-docs', 'blog'].includes(id));
+    .filter(id => !['tree', 'unit', 'benchmarks', 'industries', 'glossary', 'api-docs', 'blog'].includes(id));
   for (const id of ids) assert.ok(full.includes(`- Калькулятор: ${SITE}/${id} `), `${id} missing in llms-full.txt`);
   assert.equal((full.match(/^- Формула: /gm) || []).length, ids.length);
 });

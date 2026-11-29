@@ -83,7 +83,7 @@
       "inLanguage": "uz"
     }
     </script>
-    <link rel="stylesheet" href="/app.css?v=ce17ab47">
+    <link rel="stylesheet" href="/app.css?v=43d86553">
     <!-- Vercel Web Analytics — first-party route. Requires Web Analytics to be
          ENABLED for the project in the Vercel dashboard; until then it 404s and
          no data is collected. Served same-origin, so it satisfies the existing
@@ -365,6 +365,7 @@
             </div>
         </div>
         <div class="header-right">
+            <a class="dashboard-btn unit-btn" href="/unit" data-t-attr-title="btn.unit_tt" title="Юнит-экономика за 5 минут: LTV, CAC, окупаемость и что улучшить" style="text-decoration:none;">🧮 <span data-t="btn.unit">Юнит-экономика</span></a>
             <a class="dashboard-btn" href="/tree" data-t-attr-title="btn.tree_tt" title="Дерево метрик — интерактивный driver-tree" style="text-decoration:none;">🌳 <span data-t="btn.tree">Дерево метрик</span></a>
             <button class="dashboard-btn" id="dashboardBtn" data-t-attr-title="btn.dashboard_tt" title="Unit-economics дашборд (Ctrl+D)">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
@@ -426,9 +427,9 @@
                 <span class="onboarding-step"><span class="onboarding-step-num">3</span> <span data-t="onboard.step_insight">Получите инсайт</span></span>
             </div>
             <div class="onboarding-cta-row">
-                <button class="onboarding-cta primary" id="onboardingTemplatesBtn" data-t="onboard.cta_template">📦 Начать с шаблона</button>
+                <a class="onboarding-cta primary" href="/unit" data-t="onboard.cta_unit" style="text-decoration:none;">🧮 Проверить юнит-экономику за 5 минут</a>
+                <button class="onboarding-cta" id="onboardingTemplatesBtn" data-t="onboard.cta_template">📦 Начать с шаблона</button>
                 <button class="onboarding-cta" id="onboardingDemoBtn" data-t="onboard.cta_demo">▶ Попробовать на примере (LTV:CAC)</button>
-                <button class="onboarding-cta ghost" id="onboardingHelpBtn" data-t="onboard.cta_help">❓ Все возможности</button>
             </div>
         </div>
         <button class="onboarding-dismiss" id="onboardingDismiss" data-t-attr-title="onboard.dismiss_title" title="Скрыть приветствие">×</button>
@@ -578,19 +579,18 @@
                 </div>
                 <div class="postcalc-cta" id="postCalcCta" hidden>
                     <div class="postcalc-row">
-                        <p class="postcalc-text" data-t="postcalc.text">📑 PDF-отчёт по вашим метрикам и история расчётов — скоро в Pro. Оставьте email — дадим ранний доступ.</p>
-                        <button type="button" class="postcalc-open" id="postCalcOpen" data-t="postcalc.open">Получить ранний доступ</button>
+                        <p class="postcalc-text" data-t="postcalc.text">🧮 Бесплатный разбор ваших цифр: автор MetricTree посмотрит расчёт и подскажет 1-2 рычага роста.</p>
+                        <button type="button" class="postcalc-open" id="postCalcOpen" data-t="postcalc.open">Хочу разбор</button>
                         <button type="button" class="postcalc-dismiss" id="postCalcDismiss" title="Скрыть" aria-label="Скрыть" data-t-attr-title="postcalc.dismiss" data-t-attr-aria-label="postcalc.dismiss">×</button>
                     </div>
                     <form action="/api/lead" method="POST" id="postCalcForm" class="postcalc-form" hidden>
-                        <input type="hidden" name="source" value="post_calc">
-                        <input type="hidden" name="_subject" value="MetricTree post-calc lead (PDF report / Pro)">
-                        <input type="hidden" name="tier" value="pro">
+                        <input type="hidden" name="source" value="post_calc_review">
+                        <input type="hidden" name="_subject" value="MetricTree: разбор цифр после расчёта">
                         <label for="postCalcEmail" class="visually-hidden">Email</label>
                         <input type="email" id="postCalcEmail" name="email" required autocomplete="email" placeholder="you@company.com" data-t-attr-placeholder="postcalc.placeholder">
                         <button type="submit" data-t="postcalc.submit">Отправить</button>
                     </form>
-                    <div class="postcalc-success" id="postCalcSuccess" role="status" style="display:none;" data-t="postcalc.success">✓ Готово! Напишем, как только PDF-отчёты будут доступны.</div>
+                    <div class="postcalc-success" id="postCalcSuccess" role="status" style="display:none;" data-t="postcalc.success">✓ Заявка принята. Напишем вам в течение 1-2 дней.</div>
                 </div>
                 <div class="whatif-panel" id="whatifPanel"></div>
                 <div class="goal-panel" id="goalPanel"></div>
@@ -689,7 +689,7 @@
     </div>
 </div>
 
-<script src="/app.js?v=44851a1b"></script>
+<script src="/app.js?v=21400c6d"></script>
 
 <!-- CSV Import modal -->
 <div class="modal-overlay" id="csvImportOverlay" role="dialog" aria-labelledby="csvImportTitle" aria-modal="true">

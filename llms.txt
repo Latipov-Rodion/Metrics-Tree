@@ -96,6 +96,7 @@ Free calculator for product, SaaS and unit-economics metrics with formulas and i
 
 ## Инструменты
 
+- [Юнит-экономика за 5 минут](https://metricstree.vercel.app/unit): 5 цифр → LTV, CAC, LTV:CAC, окупаемость клиента, вердикт и 3 рекомендации.
 - [Дерево метрик](https://metricstree.vercel.app/tree): интерактивное driver-дерево — как метрики влияют друг на друга.
 - [Бенчмарки](https://metricstree.vercel.app/benchmarks): шпаргалка всех формул и норм на одной странице.
 - [Отраслевые нормы](https://metricstree.vercel.app/industries): бенчмарки по индустриям.
