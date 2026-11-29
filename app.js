@@ -201,6 +201,10 @@ window.I18N_UI = {
     'footer.about': 'About',
     'footer.pricing': 'Pro / Team',
     'footer.help': 'Help',
+    'footer.blog': 'Blog',
+    'footer.glossary': 'Glossary',
+    'footer.industries': 'Industries',
+    'footer.quiz': 'Quiz',
     'footer.subscribe': 'Subscribe',
     'footer.cheatsheet': 'PDF cheat sheet',
     'cheatsheet.title': '📥 Free PDF cheat sheet: 69 metrics with formulas and benchmarks',
@@ -480,6 +484,10 @@ window.I18N_UI = {
     'footer.about': 'Mahsulot',
     'footer.pricing': 'Pro / Team',
     'footer.help': 'Yordam',
+    'footer.blog': 'Blog',
+    'footer.glossary': 'Lugʻat',
+    'footer.industries': 'Sohalar',
+    'footer.quiz': 'Viktorina',
     'footer.subscribe': 'Obuna',
     'footer.cheatsheet': 'PDF-shpargalka',
     'cheatsheet.title': '📥 Bepul PDF-shpargalka: formulalar va me’yorlar bilan 69 ta metrika',
@@ -4439,7 +4447,8 @@ window._tGoal = function(ruText) {
 
         // Поддержка Infinity как корректного результата (например, Quick Ratio при нуле потерь)
         const numericResult = rawResult === Infinity ? Infinity : parseFloat(rawResult);
-        const displayResult = rawResult === Infinity ? '∞' : String(rawResult);
+        // «15000.00» → «15 000»: нулевые копейки — визуальный шум
+        const displayResult = rawResult === Infinity ? '∞' : String(rawResult).replace(/\.0+$/, '');
         let displayHtml = formatNum(displayResult);
         if (metric.unit) displayHtml += ` <small>${localizeUnit(metric.unit)}</small>`;
         resultValue.innerHTML = displayHtml;
@@ -5935,7 +5944,7 @@ window._tGoal = function(ruText) {
             }
             if (filled === 0) {
                 badge.className = 'section-fill-badge none';
-                badge.textContent = `0/${total}`;
+                badge.textContent = `${total}`;
                 badge.title = currentLang === 'ru' ? `${total} ${pluralRu(total, ['метрика', 'метрики', 'метрик'])} в разделе` : t('section.total_tt', '{n} metrics').replace('{n}', total);
             } else if (filled < total) {
                 badge.className = 'section-fill-badge partial';
