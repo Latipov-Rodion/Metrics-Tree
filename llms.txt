@@ -1,0 +1,109 @@
+# MetricTree
+
+> Бесплатный онлайн-калькулятор 69 продуктовых метрик (LTV, CAC, MRR, ARR, Churn, NRR, Runway, NPS и др.) с формулами, отраслевыми бенчмарками (SaaS, e-commerce, mobile, media) и интерпретацией результата. Интерфейс на русском (по умолчанию), английском (/en/) и узбекском (/uz/). Без регистрации.
+
+Free calculator for product, SaaS and unit-economics metrics with formulas and industry benchmarks. Share links prefill inputs, e.g. https://metricstree.vercel.app/ltv?aov=2500&freq=4&life=3. A free JSON API needs no key: GET https://metricstree.vercel.app/api/calc?metric=ltv&aov=2500&freq=4&life=3.
+
+## B2C — пользователи и монетизация
+
+- [DAU](https://metricstree.vercel.app/dau): Уникальные пользователи за день. Норма: Метрика-счётчик. Оценивайте динамику MoM и через Stickiness. EN: Unique users per day — https://metricstree.vercel.app/en/dau
+- [MAU](https://metricstree.vercel.app/mau): Уникальные пользователи за месяц. Норма: Метрика-счётчик. Оценивайте динамику MoM и через Stickiness. EN: Unique users per month — https://metricstree.vercel.app/en/mau
+- [Stickiness](https://metricstree.vercel.app/stickiness): (DAU / MAU) × 100%. Норма: Плохо: <10%, Средне: 10–25%, Хорошо: >25%. EN: (DAU / MAU) × 100% — https://metricstree.vercel.app/en/stickiness
+- [Retention](https://metricstree.vercel.app/retention): (Пользователи на конец периода / Пользователи на начало) × 100%. Норма: Плохо: <30%, Средне: 30–60%, Хорошо: >60%. EN: (Users at end / Users at start) × 100% — https://metricstree.vercel.app/en/retention
+- [LTV](https://metricstree.vercel.app/ltv): AOV × Частота покупок в год × Время жизни (лет). Норма: Главное — соотношение к CAC: LTV:CAC > 3 норма, > 5 отлично. EN: AOV × purchases per year × lifetime (years) — https://metricstree.vercel.app/en/ltv
+- [CAC](https://metricstree.vercel.app/cac): Затраты на маркетинг / Количество новых клиентов. Норма: Плохо: >$800, Средне: $300–$800, Хорошо: <$300. EN: Marketing & sales spend / new customers — https://metricstree.vercel.app/en/cac
+- [LTV:CAC](https://metricstree.vercel.app/ltv_cac): LTV / CAC. Норма: Плохо: <1, Средне: 1–3, Хорошо: >3. EN: LTV / CAC — https://metricstree.vercel.app/en/ltv_cac
+- [ARPU](https://metricstree.vercel.app/arpu): Выручка / Активные пользователи. Норма: Плохо: <$10, Средне: $10–$50, Хорошо: >$50. EN: Revenue / Active users — https://metricstree.vercel.app/en/arpu
+- [ARPDAU](https://metricstree.vercel.app/arpdau): Дневная выручка / DAU. Норма: Free-to-play: $0.05–$5, Premium: $0.5–$20. EN: Daily revenue / DAU — https://metricstree.vercel.app/en/arpdau
+- [AOV](https://metricstree.vercel.app/aov): Выручка за период / Количество заказов. Норма: E-com средний: $50–$150, Премиум: >$200, Маркетплейс: $20–$80. EN: Revenue in period / Number of orders — https://metricstree.vercel.app/en/aov
+- [Repeat Purchase Rate](https://metricstree.vercel.app/repeatPurchaseRate): Клиенты с ≥2 заказами / Все клиенты × 100%. Норма: Плохо: <10%, Норма: 20–30%, Хорошо: 30–50%, Отлично: >50%. EN: Customers with ≥2 orders / All customers × 100% — https://metricstree.vercel.app/en/repeatPurchaseRate
+- [Churn Rate](https://metricstree.vercel.app/churn): (Ушедшие / Всего пользователей) × 100%. Норма: Плохо: >10%, Средне: 5–10%, Хорошо: <5%. EN: (Lost / Total users) × 100% — https://metricstree.vercel.app/en/churn
+- [WAU](https://metricstree.vercel.app/wau): Уникальные пользователи за неделю. Норма: Метрика-счётчик. Оценивайте через DAU/WAU и WAU/MAU. EN: Unique users in the last 7 days — https://metricstree.vercel.app/en/wau
+- [ARPPU](https://metricstree.vercel.app/arppu): Выручка / Платящие пользователи. Норма: Сравнивайте с ARPU и LTV; для F2P — ключевая метрика монетизации. EN: Revenue / Paying users — https://metricstree.vercel.app/en/arppu
+- [Feature Adoption](https://metricstree.vercel.app/featureAdoption): (Пользователи фичи / Активные пользователи) × 100%. Норма: Плохо: <20%, Средне: 20–40%, Хорошо: >40%. EN: (Feature users / Active users) × 100% — https://metricstree.vercel.app/en/featureAdoption
+
+## B2B / SaaS — выручка и удержание
+
+- [MRR](https://metricstree.vercel.app/mrr): Сумма месячной выручки с подписок. Норма: Главное — MoM-рост: норма >5%, хорошо >10%, отлично >20%. EN: Sum of monthly subscription revenue — https://metricstree.vercel.app/en/mrr
+- [ARR](https://metricstree.vercel.app/arr): MRR × 12. Норма: Главное — YoY-рост и NRR. Молодой SaaS: T2D3 — 3x, 3x, затем 2x, 2x, 2x. EN: MRR × 12 — https://metricstree.vercel.app/en/arr
+- [ACV](https://metricstree.vercel.app/acv): Сумма контракта / Длительность (лет). Норма: Плохо: <$5k, Средне: $5k–$20k, Хорошо: >$20k. EN: Contract value / duration (years) — https://metricstree.vercel.app/en/acv
+- [GRR](https://metricstree.vercel.app/grr): (Начальный MRR − Отток) / Начальный MRR × 100%. Норма: Плохо: <80%, Средне: 80–95%, Хорошо: >95%. EN: (Start MRR − Churn) / Start MRR × 100% — https://metricstree.vercel.app/en/grr
+- [NRR](https://metricstree.vercel.app/nrr): (Начальный MRR + Апселы − Отток) / Начальный MRR × 100%. Норма: Плохо: <100%, Средне: 100–120%, Хорошо: >120%. EN: (Start MRR + Upsell − Churn) / Start MRR × 100% — https://metricstree.vercel.app/en/nrr
+- [Burn Multiple](https://metricstree.vercel.app/burnMultiple): Net Burn / Net New ARR. Норма: Отлично: <1, Хорошо: 1–1.5, Норма: 1.5–2, Плохо: 2–3, Ужасно: >3. EN: Net Burn / Net New ARR — https://metricstree.vercel.app/en/burnMultiple
+- [Magic Number](https://metricstree.vercel.app/magicNumber): Net New ARR за квартал / S&M расходы за квартал. Норма: Плохо: <0.5, Норма: 0.5–1, Хорошо: 1–1.5, Отлично: >1.5. EN: Quarterly Net New ARR / quarterly S&M spend — https://metricstree.vercel.app/en/magicNumber
+- [Rule of 40](https://metricstree.vercel.app/ruleOf40): Темп роста выручки YoY (%) + Маржа EBITDA (%). Норма: Плохо: <20%, Норма: 20–40%, Хорошо: ≥40%, Отлично: >60%. EN: YoY revenue growth (%) + EBITDA margin (%) — https://metricstree.vercel.app/en/ruleOf40
+- [Quick Ratio](https://metricstree.vercel.app/quickRatio): (New MRR + Expansion MRR) / (Churned MRR + Contraction MRR). Норма: Плохо: <1, Норма: 1–2, Хорошо: 2–4, Отлично: >4. EN: (New + Expansion MRR) / (Churned + Contraction MRR) — https://metricstree.vercel.app/en/quickRatio
+- [CAC Payback](https://metricstree.vercel.app/cacPayback): CAC / (MRR на клиента × Маржинальность). Норма: Плохо: >24 мес, Средне: 12–24 мес, Хорошо: <12 мес. EN: CAC / (MRR per customer × Margin) — https://metricstree.vercel.app/en/cacPayback
+- [Net New MRR](https://metricstree.vercel.app/netNewMrr): New + Expansion − Churned − Contraction MRR. Норма: Должен быть положительным и расти MoM. Отрицательный = выручка сжимается. EN: New + Expansion − Churned − Contraction MRR — https://metricstree.vercel.app/en/netNewMrr
+- [Lead Velocity Rate](https://metricstree.vercel.app/leadVelocityRate): ((Лиды тек. месяца − Лиды пред. месяца) / Лиды пред. месяца) × 100%. Норма: Плохо: <0%, Средне: 0–10%, Хорошо: >10%. EN: ((Leads this month − Leads last month) / Leads last month) × 100% — https://metricstree.vercel.app/en/leadVelocityRate
+- [Cash Conversion Score](https://metricstree.vercel.app/cashConversionScore): Текущий ARR / Чистый сожжённый капитал. Норма: Плохо: <0.5, Средне: 0.5–1, Хорошо: >1 (elite). EN: Current ARR / Net capital consumed — https://metricstree.vercel.app/en/cashConversionScore
+
+## AARRR — воронка
+
+- [Acquisition](https://metricstree.vercel.app/acquisition): Количество новых пользователей за период. Норма: Метрика-счётчик. Оценивайте через CAC, конверсии и MoM-динамику. EN: New users per period — https://metricstree.vercel.app/en/acquisition
+- [Activation](https://metricstree.vercel.app/activation): (Достигшие Aha-момента / Все новые) × 100%. Норма: Плохо: <30%, Средне: 30–60%, Хорошо: >60%. EN: (Reached Aha / All new) × 100% — https://metricstree.vercel.app/en/activation
+- [Cohort Retention](https://metricstree.vercel.app/retention_aarrr): (Вернувшиеся через N дней / Новые в когорте) × 100%. Норма: Плохо: <30%, Средне: 30–60%, Хорошо: >60%. EN: (Returned after N days / Cohort) × 100% — https://metricstree.vercel.app/en/retention_aarrr
+- [K-factor](https://metricstree.vercel.app/referral): Приглашённые пользователи / Активные (отправившие приглашения). Норма: Плохо: <0.5, Средне: 0.5–1, Хорошо: >1. EN: Invited / Active inviters — https://metricstree.vercel.app/en/referral
+- [Revenue](https://metricstree.vercel.app/revenue): Общая выручка за период. Норма: Метрика-счётчик. Контекст: рост MoM/YoY, маржа, Rule of 40. EN: Total revenue per period — https://metricstree.vercel.app/en/revenue
+- [Time to Value](https://metricstree.vercel.app/timeToValue): Среднее время от регистрации до Aha-моменту. Норма: Мгновенно: <1 день, быстро: 1–7 дней, норма: 7–30 дней, медленно: >30. EN: Average time from signup to Aha moment — https://metricstree.vercel.app/en/timeToValue
+
+## Финансы и юнит-экономика
+
+- [Gross Margin](https://metricstree.vercel.app/grossMargin): (Выручка − COGS) / Выручка × 100%. Норма: SaaS: >75%, E-com: >40%, Hardware: >30%. EN: (Revenue − COGS) / Revenue × 100% — https://metricstree.vercel.app/en/grossMargin
+- [Runway](https://metricstree.vercel.app/runway): Кэш / Среднемесячное сжигание. Норма: <6 мес критично, 6–12 рискованно, 12–18 норма, >18 здорово. EN: Cash / Average monthly burn — https://metricstree.vercel.app/en/runway
+- [Burn Rate](https://metricstree.vercel.app/burnRate): Расходы за месяц − Доходы за месяц. Норма: Контекст: соотношение с Runway и Net New ARR (см. Burn Multiple). EN: Monthly expenses − Monthly revenue — https://metricstree.vercel.app/en/burnRate
+- [Sales Velocity](https://metricstree.vercel.app/salesVelocity): (Opps × ACV × Win Rate) / Длина цикла (дней). Норма: Контекст: сравнивайте период к периоду; рост важнее абсолюта. EN: (Opps × ACV × Win Rate) / Cycle (days) — https://metricstree.vercel.app/en/salesVelocity
+- [Win Rate](https://metricstree.vercel.app/winRate): Closed Won / Всего закрытых opps × 100%. Норма: B2B SaaS: <15% плохо, 15–25% норма, 25–35% хорошо, >35% отлично. EN: Closed Won / All closed × 100% — https://metricstree.vercel.app/en/winRate
+- [Pipeline Coverage](https://metricstree.vercel.app/pipelineCoverage): Pipeline Value / Целевая выручка периода. Норма: Плохо: <2x, Норма: 2–3x, Хорошо: 3–4x, Отлично: >4x. EN: Pipeline value / Period quota — https://metricstree.vercel.app/en/pipelineCoverage
+- [Sales Cycle Length](https://metricstree.vercel.app/salesCycleLength): Среднее число дней от opportunity-created до closed-won. Норма: B2B SMB: <30 дней, Mid-market: 30–90, Enterprise: 90–180+. EN: Average days from opportunity-created to closed-won — https://metricstree.vercel.app/en/salesCycleLength
+- [MRR Growth Rate](https://metricstree.vercel.app/mrrGrowthRate): (MRR конец − MRR начало) / MRR начало × 100%. Норма: MoM: норма >5%, хорошо >10%, отлично >20%; YoY: норма >50%, T2D3 >100%. EN: (End MRR − Start MRR) / Start MRR × 100% — https://metricstree.vercel.app/en/mrrGrowthRate
+- [Contribution Margin](https://metricstree.vercel.app/contributionMargin): (Выручка − Переменные затраты) / Выручка × 100%. Норма: Плохо: <20%, Средне: 20–40%, Хорошо: 40–60%, Отлично: >60%. EN: (Revenue − Variable costs) / Revenue × 100% — https://metricstree.vercel.app/en/contributionMargin
+- [GMV](https://metricstree.vercel.app/gmv): Кол-во заказов × Средний чек (AOV). Норма: Счётчик масштаба. Важна динамика MoM/YoY и связка с Take Rate. EN: Orders × Average Order Value — https://metricstree.vercel.app/en/gmv
+- [Take Rate](https://metricstree.vercel.app/takeRate): (Выручка платформы / GMV) × 100%. Норма: Маркетплейсы: 10–20% норма, 20–30% сильно; >30% риск оттока продавцов. EN: (Platform revenue / GMV) × 100% — https://metricstree.vercel.app/en/takeRate
+- [Quota Attainment](https://metricstree.vercel.app/quotaAttainment): (Факт продаж / Квота) × 100%. Норма: Реп: >100% отлично; команда: 60–70% репов выполняют квоту — норма. EN: (Actual sales / Quota) × 100% — https://metricstree.vercel.app/en/quotaAttainment
+
+## Маркетинг и рост
+
+- [Conversion Rate](https://metricstree.vercel.app/cr): (Конверсии / Посетители) × 100%. Норма: Плохо: <1%, Средне: 1–3%, Хорошо: >3%. EN: (Conversions / Visitors) × 100% — https://metricstree.vercel.app/en/cr
+- [ROAS](https://metricstree.vercel.app/roas): Выручка от рекламы / Затраты на рекламу. Норма: Плохо: <2x, Средне: 2–4x, Хорошо: >4x. EN: Ad revenue / Ad spend — https://metricstree.vercel.app/en/roas
+- [CPC](https://metricstree.vercel.app/cpc): Затраты на рекламу / Количество кликов. Норма: SaaS: <$5 хорошо, e-com: <$1 хорошо. EN: Ad spend / Clicks — https://metricstree.vercel.app/en/cpc
+- [CTR](https://metricstree.vercel.app/ctr): (Клики / Показы) × 100%. Норма: Email: >3% хорошо (клики / доставленные). Баннеры: >0.1%. Поиск: >2%. EN: (Clicks / Impressions) × 100% — https://metricstree.vercel.app/en/ctr
+- [Bounce Rate](https://metricstree.vercel.app/bounceRate): (Сессии с 1 страницей / Все сессии) × 100%. Норма: Плохо: >70%, Средне: 40–70%, Хорошо: <40%. EN: (Single-page sessions / All sessions) × 100% — https://metricstree.vercel.app/en/bounceRate
+- [Engagement Rate](https://metricstree.vercel.app/engagementRate): (Активные взаимодействия / Достигшие охвата) × 100%. Норма: Соцсети: <1% плохо, 1–3% норма, 3–6% хорошо, >6% отлично. EN: (Active interactions / Reach) × 100% — https://metricstree.vercel.app/en/engagementRate
+- [CPM](https://metricstree.vercel.app/cpm): (Затраты на рекламу / Показы) × 1000. Норма: Дисплей $1–5, соцсети $5–15, видео/OLV $10–30 (зависит от гео и таргета). EN: (Ad spend / Impressions) × 1000 — https://metricstree.vercel.app/en/cpm
+- [Cart Abandonment](https://metricstree.vercel.app/cartAbandonment): (1 − Покупки / Корзины) × 100%. Норма: Средне по индустрии ~70%. Хорошо: <60%, Тревожно: >75%. EN: (1 − Purchases / Carts) × 100% — https://metricstree.vercel.app/en/cartAbandonment
+- [MER](https://metricstree.vercel.app/mer): Общая выручка / Общие маркетинговые затраты. Норма: DTC-ориентир: <2 слабо, 2–3 норма, 3–5 хорошо, >5 отлично. EN: Total revenue / Total marketing spend — https://metricstree.vercel.app/en/mer
+- [CPA](https://metricstree.vercel.app/cpa): Затраты / Целевые действия (конверсии). Норма: Оценивайте вместе с CR и LTV; «дешёвый» CPA ≠ качественный трафик. EN: Spend / Target actions (conversions) — https://metricstree.vercel.app/en/cpa
+- [CPL](https://metricstree.vercel.app/cpl): Затраты / Количество лидов. Норма: Оценивайте с CR лида в клиента и CAC; дешёвый CPL ≠ дешёвый клиент. EN: Spend / Number of leads — https://metricstree.vercel.app/en/cpl
+- [CPI](https://metricstree.vercel.app/cpi): Затраты на привлечение / Установки. Норма: Оценивайте вместе с LTV/ARPPU и retention; дешёвая установка ≠ платящий пользователь. EN: Acquisition spend / Installs — https://metricstree.vercel.app/en/cpi
+- [Open Rate](https://metricstree.vercel.app/openRate): (Открытия / Доставлено) × 100%. Норма: Плохо: <15%, Средне: 15–25%, Хорошо: >25% («чистый» OR; с Apple MPP отчётные 35–45%). EN: (Opens / Delivered) × 100% — https://metricstree.vercel.app/en/openRate
+- [CTOR](https://metricstree.vercel.app/ctor): (Уникальные клики / Уникальные открытия) × 100%. Норма: Плохо: <10%, Средне: 10–20%, Хорошо: >20%. EN: (Unique clicks / Unique opens) × 100% — https://metricstree.vercel.app/en/ctor
+
+## Качество (QA)
+
+- [Bug Rate](https://metricstree.vercel.app/bugRate): Количество багов / Размер (KLOC или спринт). Норма: Плохо: >5, Средне: 1–5, Хорошо: <1. EN: Bugs / Size (KLOC or sprint) — https://metricstree.vercel.app/en/bugRate
+- [Test Coverage](https://metricstree.vercel.app/testCoverage): (Покрытые требования / Всего требований) × 100%. Норма: Плохо: <50%, Средне: 50–80%, Хорошо: >80%. EN: (Covered requirements / Total) × 100% — https://metricstree.vercel.app/en/testCoverage
+- [Defect Density](https://metricstree.vercel.app/defectDensity): Количество дефектов / KLOC. Норма: Плохо: >5, Средне: 1–5, Хорошо: <1. EN: Defects / KLOC — https://metricstree.vercel.app/en/defectDensity
+
+## Поддержка и сервис
+
+- [CSAT](https://metricstree.vercel.app/csat): (Оценки 4–5 / Всего оценок) × 100%. Норма: Плохо: <70%, Средне: 70–85%, Хорошо: >85%. EN: (Ratings 4–5 / Total) × 100% — https://metricstree.vercel.app/en/csat
+- [NPS](https://metricstree.vercel.app/nps): (% Промоутеров − % Детракторов) = (Пром. − Детр.) / Всего × 100. Норма: Плохо: <0, Средне: 0–30, Хорошо: >30, Отлично: >50. EN: % Promoters − % Detractors — https://metricstree.vercel.app/en/nps
+- [FCR](https://metricstree.vercel.app/fcr): (Решённые с первого обращения / Всего тикетов) × 100%. Норма: Плохо: <60%, Средне: 60–80%, Хорошо: >80%. EN: (Resolved on first contact / All tickets) × 100% — https://metricstree.vercel.app/en/fcr
+- [SLA](https://metricstree.vercel.app/sla): (Тикеты обработаны в срок / Всего тикетов) × 100%. Норма: Плохо: <90%, Средне: 90–98%, Хорошо: >98%. EN: (Tickets within SLA / All) × 100% — https://metricstree.vercel.app/en/sla
+- [CES](https://metricstree.vercel.app/ces): Сумма оценок лёгкости / Кол-во ответов (шкала 1–7, где 7 — «было легко»). Норма: Шкала 1–7: <5 высокое трение, 5–6 норма, >6 отлично. EN: Sum of effort ratings / Responses (1–7) — https://metricstree.vercel.app/en/ces
+- [Avg Resolution Time](https://metricstree.vercel.app/avgResolutionTime): Суммарное время решения / Решённые тикеты. Норма: Меньше — лучше. Зависит от приоритета: P1 быстрее, рутинные запросы дольше. EN: Total resolution time / Resolved tickets — https://metricstree.vercel.app/en/avgResolutionTime
+
+## Инструменты
+
+- [Дерево метрик](https://metricstree.vercel.app/tree): интерактивное driver-дерево — как метрики влияют друг на друга.
+- [Бенчмарки](https://metricstree.vercel.app/benchmarks): шпаргалка всех формул и норм на одной странице.
+- [Отраслевые нормы](https://metricstree.vercel.app/industries): бенчмарки по индустриям.
+- [Глоссарий](https://metricstree.vercel.app/glossary): определения терминов.
+- [API](https://metricstree.vercel.app/api-docs): бесплатный JSON API калькуляторов, CORS открыт, без ключа.
+
+## Optional
+
+- [Блог](https://metricstree.vercel.app/blog): разборы метрик и бенчмарков.
+- [English version](https://metricstree.vercel.app/en)
+- [Oʻzbekcha versiya](https://metricstree.vercel.app/uz)

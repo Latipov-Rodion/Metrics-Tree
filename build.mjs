@@ -896,6 +896,85 @@ function assertExtractionWorks(dataSrc) {
   }
 }
 
+// llms.txt (https://llmstxt.org) — a plain-Markdown map of the site for AI assistants
+// and agents (ChatGPT, Claude, Perplexity). AI answers are a growing traffic source, and
+// robots.txt already opts every AI crawler in; this gives them a clean, citable index of
+// all metrics with formula + benchmark instead of scraping 69 JS-rendered pages.
+// Everything comes from META + metricsData, so it can't drift. Deterministic: no dates.
+const SITE_URL = 'https://metricstree.vercel.app';
+const SECTION_ORDER = ['b2c', 'b2b', 'sales', 'finance', 'growth', 'qa', 'support'];
+function sectionOfMetric(dataSrc) {
+  const start = dataSrc.indexOf('const metricsData = {');
+  const bounds = SECTION_ORDER.map(key => {
+    const re = new RegExp(`\\n        ${key}: \\{\\s*\\n\\s*name: '([^']*)'`, 'g');
+    re.lastIndex = start;
+    const m = re.exec(dataSrc);
+    return m ? { key, name: m[1], at: m.index } : null;
+  }).filter(Boolean).sort((a, b) => a.at - b.at);
+  return id => {
+    const at = dataSrc.indexOf(`id: '${id}', name: '`, start);
+    let sec = null;
+    for (const b of bounds) if (b.at < at) sec = b;
+    return sec;
+  };
+}
+function generateLlmsTxt(dataSrc, i18n) {
+  const secOf = sectionOfMetric(dataSrc);
+  const groups = new Map(SECTION_ORDER.map(k => [k, []]));
+  let count = 0;
+  for (const id of Object.keys(META)) {
+    const d = extractMetricData(dataSrc, id);
+    const sec = secOf(id);
+    if (!d || !sec) continue;
+    const en = (i18n.I18N_M[id] || {}).en || {};
+    const name = SHORT_NAME[id] || d.name;
+    const enPart = en.formula ? ` EN: ${en.formula} — ${SITE_URL}/en/${id}` : '';
+    const bench = d.threshold ? ` Норма: ${d.threshold.replace(/\.$/, '')}.` : '';
+    const at = dataSrc.indexOf(`id: '${id}', name: '`);
+    const formula = d.formula.replace(/\.$/, '');
+    groups.get(sec.key).push({ at, line: `- [${name}](${SITE_URL}/${id}): ${formula}.${bench}${enPart}` });
+    count++;
+  }
+  const names = { b2c: 'B2C — пользователи и монетизация', b2b: 'B2B / SaaS — выручка и удержание',
+    sales: 'AARRR — воронка', finance: 'Финансы и юнит-экономика', growth: 'Маркетинг и рост',
+    qa: 'Качество (QA)', support: 'Поддержка и сервис' };
+  const parts = [
+    '# MetricTree',
+    '',
+    `> Бесплатный онлайн-калькулятор ${count} продуктовых метрик (LTV, CAC, MRR, ARR, Churn, NRR, Runway, NPS и др.) ` +
+      'с формулами, отраслевыми бенчмарками (SaaS, e-commerce, mobile, media) и интерпретацией результата. ' +
+      'Интерфейс на русском (по умолчанию), английском (/en/) и узбекском (/uz/). Без регистрации.',
+    '',
+    'Free calculator for product, SaaS and unit-economics metrics with formulas and industry benchmarks. ' +
+      'Share links prefill inputs, e.g. ' + SITE_URL + '/ltv?aov=2500&freq=4&life=3. ' +
+      'A free JSON API needs no key: GET ' + SITE_URL + '/api/calc?metric=ltv&aov=2500&freq=4&life=3.',
+    '',
+  ];
+  for (const key of SECTION_ORDER) {
+    const rows = groups.get(key).sort((a, b) => a.at - b.at).map(r => r.line);
+    if (!rows.length) continue;
+    parts.push(`## ${names[key] || key}`, '', ...rows, '');
+  }
+  parts.push(
+    '## Инструменты',
+    '',
+    `- [Дерево метрик](${SITE_URL}/tree): интерактивное driver-дерево — как метрики влияют друг на друга.`,
+    `- [Бенчмарки](${SITE_URL}/benchmarks): шпаргалка всех формул и норм на одной странице.`,
+    `- [Отраслевые нормы](${SITE_URL}/industries): бенчмарки по индустриям.`,
+    `- [Глоссарий](${SITE_URL}/glossary): определения терминов.`,
+    `- [API](${SITE_URL}/api-docs): бесплатный JSON API калькуляторов, CORS открыт, без ключа.`,
+    '',
+    '## Optional',
+    '',
+    `- [Блог](${SITE_URL}/blog): разборы метрик и бенчмарков.`,
+    `- [English version](${SITE_URL}/en)`,
+    `- [Oʻzbekcha versiya](${SITE_URL}/uz)`,
+    '',
+  );
+  fs.writeFileSync(path.join(ROOT, 'llms.txt'), parts.join('\n'));
+  return count;
+}
+
 function main() {
   const template = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   // Metric definitions live in app.js, NOT index.html (post perf-refactor).
@@ -919,6 +998,9 @@ function main() {
 
   const benchCount = generateBenchmarksPage(dataSrc);
   console.log(`✓ Generated benchmarks.html (${benchCount} metrics)`);
+
+  const llmsCount = generateLlmsTxt(dataSrc, i18n);
+  console.log(`✓ Generated llms.txt (${llmsCount} metrics)`);
 
   const sitemapUrls = generateSitemap();
   console.log(`✓ Generated sitemap.xml with ${sitemapUrls} URLs`);
