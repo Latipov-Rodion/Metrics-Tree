@@ -7626,9 +7626,17 @@ window._tGoal = function(ruText) {
         const metric = getCurrentMetric();
         if (!metric) return;
         const key = metric.id + '|' + currentLang;
+        const name = tm(metric.id, 'name', metric.name);
+        // Per-metric pages carry a metric H1 (build.mjs); keep it in sync after an in-app
+        // metric or language switch.
+        const h1 = document.querySelector('h1[data-metric-h1]');
+        if (h1) {
+            h1.textContent = currentLang === 'en' ? name + ' Calculator — formula and benchmarks'
+                : currentLang === 'uz' ? name + ' kalkulyatori — formula va benchmarklar'
+                : 'Калькулятор ' + name + ' — формула и нормы';
+        }
         if (landingKey === undefined) { landingKey = key; landingTitle = document.title; }
         if (key === landingKey) { document.title = landingTitle; return; }
-        const name = tm(metric.id, 'name', metric.name);
         const suffix = currentLang === 'en' ? ' — product metrics calculator'
                      : currentLang === 'uz' ? ' — mahsulot metrikalari kalkulyatori'
                      : ' — калькулятор продуктовых метрик';
