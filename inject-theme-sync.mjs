@@ -49,15 +49,18 @@ const APP_SHELL_DIR = /^(?:(?:en|uz)\/)?[^/]+$/;
 const VERIFICATION_FILE = /^(?:google[0-9a-f]{16}|yandex_[0-9a-f]{16})\.html$/;
 
 const INJECTION = '\n<script src="/theme-sync.js" defer></script>';
+// Yandex.Metrika goes into every page (app shell included), except the admin pages.
+const METRIKA_TAG = '<script src="/metrika.js" defer></script>';
+const NO_METRIKA = /^(?:admin|experiments)\.html$/;
 
-const VERSIONED_ASSETS = ['app.js', 'app.css', 'theme-sync.js', 'ab-test.js'];
+const VERSIONED_ASSETS = ['app.js', 'app.css', 'theme-sync.js', 'ab-test.js', 'metrika.js'];
 const ASSET_HASH = Object.fromEntries(VERSIONED_ASSETS.map(name => [
   name,
   crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, name))).digest('hex').slice(0, 8),
 ]));
 // Only quoted, root-absolute references in attributes/strings: "/app.js" or
 // "/app.js?v=deadbeef" (an existing stamp is replaced).
-const ASSET_REF = /(["'])\/(app\.js|app\.css|theme-sync\.js|ab-test\.js)(?:\?v=[0-9a-f]{8})?\1/g;
+const ASSET_REF = /(["'])\/(app\.js|app\.css|theme-sync\.js|ab-test\.js|metrika\.js)(?:\?v=[0-9a-f]{8})?\1/g;
 
 function walk(dir, list = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -85,6 +88,9 @@ function processFile(file) {
   else {
     html = html.replace('</head>', INJECTION + '\n</head>');
     theme = 'injected';
+  }
+  if (!NO_METRIKA.test(rel) && !html.includes('/metrika.js') && html.includes('</head>')) {
+    html = html.replace('</head>', METRIKA_TAG + '\n</head>');
   }
   html = html.replace(ASSET_REF, (_, q, name) => `${q}/${name}?v=${ASSET_HASH[name]}${q}`);
   if (html !== original) fs.writeFileSync(file, html);
