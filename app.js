@@ -7636,7 +7636,7 @@ window._tGoal = function(ruText) {
     // landed on (per metric and language, from build.mjs). Keep it while they stay
     // on that metric/language; only generate a title after they navigate away.
     // `var` (hoisted) so an early call cannot hit a TDZ error; captured on first call.
-    var landingKey, landingTitle;
+    var landingKey, landingTitle, landingH1;
     function updatePageTitle() {
         const metric = getCurrentMetric();
         if (!metric) return;
@@ -7645,12 +7645,15 @@ window._tGoal = function(ruText) {
         // Per-metric pages carry a metric H1 (build.mjs); keep it in sync after an in-app
         // metric or language switch.
         const h1 = document.querySelector('h1[data-metric-h1]');
+        // The H1 built into the page (build.mjs, may be hand-written for SEO) stays as is
+        // for the landing metric + language; it is replaced only after a switch.
+        if (landingKey === undefined) { landingKey = key; landingTitle = document.title; landingH1 = (h1 && h1.getAttribute('data-metric-h1') === currentLang) ? h1.textContent : ''; }
         if (h1) {
-            h1.textContent = currentLang === 'en' ? name + ' Calculator — formula and benchmarks'
+            h1.textContent = (key === landingKey && landingH1) ? landingH1
+                : currentLang === 'en' ? name + ' Calculator — formula and benchmarks'
                 : currentLang === 'uz' ? name + ' kalkulyatori — formula va benchmarklar'
                 : 'Калькулятор ' + name + ' — формула и нормы';
         }
-        if (landingKey === undefined) { landingKey = key; landingTitle = document.title; }
         if (key === landingKey) { document.title = landingTitle; return; }
         const suffix = currentLang === 'en' ? ' — product metrics calculator'
                      : currentLang === 'uz' ? ' — mahsulot metrikalari kalkulyatori'

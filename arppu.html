@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>ARPPU калькулятор — средняя выручка с платящего | MetricTree</title>
-    <meta name="description" content="ARPPU = Выручка / Платящие пользователи. В отличие от ARPU считается только по платящим. Ключевая метрика монетизации F2P и freemium.">
+    <title>ARPPU калькулятор — формула, расчёт онлайн, ARPU и ARPPU | MetricTree</title>
+    <meta name="description" content="ARPPU = Выручка / Платящие пользователи. Онлайн-калькулятор ARPPU с формулой, примером расчёта и разбором отличия ARPU от ARPPU. Бесплатно, без регистрации.">
     <meta name="keywords" content="калькулятор LTV онлайн, как рассчитать CAC, формула MRR ARR, что такое Churn Rate, NPS калькулятор, DAU MAU stickiness, ROAS формула, Burn Multiple калькулятор, Magic Number SaaS, Rule of 40, Quick Ratio SaaS, продуктовые метрики, unit economics, MetricTree">
     <meta name="author" content="Родион Латыпов">
     <meta name="theme-color" content="#0A0C0E" media="(prefers-color-scheme: dark)">
@@ -14,8 +14,8 @@
     <link rel="alternate icon" href="/favicon.ico">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <meta property="og:title" content="ARPPU калькулятор — средняя выручка с платящего | MetricTree">
-    <meta property="og:description" content="ARPPU = Выручка / Платящие пользователи. В отличие от ARPU считается только по платящим. Ключевая метрика монетизации F2P и freemium.">
+    <meta property="og:title" content="ARPPU калькулятор — формула, расчёт онлайн, ARPU и ARPPU | MetricTree">
+    <meta property="og:description" content="ARPPU = Выручка / Платящие пользователи. Онлайн-калькулятор ARPPU с формулой, примером расчёта и разбором отличия ARPU от ARPPU. Бесплатно, без регистрации.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://metricstree.vercel.app/arppu">
     <meta property="og:site_name" content="MetricTree">
@@ -28,8 +28,8 @@
     <meta property="og:locale:alternate" content="en_US">
     <meta property="og:locale:alternate" content="uz_UZ">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="ARPPU калькулятор — средняя выручка с платящего | MetricTree">
-    <meta name="twitter:description" content="ARPPU = Выручка / Платящие пользователи. В отличие от ARPU считается только по платящим. Ключевая метрика монетизации F2P и freemium.">
+    <meta name="twitter:title" content="ARPPU калькулятор — формула, расчёт онлайн, ARPU и ARPPU | MetricTree">
+    <meta name="twitter:description" content="ARPPU = Выручка / Платящие пользователи. Онлайн-калькулятор ARPPU с формулой, примером расчёта и разбором отличия ARPU от ARPPU. Бесплатно, без регистрации.">
     <meta name="twitter:image" content="https://metricstree.vercel.app/og-image.png">
     <script type="application/ld+json">
     {
@@ -114,7 +114,39 @@
       "name": "Что такое ARPPU?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ARPPU = Выручка / Платящие пользователи. Считается только по платящим, поэтому всегда выше ARPU. Для F2P смотрите вместе с долей платящих (PUR) и LTV."
+        "text": "ARPPU (Average Revenue Per Paying User) — средняя выручка с одного платящего пользователя за период. Считается только по тем, кто заплатил, поэтому не размывается бесплатной аудиторией. Ключевая метрика монетизации для free-to-play, freemium и подписочных продуктов."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как рассчитать ARPPU?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ARPPU = Выручка за период / Количество уникальных платящих пользователей за тот же период. Пример: выручка $120 000 и 2 400 платящих за месяц дают ARPPU = 120 000 / 2 400 = $50. Период для выручки и для платящих должен совпадать."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Чем ARPU отличается от ARPPU?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ARPU делит выручку на всех активных пользователей, ARPPU — только на платящих. Они связаны формулой ARPU = ARPPU × доля платящих. Пример: при ARPPU $50 и доле платящих 4% ARPU = $2. ARPPU показывает, сколько готов платить клиент, ARPU — сколько приносит вся аудитория."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Какой ARPPU считается хорошим?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Единой нормы нет: ARPPU зависит от цены, модели монетизации и региона. Оценивайте его в связке: ARPPU × срок жизни платящего должен заметно превышать стоимость его привлечения, а рост ARPPU не должен сопровождаться падением доли платящих."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Как увеличить ARPPU?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Основные рычаги: (1) тарифная линейка и апселы на старший план, (2) бандлы и допродажи, (3) годовые планы и повторные покупки, (4) персональные офферы для платящих с высоким чеком. Следите, чтобы рост цены не снижал конверсию в оплату."
       }
     }
   ]
@@ -125,7 +157,7 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Как рассчитать ARPPU",
-  "description": "ARPPU = Выручка / Платящие пользователи. В отличие от ARPU считается только по платящим. Ключевая метрика монетизации F2P и freemium.",
+  "description": "ARPPU = Выручка / Платящие пользователи. Онлайн-калькулятор ARPPU с формулой, примером расчёта и разбором отличия ARPU от ARPPU. Бесплатно, без регистрации.",
   "inLanguage": "ru",
   "totalTime": "PT1M",
   "step": [
@@ -343,7 +375,7 @@
 <div class="container">
     <header class="header" role="banner">
         <div class="header-left">
-            <h1 data-metric-h1="ru">Калькулятор ARPPU — формула и нормы</h1>
+            <h1 data-metric-h1="ru">Калькулятор ARPPU — формула и расчёт онлайн</h1>
             <div class="subtitle">
                 <span data-t="header.creator">Создатель:</span>
                 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank" rel="noopener">Родион Латыпов</a>
@@ -595,7 +627,11 @@
       <p>Сравнивайте с ARPU и LTV; для F2P — ключевая метрика монетизации</p>
       <h3>Частые вопросы про ARPPU</h3>
       <div class="seo-faq">
-        <details><summary>Что такое ARPPU?</summary><p>ARPPU = Выручка / Платящие пользователи. Считается только по платящим, поэтому всегда выше ARPU. Для F2P смотрите вместе с долей платящих (PUR) и LTV.</p></details>
+        <details><summary>Что такое ARPPU?</summary><p>ARPPU (Average Revenue Per Paying User) — средняя выручка с одного платящего пользователя за период. Считается только по тем, кто заплатил, поэтому не размывается бесплатной аудиторией. Ключевая метрика монетизации для free-to-play, freemium и подписочных продуктов.</p></details>
+        <details><summary>Как рассчитать ARPPU?</summary><p>ARPPU = Выручка за период / Количество уникальных платящих пользователей за тот же период. Пример: выручка $120 000 и 2 400 платящих за месяц дают ARPPU = 120 000 / 2 400 = $50. Период для выручки и для платящих должен совпадать.</p></details>
+        <details><summary>Чем ARPU отличается от ARPPU?</summary><p>ARPU делит выручку на всех активных пользователей, ARPPU — только на платящих. Они связаны формулой ARPU = ARPPU × доля платящих. Пример: при ARPPU $50 и доле платящих 4% ARPU = $2. ARPPU показывает, сколько готов платить клиент, ARPU — сколько приносит вся аудитория.</p></details>
+        <details><summary>Какой ARPPU считается хорошим?</summary><p>Единой нормы нет: ARPPU зависит от цены, модели монетизации и региона. Оценивайте его в связке: ARPPU × срок жизни платящего должен заметно превышать стоимость его привлечения, а рост ARPPU не должен сопровождаться падением доли платящих.</p></details>
+        <details><summary>Как увеличить ARPPU?</summary><p>Основные рычаги: (1) тарифная линейка и апселы на старший план, (2) бандлы и допродажи, (3) годовые планы и повторные покупки, (4) персональные офферы для платящих с высоким чеком. Следите, чтобы рост цены не снижал конверсию в оплату.</p></details>
       </div>
       <h3>Связанные метрики</h3>
       <ul class="seo-related">
@@ -675,7 +711,7 @@
     </div>
 </div>
 
-<script src="/app.js?v=ab601290"></script>
+<script src="/app.js?v=dab2b299"></script>
 
 <!-- CSV Import modal -->
 <div class="modal-overlay" id="csvImportOverlay" role="dialog" aria-labelledby="csvImportTitle" aria-modal="true">

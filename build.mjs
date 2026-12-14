@@ -169,12 +169,37 @@ const META = {
   cpa:                { title: 'CPA калькулятор (Cost Per Action) — формула и нормы', desc: 'CPA = Затраты / Целевые действия. Стоимость одного целевого действия (покупка, заявка). Оценивайте вместе с CR и LTV.', q: 'Что такое CPA?', a: 'CPA (Cost Per Action) = Затраты / Число целевых действий. В отличие от CPC учитывает результаты, а не клики. Дешёвый CPA при плохом качестве лидов дороже в пересчёте на клиента.' },
   cpl:                { title: 'CPL калькулятор (Cost Per Lead) — стоимость лида', desc: 'CPL = Затраты / Количество лидов. Стоимость привлечения одного лида. Имеет смысл только вместе с качеством лидов и конверсией в сделку.', q: 'Что такое CPL?', a: 'CPL (Cost Per Lead) = Затраты / Количество лидов. Оценивайте вместе с конверсией лида в клиента и итоговым CAC: дешёвый CPL при низком качестве раздувает CAC.' },
   cpi:                { title: 'CPI калькулятор (Cost Per Install) — стоимость установки', desc: 'CPI = Затраты на привлечение / Установки. Базовая метрика mobile UA. Сравнивайте с LTV и ARPPU, чтобы установки окупались.', q: 'Что такое CPI?', a: 'CPI (Cost Per Install) = Затраты / Установки приложения. Имеет смысл только в связке с LTV/ARPPU и retention: дешёвая установка без монетизации убыточна.' },
-  arppu:              { title: 'ARPPU калькулятор — средняя выручка с платящего', desc: 'ARPPU = Выручка / Платящие пользователи. В отличие от ARPU считается только по платящим. Ключевая метрика монетизации F2P и freemium.', q: 'Что такое ARPPU?', a: 'ARPPU = Выручка / Платящие пользователи. Считается только по платящим, поэтому всегда выше ARPU. Для F2P смотрите вместе с долей платящих (PUR) и LTV.' },
+  arppu:              { title: 'ARPPU калькулятор — формула, расчёт онлайн, ARPU и ARPPU', desc: 'ARPPU = Выручка / Платящие пользователи. Онлайн-калькулятор ARPPU с формулой, примером расчёта и разбором отличия ARPU от ARPPU. Бесплатно, без регистрации.', h1: 'Калькулятор ARPPU — формула и расчёт онлайн', q: 'Что такое ARPPU?', a: 'ARPPU = Выручка / Платящие пользователи. Считается только по платящим, поэтому всегда выше ARPU. Для F2P смотрите вместе с долей платящих (PUR) и LTV.', faq: [
+    { q: 'Что такое ARPPU?', a: 'ARPPU (Average Revenue Per Paying User) — средняя выручка с одного платящего пользователя за период. Считается только по тем, кто заплатил, поэтому не размывается бесплатной аудиторией. Ключевая метрика монетизации для free-to-play, freemium и подписочных продуктов.' },
+    { q: 'Как рассчитать ARPPU?', a: 'ARPPU = Выручка за период / Количество уникальных платящих пользователей за тот же период. Пример: выручка $120 000 и 2 400 платящих за месяц дают ARPPU = 120 000 / 2 400 = $50. Период для выручки и для платящих должен совпадать.' },
+    { q: 'Чем ARPU отличается от ARPPU?', a: 'ARPU делит выручку на всех активных пользователей, ARPPU — только на платящих. Они связаны формулой ARPU = ARPPU × доля платящих. Пример: при ARPPU $50 и доле платящих 4% ARPU = $2. ARPPU показывает, сколько готов платить клиент, ARPU — сколько приносит вся аудитория.' },
+    { q: 'Какой ARPPU считается хорошим?', a: 'Единой нормы нет: ARPPU зависит от цены, модели монетизации и региона. Оценивайте его в связке: ARPPU × срок жизни платящего должен заметно превышать стоимость его привлечения, а рост ARPPU не должен сопровождаться падением доли платящих.' },
+    { q: 'Как увеличить ARPPU?', a: 'Основные рычаги: (1) тарифная линейка и апселы на старший план, (2) бандлы и допродажи, (3) годовые планы и повторные покупки, (4) персональные офферы для платящих с высоким чеком. Следите, чтобы рост цены не снижал конверсию в оплату.' }
+  ], l10n: { en: {
+    title: 'ARPPU Calculator — formula, example, ARPU vs ARPPU',
+    desc: 'ARPPU (Average Revenue Per Paying User) = revenue / paying users. Free online ARPPU calculator with the formula, a worked example and the difference between ARPU and ARPPU.',
+    h1: 'ARPPU Calculator — Average Revenue Per Paying User',
+    faq: [
+      { q: 'What is ARPPU?', a: 'ARPPU stands for Average Revenue Per Paying User: the average revenue one paying user brings in over a period. Only users who actually paid are counted, so the number is not diluted by the free audience. It is a core monetization metric for free-to-play, freemium and subscription products.' },
+      { q: 'How do you calculate ARPPU?', a: 'ARPPU = Revenue for the period / Unique paying users in the same period. Example: $120,000 of revenue from 2,400 paying users in a month gives ARPPU = 120,000 / 2,400 = $50. Use the same period for revenue and for paying users.' },
+      { q: 'What is the difference between ARPU and ARPPU?', a: 'ARPU divides revenue by all active users, ARPPU divides it by paying users only. They are linked: ARPU = ARPPU × share of paying users. Example: with ARPPU of $50 and 4% of users paying, ARPU is $2. ARPPU shows how much a customer is willing to pay, ARPU shows how much the whole audience brings in.' },
+      { q: 'What is a good ARPPU?', a: 'There is no universal benchmark: ARPPU depends on pricing, monetization model and region. Judge it in context: ARPPU × paying-user lifetime should clearly exceed the cost of acquiring a payer, and ARPPU growth should not come with a falling share of paying users.' },
+      { q: 'How can you increase ARPPU?', a: 'The main levers are (1) pricing tiers and upsells to a higher plan, (2) bundles and add-ons, (3) annual plans and repeat purchases, (4) personalized offers for high spenders. Watch that higher prices do not reduce conversion to paid.' }
+    ] } } },
   openRate:           { title: 'Email Open Rate калькулятор — процент открытий писем', desc: 'Open Rate = (Открытия / Доставлено) × 100%. Доля открытых писем. Норма 15–25%, хорошо >25%. Зависит от темы, отправителя и репутации домена.', q: 'Что такое Open Rate?', a: 'Email Open Rate = (Открытия / Доставлено) × 100% — доля открытых писем. Норма 15–25%, хорошо >25%. Следите дальше за CTOR, а не только за открытиями.' },
   ctor:               { title: 'CTOR калькулятор (Click-To-Open Rate) — формула и нормы', desc: 'CTOR = (Уникальные клики / Уникальные открытия) × 100%. Не зависит от Open Rate и точнее измеряет качество контента письма. Норма 10–20%.', q: 'Что такое CTOR?', a: 'CTOR (Click-To-Open Rate) = (Уникальные клики / Уникальные открытия) × 100%. В отличие от CTR не зависит от Open Rate. Норма 10–20%, хорошо >20%.' },
   featureAdoption:    { title: 'Feature Adoption Rate калькулятор — адопция фич', desc: 'Feature Adoption = (Пользователи фичи / Активные) × 100%. Доля активных, начавших использовать фичу. Норма 20–40%, хорошо >40%.', q: 'Что такое Feature Adoption Rate?', a: 'Feature Adoption Rate = (Пользователи фичи / Активные пользователи) × 100%. Показывает, находит ли новая функциональность спрос. Норма 20–40%, хорошо >40%.' },
   leadVelocityRate:   { title: 'Lead Velocity Rate калькулятор (LVR) — темп роста лидов', desc: 'LVR = ((Лиды тек. − пред. месяца) / пред. месяца) × 100%. Опережающий индикатор будущей выручки. Здоровый темп >10% MoM.', q: 'Что такое Lead Velocity Rate?', a: 'LVR = ((Лиды текущего − Лиды прошлого месяца) / Лиды прошлого месяца) × 100% — темп роста квал. лидов MoM. Опережающий индикатор роста ARR; норма >10%.' },
-  cashConversionScore:{ title: 'Cash Conversion Score калькулятор (CCS) — капиталоэффективность', desc: 'CCS = Текущий ARR / Чистый сожжённый капитал (Bessemer). Сколько ARR построено на каждый сожжённый доллар. >1 — elite.', q: 'Что такое Cash Conversion Score?', a: 'CCS (Bessemer) = Текущий ARR / Чистый сожжённый капитал. Измеряет капиталоэффективность: <0.5 слабо, 0.5–1 норма, >1 — уровень elite.' },
+  cashConversionScore:{ title: 'Cash Conversion Score калькулятор (CCS) — капиталоэффективность', desc: 'CCS = Текущий ARR / Чистый сожжённый капитал (Bessemer). Сколько ARR построено на каждый сожжённый доллар. >1 — elite.', q: 'Что такое Cash Conversion Score?', a: 'CCS (Bessemer) = Текущий ARR / Чистый сожжённый капитал. Измеряет капиталоэффективность: <0.5 слабо, 0.5–1 норма, >1 — уровень elite.', l10n: { en: {
+    title: 'Cash Conversion Score Calculator (CCS) — formula and benchmarks',
+    desc: 'Cash Conversion Score = current ARR / net capital consumed (Bessemer). Free calculator with the formula, benchmarks and how CCS differs from cash conversion rate.',
+    h1: 'Cash Conversion Score Calculator — formula and benchmarks',
+    faq: [
+      { q: 'What is Cash Conversion Score?', a: 'Cash Conversion Score (CCS) is a capital-efficiency metric introduced by Bessemer Venture Partners: how much ARR a company has built per dollar of capital burned. The higher the score, the less money was needed to build the revenue.' },
+      { q: 'How do you calculate Cash Conversion Score?', a: 'CCS = Current ARR / Net capital consumed, where net capital consumed is total capital raised minus cash still on the balance sheet. Example: $8M of ARR built on $6M of net capital consumed gives a CCS of 1.33.' },
+      { q: 'What is a good Cash Conversion Score?', a: 'Below 0.5 is weak, 0.5–1 is average, above 1 is elite: the company has built more than a dollar of ARR for every dollar burned.' },
+      { q: 'Is Cash Conversion Score the same as cash conversion rate?', a: 'No. Cash conversion rate (cash conversion ratio) compares operating cash flow with net profit and shows how much accounting profit turns into cash. Cash Conversion Score compares ARR with the capital a startup has burned. The first is a cash-quality ratio for profitable companies, the second a capital-efficiency ratio for venture-backed SaaS.' }
+    ] } } },
   avgResolutionTime:  { title: 'Avg Resolution Time калькулятор — среднее время решения', desc: 'Avg Resolution Time = Суммарное время решения / Решённые тикеты. Среднее время закрытия тикета. Меньше — лучше; зависит от приоритета.', q: 'Что такое Avg Resolution Time?', a: 'Среднее время решения = Суммарное время решения / Число решённых тикетов. Меньше — лучше, но оценивайте по приоритетам: P1 решают быстрее. Смотрите с FCR, SLA, CSAT.' },
   // — Batch +10 —
   wau:                { title: 'WAU калькулятор (Weekly Active Users) — формула и нормы', desc: 'WAU — уникальные пользователи за 7 дней. Промежуточное звено между DAU и MAU. Stickiness через DAU/WAU и WAU/MAU.', q: 'Что такое WAU?', a: 'Weekly Active Users — уникальные пользователи за последние 7 дней. Для рабочих инструментов WAU ближе к MAU, для соцсетей — к DAU.' },
@@ -260,8 +285,20 @@ const META = {
     { q: 'Чем ROAS отличается от ROI?', a: 'ROAS = Выручка / Ad Spend. ROI = (Прибыль − Затраты) / Затраты. ROAS — gross, до маржи. ROI — net, после COGS. ROAS быстрее для тактики, ROI точнее для стратегии.' },
     { q: 'Какой ROAS считается хорошим?', a: 'E-commerce: >4× норма, >6× отлично (с учётом 60–70% маржи). SaaS: >3× (длинный LTV компенсирует). Mobile gaming: >1.5× (быстрая монетизация). Главное — break-even ROAS = 1 / Gross Margin.' },
     { q: 'Что такое break-even ROAS?', a: 'Break-even ROAS = 1 / Gross Margin. При 70% марже break-even ROAS = 1.43×. Ниже этого — каждая кампания убыточна. Это floor, target должен быть в 2–3× выше break-even.' },
+    { q: 'Как посчитать ROMI и чем он отличается от ROAS?', a: 'ROMI = (Валовая прибыль от маркетинга − Маркетинговые расходы) / Маркетинговые расходы × 100%. ROAS считает выручку на рубль рекламы, ROMI — прибыль на все маркетинговые расходы. Пример: расходы $20 000, выручка $70 000, маржа 35% дают ROAS 3.5× и ROMI (24 500 − 20 000) / 20 000 = 22.5%.' },
     { q: 'Как повысить ROAS?', a: '(1) creatives — A/B-тесты, 80% улучшений идёт оттуда; (2) landing page conversion (CR×ROAS); (3) audience targeting (lookalikes от high-LTV); (4) AOV-апселы; (5) убрать broad-match low-intent keywords.' }
-  ]},
+  ], l10n: { en: {
+    title: 'ROAS Calculator — formula, break-even ROAS, ROAS vs ROMI',
+    desc: 'ROAS = ad revenue / ad spend. Free ROAS calculator with the formula, break-even ROAS from your margin, and how to calculate ROMI from the same numbers.',
+    h1: 'ROAS Calculator — formula, break-even ROAS and ROMI',
+    faq: [
+      { q: 'What is ROAS?', a: 'ROAS (Return on Ad Spend) is the revenue earned per $1 of ad spend. It is shown as a multiplier (4x) or a percentage (400%) and is calculated per campaign, channel or ad.' },
+      { q: 'How do you calculate ROAS?', a: 'ROAS = Revenue attributed to ads / Ad spend. Example: $120,000 of revenue on $30,000 of ad spend gives a ROAS of 4x.' },
+      { q: 'How do you calculate ROMI?', a: 'ROMI = (Gross profit from marketing − Marketing cost) / Marketing cost × 100%. Example: $20,000 of marketing cost, $70,000 of revenue and a 35% margin give a gross profit of $24,500 and ROMI = (24,500 − 20,000) / 20,000 = 22.5%.' },
+      { q: 'What is the difference between ROAS and ROMI?', a: 'ROAS divides revenue by ad spend, ROMI divides profit after marketing cost by all marketing cost. ROAS can look healthy while the campaign loses money: 3.5x ROAS at a 25% margin is a ROMI of −12.5%. ROAS is for tuning campaigns, ROMI is for deciding whether marketing pays off.' },
+      { q: 'What is break-even ROAS?', a: 'Break-even ROAS = 1 / Gross margin. At a 70% margin it is 1.43x, at 25% it is 4x. Below that level every campaign loses money, so the target should sit well above break-even.' },
+      { q: 'What is a good ROAS?', a: 'Below 2x is weak, 2–4x is average, above 4x is good. The real bar depends on margin: compare your ROAS with your break-even ROAS rather than with an industry average.' }
+    ] } } },
   cpc:            { title: 'CPC калькулятор — Cost Per Click', desc: 'CPC = Затраты / Клики. Отраслевые бенчмарки по платформам. Связь с CR, ROAS.', q: 'Что такое CPC?', a: 'Cost Per Click — средняя стоимость клика. SaaS: $2–8 норма, e-com: $0.3–1.2.' },
   ctr:            { title: 'CTR калькулятор — Click-Through Rate', desc: 'CTR = Клики / Показы × 100%. Норма поиск 2–5%, баннеры 0.5–1.5%.', q: 'Что такое CTR?', a: 'Click-Through Rate — кликабельность. Поиск: >2%, баннеры: >0.1%, email: >3% (клики / доставленные).' },
   bounceRate:     { title: 'Bounce Rate калькулятор — формула и нормы', desc: 'Bounce Rate = Однострочные сессии / Все × 100%. E-com норма <55%, SaaS <60%.', q: 'Что такое Bounce Rate?', a: 'Bounce Rate — процент сессий с одной страницей. E-com норма <55%, SaaS <60%, медиа <80%.' },
@@ -509,10 +546,15 @@ function localizedMeta(dataSrc, id, lang, i18n) {
     { q: L.qHow(name), a: `${L.formulaLabel}: ${m.formula}` },
   ];
   if (threshold) faq.push({ q: L.qBench(name), a: threshold });
+  // Hand-written head/FAQ for pages that already get search impressions
+  // (META[id].l10n[lang]); everything else keeps the generated copy.
+  const ov = (META[id].l10n && META[id].l10n[lang]) || {};
   return {
-    name, formula: m.formula, description: m.description, threshold, faq,
-    title: L.title(name),
-    desc: clip(`${name}: ${m.formula}. ${m.description} ${L.descTail}`),
+    name, formula: m.formula, description: m.description, threshold,
+    faq: (ov.faq && ov.faq.length) ? ov.faq : faq,
+    title: ov.title || L.title(name),
+    desc: ov.desc || clip(`${name}: ${m.formula}. ${m.description} ${L.descTail}`),
+    h1: ov.h1 || '',
   };
 }
 
@@ -599,7 +641,8 @@ function buildHtml(template, dataSrc, id, meta, lang = 'ru', i18n = null) {
   // updatePageTitle() rewrites it when the user switches metric in-app.
   {
     const h1Name = loc ? loc.name : (SHORT_NAME[id] || (extractMetricData(dataSrc, id) || {}).name || id);
-    const h1 = lang === 'en' ? `${h1Name} Calculator — formula and benchmarks`
+    const h1 = (loc ? loc.h1 : meta.h1) ? (loc ? loc.h1 : meta.h1)
+      : lang === 'en' ? `${h1Name} Calculator — formula and benchmarks`
       : lang === 'uz' ? `${h1Name} kalkulyatori — formula va benchmarklar`
       : `Калькулятор ${h1Name} — формула и нормы`;
     html = html.replace(/<h1( data-t="header\.h1")?>[^<]*<\/h1>/, `<h1 data-metric-h1="${escAttr(lang)}">${esc(h1)}</h1>`);
