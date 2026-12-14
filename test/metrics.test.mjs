@@ -6,7 +6,7 @@
 // evaluate them in a vm sandbox together with the top-level i18n dictionaries
 // (I18N_INSIGHTS / I18N_THRESH / I18N_GOAL). No DOM is needed.
 //
-// What is guarded, for all 69 metrics:
+// What is guarded, for all 70 metrics:
 //   1. calculate(): empty / non-numeric input → null; valid input → a finite
 //      number (or numeric string); never NaN, never ±Infinity except where
 //      Infinity is a documented result (runway, quickRatio) handled by callers.
@@ -85,9 +85,9 @@ function randomValid(inp) {
 }
 
 // ----------------------------------------------------------- 0. inventory ----
-test('app.js exposes 69 metrics with unique ids and the full shape', () => {
-  assert.equal(METRICS.length, 69);
-  assert.equal(new Set(METRICS.map(m => m.id)).size, 69);
+test('app.js exposes 70 metrics with unique ids and the full shape', () => {
+  assert.equal(METRICS.length, 70);
+  assert.equal(new Set(METRICS.map(m => m.id)).size, 70);
   for (const m of METRICS) {
     for (const f of ['id', 'name', 'formula', 'description', 'threshold']) assert.equal(typeof m[f], 'string', `${m.id}.${f}`);
     assert.equal(typeof m.calculate, 'function', `${m.id}.calculate`);
@@ -180,6 +180,7 @@ const KNOWN = {
   contributionMargin: [{ revenue: 100, variableCosts: 45 }, 55], gmv: [{ orders: 10, aov: 65 }, 650],
   takeRate: [{ platformRevenue: 15, gmv: 100 }, 15], quotaAttainment: [{ actual: 420, quota: 500 }, 84],
   cr: [{ conversions: 25, visitors: 1000 }, 2.5], roas: [{ revenue: 4000, spend: 1000 }, 4],
+  romi: [{ revenue: 70000, margin: 35, spend: 20000 }, 22.5],
   cpc: [{ spend: 50, clicks: 100 }, 0.5], ctr: [{ clicks: 5, impressions: 500 }, 1],
   bounceRate: [{ bounced: 35, total: 100 }, 35], engagementRate: [{ engagements: 3, reach: 100 }, 3],
   cpm: [{ spend: 5, impressions: 1000 }, 5], cartAbandonment: [{ purchases: 30, carts: 100 }, 70],

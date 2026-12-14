@@ -125,7 +125,7 @@ Customer (logo) retention — no. If you got more than 100%, you probably didn't
 
 Retention is the foundation of unit economics. Calculate it correctly (without new customers, on a key action, by cohort), compare it only with your industry's norm, and check whether the curve flattens. Everything else — LTV, CAC payback, NRR — is built on top of this number.
 
-**Calculate your retention in the calculator below** — it scores the result for the industry you choose. And if you want the formulas and thresholds for every metric in one place, grab the free [PDF cheat sheet covering 69 metrics](/benchmarks).
+**Calculate your retention in the calculator below** — it scores the result for the industry you choose. And if you want the formulas and thresholds for every metric in one place, grab the free [PDF cheat sheet covering 70 metrics](/benchmarks).
 
 ---
 

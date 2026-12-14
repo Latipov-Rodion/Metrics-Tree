@@ -104,7 +104,7 @@ Since 2022, the balance. A Burn Multiple under 1.5 with good growth convinces mo
 
 At seed investors want growth and retention; at Series A they also want efficiency. Calculate the seven metrics above in advance, compare them with your stage's norms, lead with your strengths, and present weak spots together with a fix.
 
-**Calculate your MRR growth rate in the calculator below**, then check your [Burn Multiple](/en/burnMultiple), [NRR](/en/nrr), [CAC Payback](/en/cacPayback) and [runway](/en/runway). All formulas and thresholds in one document are in the free [PDF cheat sheet covering 69 metrics](/benchmarks) — handy while you build the deck.
+**Calculate your MRR growth rate in the calculator below**, then check your [Burn Multiple](/en/burnMultiple), [NRR](/en/nrr), [CAC Payback](/en/cacPayback) and [runway](/en/runway). All formulas and thresholds in one document are in the free [PDF cheat sheet covering 70 metrics](/benchmarks) — handy while you build the deck.
 
 ---
 

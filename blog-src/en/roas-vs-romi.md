@@ -139,6 +139,7 @@ ROAS is an operating metric for optimizing campaigns. ROMI is a financial metric
 ### Further resources
 
 - [/en/roas](/en/roas) — ROAS calculator
+- [/en/romi](/en/romi) — ROMI calculator
 - [/en/mer](/en/mer) — Marketing Efficiency Ratio
 - [/en/contributionMargin](/en/contributionMargin) — contribution margin for break-even ROAS
 - [/en/cac](/en/cac) — customer acquisition cost

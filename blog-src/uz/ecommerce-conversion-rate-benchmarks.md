@@ -128,7 +128,7 @@ Kichik ekran, manzil va karta ma’lumotlarini kiritish noqulayligi, sekin yukla
 
 Internet-do‘konning normal konversiyasi — 1–4%, yaxshisi — 4% dan yuqori, lekin yakuniy raqam bosqichma-bosqich voronkadan kamroq muhim. Normaga nisbatan eng katta yo‘qotish bo‘lgan bosqichni toping, uni tuzating va samarani faqat konversiya foizida emas, sessiyaga tushumda hisoblang.
 
-**Do‘koningiz konversiyasini quyidagi kalkulyatorda hisoblang**, keyin [tashlab ketilgan savatlar](/uz/cartAbandonment) va [rad etishlar](/uz/bounceRate)ni tekshiring. 69 ta metrika formulalari va normalari jamlangan bepul [PDF-shpargalka](/benchmarks) to‘liq voronka dashboard’ini yig‘ishga yordam beradi.
+**Do‘koningiz konversiyasini quyidagi kalkulyatorda hisoblang**, keyin [tashlab ketilgan savatlar](/uz/cartAbandonment) va [rad etishlar](/uz/bounceRate)ni tekshiring. 70 ta metrika formulalari va normalari jamlangan bepul [PDF-shpargalka](/benchmarks) to‘liq voronka dashboard’ini yig‘ishga yordam beradi.
 
 ---
 

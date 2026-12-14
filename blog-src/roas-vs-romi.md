@@ -139,6 +139,7 @@ ROAS — рабочая метрика для оптимизации кампа�
 ### Дополнительные ресурсы
 
 - [/roas](/roas) — калькулятор ROAS
+- [/romi](/romi) — калькулятор ROMI
 - [/mer](/mer) — Marketing Efficiency Ratio
 - [/contributionMargin](/contributionMargin) — маржинальный доход для расчёта безубыточного ROAS
 - [/cac](/cac) — стоимость привлечения клиента

@@ -125,7 +125,7 @@ Mijozlar (logo) retention’i — yo‘q. Agar 100% dan ko‘p chiqqan bo‘lsa,
 
 Retention — unit-iqtisodiyotning poydevori. Uni to‘g‘ri hisoblang (yangi mijozlarsiz, asosiy harakat bo‘yicha, kogortalar bo‘yicha), faqat o‘z sohangiz normasi bilan solishtiring va egri chiziq plato’ga chiqyaptimi — kuzating. Qolgan hamma narsa — LTV, CAC qoplanishi, NRR — shu raqam ustiga quriladi.
 
-**Retention’ingizni quyidagi kalkulyatorda hisoblang** — u tanlangan soha uchun baho ko‘rsatadi. Agar barcha metrikalar formulalari va chegaralari bir joyda kerak bo‘lsa — bepul [69 ta metrika bo‘yicha PDF-shpargalka](/benchmarks)ni yuklab oling.
+**Retention’ingizni quyidagi kalkulyatorda hisoblang** — u tanlangan soha uchun baho ko‘rsatadi. Agar barcha metrikalar formulalari va chegaralari bir joyda kerak bo‘lsa — bepul [70 ta metrika bo‘yicha PDF-shpargalka](/benchmarks)ni yuklab oling.
 
 ---
 
