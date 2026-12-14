@@ -134,7 +134,7 @@ Davr mobaynida foydalanuvchilar keltiradigan butun tushumni: obunalar, xaridlar 
 
 ARPU butun auditoriya monetizatsiyasini, ARPPU — to‘lovchilar monetizatsiyasi chuqurligini, PUR — kengligini ko‘rsatadi. Uchalasiga doim birga qarang: bir metrikaning boshqasi hisobiga o‘sishi — odatiy hol, va faqat ARPU biznes ko‘proq pul ishlay boshladimi-yo‘qligini ko‘rsatadi.
 
-**ARPU’ingizni quyidagi kalkulyatorda hisoblang**, ARPPU’ni esa — [/uz/arppu](/uz/arppu) sahifasida. 69 ta metrika formulalari va chegaralari jamlangan bepul [PDF-shpargalka](/benchmarks) monetizatsiya dashboard’ini yig‘ayotganda asqotadi.
+**ARPU’ingizni quyidagi kalkulyatorda hisoblang**, ARPPU’ni esa — [/uz/arppu](/uz/arppu) sahifasida. 70 ta metrika formulalari va chegaralari jamlangan bepul [PDF-shpargalka](/benchmarks) monetizatsiya dashboard’ini yig‘ayotganda asqotadi.
 
 ---
 

@@ -104,7 +104,7 @@ Bir necha chorak davomida oyiga 10% dan yuqori barqaror MRR o‘sishi kuchli sig
 
 Seed’da investorga o‘sish va ushlab qolish kerak, Series A’da — samaradorlik ham. Yuqoridagi yetti metrikani oldindan hisoblang, o‘z bosqichingiz normalari bilan solishtiring va kuchli tomonlarni pitch boshiga chiqaring. Zaiflarini — tuzatish rejasi bilan ko‘rsating.
 
-**MRR o‘sish sur’atingizni quyidagi kalkulyatorda hisoblang**, keyin [Burn Multiple](/uz/burnMultiple), [NRR](/uz/nrr), [CAC Payback](/uz/cacPayback) va [runway](/uz/runway)ni tekshiring. Barcha formulalar va chegaralar bitta hujjatda — bepul [69 ta metrika bo‘yicha PDF-shpargalka](/benchmarks)da, deck tayyorlashda qo‘l ostida saqlash qulay.
+**MRR o‘sish sur’atingizni quyidagi kalkulyatorda hisoblang**, keyin [Burn Multiple](/uz/burnMultiple), [NRR](/uz/nrr), [CAC Payback](/uz/cacPayback) va [runway](/uz/runway)ni tekshiring. Barcha formulalar va chegaralar bitta hujjatda — bepul [70 ta metrika bo‘yicha PDF-shpargalka](/benchmarks)da, deck tayyorlashda qo‘l ostida saqlash qulay.
 
 ---
 

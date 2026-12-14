@@ -96,7 +96,7 @@ for (const s of uzSlugs) {
   }
 }
 
-// 6. Guard against regressing the metric count (was 52, then 35, then 48; canonical is 69 / 7 sections).
+// 6. Guard against regressing the metric count (was 52, then 35, then 48; canonical is 70 / 7 sections).
 const STALE_COUNT = /(?:35|48|52)[\s-]?(?:product\s+|продуктов\w*\s+)?(?:metrics?|метрик\w*|калькулятор\w*)/i;
 const countFiles = [
   'index.html', 'manifest.webmanifest', 'bot.py', 'generate_og.py',
@@ -110,7 +110,7 @@ for (const f of countFiles) {
   const fp = path.join(ROOT, f);
   if (!fs.existsSync(fp)) continue;
   const m = fs.readFileSync(fp, 'utf8').match(STALE_COUNT);
-  if (m) errors.push(`${f}: stale metric count "${m[0].trim()}" — should be 69 metrics / 7 sections`);
+  if (m) errors.push(`${f}: stale metric count "${m[0].trim()}" — should be 70 metrics / 7 sections`);
 }
 
 if (errors.length) {

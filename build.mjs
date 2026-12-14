@@ -83,7 +83,7 @@ const METRIC_SOURCES = ['app.js', 'build.mjs', 'index.html'];
 const L10N = {
   en: {
     htmlLang: 'en', ogLocale: 'en_US', ogAlt: ['ru_RU', 'uz_UZ'],
-    imageAlt: 'MetricTree — calculator for 69 product metrics: LTV, CAC, MRR, NPS, Burn Multiple, Runway',
+    imageAlt: 'MetricTree — calculator for 70 product metrics: LTV, CAC, MRR, NPS, Burn Multiple, Runway',
     h1: 'MetricTree — Product Metrics Calculator',
     title: n => `${n} Calculator — formula, benchmarks & examples`,
     descTail: 'Free online calculator with industry benchmarks and interpretation.',
@@ -99,15 +99,15 @@ const L10N = {
       ['Compare with the benchmark', () => 'Check the result against the industry benchmark and the interpretation shown next to it.'],
     ],
     home: {
-      title: 'MetricTree — Product Metrics Calculator: 69 metrics incl. LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
-      desc: 'Free online calculator for 69 product metrics: LTV, CAC, MRR, ARR, churn rate, DAU, ROAS, NPS, Burn Multiple, Magic Number, Rule of 40 — with formulas, industry benchmarks and plain-language interpretation.',
-      ogTitle: 'MetricTree — Calculator for 69 product metrics: LTV, CAC, MRR, NRR, Burn Multiple',
+      title: 'MetricTree — Product Metrics Calculator: 70 metrics incl. LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
+      desc: 'Free online calculator for 70 product metrics: LTV, CAC, MRR, ARR, churn rate, DAU, ROAS, NPS, Burn Multiple, Magic Number, Rule of 40 — with formulas, industry benchmarks and plain-language interpretation.',
+      ogTitle: 'MetricTree — Calculator for 70 product metrics: LTV, CAC, MRR, NRR, Burn Multiple',
       twTitle: 'MetricTree — Product Metrics Calculator',
     },
   },
   uz: {
     htmlLang: 'uz', ogLocale: 'uz_UZ', ogAlt: ['ru_RU', 'en_US'],
-    imageAlt: 'MetricTree — 69 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Runway',
+    imageAlt: 'MetricTree — 70 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Runway',
     h1: 'MetricTree — Mahsulot metrikalari kalkulyatori',
     title: n => `${n} kalkulyatori — formula va soha benchmarklari`,
     descTail: 'Soha benchmarklari va natija talqini bilan bepul onlayn kalkulyator.',
@@ -123,9 +123,9 @@ const L10N = {
       ['Benchmark bilan solishtiring', () => 'Natijani soha benchmarki va yonidagi talqin bilan solishtiring.'],
     ],
     home: {
-      title: 'MetricTree — 69 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
-      desc: 'Bepul onlayn kalkulyator: 69 ta mahsulot metrikasi — LTV, CAC, MRR, ARR, Churn, DAU, ROAS, NPS, Burn Multiple, Magic Number, Rule of 40. Formulalar, soha benchmarklari va natija talqini bilan.',
-      ogTitle: 'MetricTree — 69 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NRR, Burn Multiple',
+      title: 'MetricTree — 70 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
+      desc: 'Bepul onlayn kalkulyator: 70 ta mahsulot metrikasi — LTV, CAC, MRR, ARR, Churn, DAU, ROAS, NPS, Burn Multiple, Magic Number, Rule of 40. Formulalar, soha benchmarklari va natija talqini bilan.',
+      ogTitle: 'MetricTree — 70 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NRR, Burn Multiple',
       twTitle: 'MetricTree — Mahsulot metrikalari kalkulyatori',
     },
   },
@@ -299,6 +299,25 @@ const META = {
       { q: 'What is break-even ROAS?', a: 'Break-even ROAS = 1 / Gross margin. At a 70% margin it is 1.43x, at 25% it is 4x. Below that level every campaign loses money, so the target should sit well above break-even.' },
       { q: 'What is a good ROAS?', a: 'Below 2x is weak, 2–4x is average, above 4x is good. The real bar depends on margin: compare your ROAS with your break-even ROAS rather than with an industry average.' }
     ] } } },
+  romi:           { title: 'ROMI калькулятор — формула и расчёт окупаемости маркетинга', desc: 'ROMI = (Выручка × Маржа − Затраты на маркетинг) / Затраты × 100%. Онлайн-калькулятор ROMI с формулой, примером расчёта и отличием от ROAS и ROI. Бесплатно.', h1: 'Калькулятор ROMI — формула и расчёт онлайн', q: 'Как рассчитать ROMI?', a: 'ROMI = (Выручка × Маржа − Затраты на маркетинг) / Затраты на маркетинг × 100%. Ниже 0% маркетинг убыточен, выше 100% каждый доллар возвращает больше доллара прибыли.', faq: [
+    { q: 'Что такое ROMI?', a: 'ROMI (Return on Marketing Investment) — окупаемость инвестиций в маркетинг: сколько прибыли приносит каждый вложенный в маркетинг рубль или доллар. Показатель считается в процентах: 0% — маркетинг вышел в ноль, отрицательное значение — убыток.' },
+    { q: 'Как рассчитать ROMI?', a: 'ROMI = (Валовая прибыль от маркетинга − Затраты на маркетинг) / Затраты на маркетинг × 100%, где валовая прибыль = выручка × маржа. Пример: выручка $70 000, маржа 35%, затраты $20 000. Прибыль = $24 500, ROMI = (24 500 − 20 000) / 20 000 = 22.5%.' },
+    { q: 'Чем ROMI отличается от ROAS?', a: 'ROAS = выручка / рекламный бюджет и не учитывает маржу. ROMI считает прибыль после всех маркетинговых затрат. При ROAS 3.5× и марже 35% ROMI равен 22.5%, а при марже 25% тот же ROAS даёт ROMI −12.5%, то есть убыток.' },
+    { q: 'Чем ROMI отличается от ROI?', a: 'ROI оценивает окупаемость любых инвестиций и учитывает все расходы бизнеса. ROMI — частный случай ROI только для маркетинга: в знаменателе стоят маркетинговые затраты, в числителе — прибыль, которую принёс маркетинг.' },
+    { q: 'Какой ROMI считается хорошим?', a: 'Ниже 0% — маркетинг убыточен. От 0 до 100% — окупается. Выше 100% — каждый вложенный доллар возвращает больше доллара прибыли. Для подписочных продуктов считайте ROMI по LTV, а не по первой оплате.' },
+    { q: 'Как повысить ROMI?', a: 'Рычаги: (1) перераспределить бюджет в каналы с лучшей отдачей, (2) поднять конверсию посадочных страниц, (3) увеличить средний чек и повторные покупки, (4) повысить маржу, (5) отключить кампании с отрицательным ROMI.' }
+  ], l10n: { en: {
+    title: 'ROMI Calculator — calculate Return on Marketing Investment',
+    desc: 'Calculate ROMI online: ROMI = (revenue × margin − marketing cost) / marketing cost × 100%. Free ROMI calculator with the formula, a worked example and ROMI vs ROAS vs ROI.',
+    h1: 'ROMI Calculator — formula and calculation example',
+    faq: [
+      { q: 'What is ROMI?', a: 'ROMI (Return on Marketing Investment) shows how much profit each dollar of marketing cost brings back. It is expressed as a percentage: 0% means marketing broke even, a negative value means it lost money.' },
+      { q: 'How do you calculate ROMI?', a: 'ROMI = (Gross profit from marketing − Marketing cost) / Marketing cost × 100%, where gross profit = revenue × margin. Example: $70,000 of revenue, a 35% margin and $20,000 of marketing cost give a gross profit of $24,500 and ROMI = (24,500 − 20,000) / 20,000 = 22.5%.' },
+      { q: 'What is the ROMI formula?', a: 'ROMI = (Revenue × Margin − Marketing cost) / Marketing cost × 100%. Use revenue attributed to marketing, gross or contribution margin, and all marketing cost for the same period: ads, agency, creative and tools.' },
+      { q: 'What is the difference between ROMI and ROAS?', a: 'ROAS = revenue / ad spend and ignores margin. ROMI counts profit after all marketing cost. A 3.5x ROAS at a 35% margin is a ROMI of 22.5%, while the same ROAS at a 25% margin is a ROMI of −12.5%, a loss.' },
+      { q: 'What is the difference between ROMI and ROI?', a: 'ROI measures the return on any investment and includes all business cost. ROMI is ROI narrowed to marketing: marketing cost in the denominator and the profit marketing generated in the numerator.' },
+      { q: 'What is a good ROMI?', a: 'Below 0% marketing loses money. Between 0% and 100% it pays off. Above 100% every dollar invested returns more than a dollar of profit. For subscription products calculate ROMI on LTV rather than on the first payment.' }
+    ] } } },
   cpc:            { title: 'CPC калькулятор — Cost Per Click', desc: 'CPC = Затраты / Клики. Отраслевые бенчмарки по платформам. Связь с CR, ROAS.', q: 'Что такое CPC?', a: 'Cost Per Click — средняя стоимость клика. SaaS: $2–8 норма, e-com: $0.3–1.2.' },
   ctr:            { title: 'CTR калькулятор — Click-Through Rate', desc: 'CTR = Клики / Показы × 100%. Норма поиск 2–5%, баннеры 0.5–1.5%.', q: 'Что такое CTR?', a: 'Click-Through Rate — кликабельность. Поиск: >2%, баннеры: >0.1%, email: >3% (клики / доставленные).' },
   bounceRate:     { title: 'Bounce Rate калькулятор — формула и нормы', desc: 'Bounce Rate = Однострочные сессии / Все × 100%. E-com норма <55%, SaaS <60%.', q: 'Что такое Bounce Rate?', a: 'Bounce Rate — процент сессий с одной страницей. E-com норма <55%, SaaS <60%, медиа <80%.' },
@@ -389,7 +408,8 @@ const RELATED = {
   referral: [{ id: 'acquisition', note: 'Referral усиливает Acquisition' }],
   revenue: [{ id: 'arpu', note: 'ARPU = Revenue / Users' }, { id: 'mrr', note: 'MRR — основной B2B-аналог' }],
   cr: [{ id: 'roas', note: 'CR влияет на итоговый ROAS' }, { id: 'cpc', note: 'CPC × CR = стоимость клиента' }, { id: 'bounceRate', note: 'высокий Bounce снижает CR' }],
-  roas: [{ id: 'cr', note: 'CR — компонент ROAS' }, { id: 'cpc', note: 'CPC влияет на ROAS' }, { id: 'cac', note: 'CAC = CPC / CR' }],
+  roas: [{ id: 'cr', note: 'CR — компонент ROAS' }, { id: 'cpc', note: 'CPC влияет на ROAS' }, { id: 'romi', note: 'ROMI — окупаемость по прибыли' }],
+  romi: [{ id: 'roas', note: 'ROAS — та же реклама, но по выручке' }, { id: 'mer', note: 'MER — blended-эффективность маркетинга' }, { id: 'contributionMargin', note: 'маржа определяет ROMI' }],
   cpc: [{ id: 'ctr', note: 'CTR определяет CPC' }, { id: 'roas', note: 'CPC влияет на ROAS' }],
   ctr: [{ id: 'cpc', note: 'CTR определяет CPC' }, { id: 'bounceRate', note: 'CTR и Bounce — пара' }],
   bounceRate: [{ id: 'cr', note: 'Bounce влияет на CR' }, { id: 'ctr', note: 'CTR и Bounce — пара' }],
@@ -433,7 +453,7 @@ const SHORT_NAME = {
   burnMultiple: 'Burn Multiple', magicNumber: 'Magic Number', ruleOf40: 'Rule of 40',
   quickRatio: 'Quick Ratio', acquisition: 'Acquisition', activation: 'Activation',
   retention_aarrr: 'Cohort Retention', referral: 'K-factor', revenue: 'Revenue',
-  cr: 'Conversion Rate', roas: 'ROAS', cpc: 'CPC', ctr: 'CTR', bounceRate: 'Bounce Rate',
+  cr: 'Conversion Rate', roas: 'ROAS', cpc: 'CPC', romi: 'ROMI', ctr: 'CTR', bounceRate: 'Bounce Rate',
   bugRate: 'Bug Rate', testCoverage: 'Test Coverage', defectDensity: 'Defect Density',
   csat: 'CSAT', nps: 'NPS', fcr: 'FCR', sla: 'SLA', grossMargin: 'Gross Margin',
   runway: 'Runway', burnRate: 'Burn Rate', salesVelocity: 'Sales Velocity',
@@ -507,7 +527,7 @@ ${(() => { const p = sectionPeers(dataSrc, id); return p.sec ? renderPeers(`Др
 
 // Crawlable links to the rest of the metric's section (beyond the 3 RELATED ones).
 // The in-app metric list is JS-rendered <div role=button>, so without this a crawler
-// saw only ~10 links per page and many of the 69 pages were reachable only via sitemap.
+// saw only ~10 links per page and many of the 70 pages were reachable only via sitemap.
 // Also gives a human who landed on one metric an obvious next click (lower bounce).
 let _secOf = null;
 function sectionPeers(dataSrc, id) {
@@ -636,7 +656,7 @@ function buildHtml(template, dataSrc, id, meta, lang = 'ru', i18n = null) {
 
   let html = template.replace(HOME_HREFLANG_RE, '').replace(HOME_FAQ_RE, '');
   html = applyHead(html, { title, desc, url, lang });
-  // Per-metric H1 ("Калькулятор LTV — …") instead of the generic site heading on all 69
+  // Per-metric H1 ("Калькулятор LTV — …") instead of the generic site heading on all 70
   // pages. data-metric-h1 (not data-t) so the UI i18n pass leaves it alone; app.js
   // updatePageTitle() rewrites it when the user switches metric in-app.
   {
@@ -889,7 +909,7 @@ function generateBenchmarksPage(dataSrc) {
   }).filter(Boolean).join('\n');
 
   // Count the rows we actually rendered — not META.length. A mismatch used to be
-  // invisible: the page advertised "69 metrics" above an empty table.
+  // invisible: the page advertised "70 metrics" above an empty table.
   const count = extracted;
   // Deterministic: last change of the data (app.js) or of this generator.
   const updated = sourceDate(['app.js', 'build.mjs'])
@@ -963,7 +983,7 @@ ${rows}
 
 // Fail loudly if the metric data can no longer be read. Without this the build still
 // "succeeds": every per-metric page just loses its unique SEO section and
-// benchmarks.html renders an empty table under a "69 metrics" heading — which is
+// benchmarks.html renders an empty table under a "70 metrics" heading — which is
 // exactly what happened silently after metricsData moved from index.html to app.js.
 function assertExtractionWorks(dataSrc) {
   const ids = Object.keys(META);
@@ -981,7 +1001,7 @@ function assertExtractionWorks(dataSrc) {
 // llms.txt (https://llmstxt.org) — a plain-Markdown map of the site for AI assistants
 // and agents (ChatGPT, Claude, Perplexity). AI answers are a growing traffic source, and
 // robots.txt already opts every AI crawler in; this gives them a clean, citable index of
-// all metrics with formula + benchmark instead of scraping 69 JS-rendered pages.
+// all metrics with formula + benchmark instead of scraping 70 JS-rendered pages.
 // Everything comes from META + metricsData, so it can't drift. Deterministic: no dates.
 const SITE_URL = 'https://metricstree.vercel.app';
 const SECTION_ORDER = ['b2c', 'b2b', 'sales', 'finance', 'growth', 'qa', 'support'];

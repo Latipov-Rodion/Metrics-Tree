@@ -1,6 +1,6 @@
 # MetricTree
 
-> Бесплатный онлайн-калькулятор 69 продуктовых метрик (LTV, CAC, MRR, ARR, Churn, NRR, Runway, NPS и др.) с формулами, отраслевыми бенчмарками (SaaS, e-commerce, mobile, media) и интерпретацией результата. Интерфейс на русском (по умолчанию), английском (/en/) и узбекском (/uz/). Без регистрации.
+> Бесплатный онлайн-калькулятор 70 продуктовых метрик (LTV, CAC, MRR, ARR, Churn, NRR, Runway, NPS и др.) с формулами, отраслевыми бенчмарками (SaaS, e-commerce, mobile, media) и интерпретацией результата. Интерфейс на русском (по умолчанию), английском (/en/) и узбекском (/uz/). Без регистрации.
 
 Free calculator for product, SaaS and unit-economics metrics with formulas and industry benchmarks. Share links prefill inputs, e.g. https://metricstree.vercel.app/ltv?aov=2500&freq=4&life=3. A free JSON API needs no key: GET https://metricstree.vercel.app/api/calc?metric=ltv&aov=2500&freq=4&life=3.
 
@@ -66,6 +66,7 @@ Free calculator for product, SaaS and unit-economics metrics with formulas and i
 
 - [Conversion Rate](https://metricstree.vercel.app/cr): (Конверсии / Посетители) × 100%. Норма: Плохо: <1%, Средне: 1–3%, Хорошо: >3%. EN: (Conversions / Visitors) × 100% — https://metricstree.vercel.app/en/cr
 - [ROAS](https://metricstree.vercel.app/roas): Выручка от рекламы / Затраты на рекламу. Норма: Плохо: <2x, Средне: 2–4x, Хорошо: >4x. EN: Ad revenue / Ad spend — https://metricstree.vercel.app/en/roas
+- [ROMI](https://metricstree.vercel.app/romi): (Выручка × Маржа − Затраты на маркетинг) / Затраты на маркетинг × 100%. Норма: Плохо: <0%, Средне: 0–100%, Хорошо: >100%. EN: (Revenue × Margin − Marketing cost) / Marketing cost × 100% — https://metricstree.vercel.app/en/romi
 - [CPC](https://metricstree.vercel.app/cpc): Затраты на рекламу / Количество кликов. Норма: SaaS: <$5 хорошо, e-com: <$1 хорошо. EN: Ad spend / Clicks — https://metricstree.vercel.app/en/cpc
 - [CTR](https://metricstree.vercel.app/ctr): (Клики / Показы) × 100%. Норма: Email: >3% хорошо (клики / доставленные). Баннеры: >0.1%. Поиск: >2%. EN: (Clicks / Impressions) × 100% — https://metricstree.vercel.app/en/ctr
 - [Bounce Rate](https://metricstree.vercel.app/bounceRate): (Сессии с 1 страницей / Все сессии) × 100%. Норма: Плохо: >70%, Средне: 40–70%, Хорошо: <40%. EN: (Single-page sessions / All sessions) × 100% — https://metricstree.vercel.app/en/bounceRate

@@ -2,20 +2,20 @@
 
 Guidance for AI assistants (Claude Code and others) working in this repository.
 
-> **⚠️ Read [`PROJECT_STATE.md`](PROJECT_STATE.md) first** — current snapshot (69 metrics,
+> **⚠️ Read [`PROJECT_STATE.md`](PROJECT_STATE.md) first** — current snapshot (70 metrics,
 > `/tree` driver-tree, `/api/insight` AI), the full "how to add a metric" checklist, the
 > CI/build pipeline, and gotchas.
 >
 > **Architecture correction:** after a perf refactor, the app JS + **all metric data**
 > (`metricsData`, `I18N_M`, `I18N_INSIGHTS`, `INDUSTRY_THRESHOLDS`, `RELATED`, `GOAL_QUESTIONS`,
 > `DEEP_CONTENT`, `BENCHMARK_SOURCES`, `SCENARIO_TEMPLATES`) now live in **`/app.js`**, loaded by
-> `index.html` — they are **no longer inlined in `index.html`**. `build.mjs` generates **69**
+> `index.html` — they are **no longer inlined in `index.html`**. `build.mjs` generates **70**
 > per-metric pages + `sitemap.xml` + `benchmarks.html` from its `META` map. Parts of the layout
 > description below were updated on 2026-11-03 — still trust `PROJECT_STATE.md` where they disagree.
 
 ## What this project is
 
-**MetricTree** (metricstree.vercel.app) is a free online calculator for 69 product
+**MetricTree** (metricstree.vercel.app) is a free online calculator for 70 product
 metrics (LTV, CAC, MRR, ARR, Churn, DAU/MAU, NPS, Runway, etc.), with formulas,
 industry benchmarks, and result interpretation. It targets product managers,
 marketers, analysts, and founders. UI is trilingual: **Russian (default), English,
@@ -39,7 +39,7 @@ See `PROJECT_STATE.md` for the authoritative layout, the data structures in `app
 the 12-step "add a metric" checklist and the CI gates. Short version:
 
 - `app.js` — the app: `metricsData`, i18n tables, benchmarks, goal-mode, deep content.
-- `build.mjs` — generates 69 per-metric pages (`<id>.html`, `en/<id>.html`, `uz/<id>.html`),
+- `build.mjs` — generates 70 per-metric pages (`<id>.html`, `en/<id>.html`, `uz/<id>.html`),
   `sitemap.xml`, `benchmarks.html`, `llms.txt` from its `META` map + `metricsData` read from `app.js`.
   Generated pages, `blog/*.html`, `sitemap.xml`, `benchmarks.html`, `llms.txt` are artifacts — never hand-edit.
 - Hand-authored pages: `admin.html`, `press.html`, `embed.html`, `changelog.html`,

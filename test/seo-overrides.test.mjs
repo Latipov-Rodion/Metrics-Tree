@@ -21,6 +21,8 @@ const CASES = [
   ['arppu.html', 'Калькулятор ARPPU — формула и расчёт онлайн', 'Чем ARPU отличается от ARPPU?'],
   ['en/arppu.html', 'ARPPU Calculator — Average Revenue Per Paying User', 'What is the difference between ARPU and ARPPU?'],
   ['en/roas.html', 'ROAS Calculator — formula, break-even ROAS and ROMI', 'How do you calculate ROMI?'],
+  ['romi.html', 'Калькулятор ROMI — формула и расчёт онлайн', 'Как рассчитать ROMI?'],
+  ['en/romi.html', 'ROMI Calculator — formula and calculation example', 'How do you calculate ROMI?'],
   ['roas.html', null, 'Как посчитать ROMI и чем он отличается от ROAS?'],
   ['en/cashConversionScore.html', 'Cash Conversion Score Calculator — formula and benchmarks', 'Is Cash Conversion Score the same as cash conversion rate?'],
 ];

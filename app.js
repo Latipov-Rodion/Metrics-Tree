@@ -117,7 +117,7 @@ window.I18N_UI = {
     'help.feat_clean_urls': 'Each metric is its own page: /ltv, /cac, …',
     'help.feat_currency_label': '💱 Currency',
     'help.feat_currency': '$ / € / ₽ / £ switcher in the header',
-    'onboard.headline': '👋 69 metrics, formulas, industry benchmarks. Free, no signup.',
+    'onboard.headline': '👋 70 metrics, formulas, industry benchmarks. Free, no signup.',
     'onboard.step_pick': 'Pick a metric',
     'onboard.step_enter': 'Enter numbers',
     'onboard.step_insight': 'Get an insight',
@@ -149,7 +149,7 @@ window.I18N_UI = {
     'templates.metrics_count': 'Fills ',
     'templates.metrics_count_suffix': ' metrics',
     'about.title': 'About MetricTree',
-    'about.intro': 'MetricTree is a free online calculator of 69 product metrics for product managers, marketers, analysts, and founders. Compute LTV, CAC, MRR, ARR, Churn Rate, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity and more — with formulas, industry benchmarks, and result interpretation.',
+    'about.intro': 'MetricTree is a free online calculator of 70 product metrics for product managers, marketers, analysts, and founders. Compute LTV, CAC, MRR, ARR, Churn Rate, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity and more — with formulas, industry benchmarks, and result interpretation.',
     'about.h_sections': 'Metrics by section',
     'about.h_features': 'Features',
     'about.h_faq': 'Frequently asked questions',
@@ -161,13 +161,13 @@ window.I18N_UI = {
     'about.s_growth': 'Growth:',
     'about.s_qa': 'QA:',
     'about.s_support': 'Support:',
-    'about.feat_thresholds': '<strong>Industry benchmarks</strong> for 69 metrics (SaaS / E-commerce / Mobile / Media / universal).',
+    'about.feat_thresholds': '<strong>Industry benchmarks</strong> for 70 metrics (SaaS / E-commerce / Mobile / Media / universal).',
     'about.feat_goal': '<strong>🎯 Goal mode</strong> — reverse calculations for 25 metrics (32 scenarios): "I want LTV:CAC=3 — what is the max CAC?"',
     'about.feat_whatif': '<strong>💡 What-if analysis</strong> — real-time sliders for every input.',
     'about.feat_templates': '<strong>📦 Templates</strong> — 5 preset scenarios (Startup SaaS, Mature SaaS, E-commerce, Mobile, Media).',
     'about.feat_dashboard': '<strong>📊 Dashboard</strong> with all computed metrics on one page.',
     'about.feat_snapshots': '<strong>💾 Snapshots</strong> — up to 8 versions per metric with renaming and comparison.',
-    'about.feat_urls': '<strong>🔗 Clean URLs</strong> — 69 pages with unique meta and JSON-LD.',
+    'about.feat_urls': '<strong>🔗 Clean URLs</strong> — 70 pages with unique meta and JSON-LD.',
     'about.feat_currency': '<strong>💱 Currencies</strong> — $ / € / ₽ / £.',
     'about.feat_embed': '<strong>🔗 Embed mode</strong> — embed any calculator via iframe with one line.',
     'about.feat_export': '<strong>📄 Export</strong> — CSV of all metrics, PNG of a single card.',
@@ -207,7 +207,7 @@ window.I18N_UI = {
     'footer.quiz': 'Quiz',
     'footer.subscribe': 'Subscribe',
     'footer.cheatsheet': 'PDF cheat sheet',
-    'cheatsheet.title': '📥 Free PDF cheat sheet: 69 metrics with formulas and benchmarks',
+    'cheatsheet.title': '📥 Free PDF cheat sheet: 70 metrics with formulas and benchmarks',
     'cheatsheet.placeholder': 'you@company.com',
     'cheatsheet.cta': 'Get the PDF →',
     'cheatsheet.success': '✓ Done!',
@@ -247,7 +247,7 @@ window.I18N_UI = {
     'pricing.current_plan': 'Current plan',
     'pricing.cta_waitlist': 'Get -50% on launch →',
     'pricing.cta_waitlist_team': 'Get -50% on launch →',
-    'pricing.f_47': '✓ All 69 metrics',
+    'pricing.f_47': '✓ All 70 metrics',
     'pricing.f_goal': '✓ Goal mode (32 reverse-calc)',
     'pricing.f_whatif': '✓ What-if sliders',
     'pricing.f_industry': '✓ Industry benchmarks (5 verticals)',
@@ -403,7 +403,7 @@ window.I18N_UI = {
     'help.feat_clean_urls': 'Har bir metrika alohida sahifa: /ltv, /cac, …',
     'help.feat_currency_label': '💱 Valyuta',
     'help.feat_currency': '$ / € / ₽ / £ — shapkadagi pereklyuchatel',
-    'onboard.headline': '👋 69 ta metrika, formulalar, soha bo‘yicha bencharklar. Bepul, ro‘yxatdan o‘tishsiz.',
+    'onboard.headline': '👋 70 ta metrika, formulalar, soha bo‘yicha bencharklar. Bepul, ro‘yxatdan o‘tishsiz.',
     'onboard.step_pick': 'Metrikani tanlang',
     'onboard.step_enter': 'Sonlarni kiriting',
     'onboard.step_insight': 'Insight oling',
@@ -435,7 +435,7 @@ window.I18N_UI = {
     'templates.metrics_count': 'To‘ldiradi: ',
     'templates.metrics_count_suffix': ' ta metrika',
     'about.title': 'MetricTree haqida',
-    'about.intro': 'MetricTree — bu mahsulot menejerlari, marketologlar, analitiklar va asoschilar uchun 69 ta mahsulot metrikasini hisoblovchi bepul onlayn kalkulyator. LTV, CAC, MRR, ARR, Churn, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity va boshqalarni formulalar, soha bencharklari va natija talqini bilan hisoblang.',
+    'about.intro': 'MetricTree — bu mahsulot menejerlari, marketologlar, analitiklar va asoschilar uchun 70 ta mahsulot metrikasini hisoblovchi bepul onlayn kalkulyator. LTV, CAC, MRR, ARR, Churn, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity va boshqalarni formulalar, soha bencharklari va natija talqini bilan hisoblang.',
     'about.h_sections': 'Bo‘limlar bo‘yicha metrikalar',
     'about.h_features': 'Imkoniyatlar',
     'about.h_faq': 'Tez-tez beriladigan savollar',
@@ -447,13 +447,13 @@ window.I18N_UI = {
     'about.s_growth': 'O‘sish:',
     'about.s_qa': 'QA:',
     'about.s_support': 'Qo‘llab-quvvatlash:',
-    'about.feat_thresholds': '<strong>Soha bencharklari</strong> 69 ta metrika uchun (SaaS / E-tijorat / Mobil / Media / universal).',
+    'about.feat_thresholds': '<strong>Soha bencharklari</strong> 70 ta metrika uchun (SaaS / E-tijorat / Mobil / Media / universal).',
     'about.feat_goal': '<strong>🎯 Maqsad rejimi</strong> — 25 ta metrika uchun teskari hisob (32 ta stsenariy): "LTV:CAC=3 kerak — maksimal CAC qancha?"',
     'about.feat_whatif': '<strong>💡 What-if tahlili</strong> — har bir kirish uchun sliderlar real vaqtda.',
     'about.feat_templates': '<strong>📦 Shablonlar</strong> — 5 ta tayyor stsenariy (Startap SaaS, Yetuk SaaS, E-tijorat, Mobil, Media).',
     'about.feat_dashboard': '<strong>📊 Dashboard</strong> — barcha hisoblangan metrikalar bir sahifada.',
     'about.feat_snapshots': '<strong>💾 Snapshotlar</strong> — bir metrikaga 8 ta versiya, qayta nomlash va taqqoslash.',
-    'about.feat_urls': '<strong>🔗 Toza URL’lar</strong> — noyob meta va JSON-LD bilan 69 ta sahifa.',
+    'about.feat_urls': '<strong>🔗 Toza URL’lar</strong> — noyob meta va JSON-LD bilan 70 ta sahifa.',
     'about.feat_currency': '<strong>💱 Valyutalar</strong> — $ / € / ₽ / £.',
     'about.feat_embed': '<strong>🔗 Embed rejimi</strong> — istalgan kalkulyatorni bir qator bilan iframe orqali joylashtirish.',
     'about.feat_export': '<strong>📄 Eksport</strong> — barcha metrikalar CSV, alohida karta PNG.',
@@ -493,7 +493,7 @@ window.I18N_UI = {
     'footer.quiz': 'Viktorina',
     'footer.subscribe': 'Obuna',
     'footer.cheatsheet': 'PDF-shpargalka',
-    'cheatsheet.title': '📥 Bepul PDF-shpargalka: formulalar va me’yorlar bilan 69 ta metrika',
+    'cheatsheet.title': '📥 Bepul PDF-shpargalka: formulalar va me’yorlar bilan 70 ta metrika',
     'cheatsheet.placeholder': 'siz@kompaniya.uz',
     'cheatsheet.cta': 'PDF ni olish →',
     'cheatsheet.success': '✓ Tayyor!',
@@ -533,7 +533,7 @@ window.I18N_UI = {
     'pricing.current_plan': 'Joriy reja',
     'pricing.cta_waitlist': 'Ishga tushganda -50% olish →',
     'pricing.cta_waitlist_team': 'Ishga tushganda -50% olish →',
-    'pricing.f_47': '✓ Barcha 69 metrika',
+    'pricing.f_47': '✓ Barcha 70 metrika',
     'pricing.f_goal': '✓ Maqsad rejimi (32 teskari hisob)',
     'pricing.f_whatif': '✓ What-if sliderlari',
     'pricing.f_industry': '✓ Soha bencharklari (5 vertikal)',
@@ -703,6 +703,8 @@ window.I18N_M = {
   // Growth
   cr:         { en: { name: 'CR (Conversion Rate)', formula: '(Conversions / Visitors) × 100%', description: 'Conversion rate — share of visitors who completed a target action.' },
                 uz: { name: 'CR (Conversion Rate)', formula: '(Konversiyalar / Tashrif buyuruvchilar) × 100%', description: 'Konversiya darajasi — maqsadli amalni bajargan tashrif buyuruvchilar ulushi.' } },
+  romi:       { en: { name: 'ROMI', formula: '(Revenue × Margin − Marketing cost) / Marketing cost × 100%', description: 'Return on Marketing Investment — profit earned per $1 of marketing cost. Unlike ROAS it counts gross profit instead of revenue, so it shows whether marketing actually pays off.' },
+                uz: { name: 'ROMI', formula: '(Tushum × Marja − Marketing xarajati) / Marketing xarajati × 100%', description: 'Return on Marketing Investment — marketingga sarflangan har $1 ga to‘g‘ri keladigan foyda. ROAS dan farqli ravishda tushum emas, yalpi foyda hisoblanadi, shuning uchun marketing haqiqatan ham o‘zini oqlayotganini ko‘rsatadi.' } },
   roas:       { en: { name: 'ROAS', formula: 'Ad revenue / Ad spend', description: 'Return on Ad Spend — revenue per $1 of ad spend.' },
                 uz: { name: 'ROAS', formula: 'Reklamadan tushum / Reklama xarajati', description: 'Reklama xarajatining qaytishi — har $1 reklama xarajatiga qancha tushum.' } },
   cpc:        { en: { name: 'CPC', formula: 'Ad spend / Clicks', description: 'Cost Per Click — average cost of one ad click.' },
@@ -990,6 +992,14 @@ window.I18N_INPUTS = {
   cr: {
     conversions: { label: { en: 'Target actions (conversions)', uz: 'Maqsadli amallar (konversiyalar)' } },
     visitors:    { label: { en: 'Total visitors', uz: 'Jami tashrifchilar' } },
+  },
+  romi: {
+    revenue: { label: { en: 'Revenue from marketing, $', uz: 'Marketingdan tushum, $' },
+               help:  { en: 'Revenue attributed to marketing for the period.', uz: 'Davr uchun marketingga atributlangan tushum.' } },
+    margin:  { label: { en: 'Margin, %', uz: 'Marja, %' },
+               help:  { en: 'Gross or contribution margin: the share of revenue left after cost of goods, delivery and payment fees.', uz: 'Yalpi yoki contribution marja: tannarx, yetkazib berish va to‘lov komissiyalaridan keyin qoladigan tushum ulushi.' } },
+    spend:   { label: { en: 'Marketing cost, $', uz: 'Marketing xarajatlari, $' },
+               help:  { en: 'All marketing cost for the same period: ads, agency, creative, tools.', uz: 'Shu davrdagi barcha marketing xarajatlari: reklama, agentlik, kreativlar, vositalar.' } },
   },
   roas: {
     revenue: { label: { en: 'Ad revenue, $', uz: 'Reklamadan tushum, $' },
@@ -1323,6 +1333,9 @@ window.I18N_INSIGHTS = {
   'Очень низкая конверсия. Проверьте посадочную страницу.': { en: 'Very low conversion. Check the landing page.', uz: 'Juda past konversiya. Landing sahifani tekshiring.' },
   'Средняя конверсия. A/B-тесты помогут.': { en: 'Average conversion. A/B tests will help.', uz: 'O‘rtacha konversiya. A/B testlar yordam beradi.' },
   'Высокая конверсия — отличный результат!': { en: 'High conversion — excellent result!', uz: 'Yuqori konversiya — ajoyib natija!' },
+  'ROMI отрицательный — маркетинг не окупается: валовая прибыль меньше затрат.': { en: 'ROMI is negative — marketing does not pay off: gross profit is lower than the cost.', uz: 'ROMI manfiy — marketing o‘zini oqlamayapti: yalpi foyda xarajatdan kam.' },
+  'Маркетинг окупается. Перераспределяйте бюджет в каналы с лучшей отдачей, чтобы поднять ROMI выше 100%.': { en: 'Marketing pays off. Shift budget to the channels with the best return to push ROMI above 100%.', uz: 'Marketing o‘zini oqlayapti. ROMI ni 100% dan oshirish uchun byudjetni eng yaxshi qaytim beradigan kanallarga o‘tkazing.' },
+  'Высокий ROMI — каждый вложенный доллар возвращается с прибылью больше доллара. Можно масштабировать бюджет.': { en: 'High ROMI — every dollar invested returns more than a dollar of profit. You can scale the budget.', uz: 'Yuqori ROMI — har bir sarflangan dollar bir dollardan ortiq foyda qaytaradi. Byudjetni oshirish mumkin.' },
   'ROAS ниже нормы. Реклама не окупается.': { en: 'ROAS below norm. Ads do not pay back.', uz: 'ROAS normadan past. Reklama qaytmayapti.' },
   'Средний ROAS. Оптимизируйте кампании.': { en: 'Average ROAS. Optimize campaigns.', uz: 'O‘rtacha ROAS. Kampaniyalarni optimallashtiring.' },
   'Высокий ROAS — реклама эффективна!': { en: 'High ROAS — ads are effective!', uz: 'Yuqori ROAS — reklama samarali!' },
@@ -1645,6 +1658,11 @@ window.I18N_THRESH = {
   // Aligned benchmark strings (see the INDUSTRY_THRESHOLDS fix: these labels were
   // contradicting each metric's own threshold + insight() colour bands).
   'Отлично: <$1, Норма: $1–$5, Плохо: >$5': { en: 'Excellent: <$1, Norm: $1–$5, Bad: >$5', uz: 'Ajoyib: <$1, Norma: $1–$5, Yomon: >$5' },
+  'Плохо: <0%, Средне: 0–100%, Хорошо: >100%': { en: 'Bad: <0%, Average: 0–100%, Good: >100%', uz: 'Yomon: <0%, O‘rtacha: 0–100%, Yaxshi: >100%' },
+  'Считайте по LTV, а не по первой оплате: Плохо: <0%, Хорошо: >100%': { en: 'Calculate on LTV, not on the first payment: Bad: <0%, Good: >100%', uz: 'Birinchi to‘lov emas, LTV bo‘yicha hisoblang: Yomon: <0%, Yaxshi: >100%' },
+  'Считайте по contribution margin: Плохо: <0%, Норма: 0–100%, Хорошо: >100%': { en: 'Calculate on contribution margin: Bad: <0%, Normal: 0–100%, Good: >100%', uz: 'Contribution marja bo‘yicha hisoblang: Yomon: <0%, Norma: 0–100%, Yaxshi: >100%' },
+  'Считайте по когорте (D30–D90), а не по дню установки: Плохо: <0%, Хорошо: >50%': { en: 'Calculate per cohort (D30–D90), not on install day: Bad: <0%, Good: >50%', uz: 'O‘rnatish kuni emas, kogorta (D30–D90) bo‘yicha hisoblang: Yomon: <0%, Yaxshi: >50%' },
+  'Учитывайте выручку подписки за срок жизни: Плохо: <0%, Хорошо: >100%': { en: 'Count subscription revenue over the subscriber lifetime: Bad: <0%, Good: >100%', uz: 'Obuna tushumini obunachi umri davomida hisoblang: Yomon: <0%, Yaxshi: >100%' },
   'Плохо: <2x, Средне: 2–4x, Хорошо: >4x': { en: 'Bad: <2x, Average: 2–4x, Good: >4x', uz: 'Yomon: <2x, O‘rtacha: 2–4x, Yaxshi: >4x' },
   'Плохо: <1.5x, Норма: 1.5–4x, Хорошо: >4x': { en: 'Bad: <1.5x, Norm: 1.5–4x, Good: >4x', uz: 'Yomon: <1.5x, Norma: 1.5–4x, Yaxshi: >4x' },
   'Плохо: <2x, Норма: 2–5x, Хорошо: >5x': { en: 'Bad: <2x, Norm: 2–5x, Good: >5x', uz: 'Yomon: <2x, Norma: 2–5x, Yaxshi: >5x' },
@@ -3346,6 +3364,30 @@ window._tGoal = function(ruText) {
                     }
                 },
                 {
+                    id: 'romi', name: 'ROMI',
+                    formula: '(Выручка × Маржа − Затраты на маркетинг) / Затраты на маркетинг × 100%',
+                    description: 'Return on Marketing Investment — окупаемость маркетинга: сколько прибыли приносит каждый вложенный в маркетинг доллар. В отличие от ROAS считает валовую прибыль, а не выручку, поэтому показывает, зарабатывает ли маркетинг на самом деле.',
+                    threshold: 'Плохо: <0%, Средне: 0–100%, Хорошо: >100%',
+                    inputs: [
+                        { label: 'Выручка от маркетинга, $', placeholder: '70000', key: 'revenue', min: 0, help: 'Выручка за период, атрибутированная маркетингу.' },
+                        { label: 'Маржа, %', placeholder: '35', key: 'margin', min: 0, max: 100, help: 'Валовая или contribution-маржа: доля выручки после себестоимости, доставки и комиссий.' },
+                        { label: 'Затраты на маркетинг, $', placeholder: '20000', key: 'spend', min: 1, help: 'Все маркетинговые расходы за тот же период: реклама, агентство, креативы, инструменты.' }
+                    ],
+                    calculate: v => {
+                        const rev = sanitizeNumber(v.revenue);
+                        const mg = sanitizeNumber(v.margin);
+                        const sp = sanitizeNumber(v.spend);
+                        if (rev === null || mg === null || sp === null || sp <= 0 || rev < 0 || mg < 0 || mg > 100) return null;
+                        return ((rev * mg / 100 - sp) / sp * 100).toFixed(1);
+                    },
+                    unit: '%',
+                    insight: val => {
+                        if (val < 0) return { color: '#F44336', text: 'ROMI отрицательный — маркетинг не окупается: валовая прибыль меньше затрат.' };
+                        if (val < 100) return { color: '#FFC107', text: 'Маркетинг окупается. Перераспределяйте бюджет в каналы с лучшей отдачей, чтобы поднять ROMI выше 100%.' };
+                        return { color: '#4CAF50', text: 'Высокий ROMI — каждый вложенный доллар возвращается с прибылью больше доллара. Можно масштабировать бюджет.' };
+                    }
+                },
+                {
                     id: 'cpc', name: 'CPC',
                     formula: 'Затраты на рекламу / Количество кликов',
                     description: 'Cost Per Click — стоимость одного клика по рекламному объявлению.',
@@ -4032,6 +4074,13 @@ window._tGoal = function(ruText) {
             ecom:      'Плохо: <2x, Норма: 2–5x, Хорошо: >5x',
             mobile:    'Плохо: <1x, Норма: 1–2.5x, Хорошо: >2.5x',
             media:     'Плохо: <1.2x, Норма: 1.2–3x, Хорошо: >3x',
+        },
+        romi: {
+            universal: 'Плохо: <0%, Средне: 0–100%, Хорошо: >100%',
+            saas:      'Считайте по LTV, а не по первой оплате: Плохо: <0%, Хорошо: >100%',
+            ecom:      'Считайте по contribution margin: Плохо: <0%, Норма: 0–100%, Хорошо: >100%',
+            mobile:    'Считайте по когорте (D30–D90), а не по дню установки: Плохо: <0%, Хорошо: >50%',
+            media:     'Учитывайте выручку подписки за срок жизни: Плохо: <0%, Хорошо: >100%',
         },
         cr: {
             universal: 'Плохо: <1%, Норма: 1–3%, Хорошо: >3%',
@@ -5125,7 +5174,10 @@ window._tGoal = function(ruText) {
                        { s:'growth', id:'bounceRate', note:'Высокий Bounce снижает CR' }],
         roas:         [{ s:'growth', id:'cr',  note:'CR — компонент ROAS' },
                        { s:'growth', id:'cpc', note:'CPC влияет на ROAS' },
-                       { s:'b2c',   id:'cac',  note:'CAC = CPC / CR' }],
+                       { s:'growth', id:'romi', note:'ROMI — окупаемость по прибыли' }],
+        romi:         [{ s:'growth', id:'roas', note:'ROAS — та же реклама, но по выручке' },
+                       { s:'growth', id:'mer',  note:'MER — blended-эффективность маркетинга' },
+                       { s:'finance', id:'contributionMargin', note:'маржа определяет ROMI' }],
         cpc:          [{ s:'growth', id:'ctr',  note:'CTR определяет CPC' },
                        { s:'growth', id:'roas', note:'CPC влияет на ROAS' }],
         ctr:          [{ s:'growth', id:'cpc',       note:'CTR определяет CPC' },

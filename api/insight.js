@@ -40,7 +40,7 @@ function jsonResponse(body, status = 200, extraHeaders = {}) {
   });
 }
 
-const MAX_METRICS = 60; // abuse cap — far more than the app's ~50 metric ids
+const MAX_METRICS = 80; // abuse cap — above the app's 70 metric ids
 const LANGS = new Set(['ru', 'en', 'uz']);
 
 // Known metric ids the app exposes. Unknown ids are ignored (not sent to the model).
@@ -60,7 +60,7 @@ const KNOWN_METRICS = new Set([
   'cashConversionScore', 'acquisition', 'activation', 'retention_aarrr',
   'contributionMargin', 'gmv', 'takeRate', 'quotaAttainment', 'cpm',
   'cartAbandonment', 'mer', 'cpa', 'cpl', 'cpi', 'openRate', 'ctor',
-  'ces', 'avgResolutionTime',
+  'ces', 'avgResolutionTime', 'romi',
 ]);
 
 // ---- Fallback rule engine ----------------------------------------------------

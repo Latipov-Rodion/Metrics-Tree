@@ -134,7 +134,7 @@ All revenue users generate in the period: subscriptions, purchases and ads. To s
 
 ARPU shows monetization of the whole audience, ARPPU shows the depth of monetization among payers, and PUR shows its breadth. Always read the three together: one metric rising at the expense of another is common, and only ARPU tells you whether the business actually earns more.
 
-**Calculate your ARPU in the calculator below**, and ARPPU at [/en/arppu](/en/arppu). The free [PDF cheat sheet](/benchmarks) with formulas and thresholds for 69 metrics comes in handy when you build a monetization dashboard.
+**Calculate your ARPU in the calculator below**, and ARPPU at [/en/arppu](/en/arppu). The free [PDF cheat sheet](/benchmarks) with formulas and thresholds for 70 metrics comes in handy when you build a monetization dashboard.
 
 ---
 

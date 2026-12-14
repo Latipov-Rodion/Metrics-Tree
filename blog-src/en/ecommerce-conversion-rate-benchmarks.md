@@ -128,7 +128,7 @@ Small screens, awkward address and card entry, slower loading, and the habit of 
 
 A normal online store conversion rate is 1–4% and a good one is above 4%, but the top-line number matters less than the step-by-step funnel. Find the step with the biggest gap against the norm, fix it, and measure the effect in revenue per session, not just conversion percentage.
 
-**Calculate your store's conversion rate in the calculator below**, then check [cart abandonment](/en/cartAbandonment) and [bounce rate](/en/bounceRate). The free [PDF cheat sheet](/benchmarks) with formulas and benchmarks for 69 metrics helps you build a complete funnel dashboard.
+**Calculate your store's conversion rate in the calculator below**, then check [cart abandonment](/en/cartAbandonment) and [bounce rate](/en/bounceRate). The free [PDF cheat sheet](/benchmarks) with formulas and benchmarks for 70 metrics helps you build a complete funnel dashboard.
 
 ---
 

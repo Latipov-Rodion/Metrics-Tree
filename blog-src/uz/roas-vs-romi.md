@@ -139,6 +139,7 @@ ROAS — kampaniyalarni optimallashtirish uchun ishchi metrika. ROMI — marketi
 ### Qo‘shimcha resurslar
 
 - [/uz/roas](/uz/roas) — ROAS kalkulyatori
+- [/uz/romi](/uz/romi) — ROMI kalkulyatori
 - [/uz/mer](/uz/mer) — Marketing Efficiency Ratio
 - [/uz/contributionMargin](/uz/contributionMargin) — zararsizlik ROAS’ini hisoblash uchun marjinal daromad
 - [/uz/cac](/uz/cac) — mijozni jalb qilish narxi
