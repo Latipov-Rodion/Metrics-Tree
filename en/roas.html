@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>ROAS Calculator — formula, benchmarks &amp; examples | MetricTree</title>
-    <meta name="description" content="ROAS: Ad revenue / Ad spend. Return on Ad Spend — revenue per $1 of ad spend. Free online calculator with industry benchmarks and interpretation.">
+    <title>ROAS Calculator — formula, break-even ROAS, ROAS vs ROMI | MetricTree</title>
+    <meta name="description" content="ROAS = ad revenue / ad spend. Free ROAS calculator with the formula, break-even ROAS from your margin, and how to calculate ROMI from the same numbers.">
     <meta name="author" content="Родион Латыпов">
     <meta name="theme-color" content="#0A0C0E" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#F0F2F5" media="(prefers-color-scheme: light)">
@@ -13,8 +13,8 @@
     <link rel="alternate icon" href="/favicon.ico">
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <meta property="og:title" content="ROAS Calculator — formula, benchmarks &amp; examples | MetricTree">
-    <meta property="og:description" content="ROAS: Ad revenue / Ad spend. Return on Ad Spend — revenue per $1 of ad spend. Free online calculator with industry benchmarks and interpretation.">
+    <meta property="og:title" content="ROAS Calculator — formula, break-even ROAS, ROAS vs ROMI | MetricTree">
+    <meta property="og:description" content="ROAS = ad revenue / ad spend. Free ROAS calculator with the formula, break-even ROAS from your margin, and how to calculate ROMI from the same numbers.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://metricstree.vercel.app/en/roas">
     <meta property="og:site_name" content="MetricTree">
@@ -27,8 +27,8 @@
     <meta property="og:locale:alternate" content="ru_RU">
     <meta property="og:locale:alternate" content="uz_UZ">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="ROAS Calculator — formula, benchmarks &amp; examples | MetricTree">
-    <meta name="twitter:description" content="ROAS: Ad revenue / Ad spend. Return on Ad Spend — revenue per $1 of ad spend. Free online calculator with industry benchmarks and interpretation.">
+    <meta name="twitter:title" content="ROAS Calculator — formula, break-even ROAS, ROAS vs ROMI | MetricTree">
+    <meta name="twitter:description" content="ROAS = ad revenue / ad spend. Free ROAS calculator with the formula, break-even ROAS from your margin, and how to calculate ROMI from the same numbers.">
     <meta name="twitter:image" content="https://metricstree.vercel.app/og-image.png">
     <script type="application/ld+json">
     {
@@ -113,7 +113,7 @@
       "name": "What is ROAS?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Return on Ad Spend — revenue per $1 of ad spend."
+        "text": "ROAS (Return on Ad Spend) is the revenue earned per $1 of ad spend. It is shown as a multiplier (4x) or a percentage (400%) and is calculated per campaign, channel or ad."
       }
     },
     {
@@ -121,7 +121,31 @@
       "name": "How do you calculate ROAS?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Formula: Ad revenue / Ad spend"
+        "text": "ROAS = Revenue attributed to ads / Ad spend. Example: $120,000 of revenue on $30,000 of ad spend gives a ROAS of 4x."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do you calculate ROMI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ROMI = (Gross profit from marketing − Marketing cost) / Marketing cost × 100%. Example: $20,000 of marketing cost, $70,000 of revenue and a 35% margin give a gross profit of $24,500 and ROMI = (24,500 − 20,000) / 20,000 = 22.5%."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between ROAS and ROMI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ROAS divides revenue by ad spend, ROMI divides profit after marketing cost by all marketing cost. ROAS can look healthy while the campaign loses money: 3.5x ROAS at a 25% margin is a ROMI of −12.5%. ROAS is for tuning campaigns, ROMI is for deciding whether marketing pays off."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is break-even ROAS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Break-even ROAS = 1 / Gross margin. At a 70% margin it is 1.43x, at 25% it is 4x. Below that level every campaign loses money, so the target should sit well above break-even."
       }
     },
     {
@@ -129,7 +153,7 @@
       "name": "What is a good ROAS?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bad: \u003c2x, Average: 2–4x, Good: >4x"
+        "text": "Below 2x is weak, 2–4x is average, above 4x is good. The real bar depends on margin: compare your ROAS with your break-even ROAS rather than with an industry average."
       }
     }
   ]
@@ -140,7 +164,7 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "How to calculate ROAS",
-  "description": "ROAS: Ad revenue / Ad spend. Return on Ad Spend — revenue per $1 of ad spend. Free online calculator with industry benchmarks and interpretation.",
+  "description": "ROAS = ad revenue / ad spend. Free ROAS calculator with the formula, break-even ROAS from your margin, and how to calculate ROMI from the same numbers.",
   "inLanguage": "en",
   "totalTime": "PT1M",
   "step": [
@@ -358,7 +382,7 @@
 <div class="container">
     <header class="header" role="banner">
         <div class="header-left">
-            <h1 data-metric-h1="en">ROAS Calculator — formula and benchmarks</h1>
+            <h1 data-metric-h1="en">ROAS Calculator — formula, break-even ROAS and ROMI</h1>
             <div class="subtitle">
                 <span data-t="header.creator">Создатель:</span>
                 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank" rel="noopener">Родион Латыпов</a>
@@ -610,9 +634,12 @@
       <p>Bad: &lt;2x, Average: 2–4x, Good: &gt;4x</p>
       <h3>ROAS FAQ</h3>
       <div class="seo-faq">
-        <details><summary>What is ROAS?</summary><p>Return on Ad Spend — revenue per $1 of ad spend.</p></details>
-        <details><summary>How do you calculate ROAS?</summary><p>Formula: Ad revenue / Ad spend</p></details>
-        <details><summary>What is a good ROAS?</summary><p>Bad: &lt;2x, Average: 2–4x, Good: &gt;4x</p></details>
+        <details><summary>What is ROAS?</summary><p>ROAS (Return on Ad Spend) is the revenue earned per $1 of ad spend. It is shown as a multiplier (4x) or a percentage (400%) and is calculated per campaign, channel or ad.</p></details>
+        <details><summary>How do you calculate ROAS?</summary><p>ROAS = Revenue attributed to ads / Ad spend. Example: $120,000 of revenue on $30,000 of ad spend gives a ROAS of 4x.</p></details>
+        <details><summary>How do you calculate ROMI?</summary><p>ROMI = (Gross profit from marketing − Marketing cost) / Marketing cost × 100%. Example: $20,000 of marketing cost, $70,000 of revenue and a 35% margin give a gross profit of $24,500 and ROMI = (24,500 − 20,000) / 20,000 = 22.5%.</p></details>
+        <details><summary>What is the difference between ROAS and ROMI?</summary><p>ROAS divides revenue by ad spend, ROMI divides profit after marketing cost by all marketing cost. ROAS can look healthy while the campaign loses money: 3.5x ROAS at a 25% margin is a ROMI of −12.5%. ROAS is for tuning campaigns, ROMI is for deciding whether marketing pays off.</p></details>
+        <details><summary>What is break-even ROAS?</summary><p>Break-even ROAS = 1 / Gross margin. At a 70% margin it is 1.43x, at 25% it is 4x. Below that level every campaign loses money, so the target should sit well above break-even.</p></details>
+        <details><summary>What is a good ROAS?</summary><p>Below 2x is weak, 2–4x is average, above 4x is good. The real bar depends on margin: compare your ROAS with your break-even ROAS rather than with an industry average.</p></details>
       </div>
       <h3>Related metrics</h3>
       <ul class="seo-related">
@@ -692,7 +719,7 @@
     </div>
 </div>
 
-<script src="/app.js?v=ab601290"></script>
+<script src="/app.js?v=dab2b299"></script>
 
 <!-- CSV Import modal -->
 <div class="modal-overlay" id="csvImportOverlay" role="dialog" aria-labelledby="csvImportTitle" aria-modal="true">
