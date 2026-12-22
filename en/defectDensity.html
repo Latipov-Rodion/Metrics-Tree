@@ -83,7 +83,7 @@
       "inLanguage": "en"
     }
     </script>
-    <link rel="stylesheet" href="/app.css?v=43d86553">
+    <link rel="stylesheet" href="/app.css?v=e52e4722">
     <!-- Vercel Web Analytics — first-party route. Requires Web Analytics to be
          ENABLED for the project in the Vercel dashboard; until then it 404s and
          no data is collected. Served same-origin, so it satisfies the existing
@@ -402,7 +402,7 @@
                     <button id="csvExportBtn" role="menuitem" data-t="menu.csv">📄 Экспорт в CSV</button>
                     <button id="csvImportBtn" role="menuitem" data-t="menu.csv_import">📥 Импорт из CSV</button>
                     <button id="compare2Btn" role="menuitem" data-t="menu.compare2">🔀 Сравнить 2 метрики</button>
-                    <button id="pdfExportBtn" role="menuitem"><span data-t="menu.pdf">📑 PDF-отчёт</span><span class="menu-pro-badge">PRO</span></button>
+                    <button id="pdfExportBtn" role="menuitem" data-t="menu.pdf">📑 PDF-отчёт по моим цифрам</button>
                     <button id="snapshotMenuBtn" role="menuitem"><span data-t="menu.snapshot">💾 Сохранить снимок</span><kbd>Ctrl+S</kbd></button>
                     <button id="searchMenuBtn" role="menuitem"><span data-t="menu.search">🔍 Поиск метрики</span><kbd>/</kbd></button>
                     <button id="helpMenuBtn" role="menuitem"><span data-t="menu.help">❓ Справка и горячие клавиши</span><kbd>?</kbd></button>
@@ -559,6 +559,10 @@
                             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
                             <span data-t="btn.png">PNG</span>
                         </button>
+                        <button class="export-btn" id="pdfReportBtn" data-t-attr-title="btn.pdf_tt" title="PDF-отчёт по всем метрикам, которые вы рассчитали">
+                            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                            <span data-t="btn.pdf">PDF-отчёт</span>
+                        </button>
                         <button class="snapshot-btn" id="snapshotBtn" data-t-attr-title="btn.save_tt" title="Сохранить снимок расчёта">
                             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
                             <span data-t="btn.save">Сохранить</span>
@@ -678,7 +682,7 @@
     </div>
 </div>
 
-<script src="/app.js?v=6d265170"></script>
+<script src="/app.js?v=96806632"></script>
 
 <!-- CSV Import modal -->
 <div class="modal-overlay" id="csvImportOverlay" role="dialog" aria-labelledby="csvImportTitle" aria-modal="true">
@@ -694,6 +698,37 @@
             <button class="modal-confirm" id="csvImportRun" data-t="csvimport.parse">Распарсить и заполнить</button>
         </div>
     </div>
+</div>
+
+<!-- PDF report: email gate + printable report of the visitor's own numbers -->
+<div class="modal-overlay" id="pdfReportOverlay" role="dialog" aria-labelledby="pdfReportTitle" aria-modal="true">
+    <div class="modal" style="max-width:440px;">
+        <h3 id="pdfReportTitle" data-t="pdfreport.title">📑 PDF-отчёт по вашим цифрам</h3>
+        <p class="pdfreport-sub" id="pdfReportSub"></p>
+        <form action="/api/lead" method="POST" id="pdfReportForm" class="pdfreport-form">
+            <input type="hidden" name="source" value="pdf_report">
+            <input type="hidden" name="_subject" value="MetricTree: PDF-отчёт по цифрам">
+            <input type="hidden" name="summary" id="pdfReportSummary" value="">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="visually-hidden" aria-hidden="true">
+            <label for="pdfReportEmail" class="visually-hidden">Email</label>
+            <input type="email" id="pdfReportEmail" name="email" required autocomplete="email" placeholder="you@company.com" data-t-attr-placeholder="postcalc.placeholder">
+            <div class="modal-btns">
+                <button type="button" class="modal-cancel" data-t="btn.cancel">Отмена</button>
+                <button type="submit" class="modal-confirm" data-t="pdfreport.submit">Открыть отчёт</button>
+            </div>
+        </form>
+        <p class="pdfreport-note" data-t="pdfreport.note">Отчёт откроется сразу, его можно сохранить в PDF. Email нужен для разбора цифр и редких обновлений, без спама.</p>
+    </div>
+</div>
+<div class="pdfreport-view" id="pdfReportView" hidden>
+    <div class="pdfreport-toolbar">
+        <strong data-t="pdfreport.toolbar">📑 Ваш отчёт готов</strong>
+        <span class="pdfreport-toolbar-actions">
+            <button type="button" class="pdfreport-print" id="pdfReportPrint" data-t="pdfreport.print">Сохранить в PDF</button>
+            <button type="button" class="pdfreport-close" id="pdfReportClose" data-t="pdfreport.close">Закрыть</button>
+        </span>
+    </div>
+    <div class="pdfreport-doc" id="pdfReportDoc"></div>
 </div>
 
 <!-- Compare 2 metrics modal -->
@@ -744,7 +779,7 @@
                     <li data-t="pricing.f_all_free">✓ Всё из Free</li>
                     <li data-t="pricing.f_account">✓ Аккаунт + sync между устройствами</li>
                     <li data-t="pricing.f_unlimited_snaps">✓ Безлимитные снимки</li>
-                    <li data-t="pricing.f_pdf">✓ <strong>PDF мульти-метрические отчёты</strong> (для board / investor)</li>
+                    <li data-t="pricing.f_pdf">✓ <strong>PDF-отчёты под вашим брендом</strong> (для board / investor)</li>
                     <li data-t="pricing.f_brand_embed">✓ <strong>Custom-branded embed</strong> (свой логотип/цвет)</li>
                     <li data-t="pricing.f_no_watermark">✓ Без MetricsTree-watermark в embed</li>
                     <li data-t="pricing.f_api_1k">✓ API 1000 calls/мес</li>
