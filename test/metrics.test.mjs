@@ -376,6 +376,10 @@ const GOAL_SPEC = {
     { solve: 'revenue', target: 'target', map: { spend: 'spend' } },
     { solve: 'spend', target: 'target', map: { revenue: 'revenue' } },
   ],
+  romi: [
+    { solve: 'revenue', target: 'target', map: { spend: 'spend', margin: 'margin' } },
+    { solve: 'spend', target: 'target', map: { revenue: 'revenue', margin: 'margin' } },
+  ],
   cr: [
     { solve: 'conversions', target: 'target', map: { visitors: 'visitors' } },
     { solve: 'visitors', target: 'target', map: { conversions: 'conversions' } },
