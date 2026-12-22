@@ -84,7 +84,7 @@
       "inLanguage": "ru"
     }
     </script>
-    <link rel="stylesheet" href="/app.css?v=e415994c">
+    <link rel="stylesheet" href="/app.css?v=004bb523">
     <!-- Vercel Web Analytics — first-party route. Requires Web Analytics to be
          ENABLED for the project in the Vercel dashboard; until then it 404s and
          no data is collected. Served same-origin, so it satisfies the existing
@@ -416,7 +416,6 @@
                     <button id="helpMenuBtn" role="menuitem"><span data-t="menu.help">❓ Справка и горячие клавиши</span><kbd>?</kbd></button>
                     <button id="embedMenuBtn" role="menuitem" data-t="menu.embed">🔗 Скопировать embed-код</button>
                     <button id="aboutMenuBtn" role="menuitem" data-t="menu.about">ℹ️ О продукте</button>
-                    <button id="pricingMenuBtn" role="menuitem" data-t="menu.pricing">💎 Pro / Team тарифы</button>
                     <button id="clearAllBtn" role="menuitem" style="color:var(--v-bad)" data-t="menu.clear_all">🗑 Очистить все данные</button>
                 </div>
             </div>
@@ -704,7 +703,7 @@
     </div>
 </div>
 
-<script src="/app.js?v=a370258e"></script>
+<script src="/app.js?v=b2a17f68"></script>
 
 <!-- CSV Import modal -->
 <div class="modal-overlay" id="csvImportOverlay" role="dialog" aria-labelledby="csvImportTitle" aria-modal="true">
@@ -768,96 +767,6 @@
     </div>
 </div>
 
-<!-- Pricing modal — Free / Pro / Team -->
-<div class="modal-overlay" id="pricingOverlay" role="dialog" aria-labelledby="pricingTitle" aria-modal="true">
-    <div class="modal pricing-modal">
-        <h3 id="pricingTitle" data-t="pricing.title">💎 Тарифы MetricsTree</h3>
-        <p class="pricing-sub" data-t="pricing.subtitle">Текущий калькулятор — бесплатный навсегда. Pro и Team — для команд и продвинутых сценариев. Сейчас собираем waitlist — оставьте email, чтобы получить ранний доступ + 50% off на первый год.</p>
-
-        <div class="pricing-grid">
-            <div class="pricing-card">
-                <div class="pricing-tier" data-t="pricing.tier_free">Free</div>
-                <div class="pricing-price"><span class="pricing-amount">$0</span><span class="pricing-per" data-t="pricing.forever">навсегда</span></div>
-                <ul class="pricing-feats">
-                    <li data-t="pricing.f_47">✓ Все 70 метрик</li>
-                    <li data-t="pricing.f_goal">✓ Goal mode (34 reverse-calc)</li>
-                    <li data-t="pricing.f_whatif">✓ What-If слайдеры</li>
-                    <li data-t="pricing.f_industry">✓ Отраслевые пороги (5 индустрий)</li>
-                    <li data-t="pricing.f_3lang">✓ 3 языка (RU / EN / UZ)</li>
-                    <li data-t="pricing.f_snaps">✓ До 8 снимков на метрику (локально)</li>
-                    <li data-t="pricing.f_csv">✓ CSV экспорт</li>
-                    <li data-t="pricing.f_embed">✓ Embed-режим (iframe)</li>
-                    <li data-t="pricing.f_clean_urls">✓ Чистые URL для шаринга</li>
-                </ul>
-                <button class="pricing-cta current" disabled data-t="pricing.current_plan">Текущий план</button>
-            </div>
-
-            <div class="pricing-card pricing-card-pro">
-                <div class="pricing-badge" data-t="pricing.badge_popular">Популярный</div>
-                <div class="pricing-tier" data-t="pricing.tier_pro">Pro</div>
-                <div class="pricing-price"><span class="pricing-amount">$9</span><span class="pricing-per" data-t="pricing.per_month">/мес</span></div>
-                <div class="pricing-discount" data-t="pricing.discount_year">или $79/год — экономия 27%</div>
-                <ul class="pricing-feats">
-                    <li data-t="pricing.f_all_free">✓ Всё из Free</li>
-                    <li data-t="pricing.f_account">✓ Аккаунт + sync между устройствами</li>
-                    <li data-t="pricing.f_unlimited_snaps">✓ Безлимитные снимки</li>
-                    <li data-t="pricing.f_pdf">✓ <strong>PDF-отчёты под вашим брендом</strong> (для board / investor)</li>
-                    <li data-t="pricing.f_brand_embed">✓ <strong>Custom-branded embed</strong> (свой логотип/цвет)</li>
-                    <li data-t="pricing.f_no_watermark">✓ Без MetricsTree-watermark в embed</li>
-                    <li data-t="pricing.f_api_1k">✓ API 1000 calls/мес</li>
-                    <li data-t="pricing.f_email_digest">✓ Weekly email digest по твоим метрикам</li>
-                    <li data-t="pricing.f_forecast">✓ Forecast-графики на What-If (6/12 мес)</li>
-                </ul>
-                <button class="pricing-cta primary" id="proWaitlistBtn" data-t="pricing.cta_waitlist">Получить -50% при запуске →</button>
-            </div>
-
-            <div class="pricing-card">
-                <div class="pricing-tier" data-t="pricing.tier_team">Team</div>
-                <div class="pricing-price"><span class="pricing-amount">$49</span><span class="pricing-per" data-t="pricing.per_month_5seats">/мес за 5 мест</span></div>
-                <div class="pricing-discount" data-t="pricing.team_extra">$8/мес за каждое дополнительное</div>
-                <ul class="pricing-feats">
-                    <li data-t="pricing.f_all_pro">✓ Всё из Pro</li>
-                    <li data-t="pricing.f_workspace">✓ Shared workspace команды</li>
-                    <li data-t="pricing.f_audit">✓ Audit log активности</li>
-                    <li data-t="pricing.f_white_label">✓ Полный white-label embed</li>
-                    <li data-t="pricing.f_sso">✓ SSO (Google Workspace / Okta)</li>
-                    <li data-t="pricing.f_api_10k">✓ API 10 000 calls/мес</li>
-                    <li data-t="pricing.f_priority">✓ Priority support</li>
-                    <li data-t="pricing.f_custom_metrics">✓ Кастомные метрики</li>
-                </ul>
-                <button class="pricing-cta" id="teamWaitlistBtn" data-t="pricing.cta_waitlist_team">Получить -50% при запуске →</button>
-            </div>
-        </div>
-
-        <!-- Waitlist email form (Formspree) -->
-        <div class="waitlist-form" id="waitlistForm" style="display:none;">
-            <h4 data-t="waitlist.title">📬 Оставьте email — пришлём, когда Pro/Team запустятся</h4>
-            <p class="waitlist-sub" data-t="waitlist.sub">Не спамим. Один email при релизе + промокод -50% на первый год.</p>
-            <form action="/api/lead" method="POST" id="waitlistFormEl">
-                <input type="hidden" name="_subject" value="MetricsTree Pro waitlist signup">
-                <input type="hidden" name="tier" id="waitlistTier" value="pro">
-                <input type="email" name="email" placeholder="your@email.com" required class="waitlist-email" autocomplete="email">
-                <select name="role" class="waitlist-role">
-                    <option value="">Кем работаете?</option>
-                    <option value="founder">Founder / CEO</option>
-                    <option value="pm">Product Manager</option>
-                    <option value="growth">Growth / Marketing</option>
-                    <option value="finance">Finance / FP&A</option>
-                    <option value="analyst">Analyst</option>
-                    <option value="investor">Investor / VC</option>
-                    <option value="other">Другое</option>
-                </select>
-                <button type="submit" class="waitlist-submit" data-t="waitlist.submit">Подписаться на waitlist</button>
-            </form>
-            <div class="waitlist-success" id="waitlistSuccess" style="display:none;" data-t="waitlist.success">✓ Спасибо! Письмо придёт за 7 дней до запуска.</div>
-        </div>
-
-        <div class="modal-btns" style="justify-content:flex-end;">
-            <button class="modal-cancel" id="pricingClose" data-t="btn.close">Закрыть</button>
-        </div>
-    </div>
-</div>
-
 <!-- About modal (also serves SEO — Googlebot sees this content in DOM) -->
 <div class="modal-overlay" id="aboutOverlay" role="dialog" aria-labelledby="aboutTitle" aria-modal="true">
     <div class="modal about-modal">
@@ -902,9 +811,9 @@
             <p data-t="about.author">Создано <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank" rel="noopener">Родионом Латыповым</a> — BizDev, Sales, Product, Troubleshooter, Advisor, Consultant.</p>
             <p><a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank" rel="noopener">GitHub</a> · MIT License · <span data-t="about.no_signup">без регистрации, без трекинга персональных данных</span></p>
 
-            <h4 data-t="about.h_pricing">Тарифы</h4>
-            <p data-t="about.pricing_intro">Калькулятор бесплатный навсегда. Pro и Team — для команд и продвинутых сценариев (PDF-отчёты, custom-branded embed, API, sync между устройствами, weekly digest).</p>
-            <p><button class="about-pricing-cta" id="aboutPricingBtn" data-t="about.pricing_cta">💎 Посмотреть тарифы и записаться в waitlist →</button></p>
+            <h4 data-t="about.h_review">Бесплатный разбор цифр</h4>
+            <p data-t="about.review_text">Калькулятор и PDF-отчёт по вашим цифрам бесплатны. Если нужен взгляд со стороны, автор посмотрит расчёт и подскажет 1-2 рычага роста.</p>
+            <p><a class="about-pricing-cta" href="/unit" data-t="about.review_cta">🧮 Посчитать юнит-экономику и оставить заявку →</a></p>
 
             <h4 data-t="about.h_newsletter">📬 Метрика недели</h4>
             <p data-t="about.newsletter_intro">Раз в неделю — глубокий разбор одной метрики: история, кейсы, anti-patterns, отраслевые бенчмарки. Бесплатно, без спама.</p>
@@ -943,7 +852,6 @@
         <a href="/changelog">Changelog</a>
         <a href="/press">Press kit</a>
         <a href="/vs-profitwell">vs Profitwell</a>
-        <a href="#" id="footerPricing" data-t="footer.pricing">Pro / Team</a>
         <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank" rel="noopener">LinkedIn</a>
     </div>

@@ -188,7 +188,6 @@ window.I18N_UI = {
     'about.a_runway': 'Runway = Cash / monthly net burn. How many months a company has left. < 6 critical, 12–18 normal.',
     'about.author': 'Created by <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank" rel="noopener">Rodion Latipov</a> — BizDev, Sales, Product, Troubleshooter, Advisor, Consultant.',
     'about.no_signup': 'no signup, no personal data tracking',
-    'menu.pricing': '💎 Pro / Team plans',
     'menu.pdf': '📑 PDF report on my numbers',
     'btn.pdf': 'PDF report',
     'btn.pdf_tt': 'PDF report on every metric you have calculated',
@@ -222,15 +221,14 @@ window.I18N_UI = {
     'pdfreport.cta_err': 'Could not send. Please try again in a minute.',
     'pdfreport.cta_print': 'Request a review: metricstree.vercel.app',
     'pdfreport.foot': 'MetricsTree — free calculator for 70 product metrics · metricstree.vercel.app. Calculations are indicative and are not financial advice.',
-    'about.h_pricing': 'Plans',
-    'about.pricing_intro': 'The calculator is free forever. Pro and Team are for teams and advanced workflows (PDF reports, custom-branded embed, API, cross-device sync, weekly digest).',
-    'about.pricing_cta': '💎 See plans and join the waitlist →',
+    'about.h_review': 'Free review of your numbers',
+    'about.review_text': 'The calculator and the PDF report on your numbers are free. If you want an outside view, the author will look at your calculation and suggest 1-2 growth levers.',
+    'about.review_cta': '🧮 Check unit economics and request a review (in Russian) →',
     'about.h_newsletter': '📬 Metric of the Week',
     'about.newsletter_intro': 'Once a week — a deep dive on one metric: history, cases, anti-patterns, industry benchmarks. Free, no spam.',
     'newsletter.subscribe': 'Subscribe',
     'newsletter.success': '✓ Subscribed. The first issue arrives in a few days.',
     'footer.about': 'About',
-    'footer.pricing': 'Pro / Team',
     'footer.help': 'Help',
     'footer.blog': 'Blog',
     'footer.glossary': 'Glossary',
@@ -264,50 +262,6 @@ window.I18N_UI = {
     'list.has_values': 'Has saved values',
     'section.total_tt': '{n} metrics in this section',
     'section.filled_tt': '{a} of {b} filled',
-    'pricing.title': '💎 MetricsTree Plans',
-    'pricing.subtitle': 'The current calculator is free forever. Pro and Team are for teams and advanced scenarios. We are building a waitlist now — leave your email to get early access + 50% off the first year.',
-    'pricing.tier_free': 'Free',
-    'pricing.tier_pro': 'Pro',
-    'pricing.tier_team': 'Team',
-    'pricing.forever': 'forever',
-    'pricing.per_month': '/mo',
-    'pricing.per_month_5seats': '/mo for 5 seats',
-    'pricing.team_extra': '$8/mo for each extra seat',
-    'pricing.discount_year': 'or $79/year — save 27%',
-    'pricing.badge_popular': 'Most popular',
-    'pricing.current_plan': 'Current plan',
-    'pricing.cta_waitlist': 'Get -50% on launch →',
-    'pricing.cta_waitlist_team': 'Get -50% on launch →',
-    'pricing.f_47': '✓ All 70 metrics',
-    'pricing.f_goal': '✓ Goal mode (34 reverse-calc)',
-    'pricing.f_whatif': '✓ What-if sliders',
-    'pricing.f_industry': '✓ Industry benchmarks (5 verticals)',
-    'pricing.f_3lang': '✓ 3 languages (RU / EN / UZ)',
-    'pricing.f_snaps': '✓ Up to 8 snapshots per metric (local)',
-    'pricing.f_csv': '✓ CSV export',
-    'pricing.f_embed': '✓ Embed mode (iframe)',
-    'pricing.f_clean_urls': '✓ Clean URLs for sharing',
-    'pricing.f_all_free': '✓ Everything in Free',
-    'pricing.f_account': '✓ Account + sync across devices',
-    'pricing.f_unlimited_snaps': '✓ Unlimited snapshots',
-    'pricing.f_pdf': '✓ <strong>Custom-branded PDF reports</strong> (board / investor)',
-    'pricing.f_brand_embed': '✓ <strong>Custom-branded embed</strong> (your logo / color)',
-    'pricing.f_no_watermark': '✓ No MetricsTree watermark in embed',
-    'pricing.f_api_1k': '✓ API 1,000 calls/mo',
-    'pricing.f_email_digest': '✓ Weekly email digest of your metrics',
-    'pricing.f_forecast': '✓ Forecast charts on What-If (6/12 mo)',
-    'pricing.f_all_pro': '✓ Everything in Pro',
-    'pricing.f_workspace': '✓ Shared team workspace',
-    'pricing.f_audit': '✓ Audit log',
-    'pricing.f_white_label': '✓ Full white-label embed',
-    'pricing.f_sso': '✓ SSO (Google Workspace / Okta)',
-    'pricing.f_api_10k': '✓ API 10,000 calls/mo',
-    'pricing.f_priority': '✓ Priority support',
-    'pricing.f_custom_metrics': '✓ Custom metrics',
-    'waitlist.title': '📬 Leave your email — we will notify you when Pro/Team launch',
-    'waitlist.sub': 'No spam. One email at release + a 50%-off promo code for the first year.',
-    'waitlist.submit': 'Subscribe to waitlist',
-    'waitlist.success': '✓ Thanks! Email will arrive 7 days before launch.',
     'toast.link_copied': '🔗 Link copied',
     'toast.copied': '✓ Result copied',
     'toast.calc_first': 'Calculate the metric first',
@@ -513,7 +467,6 @@ window.I18N_UI = {
     'about.a_runway': 'Runway = Pul / oylik o‘rtacha sarf. Kompaniya qancha oy davomida ishlay olishi. < 6 — kritik, 12–18 — norma.',
     'about.author': 'Yaratuvchi: <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank" rel="noopener">Rodion Latipov</a> — BizDev, Sales, Product, Troubleshooter, Advisor, Consultant.',
     'about.no_signup': 'ro‘yxatdan o‘tishsiz, shaxsiy ma’lumotlarni kuzatishsiz',
-    'menu.pricing': '💎 Pro / Team tariflar',
     'menu.pdf': '📑 Raqamlarim bo‘yicha PDF-hisobot',
     'btn.pdf': 'PDF-hisobot',
     'btn.pdf_tt': 'Siz hisoblagan barcha metrikalar bo‘yicha PDF-hisobot',
@@ -547,15 +500,14 @@ window.I18N_UI = {
     'pdfreport.cta_err': 'Yuborib bo‘lmadi. Bir daqiqadan keyin qayta urinib ko‘ring.',
     'pdfreport.cta_print': 'Tahlil so‘rash: metricstree.vercel.app',
     'pdfreport.foot': 'MetricsTree — 70 ta mahsulot metrikasi uchun bepul kalkulyator · metricstree.vercel.app. Hisob-kitoblar taxminiy va moliyaviy maslahat emas.',
-    'about.h_pricing': 'Tariflar',
-    'about.pricing_intro': 'Kalkulyator abadiy bepul. Pro va Team — jamoalar va ilg\'or stsenariylar uchun (PDF-hisobotlar, brendli embed, API, qurilmalar orasida sync, haftalik digest).',
-    'about.pricing_cta': '💎 Tariflarni ko\'rish va waitlist ga yozilish →',
+    'about.h_review': 'Raqamlaringizning bepul tahlili',
+    'about.review_text': 'Kalkulyator va raqamlaringiz bo‘yicha PDF-hisobot bepul. Chetdan nazar kerak bo‘lsa, muallif hisobingizni ko‘rib, o‘sishning 1-2 dastagini taklif qiladi.',
+    'about.review_cta': '🧮 Unit-iqtisodiyotni hisoblash va tahlil so‘rash (rus tilida) →',
     'about.h_newsletter': '📬 Hafta metrikasi',
     'about.newsletter_intro': 'Haftada bir marta — bitta metrika bo\'yicha chuqur tahlil: tarix, keyslar, anti-patternlar, soha benchmarklari. Bepul, spam yo\'q.',
     'newsletter.subscribe': 'Obuna bo\'lish',
     'newsletter.success': '✓ Obuna rasmiylashtirildi. Birinchi son bir necha kun ichida keladi.',
     'footer.about': 'Mahsulot',
-    'footer.pricing': 'Pro / Team',
     'footer.help': 'Yordam',
     'footer.blog': 'Blog',
     'footer.glossary': 'Lugʻat',
@@ -589,50 +541,6 @@ window.I18N_UI = {
     'list.has_values': 'Saqlangan qiymatlar bor',
     'section.total_tt': 'Bo‘limda {n} ta metrika',
     'section.filled_tt': '{b} tadan {a} tasi to‘ldirilgan',
-    'pricing.title': '💎 MetricsTree tariflari',
-    'pricing.subtitle': 'Joriy kalkulyator abadiy bepul. Pro va Team — jamoalar va ilg‘or stsenariylar uchun. Hozir waitlist yig‘moqdamiz — birinchi yilga -50% chegirma uchun email qoldiring.',
-    'pricing.tier_free': 'Free',
-    'pricing.tier_pro': 'Pro',
-    'pricing.tier_team': 'Team',
-    'pricing.forever': 'abadiy',
-    'pricing.per_month': '/oy',
-    'pricing.per_month_5seats': '/oy 5 ta seat uchun',
-    'pricing.team_extra': '$8/oy har bir qo‘shimcha seat',
-    'pricing.discount_year': 'yoki $79/yil — 27% tejash',
-    'pricing.badge_popular': 'Eng mashhur',
-    'pricing.current_plan': 'Joriy reja',
-    'pricing.cta_waitlist': 'Ishga tushganda -50% olish →',
-    'pricing.cta_waitlist_team': 'Ishga tushganda -50% olish →',
-    'pricing.f_47': '✓ Barcha 70 metrika',
-    'pricing.f_goal': '✓ Maqsad rejimi (34 ta teskari hisob)',
-    'pricing.f_whatif': '✓ What-if sliderlari',
-    'pricing.f_industry': '✓ Soha benchmarklari (5 vertikal)',
-    'pricing.f_3lang': '✓ 3 til (RU / EN / UZ)',
-    'pricing.f_snaps': '✓ Bir metrikaga 8 snapshotgacha (lokal)',
-    'pricing.f_csv': '✓ CSV eksport',
-    'pricing.f_embed': '✓ Embed rejimi (iframe)',
-    'pricing.f_clean_urls': '✓ Ulashish uchun toza URL\'lar',
-    'pricing.f_all_free': '✓ Free dagi hammasi',
-    'pricing.f_account': '✓ Akkaunt + qurilmalar orasida sync',
-    'pricing.f_unlimited_snaps': '✓ Cheksiz snapshotlar',
-    'pricing.f_pdf': '✓ <strong>Brendingiz ostidagi PDF-hisobotlar</strong> (board / investor)',
-    'pricing.f_brand_embed': '✓ <strong>Brendli embed</strong> (sizning logo/rang)',
-    'pricing.f_no_watermark': '✓ Embed da MetricsTree watermark siz',
-    'pricing.f_api_1k': '✓ API 1,000 call/oy',
-    'pricing.f_email_digest': '✓ Sizning metrikalaringiz bo‘yicha haftalik email digest',
-    'pricing.f_forecast': '✓ What-If da forecast grafiklar (6/12 oy)',
-    'pricing.f_all_pro': '✓ Pro dagi hammasi',
-    'pricing.f_workspace': '✓ Jamoa uchun umumiy workspace',
-    'pricing.f_audit': '✓ Audit log',
-    'pricing.f_white_label': '✓ To\'liq white-label embed',
-    'pricing.f_sso': '✓ SSO (Google Workspace / Okta)',
-    'pricing.f_api_10k': '✓ API 10,000 call/oy',
-    'pricing.f_priority': '✓ Birinchi navbatdagi qo\'llab-quvvatlash',
-    'pricing.f_custom_metrics': '✓ Maxsus metrikalar',
-    'waitlist.title': '📬 Email qoldiring — Pro/Team ishga tushganda xabar beramiz',
-    'waitlist.sub': 'Spam yo\'q. Reliz oldidan bitta email + birinchi yilga -50% promokod.',
-    'waitlist.submit': 'Waitlist ga obuna bo\'lish',
-    'waitlist.success': '✓ Rahmat! Email reliz oldidan 7 kun avval keladi.',
     'toast.link_copied': '🔗 Havola nusxalandi',
     'toast.copied': '✓ Natija nusxalandi',
     'toast.calc_first': 'Avval metrikani hisoblang',
@@ -5006,11 +4914,6 @@ window._tGoal = function(ruText) {
         });
         const compare2MenuBtn = document.getElementById('compare2Btn');
         if (compare2MenuBtn) compare2MenuBtn.addEventListener('click', () => openCompare2());
-        const pricingMenu = document.getElementById('pricingMenuBtn');
-        if (pricingMenu) pricingMenu.addEventListener('click', () => {
-            const ov = document.getElementById('pricingOverlay');
-            if (ov) ov.classList.add('show');
-        });
         // PDF report on the visitor's own numbers (email → printable report).
         const pdfBtn = document.getElementById('pdfExportBtn');
         if (pdfBtn) pdfBtn.addEventListener('click', () => openPdfReport('menu'));
@@ -8014,7 +7917,7 @@ window._tGoal = function(ruText) {
     // First pass translates what the parser has already produced (header, controls).
     applyStaticTranslations();
     // <script src="/app.js"> sits in the middle of <body>, so ~2/3 of the [data-t]
-    // nodes (About, Pricing, CSV-import, Compare-2, footer, forms) do not exist yet.
+    // nodes (About, CSV-import, Compare-2, footer, forms) do not exist yet.
     // Re-run once the document is parsed, or those stay Russian for EN/UZ visitors
     // until the language button is clicked. Same deferral the bind* helpers below use.
     if (document.readyState === 'loading') {
@@ -8093,7 +7996,7 @@ window._tGoal = function(ruText) {
                 formEl.style.display = 'none';
                 if (successEl) {
                     successEl.style.display = 'block';
-                    successEl.innerHTML = `📧 Открыли почту — отправьте письмо, чтобы попасть в waitlist. <br>Или напишите вручную: <a href="mailto:${FALLBACK_EMAIL}" style="color:var(--accent);">${FALLBACK_EMAIL}</a>`;
+                    successEl.innerHTML = `📧 Открыли почту — отправьте письмо, чтобы заявка дошла. <br>Или напишите вручную: <a href="mailto:${FALLBACK_EMAIL}" style="color:var(--accent);">${FALLBACK_EMAIL}</a>`;
                 }
                 showToast(t('toast.mail_opened', '📧 Открыли почту — отправьте письмо'), 'success');
             }
@@ -8102,7 +8005,7 @@ window._tGoal = function(ruText) {
             if (opts && opts.onDone) opts.onDone(ok);
         });
     }
-    // Footer + about-modal newsletters + About→Pricing CTA — all reference HTML AFTER this script.
+    // Footer + about-modal newsletters — all reference HTML AFTER this script.
     function bindLateModalLinks() {
         bindPdfReport();
         bindFormspreeForm(document.getElementById('newsletterFormAbout'), document.getElementById('newsletterAboutSuccess'), 'about');
@@ -8113,16 +8016,9 @@ window._tGoal = function(ruText) {
 
         const footerAbout = document.getElementById('footerAbout');
         if (footerAbout) footerAbout.addEventListener('click', e => { e.preventDefault(); document.getElementById('aboutOverlay')?.classList.add('show'); });
-        const footerPricing = document.getElementById('footerPricing');
-        if (footerPricing) footerPricing.addEventListener('click', e => { e.preventDefault(); document.getElementById('pricingOverlay')?.classList.add('show'); });
         const footerHelp = document.getElementById('footerHelp');
         if (footerHelp) footerHelp.addEventListener('click', e => { e.preventDefault(); document.getElementById('helpOverlay')?.classList.add('show'); });
 
-        const aboutPricingBtn = document.getElementById('aboutPricingBtn');
-        if (aboutPricingBtn) aboutPricingBtn.addEventListener('click', () => {
-            document.getElementById('aboutOverlay')?.classList.remove('show');
-            document.getElementById('pricingOverlay')?.classList.add('show');
-        });
     }
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bindLateModalLinks);
     else bindLateModalLinks();
@@ -8331,71 +8227,6 @@ window._tGoal = function(ruText) {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bindCompare2);
     else bindCompare2();
 
-    // Bind Pricing modal close/escape + waitlist form (Formspree)
-    // NOTE: pricingOverlay HTML is AFTER this script tag — wait for DOMContentLoaded.
-    function bindPricing(){
-        const ov = document.getElementById('pricingOverlay');
-        const close = document.getElementById('pricingClose');
-        if (!ov || !close) return;
-        close.addEventListener('click', () => ov.classList.remove('show'));
-        ov.addEventListener('click', e => { if (e.target === ov) ov.classList.remove('show'); });
-        document.addEventListener('keydown', e => { if (e.key === 'Escape' && ov.classList.contains('show')) ov.classList.remove('show'); });
-
-        const proBtn = document.getElementById('proWaitlistBtn');
-        const teamBtn = document.getElementById('teamWaitlistBtn');
-        const form = document.getElementById('waitlistForm');
-        const tierField = document.getElementById('waitlistTier');
-        function showWaitlist(tier) {
-            if (tierField) tierField.value = tier;
-            if (form) {
-                form.style.display = 'block';
-                form.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                const emailInput = form.querySelector('.waitlist-email');
-                if (emailInput) setTimeout(() => emailInput.focus(), 300);
-            }
-        }
-        if (proBtn) proBtn.addEventListener('click', () => showWaitlist('pro'));
-        if (teamBtn) teamBtn.addEventListener('click', () => showWaitlist('team'));
-
-        const formEl = document.getElementById('waitlistFormEl');
-        const successEl = document.getElementById('waitlistSuccess');
-        if (formEl) {
-            formEl.addEventListener('submit', async (e) => {
-                e.preventDefault();
-                const data = new FormData(formEl);
-                const submit = formEl.querySelector('.waitlist-submit');
-                if (submit) { submit.disabled = true; submit.textContent = '…'; }
-                saveLeadLocally('pro-waitlist', data);
-                let ok = false;
-                try {
-                    const resp = await fetch(formEl.action, {
-                        method: 'POST',
-                        headers: { Accept: 'application/json' },
-                        body: data
-                    });
-                    ok = resp.ok;
-                } catch (err) { ok = false; }
-                if (ok) {
-                    if (window.track) window.track('lead', { source: 'pro-waitlist' });
-                    formEl.style.display = 'none';
-                    if (successEl) successEl.style.display = 'block';
-                    showToast('✓ ' + (window._t ? window._t('waitlist.success', 'Спасибо! Письмо придёт за 7 дней до запуска.') : 'Подписка оформлена').replace(/^✓\s*/, ''), 'success');
-                } else {
-                    // Mailto fallback — lead reaches Rodion even when Formspree is down/unregistered.
-                    openMailtoFallback('pro-waitlist', data);
-                    formEl.style.display = 'none';
-                    if (successEl) {
-                        successEl.style.display = 'block';
-                        successEl.innerHTML = `📧 Открыли почту — отправьте письмо, чтобы попасть в waitlist. <br>Или напишите вручную: <a href="mailto:${FALLBACK_EMAIL}" style="color:var(--accent);">${FALLBACK_EMAIL}</a>`;
-                    }
-                    showToast(t('toast.mail_opened', '📧 Открыли почту — отправьте письмо'), 'success');
-                }
-                if (submit) { submit.disabled = false; submit.textContent = window._t ? window._t('waitlist.submit', 'Подписаться на waitlist') : 'Подписаться на waitlist'; }
-            });
-        }
-    }
-    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bindPricing);
-    else bindPricing();
     const _restoredFromURL = restoreFromURL();
     if (_restoredFromURL) {
         // Состояние уже восстановлено из URL — рендерим напрямую, не сбрасывая currentMetricId

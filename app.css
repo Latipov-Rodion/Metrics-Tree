@@ -1783,6 +1783,7 @@
             transition: filter var(--transition);
         }
         .about-pricing-cta:hover { filter: brightness(1.1); }
+        a.about-pricing-cta { display: inline-block; text-decoration: none; }
 
         /* ===================== SITE FOOTER (non-embed) ===================== */
         .site-footer {
