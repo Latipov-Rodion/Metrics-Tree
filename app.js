@@ -162,7 +162,7 @@ window.I18N_UI = {
     'about.s_qa': 'QA:',
     'about.s_support': 'Support:',
     'about.feat_thresholds': '<strong>Industry benchmarks</strong> for 70 metrics (SaaS / E-commerce / Mobile / Media / universal).',
-    'about.feat_goal': '<strong>🎯 Goal mode</strong> — reverse calculations for 25 metrics (32 scenarios): "I want LTV:CAC=3 — what is the max CAC?"',
+    'about.feat_goal': '<strong>🎯 Goal mode</strong> — reverse calculations for 26 metrics (34 scenarios): "I want LTV:CAC=3 — what is the max CAC?"',
     'about.feat_whatif': '<strong>💡 What-if analysis</strong> — real-time sliders for every input.',
     'about.feat_templates': '<strong>📦 Templates</strong> — 5 preset scenarios (Startup SaaS, Mature SaaS, E-commerce, Mobile, Media).',
     'about.feat_dashboard': '<strong>📊 Dashboard</strong> with all computed metrics on one page.',
@@ -448,7 +448,7 @@ window.I18N_UI = {
     'about.s_qa': 'QA:',
     'about.s_support': 'Qo‘llab-quvvatlash:',
     'about.feat_thresholds': '<strong>Soha bencharklari</strong> 70 ta metrika uchun (SaaS / E-tijorat / Mobil / Media / universal).',
-    'about.feat_goal': '<strong>🎯 Maqsad rejimi</strong> — 25 ta metrika uchun teskari hisob (32 ta stsenariy): "LTV:CAC=3 kerak — maksimal CAC qancha?"',
+    'about.feat_goal': '<strong>🎯 Maqsad rejimi</strong> — 26 ta metrika uchun teskari hisob (34 ta stsenariy): "LTV:CAC=3 kerak — maksimal CAC qancha?"',
     'about.feat_whatif': '<strong>💡 What-if tahlili</strong> — har bir kirish uchun sliderlar real vaqtda.',
     'about.feat_templates': '<strong>📦 Shablonlar</strong> — 5 ta tayyor stsenariy (Startap SaaS, Yetuk SaaS, E-tijorat, Mobil, Media).',
     'about.feat_dashboard': '<strong>📊 Dashboard</strong> — barcha hisoblangan metrikalar bir sahifada.',
@@ -1964,6 +1964,15 @@ window.I18N_GOAL = {
   'Затраты на рекламу': { en: 'Ad spend', uz: 'Reklama xarajati' },
   'Выручка от рекламы': { en: 'Ad revenue', uz: 'Reklamadan tushum' },
   'Целевой ROAS': { en: 'Target ROAS', uz: 'Maqsadli ROAS' },
+
+  // === ROMI ===
+  'При затратах, марже и целевом ROMI — какая нужна выручка?': { en: 'Given marketing cost, margin and target ROMI — what revenue do you need?', uz: 'Marketing xarajati, marja va maqsadli ROMI bo‘yicha — qancha tushum kerak?' },
+  'При выручке, марже и целевом ROMI — какой максимум затрат на маркетинг?': { en: 'Given revenue, margin and target ROMI — what is the maximum marketing cost?', uz: 'Tushum, marja va maqsadli ROMI bo‘yicha — marketing xarajatining maksimumi qancha?' },
+  'Это минимум выручки, при котором маркетинг даст целевой ROMI.': { en: 'This is the minimum revenue at which marketing hits the target ROMI.', uz: 'Bu — marketing maqsadli ROMI ni beradigan minimal tushum.' },
+  'Тратим больше — ROMI ниже целевого.': { en: 'Spend more and ROMI drops below the target.', uz: 'Ko‘proq sarflasangiz — ROMI maqsaddan past bo‘ladi.' },
+  'Затраты на маркетинг': { en: 'Marketing cost', uz: 'Marketing xarajatlari' },
+  'Выручка от маркетинга': { en: 'Revenue from marketing', uz: 'Marketingdan tushum' },
+  'Целевой ROMI': { en: 'Target ROMI', uz: 'Maqsadli ROMI' },
 
   // === CR ===
   'При посетителях и целевом CR — сколько нужно конверсий?': { en: 'Given visitors and target CR — how many conversions are needed?', uz: 'Tashrif buyuruvchilar va maqsadli CR bo‘yicha — qancha konversiya kerak?' },
@@ -6038,7 +6047,7 @@ window._tGoal = function(ruText) {
                 acquisition:{ new:400 }, activation:{ activated:160, total:400 },
                 retention_aarrr:{ ret:120, new:400 }, referral:{ invited:40, active:200 },
                 revenue:{ rev:50000 },
-                cr:{ conversions:40, visitors:2000 }, roas:{ revenue:16000, spend:9000 },
+                cr:{ conversions:40, visitors:2000 }, roas:{ revenue:16000, spend:9000 }, romi:{ revenue:16000, margin:75, spend:9000 },
                 cpc:{ spend:9000, clicks:1800 }, ctr:{ clicks:360, impressions:18000 },
                 bounceRate:{ bounced:4800, total:10000 },
                 bugRate:{ bugs:18, size:8 }, testCoverage:{ covered:65, total:100 },
@@ -6086,7 +6095,7 @@ window._tGoal = function(ruText) {
                 acquisition:{ new:2000 }, activation:{ activated:1400, total:2000 },
                 retention_aarrr:{ ret:1600, new:2000 }, referral:{ invited:400, active:1000 },
                 revenue:{ rev:2000000 },
-                cr:{ conversions:300, visitors:5000 }, roas:{ revenue:1500000, spend:375000 },
+                cr:{ conversions:300, visitors:5000 }, roas:{ revenue:1500000, spend:375000 }, romi:{ revenue:1500000, margin:80, spend:375000 },
                 cpc:{ spend:375000, clicks:60000 }, ctr:{ clicks:6000, impressions:150000 },
                 bounceRate:{ bounced:3200, total:10000 },
                 bugRate:{ bugs:8, size:40 }, testCoverage:{ covered:88, total:100 },
@@ -6130,7 +6139,7 @@ window._tGoal = function(ruText) {
                 acquisition:{ new:5000 }, activation:{ activated:2500, total:5000 },
                 retention_aarrr:{ ret:1500, new:5000 }, referral:{ invited:500, active:2500 },
                 revenue:{ rev:280000 },
-                cr:{ conversions:300, visitors:10000 }, roas:{ revenue:224000, spend:56000 },
+                cr:{ conversions:300, visitors:10000 }, roas:{ revenue:224000, spend:56000 }, romi:{ revenue:224000, margin:35, spend:56000 },
                 cpc:{ spend:56000, clicks:28000 }, ctr:{ clicks:7000, impressions:350000 },
                 bounceRate:{ bounced:3200, total:10000 },
                 bugRate:{ bugs:10, size:15 }, testCoverage:{ covered:72, total:100 },
@@ -6173,7 +6182,7 @@ window._tGoal = function(ruText) {
                 acquisition:{ new:30000 }, activation:{ activated:18000, total:30000 },
                 retention_aarrr:{ ret:9000, new:30000 }, referral:{ invited:9000, active:15000 },
                 revenue:{ rev:750000 },
-                cr:{ conversions:1500, visitors:30000 }, roas:{ revenue:600000, spend:187500 },
+                cr:{ conversions:1500, visitors:30000 }, roas:{ revenue:600000, spend:187500 }, romi:{ revenue:600000, margin:70, spend:187500 },
                 cpc:{ spend:187500, clicks:125000 }, ctr:{ clicks:12500, impressions:500000 },
                 bounceRate:{ bounced:4000, total:10000 },
                 bugRate:{ bugs:22, size:20 }, testCoverage:{ covered:78, total:100 },
@@ -6215,7 +6224,7 @@ window._tGoal = function(ruText) {
                 acquisition:{ new:50000 }, activation:{ activated:15000, total:50000 },
                 retention_aarrr:{ ret:10000, new:50000 }, referral:{ invited:5000, active:25000 },
                 revenue:{ rev:200000 },
-                cr:{ conversions:2000, visitors:50000 }, roas:{ revenue:150000, spend:70000 },
+                cr:{ conversions:2000, visitors:50000 }, roas:{ revenue:150000, spend:70000 }, romi:{ revenue:150000, margin:60, spend:70000 },
                 cpc:{ spend:70000, clicks:70000 }, ctr:{ clicks:20000, impressions:500000 },
                 bounceRate:{ bounced:6500, total:10000 },
                 bugRate:{ bugs:5, size:12 }, testCoverage:{ covered:55, total:100 },
@@ -6758,6 +6767,30 @@ window._tGoal = function(ruText) {
                 formula: v => v.target > 0 ? v.revenue / v.target : null
             }
         ],
+        romi: [
+            {
+                ask: 'При затратах, марже и целевом ROMI — какая нужна выручка?',
+                fixed: [
+                    { key: 'spend', label: 'Затраты на маркетинг', placeholder: '20000', unit: '$' },
+                    { key: 'margin', label: 'Маржа', placeholder: '35', unit: '%' },
+                    { key: 'target', label: 'Целевой ROMI', placeholder: '100', unit: '%' }
+                ],
+                solveFor: { label: 'Минимум выручки', unit: '$' },
+                hint: 'Это минимум выручки, при котором маркетинг даст целевой ROMI.',
+                formula: v => (v.spend > 0 && v.margin > 0 && v.margin <= 100 && v.target > -100) ? v.spend * (1 + v.target / 100) / (v.margin / 100) : null
+            },
+            {
+                ask: 'При выручке, марже и целевом ROMI — какой максимум затрат на маркетинг?',
+                fixed: [
+                    { key: 'revenue', label: 'Выручка от маркетинга', placeholder: '70000', unit: '$' },
+                    { key: 'margin', label: 'Маржа', placeholder: '35', unit: '%' },
+                    { key: 'target', label: 'Целевой ROMI', placeholder: '100', unit: '%' }
+                ],
+                solveFor: { label: 'Максимум затрат', unit: '$' },
+                hint: 'Тратим больше — ROMI ниже целевого.',
+                formula: v => (v.revenue > 0 && v.margin > 0 && v.margin <= 100 && v.target > -100) ? v.revenue * (v.margin / 100) / (1 + v.target / 100) : null
+            }
+        ],
         cr: [
             {
                 ask: 'При посетителях и целевом CR — сколько нужно конверсий?',
@@ -7181,6 +7214,11 @@ window._tGoal = function(ruText) {
             en: `<h4>What ROAS is</h4><p>Return on Ad Spend = <b>Revenue from ads / Ad spend</b>. Basic digital-marketing metric. ROAS = 4× means each $1 spent returns $4 in revenue.</p><h4>ROAS ≠ ROI</h4><p>ROAS = gross revenue. <b>ROI</b> = profit. ROAS 4× can be unprofitable if COGS = 80% (profit margin × 20% × 4 = 0.8 — every $1 ad spend gives $0.80 profit, after media spend that's −$0.20). Always check via <a href="/en/grossMargin">Gross Margin</a>.</p><h4>Benchmarks</h4><ul><li><b>E-commerce:</b> &gt;4× norm, target 5–8×</li><li><b>SaaS:</b> &gt;3× for short cycles (PLG); long-cycle B2B uses CAC Payback instead</li><li><b>Mobile F2P:</b> 1.5–3× for UA, pays back via D90 LTV</li></ul><h4>Relation to CAC</h4><p>ROAS = AOV / CAC (if each customer = 1 purchase). Low ROAS = high CAC. Fix: (1) creative optimization, (2) audience segmentation, (3) shift to retention (cheaper).</p>`,
             uz: `<h4>ROAS nima</h4><p>Return on Ad Spend = Reklamadan tushum / Reklama xarajati. ROAS = 4× har bir $1 reklama $4 tushum keltirishini anglatadi.</p>`
         },
+        romi: {
+            ru: `<h4>Что такое ROMI</h4><p>Return on Marketing Investment = <b>(Выручка × Маржа − Затраты на маркетинг) / Затраты на маркетинг × 100%</b>. Показывает, сколько прибыли вернул каждый вложенный в маркетинг доллар. ROMI 0% — маркетинг вышел в ноль, ROMI 100% — каждый доллар вернулся и принёс ещё один сверху.</p><h4>ROMI ≠ ROAS ≠ ROI</h4><ul><li><b><a href="/roas">ROAS</a></b> считает выручку и не видит маржу: ROAS 3.5× при марже 35% — это ROMI 22.5%, а при марже 25% — уже −12.5%.</li><li><b>ROMI</b> считает валовую прибыль после всех маркетинговых затрат.</li><li><b>ROI</b> учитывает все расходы бизнеса, не только маркетинг.</li></ul><h4>Что класть в формулу</h4><ul><li><b>Выручка</b> — только атрибутированная маркетингу за тот же период, что и затраты.</li><li><b>Маржа</b> — валовая или <a href="/contributionMargin">contribution margin</a>: после себестоимости, доставки и комиссий.</li><li><b>Затраты</b> — не только рекламный бюджет: агентство, креативы, инструменты, зарплата маркетинга.</li></ul><h4>Точка безубыточности</h4><p>ROMI = 0% при ROAS = 1 / Маржа. При марже 35% реклама выходит в ноль на ROAS 2.86×, при марже 70% — на 1.43×. Поэтому один и тот же ROAS для SaaS — прибыль, а для e-commerce — убыток.</p><h4>Типичные ошибки</h4><ul><li>Считать ROMI по выручке без маржи — показатель завышается в разы.</li><li>Сравнивать каналы с разным окном атрибуции.</li><li>Для подписки считать по первой оплате, а не по <a href="/ltv">LTV</a>: ROMI первого месяца почти всегда отрицательный.</li><li>Не учитывать органику: часть выручки пришла бы и без рекламы. Общую картину проверяйте через <a href="/mer">MER</a>.</li></ul>`,
+            en: `<h4>What ROMI is</h4><p>Return on Marketing Investment = <b>(Revenue × Margin − Marketing cost) / Marketing cost × 100%</b>. It shows how much profit each marketing dollar brought back. ROMI 0% means marketing broke even, ROMI 100% means every dollar came back with one more on top.</p><h4>ROMI ≠ ROAS ≠ ROI</h4><ul><li><b><a href="/en/roas">ROAS</a></b> counts revenue and ignores margin: a 3.5× ROAS at a 35% margin is a ROMI of 22.5%, and at a 25% margin it is −12.5%.</li><li><b>ROMI</b> counts gross profit after all marketing cost.</li><li><b>ROI</b> includes every business cost, not only marketing.</li></ul><h4>What goes into the formula</h4><ul><li><b>Revenue</b>: only revenue attributed to marketing, for the same period as the cost.</li><li><b>Margin</b>: gross or <a href="/en/contributionMargin">contribution margin</a>, after cost of goods, delivery and fees.</li><li><b>Cost</b>: more than ad spend. Add agency, creative, tools and marketing payroll.</li></ul><h4>Break-even point</h4><p>ROMI = 0% when ROAS = 1 / Margin. At a 35% margin ads break even at a 2.86× ROAS, at a 70% margin at 1.43×. The same ROAS can be a profit for SaaS and a loss for e-commerce.</p><h4>Common mistakes</h4><ul><li>Calculating ROMI on revenue without margin, which inflates it several times over.</li><li>Comparing channels with different attribution windows.</li><li>For subscriptions, using the first payment instead of <a href="/en/ltv">LTV</a>: first-month ROMI is almost always negative.</li><li>Ignoring organic demand: part of the revenue would have come without ads. Cross-check with <a href="/en/mer">MER</a>.</li></ul>`,
+            uz: `<h4>ROMI nima</h4><p>Return on Marketing Investment = <b>(Tushum × Marja − Marketing xarajati) / Marketing xarajati × 100%</b>. Marketingga sarflangan har bir dollar qancha foyda qaytarganini ko‘rsatadi. ROMI 0% — marketing nolga chiqdi, ROMI 100% — har bir dollar qaytdi va ustiga yana bir dollar foyda keltirdi.</p><h4>ROMI ≠ ROAS ≠ ROI</h4><ul><li><b><a href="/uz/roas">ROAS</a></b> tushumni hisoblaydi va marjani ko‘rmaydi: 35% marjada ROAS 3.5× — bu ROMI 22.5%, 25% marjada esa −12.5%.</li><li><b>ROMI</b> barcha marketing xarajatlaridan keyingi yalpi foydani hisoblaydi.</li><li><b>ROI</b> faqat marketingni emas, biznesning barcha xarajatlarini hisobga oladi.</li></ul><h4>Formulaga nima qo‘yiladi</h4><ul><li><b>Tushum</b> — faqat marketingga atributlangan va xarajatlar bilan bir xil davrdagi tushum.</li><li><b>Marja</b> — yalpi yoki <a href="/uz/contributionMargin">contribution marja</a>: tannarx, yetkazib berish va komissiyalardan keyin.</li><li><b>Xarajatlar</b> — faqat reklama byudjeti emas: agentlik, kreativlar, vositalar, marketing jamoasining ish haqi.</li></ul><h4>Zararsizlik nuqtasi</h4><p>ROAS = 1 / Marja bo‘lganda ROMI = 0%. 35% marjada reklama ROAS 2.86× da, 70% marjada 1.43× da nolga chiqadi. Shuning uchun bir xil ROAS SaaS uchun foyda, e-commerce uchun zarar bo‘lishi mumkin.</p><h4>Ko‘p uchraydigan xatolar</h4><ul><li>ROMI ni marjasiz, tushum bo‘yicha hisoblash — ko‘rsatkich bir necha barobar oshib ketadi.</li><li>Atributsiya oynasi har xil bo‘lgan kanallarni solishtirish.</li><li>Obuna mahsulotlarida <a href="/uz/ltv">LTV</a> o‘rniga birinchi to‘lov bo‘yicha hisoblash: birinchi oy ROMI deyarli har doim manfiy.</li><li>Organik talabni hisobga olmaslik: tushumning bir qismi reklamasiz ham kelardi. Umumiy manzarani <a href="/uz/mer">MER</a> orqali tekshiring.</li></ul>`
+        },
         wau: {
             ru: `<h4>Что такое WAU</h4><p>Weekly Active Users — <b>число уникальных пользователей, совершивших целевое действие за 7 дней</b>. Промежуточная метрика между <a href="/dau">DAU</a> и <a href="/mau">MAU</a>: точнее ловит вовлечённость для продуктов с недельным циклом использования (B2B-инструменты, обучение, фитнес), где daily-замер слишком шумный, а monthly — слишком грубый.</p><h4>Что считать «активностью»</h4><p>Ключ — определение active event. Логин ≠ активность. Берите действие, которое отражает ценность: отправленное сообщение, созданный документ, завершённая тренировка. Слабое определение завышает WAU и маскирует отток.</p><h4>WAU/MAU stickiness</h4><p>Соотношение <b>WAU / MAU</b> показывает, как часто месячная аудитория возвращается в течение недели. Для большинства SaaS здоровый коридор — 40–60%. Это менее жёсткий тест, чем <a href="/stickiness">DAU/MAU stickiness</a> (норма ~20%), и лучше подходит для продуктов, которыми пользуются не каждый день.</p><h4>Типичные ошибки</h4><ul><li>Сравнивать WAU разных недель без учёта сезонности и праздников.</li><li>Считать по логинам, а не по value-событиям.</li><li>Игнорировать новые vs returning — рост WAU за счёт платного трафика без удержания иллюзорен.</li></ul>`,
             en: `<h4>What WAU is</h4><p>Weekly Active Users — <b>unique users who performed a target action within 7 days</b>. A middle ground between <a href="/en/dau">DAU</a> and <a href="/en/mau">MAU</a>: best for products with a weekly usage cadence (B2B tools, learning, fitness).</p><h4>WAU/MAU stickiness</h4><p>WAU / MAU shows how often the monthly base returns weekly. Healthy SaaS band: 40–60%. Softer test than <a href="/en/stickiness">DAU/MAU</a>.</p><h4>Common mistakes</h4><ul><li>Counting logins instead of value events.</li><li>Ignoring seasonality week-over-week.</li><li>Growing WAU via paid traffic with no retention.</li></ul>`,
@@ -7355,6 +7393,7 @@ window._tGoal = function(ruText) {
         salesCycleLength:[{ label: 'HubSpot State of Sales', url: 'https://www.hubspot.com/state-of-sales' }, { label: 'Gong B2B sales research', url: 'https://www.gong.io/research/' }],
         cr:            [{ label: 'Unbounce Conversion Benchmark Report', url: 'https://unbounce.com/conversion-benchmark-report/' }, { label: 'WordStream Advertising Benchmarks', url: 'https://www.wordstream.com/blog/ws/2022/04/19/google-ads-benchmarks' }],
         roas:          [{ label: 'WordStream Advertising Benchmarks', url: 'https://www.wordstream.com/blog/ws/2022/04/19/google-ads-benchmarks' }, { label: 'Shopify — ROAS guide', url: 'https://www.shopify.com/blog/roas' }],
+        romi:          [{ label: 'Harvard Business Review — A Refresher on Marketing ROI', url: 'https://hbr.org/2017/07/a-refresher-on-marketing-roi' }, { label: 'Wikipedia — Return on marketing investment', url: 'https://en.wikipedia.org/wiki/Return_on_marketing_investment' }],
         cpc:           [{ label: 'WordStream Google Ads Benchmarks', url: 'https://www.wordstream.com/blog/ws/2022/04/19/google-ads-benchmarks' }, { label: 'Business of Apps — Ad spend data', url: 'https://www.business-of-apps.com/data/ad-spend/' }],
         ctr:           [{ label: 'WordStream Google Ads Benchmarks', url: 'https://www.wordstream.com/blog/ws/2022/04/19/google-ads-benchmarks' }, { label: 'Smart Insights — Ad CTR benchmarks', url: 'https://www.smartinsights.com/internet-advertising/internet-advertising-analytics/display-advertising-clickthrough-rates/' }],
         bounceRate:    [{ label: 'Contentsquare Digital Experience Benchmark', url: 'https://contentsquare.com/insights/digital-experience-benchmark/' }, { label: 'Semrush — Bounce rate benchmarks', url: 'https://www.semrush.com/blog/bounce-rate/' }],

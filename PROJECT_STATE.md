@@ -42,8 +42,8 @@
 | `window.I18N_INSIGHTS` | словарь переводов инсайтов: `'<RU текст>':{ en, uz }` |
 | `const INDUSTRY_THRESHOLDS` | бенчмарки по 5 индустриям (`universal/saas/ecom/mobile/media`). Сейчас **70** метрик (все). |
 | `const RELATED` | граф связей: `slug:[{ s:'<секция>', id:'<метрика>', note }]` |
-| `const GOAL_QUESTIONS` | goal-mode (обратный расчёт). Сейчас **25** метрик. |
-| `DEEP_CONTENT` | лонгрид по метрике `{ ru, en, uz }` (рендерится клиентски). Сейчас **30** из 70. |
+| `const GOAL_QUESTIONS` | goal-mode (обратный расчёт). Сейчас **26** метрик. |
+| `DEEP_CONTENT` | лонгрид по метрике `{ ru, en, uz }` (рендерится клиентски). Сейчас **31** из 70. |
 | `BENCHMARK_SOURCES` | источники бенчмарков `slug:[{label,url}]` |
 | `SCENARIO_TEMPLATES` | 5 шаблонов (`startup_saas, mature_saas, ecom, mobile, media`), `values:{ slug:{key:value} }` |
 
@@ -88,8 +88,8 @@ node --check app.js && node --test test/*.test.mjs && node validate-site.mjs
 ## Что отложено / идеи на следующее
 
 - **Benchmark-режим «где ты на рынке»** — перцентиль-гейдж по стадии/вертикали (отложенный флагман, высокий приоритет).
-- **Goal-mode** — обратный расчёт у 25 из 70 метрик.
-- **DEEP_CONTENT** — лонгрид есть у 30 из 70 метрик.
+- **Goal-mode** — обратный расчёт у 26 из 70 метрик.
+- **DEEP_CONTENT** — лонгрид есть у 31 из 70 метрик.
 - **Уборка веток** — заблокирована средой (sandbox даёт 403 на `git push --delete`, MCP-инструмента нет). Удалять смерженные ветки через GitHub UI.
 - Возможный аудит: покрытие `SCENARIO_TEMPLATES`/контента у «средних» метрик.
 

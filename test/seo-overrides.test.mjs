@@ -23,6 +23,7 @@ const CASES = [
   ['en/roas.html', 'ROAS Calculator — formula, break-even ROAS and ROMI', 'How do you calculate ROMI?'],
   ['romi.html', 'Калькулятор ROMI — формула и расчёт онлайн', 'Как рассчитать ROMI?'],
   ['en/romi.html', 'ROMI Calculator — formula and calculation example', 'How do you calculate ROMI?'],
+  ['uz/romi.html', 'ROMI kalkulyatori — formula va hisoblash misoli', 'ROMI qanday hisoblanadi?'],
   ['roas.html', null, 'Как посчитать ROMI и чем он отличается от ROAS?'],
   ['en/cashConversionScore.html', 'Cash Conversion Score Calculator — formula and benchmarks', 'Is Cash Conversion Score the same as cash conversion rate?'],
 ];

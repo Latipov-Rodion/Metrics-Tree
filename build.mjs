@@ -317,6 +317,17 @@ const META = {
       { q: 'What is the difference between ROMI and ROAS?', a: 'ROAS = revenue / ad spend and ignores margin. ROMI counts profit after all marketing cost. A 3.5x ROAS at a 35% margin is a ROMI of 22.5%, while the same ROAS at a 25% margin is a ROMI of −12.5%, a loss.' },
       { q: 'What is the difference between ROMI and ROI?', a: 'ROI measures the return on any investment and includes all business cost. ROMI is ROI narrowed to marketing: marketing cost in the denominator and the profit marketing generated in the numerator.' },
       { q: 'What is a good ROMI?', a: 'Below 0% marketing loses money. Between 0% and 100% it pays off. Above 100% every dollar invested returns more than a dollar of profit. For subscription products calculate ROMI on LTV rather than on the first payment.' }
+    ] }, uz: {
+    title: 'ROMI kalkulyatori — marketing rentabelligini hisoblash formulasi',
+    desc: 'ROMI ni onlayn hisoblang: ROMI = (tushum × marja − marketing xarajati) / marketing xarajati × 100%. Formula, hisoblash misoli hamda ROMI, ROAS va ROI farqi. Bepul kalkulyator.',
+    h1: 'ROMI kalkulyatori — formula va hisoblash misoli',
+    faq: [
+      { q: 'ROMI nima?', a: 'ROMI (Return on Marketing Investment) — marketingga kiritilgan investitsiyalarning rentabelligi: marketingga sarflangan har bir so‘m yoki dollar qancha foyda keltirishini ko‘rsatadi. Foizda o‘lchanadi: 0% — marketing nolga chiqdi, manfiy qiymat — zarar.' },
+      { q: 'ROMI qanday hisoblanadi?', a: 'ROMI = (Marketingdan yalpi foyda − Marketing xarajati) / Marketing xarajati × 100%, bunda yalpi foyda = tushum × marja. Misol: tushum $70 000, marja 35%, xarajat $20 000. Foyda = $24 500, ROMI = (24 500 − 20 000) / 20 000 = 22.5%.' },
+      { q: 'ROMI ROAS dan nimasi bilan farq qiladi?', a: 'ROAS = tushum / reklama byudjeti va marjani hisobga olmaydi. ROMI barcha marketing xarajatlaridan keyingi foydani hisoblaydi. ROAS 3.5× va marja 35% bo‘lsa ROMI 22.5% ga teng, marja 25% bo‘lsa o‘sha ROAS −12.5% ROMI, ya’ni zarar beradi.' },
+      { q: 'ROMI ROI dan nimasi bilan farq qiladi?', a: 'ROI har qanday investitsiyaning rentabelligini baholaydi va biznesning barcha xarajatlarini hisobga oladi. ROMI — ROI ning faqat marketingga oid xususiy holi: maxrajda marketing xarajatlari, suratda marketing keltirgan foyda turadi.' },
+      { q: 'Qanday ROMI yaxshi hisoblanadi?', a: '0% dan past — marketing zarar keltiryapti. 0 dan 100% gacha — o‘zini oqlayapti. 100% dan yuqori — har bir sarflangan dollar bir dollardan ortiq foyda qaytaradi. Obuna mahsulotlarida ROMI ni birinchi to‘lov bo‘yicha emas, LTV bo‘yicha hisoblang.' },
+      { q: 'ROMI ni qanday oshirish mumkin?', a: 'Dastaklar: (1) byudjetni samarasi yuqori kanallarga qayta taqsimlash, (2) landing sahifalar konversiyasini oshirish, (3) o‘rtacha chek va takroriy xaridlarni ko‘paytirish, (4) marjani oshirish, (5) ROMI manfiy bo‘lgan kampaniyalarni o‘chirish.' }
     ] } } },
   cpc:            { title: 'CPC калькулятор — Cost Per Click', desc: 'CPC = Затраты / Клики. Отраслевые бенчмарки по платформам. Связь с CR, ROAS.', q: 'Что такое CPC?', a: 'Cost Per Click — средняя стоимость клика. SaaS: $2–8 норма, e-com: $0.3–1.2.' },
   ctr:            { title: 'CTR калькулятор — Click-Through Rate', desc: 'CTR = Клики / Показы × 100%. Норма поиск 2–5%, баннеры 0.5–1.5%.', q: 'Что такое CTR?', a: 'Click-Through Rate — кликабельность. Поиск: >2%, баннеры: >0.1%, email: >3% (клики / доставленные).' },
