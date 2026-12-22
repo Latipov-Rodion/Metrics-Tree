@@ -1,6 +1,6 @@
 """
 Generate PWA / Apple-touch icons — a brand-colored bar-chart mark on the dark
-MetricTree background. Run once locally; commit the resulting PNGs.
+MetricsTree background. Run once locally; commit the resulting PNGs.
 
     python generate_icons.py
 

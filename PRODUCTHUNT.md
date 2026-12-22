@@ -1,4 +1,4 @@
-# MetricTree — ProductHunt Launch Kit
+# MetricsTree — ProductHunt Launch Kit
 
 > Internal launch playbook. Target: Top-5 of the day, 1,000+ upvotes,
 > 5,000+ first-day visits, 100+ newsletter waitlist signups.
@@ -22,7 +22,7 @@
 >
 > I'm Rodion. I run a logistics startup in Tashkent and host the "PRO Финансы" podcast for product founders. Every week I had to re-Google the same formulas: «What's the SaaS Quick Ratio threshold? What's Burn Multiple norm (David Sacks)? What's healthy LTV:CAC for early-stage SaaS?»
 >
-> I got tired of re-Googling, so I built **MetricTree**.
+> I got tired of re-Googling, so I built **MetricsTree**.
 >
 > **What it does:**
 > - **69 product metrics** in 7 sections (B2C, B2B SaaS, AARRR, Finance & Sales, Growth, QA, Support)
@@ -51,7 +51,7 @@
 
 ## 3. Long description (PH "What is X?" field, ~500 chars)
 
-> MetricTree is a free calculator for **69 product metrics** that PMs, marketers, finance leads, and founders use weekly: LTV, CAC, MRR, NRR, NPS, Burn Multiple, Runway, Sales Velocity, Rule of 40, AOV, RPR, Engagement Rate, and more.
+> MetricsTree is a free calculator for **69 product metrics** that PMs, marketers, finance leads, and founders use weekly: LTV, CAC, MRR, NRR, NPS, Burn Multiple, Runway, Sales Velocity, Rule of 40, AOV, RPR, Engagement Rate, and more.
 >
 > Each metric has a formula, industry benchmarks across 5 verticals with source citations (OpenView, Bessemer, David Sacks), and a plain-language insight. **Goal mode** runs the formula in reverse. **What-if sliders** for real-time scenarios. **Forecast charts** for projections. **Embed mode** drops any calculator into your blog. **CSV import** for batch-filling.
 >
@@ -101,7 +101,7 @@ DM template:
 **Assets to share:**
 - Hero GIF (Goal mode in action)
 - Multi-page screenshot strip (RU/EN/UZ side by side)
-- "Comparison table" graphic: MetricTree vs Profitwell vs OpenView vs BVP
+- "Comparison table" graphic: MetricsTree vs Profitwell vs OpenView vs BVP
 
 ---
 
@@ -144,7 +144,7 @@ DM template:
 
 > 69 product metrics. 1 calculator. 3 languages. 0 signup.
 >
-> I built MetricTree because every week I'd Google «what's a healthy SaaS Quick Ratio» — same 5 formulas, no calculator that handled them all.
+> I built MetricsTree because every week I'd Google «what's a healthy SaaS Quick Ratio» — same 5 formulas, no calculator that handled them all.
 >
 > So I built it: LTV, CAC, MRR, NRR, NPS, Burn Multiple, Runway, Rule of 40, Sales Velocity, Pipeline Coverage, Magic Number, AOV, RPR, Engagement Rate — every metric a PM/founder/CFO uses, with industry benchmarks (cited from OpenView, Bessemer, David Sacks, Mamoon Hamid) and Goal mode (reverse calculations: «what's max CAC for LTV:CAC=3?»).
 >
@@ -158,7 +158,7 @@ DM template:
 
 > 69 продуктовых метрик в одном калькуляторе. Бесплатно, без регистрации.
 >
-> Я устал каждую неделю гуглить «какая нормальная Burn Multiple для SaaS» — построил MetricTree.
+> Я устал каждую неделю гуглить «какая нормальная Burn Multiple для SaaS» — построил MetricsTree.
 >
 > 🎯 Goal mode: «хочу LTV:CAC = 3, какой максимум CAC?» — формула считается в обратную сторону.
 > 💡 What-if слайдеры: тяните любой вход — результат пересчитывается в реальном времени.
@@ -180,7 +180,7 @@ DM template:
 - Quick Ratio (Mamoon Hamid)?
 - Rule of 40 break-even?
 
-Got tired of it. Built MetricTree → 69 metrics, free, no signup. 🧵
+Got tired of it. Built MetricsTree → 69 metrics, free, no signup. 🧵
 
 2/ Each metric has 3 things: formula, industry benchmarks (cited from OpenView/Bessemer/Sacks), and plain-language insight when you enter your numbers.
 
@@ -213,7 +213,7 @@ Feedback in replies 🙏
 
 ## 10. Post-launch (week 1)
 
-- Day 2: write blog post «Why I built MetricTree» on Substack/Medium
+- Day 2: write blog post «Why I built MetricsTree» on Substack/Medium
 - Day 3: submit to AlternativeTo, GetApp, Toolfinder, BetaList
 - Day 4: pitch Lenny's Newsletter (for «tools» roundup)
 - Day 7: send waitlist email to everyone signed up — share Day-1 stats + ask for early Pro access feedback

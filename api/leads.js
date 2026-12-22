@@ -1,4 +1,4 @@
-// MetricTree admin — read leads from Vercel KV.
+// MetricsTree admin — read leads from Vercel KV.
 //
 // Auth: ?secret=<ADMIN_SECRET> query param (timing-safe comparison).
 // Requires env vars:
@@ -114,7 +114,7 @@ export default async function handler(req) {
       status: 200,
       headers: {
         'Content-Type': 'text/csv; charset=utf-8',
-        'Content-Disposition': `attachment; filename="metrictree-leads-${new Date().toISOString().slice(0, 10)}.csv"`
+        'Content-Disposition': `attachment; filename="metricstree-leads-${new Date().toISOString().slice(0, 10)}.csv"`
       }
     });
   }

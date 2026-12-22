@@ -40,7 +40,7 @@ Variable costs before ads = 54,000 + 8,000 + 2,500 + 1,500 + 2,000 = $68,000
 Contribution margin = (100,000 − 68,000) / 100,000 = **32%**
 Contribution margin after advertising = (32,000 − 15,000) / 100,000 = **17%**
 
-By MetricTree's thresholds:
+By MetricsTree's thresholds:
 - Gross margin of **46%** is "good" for e-commerce (>45%).
 - Contribution margin of **32%** is "average" on the universal scale (20–40%). The guideline for fashion is 35–55%, for electronics 15–30%.
 - After ads, 17% is left — on the same scale that's already the "poor" zone (<20%). A store with a "good" gross margin earns less per sale than it seems.
@@ -83,7 +83,7 @@ In SaaS the two metrics nearly coincide: there are few variable costs outside CO
 
 ## Benchmarks by industry
 
-Guidelines from the industry thresholds in MetricTree's calculators:
+Guidelines from the industry thresholds in MetricsTree's calculators:
 
 | Industry | Gross Margin | Contribution Margin |
 |----------|--------------|---------------------|

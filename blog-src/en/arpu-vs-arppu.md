@@ -54,7 +54,7 @@ In B2B, ARPPU is essentially ARPA (average revenue per account) and roughly ACV 
 
 ## ARPU and ARPPU benchmarks by industry
 
-These ranges match the industry thresholds used by the MetricTree calculators:
+These ranges match the industry thresholds used by the MetricsTree calculators:
 
 | Industry | ARPU (per month) | ARPPU |
 |----------|------------------|-------|

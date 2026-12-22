@@ -29,7 +29,7 @@ Two mobile apps, each with, per month:
 - Average DAU: **20,000**
 - Stickiness = 20,000 / 100,000 = **20%**
 
-By MetricTree's mobile thresholds that's normal (10–25%). The apps look identical. Now look at the cohorts:
+By MetricsTree's mobile thresholds that's normal (10–25%). The apps look identical. Now look at the cohorts:
 
 | | App A | App B |
 |--|-------|-------|
@@ -68,7 +68,7 @@ Stickiness fell by 7 percentage points, yet nothing happened to the product's co
 
 ## Benchmarks
 
-Guidelines from the industry thresholds in MetricTree's calculators:
+Guidelines from the industry thresholds in MetricsTree's calculators:
 
 | Industry | Stickiness (DAU/MAU) | Retention |
 |----------|----------------------|-----------|

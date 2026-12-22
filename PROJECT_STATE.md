@@ -1,4 +1,4 @@
-# PROJECT_STATE — состояние проекта MetricTree
+# PROJECT_STATE — состояние проекта MetricsTree
 
 > Заметка-хендофф для продолжения работы в новом чате (Claude Code / люди).
 > Обновлено: 2026-11-03. Продукт: **metricstree.vercel.app**, репо: `Latipov-Rodion/Metrics-Tree`.

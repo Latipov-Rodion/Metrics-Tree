@@ -1,4 +1,4 @@
-// theme-sync.js — shared across all MetricTree pages.
+// theme-sync.js — shared across all MetricsTree pages.
 // 1. Reads theme preference from localStorage (set by main app) and applies it.
 // 2. Adds a small toggle button to the nav (top-right) for switching theme.
 // 3. Writes back to localStorage so main app sees the change.

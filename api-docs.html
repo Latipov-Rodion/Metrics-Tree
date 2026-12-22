@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Public API — MetricTree | Free metric calculations as JSON</title>
+<title>Public API — MetricsTree | Free metric calculations as JSON</title>
 <meta name="description" content="Free public API for product metrics: LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40 + 17 more. No signup, no API key, CORS open. Just GET /api/calc?metric=ltv&aov=2500.">
 <link rel="canonical" href="https://metricstree.vercel.app/api-docs">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta property="og:title" content="MetricTree Public API — free product metric calculations">
+<meta property="og:title" content="MetricsTree Public API — free product metric calculations">
 <meta property="og:description" content="22 metrics as JSON. No signup, no API key, CORS open. Built for developers.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://metricstree.vercel.app/api-docs">
@@ -48,13 +48,13 @@ td code{font-size:.82em}
 .footer{text-align:center;color:var(--text-3);margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.85rem}
 </style>
 
-<script src="/theme-sync.js?v=ec79991f" defer></script>
+<script src="/theme-sync.js?v=07aedc92" defer></script>
 <script src="/metrika.js?v=8c1d8a7e" defer></script>
 </head>
 <body>
-<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricTree</a><div><a href="/blog/">Blog</a> · <a href="/">Calculator →</a></div></nav>
+<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a><div><a href="/blog/">Blog</a> · <a href="/">Calculator →</a></div></nav>
 <main class="wrap">
-<h1>MetricTree Public API</h1>
+<h1>MetricsTree Public API</h1>
 <p class="lede">Free product-metric calculations as JSON. 22 metrics. No signup, no API key, CORS open. Built for developers.</p>
 
 <div class="pills">
@@ -100,7 +100,7 @@ td code{font-size:.82em}
 <thead><tr><th>Endpoint</th><th>Method</th><th>Description</th></tr></thead>
 <tbody>
 <tr><td><code>/api/calc</code></td><td>GET, POST</td><td>Calculate any supported metric</td></tr>
-<tr><td><code>/api/lead</code></td><td>POST</td><td>(Internal — used by MetricTree forms only)</td></tr>
+<tr><td><code>/api/lead</code></td><td>POST</td><td>(Internal — used by MetricsTree forms only)</td></tr>
 </tbody>
 </table>
 
@@ -161,7 +161,7 @@ print(r.json())
 <tr><td><code>unit</code></td><td>string</td><td>"$" / "%" / "x" / "months" / etc</td></tr>
 <tr><td><code>insight</code></td><td>string</td><td>Plain-English interpretation + benchmark</td></tr>
 <tr><td><code>rating</code></td><td>string</td><td>Categorical: "healthy" / "critical" / "excellent" / etc</td></tr>
-<tr><td><code>calculator_url</code></td><td>string</td><td>Link to interactive calculator on MetricTree</td></tr>
+<tr><td><code>calculator_url</code></td><td>string</td><td>Link to interactive calculator on MetricsTree</td></tr>
 </tbody>
 </table>
 

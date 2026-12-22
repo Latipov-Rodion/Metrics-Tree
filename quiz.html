@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Найди свою слабую метрику за 90 секунд — Quiz | MetricTree</title>
+<title>Найди свою слабую метрику за 90 секунд — Quiz | MetricsTree</title>
 <meta name="description" content="7 вопросов → определим какая метрика у твоего стартапа критично ниже бенчмарка. Персональные рекомендации + бесплатный PDF-репорт по email.">
 <link rel="canonical" href="https://metricstree.vercel.app/quiz">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -110,13 +110,13 @@ body{margin:0;background:var(--bg);color:var(--text-1);font-family:-apple-system
 .retake-btn:hover{border-color:var(--accent);color:var(--accent)}
 </style>
 
-<script src="/theme-sync.js?v=ec79991f" defer></script>
-<script src="/ab-test.js?v=2fe552e2" defer></script>
+<script src="/theme-sync.js?v=07aedc92" defer></script>
+<script src="/ab-test.js?v=f286f6bf" defer></script>
 <script src="/metrika.js?v=8c1d8a7e" defer></script>
 </head>
 <body>
 <nav class="nav">
-  <a href="/" class="brand"><span class="brand-mark"></span> MetricTree</a>
+  <a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a>
   <div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div>
 </nav>
 
@@ -362,7 +362,7 @@ function renderResult() {
   const r = RESULTS[winner.category] || RESULTS.acquisition;
   const severityWord = r.severity_words[Math.min(2, Math.floor(winner.score / 2))];
 
-  const shareText = encodeURIComponent(`Прошёл quiz на MetricTree: моя слабая метрика — ${r.metric}. Открываю калькулятор: ${r.metric_url}`);
+  const shareText = encodeURIComponent(`Прошёл quiz на MetricsTree: моя слабая метрика — ${r.metric}. Открываю калькулятор: ${r.metric_url}`);
 
   return `<div class="result">
     <h1>📊 Твоя слабая зона определена</h1>

@@ -1,4 +1,4 @@
-# MetricTree Telegram Bot — Setup Guide
+# MetricsTree Telegram Bot — Setup Guide
 
 The bot is a quick-reference companion to the web calculator. Send it a metric command (`/ltv 2500 4 3`), get the result + a link to the full web version. ~150 lines of Python, no external infra needed.
 
@@ -8,7 +8,7 @@ The bot is a quick-reference companion to the web calculator. Send it a metric c
 
 1. Open Telegram, search for **@BotFather**
 2. Send `/newbot`
-3. Pick a name (e.g., **MetricTree Calculator**)
+3. Pick a name (e.g., **MetricsTree Calculator**)
 4. Pick a username ending in `bot` (e.g., **metrictree_calc_bot**)
 5. BotFather returns a token like `8123456789:AAEexxxxxxxxxxxxx`. Copy it.
 

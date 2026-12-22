@@ -1,4 +1,4 @@
-// MetricTree Public API — free calculator endpoint for developers.
+// MetricsTree Public API — free calculator endpoint for developers.
 //
 // Usage:
 //   GET /api/calc?metric=ltv&aov=2500&freq=4&life=3

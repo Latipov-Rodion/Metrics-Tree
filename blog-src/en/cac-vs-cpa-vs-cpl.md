@@ -46,7 +46,7 @@ Check via conversion: lead → customer = 24 / 400 = 6%. $50 / 0.06 = $833 ✓
 
 The same funnel produces numbers from $50 to $1,500. They're all correct — they just answer different questions.
 
-How they compare with MetricTree's SaaS thresholds:
+How they compare with MetricsTree's SaaS thresholds:
 - CPL of **$50** — within the $20–$200 per MQL guideline.
 - CPA of **$250** per demo — above the $30–$150 guideline for trials/demos. The bottleneck is lead-to-demo conversion (20%).
 - In SaaS, CAC is judged by payback. With $150/month ARPA and 80% gross margin, CAC payback = 1,500 / (150 × 0.8) ≈ **12.5 months** — normal (6–18 months), but not excellent (<6 months).
@@ -74,7 +74,7 @@ On CPL, the second channel looks 2.5x better. On CAC it's 60% worse. If the mark
 
 ## Benchmarks by industry
 
-Guidelines from the industry thresholds in MetricTree's calculators:
+Guidelines from the industry thresholds in MetricsTree's calculators:
 
 | Industry | CPL | CPA | CAC |
 |----------|-----|-----|-----|

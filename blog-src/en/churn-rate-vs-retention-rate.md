@@ -52,7 +52,7 @@ NRR = (100,000 + 4,000 − 4,000 − 1,000) / 100,000 = **99%**
 What these numbers say:
 - Revenue churn (5%) is higher than customer churn (3%). The average churned customer paid $133/month versus $100 across the base: bigger accounts are leaving. Customer churn alone would hide that.
 - Upsells almost offset the losses, but NRR is still below 100%: without new sales, revenue shrinks.
-- By MetricTree's SaaS thresholds, 3% monthly churn is "poor" (>2%). Normal for SaaS is 0.5–2% per month, excellent is <0.5%. On the universal scale (<5% good) the same 3% would look fine — which is why you compare against your own industry.
+- By MetricsTree's SaaS thresholds, 3% monthly churn is "poor" (>2%). Normal for SaaS is 0.5–2% per month, excellent is <0.5%. On the universal scale (<5% good) the same 3% would look fine — which is why you compare against your own industry.
 
 ## Monthly churn × 12 ≠ annual churn
 
@@ -84,7 +84,7 @@ The same applies to revenue: GRR and NRR benchmarks are usually quoted annually.
 
 ## Benchmarks by industry
 
-Monthly customer churn by MetricTree's thresholds:
+Monthly customer churn by MetricsTree's thresholds:
 
 | Industry | Excellent | Normal | Poor |
 |----------|-----------|--------|------|

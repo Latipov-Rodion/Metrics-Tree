@@ -30,7 +30,7 @@ Asosiy nuqta — yangilarni ayiramiz. Aks holda sotuvlar yaxshi bo‘lgan oy mij
 
 Kogorta — bir kun yoki haftada kelgan foydalanuvchilar. D1, D7, D30, D90 ga qaraladi. Bu mobil ilovalar va mahsulot analitikasi uchun standart (Amplitude, Mixpanel, AppsFlyer shunday hisoblaydi).
 
-MetricTree kalkulyatori [/uz/retention](/uz/retention) asosiy variantni hisoblaydi: davr oxiridagi faollar / davr boshidagi kogorta foydalanuvchilari.
+MetricsTree kalkulyatori [/uz/retention](/uz/retention) asosiy variantni hisoblaydi: davr oxiridagi faollar / davr boshidagi kogorta foydalanuvchilari.
 
 ## Hisoblash misoli: SaaS
 
@@ -57,7 +57,7 @@ D30 = 6% — mobil ilovalar uchun **norma** (bozor bo‘yicha mediana taxminan 4
 
 ## Sohalar bo‘yicha retention normalari
 
-Quyidagi chegaralar MetricTree kalkulyatori soha tanlanganda ishlatadigan chegaralar bilan bir xil:
+Quyidagi chegaralar MetricsTree kalkulyatori soha tanlanganda ishlatadigan chegaralar bilan bir xil:
 
 | Soha | Nimani o‘lchaymiz | Yomon | Norma | Yaxshi |
 |-----------|-----------|-------|-------|--------|

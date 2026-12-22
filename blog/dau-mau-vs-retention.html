@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>DAU/MAU vs retention — что отслеживать, чтобы понять, возвращаются ли пользователи | MetricTree Blog</title>
+<title>DAU/MAU vs retention — что отслеживать, чтобы понять, возвращаются ли пользователи | MetricsTree Blog</title>
 <meta name="description" content="DAU/MAU показывает частоту использования, retention — сколько пользователей остаются со временем. Формулы, пример двух приложений с одинаковым DAU/MAU и разным удержанием, нормы и типичные ошибки.">
 <meta name="keywords" content="dau mau vs retention, stickiness vs retention, dau/mau или retention, липкость продукта, удержание пользователей, когортный retention, dau/mau формула">
 <link rel="canonical" href="https://metricstree.vercel.app/blog/dau-mau-vs-retention">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://metricstree.vercel.app/blog/dau-mau-vs-retention">
-<meta property="og:image" content="https://metricstree.vercel.app/og-image.png">
+<meta property="og:image" content="https://metricstree.vercel.app/blog-og/dau-mau-vs-retention.png">
 <meta property="article:published_time" content="2026-09-28">
 <meta property="article:author" content="Родион Латыпов">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="DAU/MAU vs retention — что отслеживать, чтобы понять, возвращаются ли пользователи">
-<meta name="twitter:image" content="https://metricstree.vercel.app/og-image.png">
+<meta name="twitter:image" content="https://metricstree.vercel.app/blog-og/dau-mau-vs-retention.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,14 +36,14 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MetricTree",
+    "name": "MetricsTree",
     "url": "https://metricstree.vercel.app",
     "logo": {
       "@type": "ImageObject",
       "url": "https://metricstree.vercel.app/og-image.png"
     }
   },
-  "image": "https://metricstree.vercel.app/og-image.png",
+  "image": "https://metricstree.vercel.app/blog-og/dau-mau-vs-retention.png",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://metricstree.vercel.app/blog/dau-mau-vs-retention"
@@ -90,12 +90,12 @@ em { color: var(--text-1); }
 .share-row a { background:transparent; padding: 0.3rem 0.7rem; border:1px solid var(--border); border-radius: 0.4rem; font-size: 0.85rem; }
 .share-row a:hover { border-color: var(--accent); }
 </style>
-<script src="/theme-sync.js?v=ec79991f" defer></script>
+<script src="/theme-sync.js?v=07aedc92" defer></script>
 <script src="/metrika.js?v=8c1d8a7e" defer></script>
 </head>
 <body>
 <nav class="nav">
-  <a href="/" class="brand"><span class="brand-mark"></span> MetricTree</a>
+  <a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a>
   <div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div>
 </nav>
 <article>
@@ -121,7 +121,7 @@ em { color: var(--text-1); }
 
 <p>Два мобильных приложения, у обоих в месяц:<br><ul><li>MAU: <strong>100 000</strong></li><li>Средний DAU: <strong>20 000</strong></li><li>Stickiness = 20 000 / 100 000 = <strong>20%</strong></li></ul></p>
 
-<p>По порогам MetricTree для мобильных приложений это норма (10–25%). Приложения выглядят одинаково. Теперь посмотрим на когорты:</p>
+<p>По порогам MetricsTree для мобильных приложений это норма (10–25%). Приложения выглядят одинаково. Теперь посмотрим на когорты:</p>
 
 <table><thead><tr><th>Приложение A</th><th>Приложение B</th></tr></thead><tbody><tr><td>Новых пользователей в месяц</td><td>40 000</td><td>10 000</td></tr><tr><td>Retention D30</td><td>4%</td><td>12%</td></tr><tr><td>Оценка D30 (mobile)</td><td>норма (3–8%)</td><td>хорошо (>8%)</td></tr></tbody></table>
 Приложение A держит DAU/MAU за счёт небольшого ядра активных пользователей, а каждый месяц почти полностью «прокручивает» новичков через платное привлечение. Из 40 000 новых через 30 дней остаются 1 600. Стоит сократить маркетинговый бюджет — и MAU начнёт быстро падать.
@@ -145,7 +145,7 @@ em { color: var(--text-1); }
 <table><thead><tr><th>DAU/MAU (stickiness)</th><th>Когортный retention</th></tr></thead><tbody><tr><td>Что измеряет</td><td>Частоту использования текущей аудитории</td><td>Долю оставшихся из пришедших</td></tr><tr><td>Единица анализа</td><td>Вся аудитория месяца</td><td>Когорта (группа по дате прихода)</td></tr><tr><td>Чувствительность к притоку новых</td><td>Высокая — новички размывают метрику</td><td>Нет — каждая когорта отдельно</td></tr><tr><td>Горизонт</td><td>Один месяц</td><td>D1, D7, D30, M3, M12…</td></tr><tr><td>Отвечает на вопрос</td><td>Стал ли продукт привычкой?</td><td>Нашёл ли продукт своих пользователей?</td></tr><tr><td>Где полезнее</td><td>Соцсети, мессенджеры, игры, рабочие инструменты</td><td>Любой продукт, особенно на этапе поиска PMF</td></tr></tbody></table>
 <h2>Нормы</h2>
 
-<p>Ориентиры из отраслевых порогов калькуляторов MetricTree:</p>
+<p>Ориентиры из отраслевых порогов калькуляторов MetricsTree:</p>
 
 <table><thead><tr><th>Индустрия</th><th>Stickiness (DAU/MAU)</th><th>Retention</th></tr></thead><tbody><tr><td><strong>Универсально</strong></td><td><10% плохо, 10–25% норма, >25% хорошо</td><td><30% плохо, 30–60% норма, >60% хорошо</td></tr><tr><td><strong>SaaS</strong></td><td><15% плохо, 15–30% норма, >30% хорошо, >50% отлично</td><td>D30 по логин-когортам: <70% плохо, 70–85% норма, >85% хорошо</td></tr><tr><td><strong>E-commerce</strong></td><td><3% плохо, 3–10% норма, >10% хорошо</td><td>повторная покупка за 90 дней: <20% плохо, 20–40% норма, >40% хорошо</td></tr><tr><td><strong>Мобильные приложения</strong></td><td><10% плохо, 10–25% норма, >25% хорошо, >40% отлично</td><td>D30: <3% плохо, 3–8% норма, >8% хорошо</td></tr><tr><td><strong>Медиа</strong></td><td><12% плохо, 12–30% норма, >30% хорошо</td><td><25% плохо, 25–50% норма, >50% хорошо</td></tr></tbody></table>
 Обратите внимание на e-commerce: DAU/MAU 5% для магазина — норма. Люди не покупают каждый день, и это не проблема продукта.
@@ -185,7 +185,7 @@ Retention всей базы смешивает старых лояльных и 
 
 <div class="embed-cta">
   <strong>🧮 Считай прямо здесь:</strong>
-  <iframe src="https://metricstree.vercel.app/retention?embed=1" width="100%" height="650" loading="lazy" title="MetricTree retention калькулятор"></iframe>
+  <iframe src="https://metricstree.vercel.app/retention?embed=1" width="100%" height="650" loading="lazy" title="MetricsTree retention калькулятор"></iframe>
   <p style="font-size:0.85rem;color:var(--text-3);margin-top:0.6rem;">Открыть в полной версии: <a href="https://metricstree.vercel.app/retention" target="_blank">https://metricstree.vercel.app/retention</a></p>
 </div>
 <div class="share-row">

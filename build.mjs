@@ -1,4 +1,4 @@
-// Per-metric static HTML generator for MetricTree.
+// Per-metric static HTML generator for MetricsTree.
 // Reads index.html and produces one HTML per metric with unique <title>,
 // <meta description>, OG tags, canonical URL, and a per-metric FAQ JSON-LD.
 // All generated files share the same JS bundle — only the head meta differs,
@@ -83,8 +83,8 @@ const METRIC_SOURCES = ['app.js', 'build.mjs', 'index.html'];
 const L10N = {
   en: {
     htmlLang: 'en', ogLocale: 'en_US', ogAlt: ['ru_RU', 'uz_UZ'],
-    imageAlt: 'MetricTree — calculator for 70 product metrics: LTV, CAC, MRR, NPS, Burn Multiple, Runway',
-    h1: 'MetricTree — Product Metrics Calculator',
+    imageAlt: 'MetricsTree — calculator for 70 product metrics: LTV, CAC, MRR, NPS, Burn Multiple, Runway',
+    h1: 'MetricsTree — Product Metrics Calculator',
     title: n => `${n} Calculator — formula, benchmarks & examples`,
     descTail: 'Free online calculator with industry benchmarks and interpretation.',
     formulaLabel: 'Formula',
@@ -99,16 +99,16 @@ const L10N = {
       ['Compare with the benchmark', () => 'Check the result against the industry benchmark and the interpretation shown next to it.'],
     ],
     home: {
-      title: 'MetricTree — Product Metrics Calculator: 70 metrics incl. LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
+      title: 'MetricsTree — Product Metrics Calculator: 70 metrics incl. LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
       desc: 'Free online calculator for 70 product metrics: LTV, CAC, MRR, ARR, churn rate, DAU, ROAS, NPS, Burn Multiple, Magic Number, Rule of 40 — with formulas, industry benchmarks and plain-language interpretation.',
-      ogTitle: 'MetricTree — Calculator for 70 product metrics: LTV, CAC, MRR, NRR, Burn Multiple',
-      twTitle: 'MetricTree — Product Metrics Calculator',
+      ogTitle: 'MetricsTree — Calculator for 70 product metrics: LTV, CAC, MRR, NRR, Burn Multiple',
+      twTitle: 'MetricsTree — Product Metrics Calculator',
     },
   },
   uz: {
     htmlLang: 'uz', ogLocale: 'uz_UZ', ogAlt: ['ru_RU', 'en_US'],
-    imageAlt: 'MetricTree — 70 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Runway',
-    h1: 'MetricTree — Mahsulot metrikalari kalkulyatori',
+    imageAlt: 'MetricsTree — 70 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Runway',
+    h1: 'MetricsTree — Mahsulot metrikalari kalkulyatori',
     title: n => `${n} kalkulyatori — formula va soha benchmarklari`,
     descTail: 'Soha benchmarklari va natija talqini bilan bepul onlayn kalkulyator.',
     formulaLabel: 'Formula',
@@ -123,10 +123,10 @@ const L10N = {
       ['Benchmark bilan solishtiring', () => 'Natijani soha benchmarki va yonidagi talqin bilan solishtiring.'],
     ],
     home: {
-      title: 'MetricTree — 70 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
+      title: 'MetricsTree — 70 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
       desc: 'Bepul onlayn kalkulyator: 70 ta mahsulot metrikasi — LTV, CAC, MRR, ARR, Churn, DAU, ROAS, NPS, Burn Multiple, Magic Number, Rule of 40. Formulalar, soha benchmarklari va natija talqini bilan.',
-      ogTitle: 'MetricTree — 70 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NRR, Burn Multiple',
-      twTitle: 'MetricTree — Mahsulot metrikalari kalkulyatori',
+      ogTitle: 'MetricsTree — 70 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NRR, Burn Multiple',
+      twTitle: 'MetricsTree — Mahsulot metrikalari kalkulyatori',
     },
   },
 };
@@ -640,7 +640,7 @@ function applyHead(html, { title, desc, url, lang }) {
     html = html.replace(/<meta property="og:image:alt" content="[^"]*">/, `<meta property="og:image:alt" content="${escAttr(L.imageAlt)}">`);
     // Russian keyword list; search engines ignore keywords, but a RU list on an EN page is noise.
     html = html.replace(/\n[ \t]*<meta name="keywords"[^>]*>/, '');
-    html = html.replace(/<h1( data-t="header\.h1")?>MetricTree — [^<]*<\/h1>/, (_, attr) => `<h1${attr || ''}>${esc(L.h1)}</h1>`);
+    html = html.replace(/<h1( data-t="header\.h1")?>MetricsTree — [^<]*<\/h1>/, (_, attr) => `<h1${attr || ''}>${esc(L.h1)}</h1>`);
     html = html.replace(/"inLanguage": "ru"/, `"inLanguage": "${lang}"`);
     // Footer "Blog" link → the localized blog index (/en/blog/, /uz/blog/).
     html = html.replace('<a href="/blog/">Blog</a>', `<a href="/${lang}/blog/">Blog</a>`);
@@ -660,7 +660,7 @@ function buildHtml(template, dataSrc, id, meta, lang = 'ru', i18n = null) {
   const loc = lang === 'ru' ? null : localizedMeta(dataSrc, id, lang, i18n);
   const urlFor = l => l === 'ru' ? `${SITE}/${id}` : `${SITE}/${l}/${id}`;
   const url = urlFor(lang);
-  const title = (loc ? loc.title : meta.title) + ' | MetricTree';
+  const title = (loc ? loc.title : meta.title) + ' | MetricsTree';
   const desc = loc ? loc.desc : meta.desc;
   // OG image — static PNG (Telegram/Slack/iMessage all render PNG).
   const ogImg = `${SITE}/og-image.png`;
@@ -717,12 +717,12 @@ function buildHtml(template, dataSrc, id, meta, lang = 'ru', i18n = null) {
     'totalTime': 'PT1M',
     'step': steps.map((s, i) => ({ '@type': 'HowToStep', 'position': i + 1, ...s })),
   };
-  // BreadcrumbList JSON-LD — gives Google a "MetricTree › <Metric>" trail in SERPs.
+  // BreadcrumbList JSON-LD — gives Google a "MetricsTree › <Metric>" trail in SERPs.
   const breadcrumbJson = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     'itemListElement': [
-      { '@type': 'ListItem', 'position': 1, 'name': 'MetricTree', 'item': lang === 'ru' ? `${SITE}/` : `${SITE}/${lang}` },
+      { '@type': 'ListItem', 'position': 1, 'name': 'MetricsTree', 'item': lang === 'ru' ? `${SITE}/` : `${SITE}/${lang}` },
       { '@type': 'ListItem', 'position': 2, 'name': loc ? loc.name : (SHORT_NAME[id] || metricName), 'item': url },
     ],
   };
@@ -932,8 +932,8 @@ function generateBenchmarksPage(dataSrc) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${count} продуктовых метрик: формулы и бенчмарки — шпаргалка | MetricTree</title>
-<meta name="description" content="Бесплатная PDF-шпаргалка: формулы и отраслевые пороги для ${count} продуктовых метрик (LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40 и др.). От MetricTree.">
+<title>${count} продуктовых метрик: формулы и бенчмарки — шпаргалка | MetricsTree</title>
+<meta name="description" content="Бесплатная PDF-шпаргалка: формулы и отраслевые пороги для ${count} продуктовых метрик (LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40 и др.). От MetricsTree.">
 <link rel="canonical" href="${SITE}/benchmarks">
 <style>
   :root { --ink:#0A0C0E; --muted:#5b6068; --line:#e3e6ea; --accent:#2A6DF4; }
@@ -968,7 +968,7 @@ function generateBenchmarksPage(dataSrc) {
 <body>
   <header>
     <h1>${count} продуктовых метрик: формулы и бенчмарки</h1>
-    <span class="sub">MetricTree · обновлено ${updated}</span>
+    <span class="sub">MetricsTree · обновлено ${updated}</span>
   </header>
   <div class="toolbar">
     <button class="print-btn" onclick="window.print()">🖨️ Сохранить в PDF / распечатать</button>
@@ -1052,7 +1052,7 @@ function generateLlmsTxt(dataSrc, i18n) {
     sales: 'AARRR — воронка', finance: 'Финансы и юнит-экономика', growth: 'Маркетинг и рост',
     qa: 'Качество (QA)', support: 'Поддержка и сервис' };
   const parts = [
-    '# MetricTree',
+    '# MetricsTree',
     '',
     `> Бесплатный онлайн-калькулятор ${count} продуктовых метрик (LTV, CAC, MRR, ARR, Churn, NRR, Runway, NPS и др.) ` +
       'с формулами, отраслевыми бенчмарками (SaaS, e-commerce, mobile, media) и интерпретацией результата. ' +
@@ -1100,7 +1100,7 @@ function generateLlmsFullTxt(dataSrc, i18n) {
     .filter(x => x.d && x.sec)
     .sort((a, b) => SECTION_ORDER.indexOf(a.sec.key) - SECTION_ORDER.indexOf(b.sec.key) || a.at - b.at);
   const out = [
-    '# MetricTree — полный справочник метрик',
+    '# MetricsTree — полный справочник метрик',
     '',
     `> ${ids.length} продуктовых, SaaS и финансовых метрик: формула, определение, отраслевая норма и ответы на частые вопросы. ` +
       `Источник: ${SITE_URL} (калькулятор на каждой странице). Краткий индекс: ${SITE_URL}/llms.txt.`,

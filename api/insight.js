@@ -1,4 +1,4 @@
-// MetricTree AI-диагностика — "Что чинить первым".
+// MetricsTree AI-диагностика — "Что чинить первым".
 //
 // POST /api/insight
 //   body: { metrics: { ltv_cac: 2.1, churn: 4, runway: 5, ... }, lang?: 'ru'|'en'|'uz' }

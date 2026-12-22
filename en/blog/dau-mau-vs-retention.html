@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>DAU/MAU vs retention — what to track to know if users come back | MetricTree Blog</title>
+<title>DAU/MAU vs retention — what to track to know if users come back | MetricsTree Blog</title>
 <meta name="description" content="DAU/MAU shows how often users engage; retention shows how many stay over time. Formulas, two apps with the same DAU/MAU and very different retention, benchmarks and common mistakes.">
 <meta name="keywords" content="dau mau vs retention, stickiness vs retention, dau/mau ratio, user retention, cohort retention, product stickiness, dau/mau formula, what to track">
 <link rel="canonical" href="https://metricstree.vercel.app/en/blog/dau-mau-vs-retention">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://metricstree.vercel.app/en/blog/dau-mau-vs-retention">
-<meta property="og:image" content="https://metricstree.vercel.app/og-image.png">
+<meta property="og:image" content="https://metricstree.vercel.app/blog-og/en/dau-mau-vs-retention.png">
 <meta property="article:published_time" content="2026-09-28">
 <meta property="article:author" content="Rodion Latipov">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="DAU/MAU vs retention — what to track to know if users come back">
-<meta name="twitter:image" content="https://metricstree.vercel.app/og-image.png">
+<meta name="twitter:image" content="https://metricstree.vercel.app/blog-og/en/dau-mau-vs-retention.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,14 +36,14 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MetricTree",
+    "name": "MetricsTree",
     "url": "https://metricstree.vercel.app",
     "logo": {
       "@type": "ImageObject",
       "url": "https://metricstree.vercel.app/og-image.png"
     }
   },
-  "image": "https://metricstree.vercel.app/og-image.png",
+  "image": "https://metricstree.vercel.app/blog-og/en/dau-mau-vs-retention.png",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://metricstree.vercel.app/en/blog/dau-mau-vs-retention"
@@ -90,12 +90,12 @@ em { color: var(--text-1); }
 .share-row a { background:transparent; padding: 0.3rem 0.7rem; border:1px solid var(--border); border-radius: 0.4rem; font-size: 0.85rem; }
 .share-row a:hover { border-color: var(--accent); }
 </style>
-<script src="/theme-sync.js?v=ec79991f" defer></script>
+<script src="/theme-sync.js?v=07aedc92" defer></script>
 <script src="/metrika.js?v=8c1d8a7e" defer></script>
 </head>
 <body>
 <nav class="nav">
-  <a href="/en" class="brand"><span class="brand-mark"></span> MetricTree</a>
+  <a href="/en" class="brand"><span class="brand-mark"></span> MetricsTree</a>
   <div><a href="/en/blog/">Blog</a> · <a href="/en">Calculator →</a></div>
 </nav>
 <article>
@@ -121,7 +121,7 @@ em { color: var(--text-1); }
 
 <p>Two mobile apps, each with, per month:<br><ul><li>MAU: <strong>100,000</strong></li><li>Average DAU: <strong>20,000</strong></li><li>Stickiness = 20,000 / 100,000 = <strong>20%</strong></li></ul></p>
 
-<p>By MetricTree's mobile thresholds that's normal (10–25%). The apps look identical. Now look at the cohorts:</p>
+<p>By MetricsTree's mobile thresholds that's normal (10–25%). The apps look identical. Now look at the cohorts:</p>
 
 <table><thead><tr><th>App A</th><th>App B</th></tr></thead><tbody><tr><td>New users per month</td><td>40,000</td><td>10,000</td></tr><tr><td>D30 retention</td><td>4%</td><td>12%</td></tr><tr><td>D30 rating (mobile)</td><td>normal (3–8%)</td><td>good (>8%)</td></tr></tbody></table>
 App A holds its DAU/MAU thanks to a small core of active users, while churning through almost all of its newcomers every month via paid acquisition. Of 40,000 new users, 1,600 remain after 30 days. Cut the marketing budget and MAU will start falling fast.
@@ -145,7 +145,7 @@ App A holds its DAU/MAU thanks to a small core of active users, while churning t
 <table><thead><tr><th>DAU/MAU (stickiness)</th><th>Cohort retention</th></tr></thead><tbody><tr><td>What it measures</td><td>How often the current audience engages</td><td>Share of arrivals who stayed</td></tr><tr><td>Unit of analysis</td><td>The month's whole audience</td><td>A cohort (group by sign-up date)</td></tr><tr><td>Sensitivity to new-user inflow</td><td>High — newcomers dilute it</td><td>None — each cohort is separate</td></tr><tr><td>Horizon</td><td>One month</td><td>D1, D7, D30, M3, M12…</td></tr><tr><td>Answers</td><td>Has the product become a habit?</td><td>Has the product found its users?</td></tr><tr><td>Most useful for</td><td>Social, messaging, games, work tools</td><td>Any product, especially while searching for PMF</td></tr></tbody></table>
 <h2>Benchmarks</h2>
 
-<p>Guidelines from the industry thresholds in MetricTree's calculators:</p>
+<p>Guidelines from the industry thresholds in MetricsTree's calculators:</p>
 
 <table><thead><tr><th>Industry</th><th>Stickiness (DAU/MAU)</th><th>Retention</th></tr></thead><tbody><tr><td><strong>Universal</strong></td><td><10% poor, 10–25% normal, >25% good</td><td><30% poor, 30–60% normal, >60% good</td></tr><tr><td><strong>SaaS</strong></td><td><15% poor, 15–30% normal, >30% good, >50% excellent</td><td>D30 by login cohorts: <70% poor, 70–85% normal, >85% good</td></tr><tr><td><strong>E-commerce</strong></td><td><3% poor, 3–10% normal, >10% good</td><td>repeat purchase within 90 days: <20% poor, 20–40% normal, >40% good</td></tr><tr><td><strong>Mobile apps</strong></td><td><10% poor, 10–25% normal, >25% good, >40% excellent</td><td>D30: <3% poor, 3–8% normal, >8% good</td></tr><tr><td><strong>Media</strong></td><td><12% poor, 12–30% normal, >30% good</td><td><25% poor, 25–50% normal, >50% good</td></tr></tbody></table>
 Note e-commerce: a 5% DAU/MAU is normal for a store. People don't shop every day, and that's not a product problem.
@@ -185,7 +185,7 @@ Work tools are barely used on weekends, which pushes DAU/MAU down. For B2B, coun
 
 <div class="embed-cta">
   <strong>🧮 Calculate it right here:</strong>
-  <iframe src="https://metricstree.vercel.app/retention?embed=1" width="100%" height="650" loading="lazy" title="MetricTree retention calculator"></iframe>
+  <iframe src="https://metricstree.vercel.app/retention?embed=1" width="100%" height="650" loading="lazy" title="MetricsTree retention calculator"></iframe>
   <p style="font-size:0.85rem;color:var(--text-3);margin-top:0.6rem;">Open the full version: <a href="https://metricstree.vercel.app/retention" target="_blank">https://metricstree.vercel.app/retention</a></p>
 </div>
 <div class="share-row">

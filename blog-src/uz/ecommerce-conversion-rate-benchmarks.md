@@ -54,7 +54,7 @@ Buyurtmalar = 8 000 × 0.35 = **2 800** → CR = **2.8%**, tushum = **$168 000**
 
 ## E-commerce uchun normalar
 
-MetricTree e-commerce sohasi uchun ishlatadigan chegaralar:
+MetricsTree e-commerce sohasi uchun ishlatadigan chegaralar:
 
 | Metrika | Yomon | Norma | Yaxshi |
 |---------|-------|-------|--------|

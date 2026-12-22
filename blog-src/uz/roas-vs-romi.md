@@ -66,7 +66,7 @@ Bu raqamni assortimentingiz uchun bir marta hisoblang va doim ko‘z oldingizda 
 
 ## Sohalar bo‘yicha ROAS normalari
 
-MetricTree [/uz/roas](/uz/roas) kalkulyatorining sohalar bo‘yicha chegaralari:
+MetricsTree [/uz/roas](/uz/roas) kalkulyatorining sohalar bo‘yicha chegaralari:
 
 | Soha | Yomon | Norma | Yaxshi |
 |-----------|-------|-------|--------|

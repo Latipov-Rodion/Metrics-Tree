@@ -54,7 +54,7 @@ B2B’da ARPPU mohiyatan ARPA’ga (akkauntning o‘rtacha cheki) teng va taxmin
 
 ## Sohalar bo‘yicha ARPU va ARPPU normalari
 
-Mo‘ljallar MetricTree kalkulyatorlarining sohalar bo‘yicha chegaralari bilan mos keladi:
+Mo‘ljallar MetricsTree kalkulyatorlarining sohalar bo‘yicha chegaralari bilan mos keladi:
 
 | Soha | ARPU (oyiga) | ARPPU |
 |-----------|----------------|-------|

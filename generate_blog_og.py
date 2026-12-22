@@ -59,7 +59,7 @@ def render(title, lang):
 
     d.rectangle([0, 0, 12, H], fill=ACCENT)                       # left accent stripe
     d.rounded_rectangle([pad, 64, pad + 30, 94], radius=7, fill=ACCENT)
-    d.text((pad + 44, 64), 'METRICTREE', fill=MUTED, font=font(28, True))
+    d.text((pad + 44, 64), 'METRICSTREE', fill=MUTED, font=font(28, True))
 
     size = 64 if len(title) <= 46 else 54 if len(title) <= 72 else 46
     fnt = font(size, True)

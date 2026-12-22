@@ -254,7 +254,7 @@ const TERMS = [
   { term: 'Stickiness', short: 'How often users return (DAU/MAU).', category: 'growth' },
   { term: 'Viral Coefficient', short: 'K-factor — invites per user.', category: 'growth' },
 
-  // === TECH (relevant to MetricTree audience) ===
+  // === TECH (relevant to MetricsTree audience) ===
   { term: 'API', short: 'Application Programming Interface.', category: 'tech' },
   { term: 'Backlog', short: 'Prioritized list of items to be worked on.', category: 'tech' },
   { term: 'CICD', short: 'Continuous Integration / Continuous Deployment.', category: 'tech' },
@@ -298,7 +298,7 @@ function buildHTML() {
   const jsonld = {
     '@context': 'https://schema.org',
     '@type': 'DefinedTermSet',
-    'name': 'MetricTree Glossary',
+    'name': 'MetricsTree Glossary',
     'description': `${totalCount}+ SaaS/PM/Finance terms for product teams`,
     'url': `${SITE}/glossary`,
     'hasDefinedTerm': TERMS.slice(0, 50).map(t => ({
@@ -335,7 +335,7 @@ function buildHTML() {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Glossary — ${totalCount}+ SaaS / Product / Finance терминов с примерами | MetricTree</title>
+<title>Glossary — ${totalCount}+ SaaS / Product / Finance терминов с примерами | MetricsTree</title>
 <meta name="description" content="Словарь ${totalCount}+ ключевых терминов SaaS, PM, finance, sales, marketing — ARR, NRR, Burn Multiple, CAC Payback, Magic Number, T2D3, и др. Каждый термин ссылается на калькулятор или объяснение.">
 <link rel="canonical" href="${SITE}/glossary">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -385,7 +385,7 @@ h1{font-size:2.2rem;line-height:1.2;margin:.5rem 0 .5rem;letter-spacing:-.02em}
 </style>
 </head>
 <body>
-<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricTree</a><div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div></nav>
+<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a><div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div></nav>
 <main class="wrap">
 <h1>📚 Glossary</h1>
 <p class="lede">Словарь ключевых терминов SaaS, product-management, финансов, sales, маркетинга. Каждый термин — определение + пример + прямая ссылка на калькулятор если применимо.</p>

@@ -148,8 +148,8 @@ window.I18N_UI = {
     'templates.subtitle': 'Pick a template — all metrics will be filled with realistic values',
     'templates.metrics_count': 'Fills ',
     'templates.metrics_count_suffix': ' metrics',
-    'about.title': 'About MetricTree',
-    'about.intro': 'MetricTree is a free online calculator of 70 product metrics for product managers, marketers, analysts, and founders. Compute LTV, CAC, MRR, ARR, Churn Rate, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity and more — with formulas, industry benchmarks, and result interpretation.',
+    'about.title': 'About MetricsTree',
+    'about.intro': 'MetricsTree is a free online calculator of 70 product metrics for product managers, marketers, analysts, and founders. Compute LTV, CAC, MRR, ARR, Churn Rate, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity and more — with formulas, industry benchmarks, and result interpretation.',
     'about.h_sections': 'Metrics by section',
     'about.h_features': 'Features',
     'about.h_faq': 'Frequently asked questions',
@@ -212,7 +212,7 @@ window.I18N_UI = {
     'cheatsheet.cta': 'Get the PDF →',
     'cheatsheet.success': '✓ Done!',
     'cheatsheet.open': 'Open the cheat sheet and save as PDF →',
-    'header.h1': 'MetricTree — Product Metrics Calculator',
+    'header.h1': 'MetricsTree — Product Metrics Calculator',
     'skip.to_calc': 'Skip to calculator',
     'btn.tree': 'Metric Tree',
     'btn.unit': 'Unit economics',
@@ -233,7 +233,7 @@ window.I18N_UI = {
     'list.has_values': 'Has saved values',
     'section.total_tt': '{n} metrics in this section',
     'section.filled_tt': '{a} of {b} filled',
-    'pricing.title': '💎 MetricTree Plans',
+    'pricing.title': '💎 MetricsTree Plans',
     'pricing.subtitle': 'The current calculator is free forever. Pro and Team are for teams and advanced scenarios. We are building a waitlist now — leave your email to get early access + 50% off the first year.',
     'pricing.tier_free': 'Free',
     'pricing.tier_pro': 'Pro',
@@ -261,7 +261,7 @@ window.I18N_UI = {
     'pricing.f_unlimited_snaps': '✓ Unlimited snapshots',
     'pricing.f_pdf': '✓ <strong>PDF multi-metric reports</strong> (board / investor)',
     'pricing.f_brand_embed': '✓ <strong>Custom-branded embed</strong> (your logo / color)',
-    'pricing.f_no_watermark': '✓ No MetricTree watermark in embed',
+    'pricing.f_no_watermark': '✓ No MetricsTree watermark in embed',
     'pricing.f_api_1k': '✓ API 1,000 calls/mo',
     'pricing.f_email_digest': '✓ Weekly email digest of your metrics',
     'pricing.f_forecast': '✓ Forecast charts on What-If (6/12 mo)',
@@ -278,12 +278,12 @@ window.I18N_UI = {
     'waitlist.submit': 'Subscribe to waitlist',
     'waitlist.success': '✓ Thanks! Email will arrive 7 days before launch.',
     'toast.link_copied': '🔗 Link copied',
-    'share.text': 'My {name} = {value}{verdict} — calculated with MetricTree',
-    'share.text_empty': '{name} — calculate yours with MetricTree',
+    'share.text': 'My {name} = {value}{verdict} — calculated with MetricsTree',
+    'share.text_empty': '{name} — calculate yours with MetricsTree',
     'verdict.good': 'good',
     'verdict.warn': 'average',
     'verdict.bad': 'poor',
-    'postcalc.text': '🧮 Free review of your numbers: the author of MetricTree will look at your calculation and suggest 1-2 growth levers.',
+    'postcalc.text': '🧮 Free review of your numbers: the author of MetricsTree will look at your calculation and suggest 1-2 growth levers.',
     'postcalc.open': 'Request a review',
     'postcalc.dismiss': 'Dismiss',
     'postcalc.placeholder': 'you@company.com',
@@ -434,8 +434,8 @@ window.I18N_UI = {
     'templates.subtitle': 'Shablonni tanlang — barcha metrikalar real qiymatlar bilan to‘ldiriladi',
     'templates.metrics_count': 'To‘ldiradi: ',
     'templates.metrics_count_suffix': ' ta metrika',
-    'about.title': 'MetricTree haqida',
-    'about.intro': 'MetricTree — bu mahsulot menejerlari, marketologlar, analitiklar va asoschilar uchun 70 ta mahsulot metrikasini hisoblovchi bepul onlayn kalkulyator. LTV, CAC, MRR, ARR, Churn, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity va boshqalarni formulalar, soha bencharklari va natija talqini bilan hisoblang.',
+    'about.title': 'MetricsTree haqida',
+    'about.intro': 'MetricsTree — bu mahsulot menejerlari, marketologlar, analitiklar va asoschilar uchun 70 ta mahsulot metrikasini hisoblovchi bepul onlayn kalkulyator. LTV, CAC, MRR, ARR, Churn, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity va boshqalarni formulalar, soha bencharklari va natija talqini bilan hisoblang.',
     'about.h_sections': 'Bo‘limlar bo‘yicha metrikalar',
     'about.h_features': 'Imkoniyatlar',
     'about.h_faq': 'Tez-tez beriladigan savollar',
@@ -498,7 +498,7 @@ window.I18N_UI = {
     'cheatsheet.cta': 'PDF ni olish →',
     'cheatsheet.success': '✓ Tayyor!',
     'cheatsheet.open': 'Shpargalkani ochib, PDF sifatida saqlang →',
-    'header.h1': 'MetricTree — Mahsulot metrikalari kalkulyatori',
+    'header.h1': 'MetricsTree — Mahsulot metrikalari kalkulyatori',
     'skip.to_calc': 'Kalkulyatorga o‘tish',
     'btn.tree': 'Metrikalar daraxti',
     'btn.unit': 'Unit-iqtisodiyot',
@@ -519,7 +519,7 @@ window.I18N_UI = {
     'list.has_values': 'Saqlangan qiymatlar bor',
     'section.total_tt': 'Bo‘limda {n} ta metrika',
     'section.filled_tt': '{b} tadan {a} tasi to‘ldirilgan',
-    'pricing.title': '💎 MetricTree tariflari',
+    'pricing.title': '💎 MetricsTree tariflari',
     'pricing.subtitle': 'Joriy kalkulyator abadiy bepul. Pro va Team — jamoalar va ilg‘or stsenariylar uchun. Hozir waitlist yig‘moqdamiz — birinchi yilga -50% chegirma uchun email qoldiring.',
     'pricing.tier_free': 'Free',
     'pricing.tier_pro': 'Pro',
@@ -547,7 +547,7 @@ window.I18N_UI = {
     'pricing.f_unlimited_snaps': '✓ Cheksiz snapshotlar',
     'pricing.f_pdf': '✓ <strong>PDF ko\'p-metrikali hisobotlar</strong> (board / investor)',
     'pricing.f_brand_embed': '✓ <strong>Brendli embed</strong> (sizning logo/rang)',
-    'pricing.f_no_watermark': '✓ Embed da MetricTree watermark siz',
+    'pricing.f_no_watermark': '✓ Embed da MetricsTree watermark siz',
     'pricing.f_api_1k': '✓ API 1,000 call/oy',
     'pricing.f_email_digest': '✓ Sizning metrikalaringiz bo‘yicha haftalik email digest',
     'pricing.f_forecast': '✓ What-If da forecast grafiklar (6/12 oy)',
@@ -564,12 +564,12 @@ window.I18N_UI = {
     'waitlist.submit': 'Waitlist ga obuna bo\'lish',
     'waitlist.success': '✓ Rahmat! Email reliz oldidan 7 kun avval keladi.',
     'toast.link_copied': '🔗 Havola nusxalandi',
-    'share.text': 'Mening {name} = {value}{verdict} — MetricTree’da hisoblandi',
-    'share.text_empty': '{name} — o‘zingiznikini MetricTree’da hisoblang',
+    'share.text': 'Mening {name} = {value}{verdict} — MetricsTree’da hisoblandi',
+    'share.text_empty': '{name} — o‘zingiznikini MetricsTree’da hisoblang',
     'verdict.good': 'yaxshi',
     'verdict.warn': 'o‘rtacha',
     'verdict.bad': 'yomon',
-    'postcalc.text': '🧮 Raqamlaringizni bepul tahlil qilish: MetricTree muallifi hisobingizni ko‘rib, o‘sishning 1-2 dastagini taklif qiladi.',
+    'postcalc.text': '🧮 Raqamlaringizni bepul tahlil qilish: MetricsTree muallifi hisobingizni ko‘rib, o‘sishning 1-2 dastagini taklif qiladi.',
     'postcalc.open': 'Tahlil so‘rash',
     'postcalc.dismiss': 'Yopish',
     'postcalc.placeholder': 'siz@kompaniya.uz',
@@ -4945,10 +4945,10 @@ window._tGoal = function(ruText) {
             const i18n = lang && window.I18N_M && window.I18N_M[m] && window.I18N_M[m][lang];
             const name = (i18n && i18n.name) || (cm && cm.id === m ? cm.name : m);
             const pageUrl = `https://metricstree.vercel.app${lang ? '/' + lang : ''}/${m}`;
-            const anchor = lang === 'en' ? `${name} calculator by MetricTree`
-                : lang === 'uz' ? `${name} kalkulyatori — MetricTree`
-                : `Калькулятор ${name} — MetricTree`;
-            const iframe = `<iframe src="${embedUrl}" width="100%" height="640" style="border:1px solid #ddd;border-radius:8px;" loading="lazy" title="MetricTree — ${m}"></iframe>\n<p style="font-size:12px;margin:4px 0 0;"><a href="${pageUrl}">${anchor}</a></p>`;
+            const anchor = lang === 'en' ? `${name} calculator by MetricsTree`
+                : lang === 'uz' ? `${name} kalkulyatori — MetricsTree`
+                : `Калькулятор ${name} — MetricsTree`;
+            const iframe = `<iframe src="${embedUrl}" width="100%" height="640" style="border:1px solid #ddd;border-radius:8px;" loading="lazy" title="MetricsTree — ${m}"></iframe>\n<p style="font-size:12px;margin:4px 0 0;"><a href="${pageUrl}">${anchor}</a></p>`;
             const onOk = () => showToast('🔗 Embed-код скопирован', 'success');
             if (window.track) window.track('embed_copy', { metric: m });
             navigator.clipboard.writeText(iframe).then(onOk).catch(() => {
@@ -5423,7 +5423,7 @@ window._tGoal = function(ruText) {
     // ---- TWITTER / LINKEDIN SHARE ----
     // Compose a tweet/post containing metric name + computed value + insight + link,
     // then open the native share dialog in a new tab. Pre-filled = viral.
-    // «Мой LTV:CAC = 3.40 (хорошо) — посчитано в MetricTree». Short on purpose: the full
+    // «Мой LTV:CAC = 3.40 (хорошо) — посчитано в MetricsTree». Short on purpose: the full
     // insight sentence made tweets truncate before the link.
     function _composeShareText() {
         const metric = getCurrentMetric();
@@ -5431,10 +5431,10 @@ window._tGoal = function(ruText) {
         const name = tm(metric.id, 'name', metric.name);
         const shown = resultBlock && resultBlock.style.display !== 'none';
         const result = shown ? (resultValue.textContent || '').replace(/\s+/g, ' ').trim() : '';
-        if (!result) return t('share.text_empty', '{name} — посчитайте свой в MetricTree').replace('{name}', name);
+        if (!result) return t('share.text_empty', '{name} — посчитайте свой в MetricsTree').replace('{name}', name);
         const VERDICT_RU = { good: 'хорошо', warn: 'средне', bad: 'плохо' };
         const verdict = lastVerdict ? ' (' + t('verdict.' + lastVerdict, VERDICT_RU[lastVerdict]) + ')' : '';
-        return t('share.text', 'Мой {name} = {value}{verdict} — посчитано в MetricTree')
+        return t('share.text', 'Мой {name} = {value}{verdict} — посчитано в MetricsTree')
             .replace('{name}', name).replace('{value}', result).replace('{verdict}', verdict);
     }
     function _openShareWindow(url) {
@@ -7796,7 +7796,7 @@ window._tGoal = function(ruText) {
         } catch (e) {}
     }
     function openMailtoFallback(source, formData) {
-        const subject = encodeURIComponent(`MetricTree ${source} signup`);
+        const subject = encodeURIComponent(`MetricsTree ${source} signup`);
         const lines = [];
         formData.forEach((v, k) => { if (k && !k.startsWith('_')) lines.push(`${k}: ${v}`); });
         lines.push('', `source: ${source}`, `URL: ${window.location.href}`);
