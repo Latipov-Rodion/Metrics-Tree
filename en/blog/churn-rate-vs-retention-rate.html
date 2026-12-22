@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Churn rate vs retention rate — customer churn vs revenue churn and what to track | MetricTree Blog</title>
+<title>Churn rate vs retention rate — customer churn vs revenue churn and what to track | MetricsTree Blog</title>
 <meta name="description" content="Churn and retention aren't just 100% minus each other. Customer churn, revenue churn, GRR and NRR on one example, how monthly churn compounds into annual, industry benchmarks and common mistakes.">
 <meta name="keywords" content="churn vs retention, churn rate vs retention rate, customer churn vs revenue churn, revenue churn, customer retention rate formula, churn rate formula, monthly vs annual churn">
 <link rel="canonical" href="https://metricstree.vercel.app/en/blog/churn-rate-vs-retention-rate">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://metricstree.vercel.app/en/blog/churn-rate-vs-retention-rate">
-<meta property="og:image" content="https://metricstree.vercel.app/og-image.png">
+<meta property="og:image" content="https://metricstree.vercel.app/blog-og/en/churn-rate-vs-retention-rate.png">
 <meta property="article:published_time" content="2026-09-27">
 <meta property="article:author" content="Rodion Latipov">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Churn rate vs retention rate — customer churn vs revenue churn and what to track">
-<meta name="twitter:image" content="https://metricstree.vercel.app/og-image.png">
+<meta name="twitter:image" content="https://metricstree.vercel.app/blog-og/en/churn-rate-vs-retention-rate.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,14 +36,14 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MetricTree",
+    "name": "MetricsTree",
     "url": "https://metricstree.vercel.app",
     "logo": {
       "@type": "ImageObject",
       "url": "https://metricstree.vercel.app/og-image.png"
     }
   },
-  "image": "https://metricstree.vercel.app/og-image.png",
+  "image": "https://metricstree.vercel.app/blog-og/en/churn-rate-vs-retention-rate.png",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://metricstree.vercel.app/en/blog/churn-rate-vs-retention-rate"
@@ -90,12 +90,12 @@ em { color: var(--text-1); }
 .share-row a { background:transparent; padding: 0.3rem 0.7rem; border:1px solid var(--border); border-radius: 0.4rem; font-size: 0.85rem; }
 .share-row a:hover { border-color: var(--accent); }
 </style>
-<script src="/theme-sync.js?v=ec79991f" defer></script>
+<script src="/theme-sync.js?v=07aedc92" defer></script>
 <script src="/metrika.js?v=8c1d8a7e" defer></script>
 </head>
 <body>
 <nav class="nav">
-  <a href="/en" class="brand"><span class="brand-mark"></span> MetricTree</a>
+  <a href="/en" class="brand"><span class="brand-mark"></span> MetricsTree</a>
   <div><a href="/en/blog/">Blog</a> · <a href="/en">Calculator →</a></div>
 </nav>
 <article>
@@ -135,7 +135,7 @@ em { color: var(--text-1); }
 
 <p>Customer churn = 30 / 1,000 = <strong>3%</strong><br>CRR = (1,030 − 60) / 1,000 = <strong>97%</strong><br>"Naive" retention = 1,030 / 1,000 = 103% — wrong: new customers are hiding inside it<br>Gross revenue churn = (4,000 + 1,000) / 100,000 = <strong>5%</strong> → GRR = <strong>95%</strong><br>NRR = (100,000 + 4,000 − 4,000 − 1,000) / 100,000 = <strong>99%</strong></p>
 
-<p>What these numbers say:<br><ul><li>Revenue churn (5%) is higher than customer churn (3%). The average churned customer paid $133/month versus $100 across the base: bigger accounts are leaving. Customer churn alone would hide that.</li><li>Upsells almost offset the losses, but NRR is still below 100%: without new sales, revenue shrinks.</li><li>By MetricTree's SaaS thresholds, 3% monthly churn is "poor" (>2%). Normal for SaaS is 0.5–2% per month, excellent is <0.5%. On the universal scale (<5% good) the same 3% would look fine — which is why you compare against your own industry.</li></ul></p>
+<p>What these numbers say:<br><ul><li>Revenue churn (5%) is higher than customer churn (3%). The average churned customer paid $133/month versus $100 across the base: bigger accounts are leaving. Customer churn alone would hide that.</li><li>Upsells almost offset the losses, but NRR is still below 100%: without new sales, revenue shrinks.</li><li>By MetricsTree's SaaS thresholds, 3% monthly churn is "poor" (>2%). Normal for SaaS is 0.5–2% per month, excellent is <0.5%. On the universal scale (<5% good) the same 3% would look fine — which is why you compare against your own industry.</li></ul></p>
 
 <h2>Monthly churn × 12 ≠ annual churn</h2>
 
@@ -153,7 +153,7 @@ In our example, 97% per month is under 70% per year. Average customer lifetime �
 <table><thead><tr><th>Metric</th><th>What it measures</th><th>Can exceed 100%?</th><th>Used for</th></tr></thead><tbody><tr><td>Customer churn</td><td>Share of customers lost</td><td>No</td><td>Health of the base, LTV</td></tr><tr><td>Customer retention (CRR)</td><td>Share of customers kept</td><td>No (if new customers are excluded)</td><td>The same, framed positively</td></tr><tr><td>Gross revenue churn / GRR</td><td>Revenue lost, excluding upsells</td><td>GRR — no</td><td>Product and retention quality in money</td></tr><tr><td>NRR</td><td>Revenue from the base including upsells</td><td>Yes</td><td>Growth without new sales, SaaS valuation</td></tr><tr><td>Cohort retention</td><td>Cohort activity after N days</td><td>No</td><td>Product, onboarding, habit</td></tr></tbody></table>
 <h2>Benchmarks by industry</h2>
 
-<p>Monthly customer churn by MetricTree's thresholds:</p>
+<p>Monthly customer churn by MetricsTree's thresholds:</p>
 
 <table><thead><tr><th>Industry</th><th>Excellent</th><th>Normal</th><th>Poor</th></tr></thead><tbody><tr><td><strong>SaaS</strong></td><td><0.5%</td><td>0.5–2%</td><td>>2%</td></tr><tr><td><strong>E-commerce</strong></td><td><3%</td><td>3–8%</td><td>>8%</td></tr><tr><td><strong>Mobile apps</strong></td><td><5%</td><td>5–15%</td><td>>15%</td></tr><tr><td><strong>Media</strong></td><td><2%</td><td>2–7%</td><td>>7%</td></tr></tbody></table>
 GRR for SaaS: <85% poor, 85–95% normal, >95% good, >97% excellent. NRR for SaaS: <90% poor, 90–100% normal, 100–120% good, >130% excellent.
@@ -195,7 +195,7 @@ A customer on an annual contract who switched off auto-renewal is still paying. 
 
 <div class="embed-cta">
   <strong>🧮 Calculate it right here:</strong>
-  <iframe src="https://metricstree.vercel.app/churn?embed=1" width="100%" height="650" loading="lazy" title="MetricTree churn calculator"></iframe>
+  <iframe src="https://metricstree.vercel.app/churn?embed=1" width="100%" height="650" loading="lazy" title="MetricsTree churn calculator"></iframe>
   <p style="font-size:0.85rem;color:var(--text-3);margin-top:0.6rem;">Open the full version: <a href="https://metricstree.vercel.app/churn" target="_blank">https://metricstree.vercel.app/churn</a></p>
 </div>
 <div class="share-row">

@@ -54,7 +54,7 @@ Orders = 8,000 × 0.35 = **2,800** → CR = **2.8%**, revenue = **$168,000** (+$
 
 ## E-commerce benchmarks
 
-The thresholds MetricTree uses for the e-commerce industry:
+The thresholds MetricsTree uses for the e-commerce industry:
 
 | Metric | Poor | Normal | Good |
 |--------|------|--------|------|

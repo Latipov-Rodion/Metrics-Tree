@@ -1,4 +1,4 @@
-// ab-test.js — lightweight A/B testing for MetricTree.
+// ab-test.js — lightweight A/B testing for MetricsTree.
 //
 // Usage in HTML:
 //   <script src="/ab-test.js" defer></script>

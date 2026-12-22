@@ -1,4 +1,4 @@
-// MetricTree lead-capture endpoint.
+// MetricsTree lead-capture endpoint.
 //
 // Receives form submissions (waitlist, newsletter) from the client and dispatches:
 //   1. Telegram message to admin chat (instant push notification on Rodion's phone)
@@ -36,7 +36,7 @@ function truncate(s, max = MAX_FIELD_LEN) {
 
 async function sendTelegram(token, chatId, lead) {
   const lines = [
-    `<b>🎯 MetricTree lead — ${escapeHtml(lead.source || 'unknown')}</b>`,
+    `<b>🎯 MetricsTree lead — ${escapeHtml(lead.source || 'unknown')}</b>`,
     ``,
     lead.email ? `📧 <b>Email:</b> <code>${escapeHtml(lead.email)}</code>` : null,
     lead.tier ? `💎 <b>Tier:</b> ${escapeHtml(lead.tier)}` : null,
@@ -69,7 +69,7 @@ async function sendResend(apiKey, from, to, lead) {
   const subjectKind = lead.tier
     ? `${lead.tier.toUpperCase()} waitlist`
     : (lead.source || 'newsletter');
-  const subject = `🎯 MetricTree lead — ${subjectKind} — ${lead.email || '(no email)'}`;
+  const subject = `🎯 MetricsTree lead — ${subjectKind} — ${lead.email || '(no email)'}`;
 
   const rows = Object.entries(lead)
     .filter(([k]) => !k.startsWith('_'))
@@ -78,7 +78,7 @@ async function sendResend(apiKey, from, to, lead) {
 
   const html = `<!doctype html>
 <html><body style="font-family:system-ui,-apple-system,sans-serif;line-height:1.5;color:#111;">
-  <h2 style="margin:0 0 8px;">New MetricTree lead</h2>
+  <h2 style="margin:0 0 8px;">New MetricsTree lead</h2>
   <p style="color:#666;margin:0 0 16px;">Captured ${new Date().toISOString()}</p>
   <table style="border-collapse:collapse;font-size:14px;">${rows}</table>
 </body></html>`;

@@ -37,7 +37,7 @@ A commonly cited market rule of thumb for a SaaS Series A is roughly $1–2M ARR
 | **Gross margin** | (Revenue − COGS) / Revenue | <60% poor, 60–75% normal, 75–85% good, >85% excellent |
 | **Runway** | Cash / monthly net burn | Seed: 18–24 months is normal; Series A+: >18 months |
 
-These are the same thresholds the MetricTree calculators use for the SaaS industry. At later stages add the **Rule of 40** (growth + margin ≥ 40%) — [/en/ruleOf40](/en/ruleOf40).
+These are the same thresholds the MetricsTree calculators use for the SaaS industry. At later stages add the **Rule of 40** (growth + margin ≥ 40%) — [/en/ruleOf40](/en/ruleOf40).
 
 The Burn Multiple scale is David Sacks' framework (Craft Ventures) that became standard after 2020. For growth trajectory, investors often reference **T2D3** (Neeraj Agrawal, Battery Ventures): triple ARR two years in a row, then double it for three.
 

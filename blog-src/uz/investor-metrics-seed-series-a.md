@@ -37,7 +37,7 @@ SaaS’da Series A uchun tez-tez tilga olinadigan bozor mo‘ljali — tez o‘s
 | **Yalpi marja** | (Tushum − COGS) / Tushum | <60% yomon, 60–75% norma, 75–85% yaxshi, >85% a’lo |
 | **Runway** | Cash / oylik Net Burn | Seed: 18–24 oy — norma; Series A+: >18 oy |
 
-Bular MetricTree kalkulyatori SaaS sohasi uchun ishlatadigan chegaralarning o‘zi. Keyingi bosqichlarda ularga **Rule of 40** (o‘sish + marja ≥ 40%) qo‘shiladi — [/uz/ruleOf40](/uz/ruleOf40).
+Bular MetricsTree kalkulyatori SaaS sohasi uchun ishlatadigan chegaralarning o‘zi. Keyingi bosqichlarda ularga **Rule of 40** (o‘sish + marja ≥ 40%) qo‘shiladi — [/uz/ruleOf40](/uz/ruleOf40).
 
 Burn Multiple shkalasi — Devid Saksning (Craft Ventures) freymvorki, 2020-yildan keyin standartga aylangan. O‘sish traektoriyasi uchun investorlar ko‘pincha **T2D3** ni eslashadi (Niraj Agraval, Battery Ventures): ARR’ni ketma-ket ikki yil uch baravar oshirish, keyin uch yil ikki baravar.
 

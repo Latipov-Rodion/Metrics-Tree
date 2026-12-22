@@ -42,13 +42,13 @@ const LANGS = {
     metaBy: 'автор:',
     embedHeading: '🧮 Считай прямо здесь:',
     embedOpenFull: 'Открыть в полной версии:',
-    iframeTitle: (id) => `MetricTree ${id} калькулятор`,
+    iframeTitle: (id) => `MetricsTree ${id} калькулятор`,
     shareLabel: 'Поделиться:',
     footerAllPosts: 'Все посты',
     footerCalc: 'Калькулятор',
-    indexTitle: 'Blog — MetricTree | Гайды по продуктовым метрикам',
+    indexTitle: 'Blog — MetricsTree | Гайды по продуктовым метрикам',
     indexDesc: 'Гайды и разборы продуктовых метрик: Burn Multiple, Rule of 40, LTV:CAC, NRR, MRR growth — формулы, бенчмарки, рекомендации.',
-    indexOgTitle: 'MetricTree Blog — Гайды по продуктовым метрикам',
+    indexOgTitle: 'MetricsTree Blog — Гайды по продуктовым метрикам',
     indexOgDesc: 'Разборы LTV:CAC, Burn Multiple, Rule of 40, NRR и других SaaS-метрик. С формулами, бенчмарками, real-world примерами.',
     indexH1: 'Blog',
     indexLede: 'Глубокие гайды по продуктовым метрикам: формулы, отраслевые бенчмарки, real-world применение. Каждый пост включает интерактивный калькулятор.',
@@ -65,13 +65,13 @@ const LANGS = {
     metaBy: 'by',
     embedHeading: '🧮 Calculate it right here:',
     embedOpenFull: 'Open the full version:',
-    iframeTitle: (id) => `MetricTree ${id} calculator`,
+    iframeTitle: (id) => `MetricsTree ${id} calculator`,
     shareLabel: 'Share:',
     footerAllPosts: 'All posts',
     footerCalc: 'Calculator',
-    indexTitle: 'Blog — MetricTree | Product metrics guides',
+    indexTitle: 'Blog — MetricsTree | Product metrics guides',
     indexDesc: 'Guides and breakdowns of product metrics: Burn Multiple, Rule of 40, LTV:CAC, NRR, MRR growth — formulas, benchmarks, recommendations.',
-    indexOgTitle: 'MetricTree Blog — Product metrics guides',
+    indexOgTitle: 'MetricsTree Blog — Product metrics guides',
     indexOgDesc: 'Breakdowns of LTV:CAC, Burn Multiple, Rule of 40, NRR and other SaaS metrics. With formulas, benchmarks and real-world examples.',
     indexH1: 'Blog',
     indexLede: 'In-depth product metrics guides: formulas, industry benchmarks, real-world application. Every post includes an interactive calculator.',
@@ -89,13 +89,13 @@ const LANGS = {
     metaBy: 'muallif:',
     embedHeading: '🧮 Shu yerning o‘zida hisoblang:',
     embedOpenFull: 'To‘liq versiyasini ochish:',
-    iframeTitle: (id) => `MetricTree ${id} kalkulyatori`,
+    iframeTitle: (id) => `MetricsTree ${id} kalkulyatori`,
     shareLabel: 'Ulashish:',
     footerAllPosts: 'Barcha maqolalar',
     footerCalc: 'Kalkulyator',
-    indexTitle: 'Blog — MetricTree | Mahsulot metrikalari bo‘yicha qo‘llanmalar',
+    indexTitle: 'Blog — MetricsTree | Mahsulot metrikalari bo‘yicha qo‘llanmalar',
     indexDesc: 'Mahsulot va SaaS metrikalari bo‘yicha qo‘llanmalar o‘zbek tilida: LTV, CAC, churn, NPS, retention, ROAS, runway, Burn Multiple, Rule of 40 — formulalar, benchmarklar, tavsiyalar.',
-    indexOgTitle: 'MetricTree Blog — Mahsulot metrikalari o‘zbek tilida',
+    indexOgTitle: 'MetricsTree Blog — Mahsulot metrikalari o‘zbek tilida',
     indexOgDesc: 'LTV:CAC, churn, NPS, retention, Burn Multiple, Rule of 40 va boshqa SaaS metrikalari tahlili. Formulalar, benchmarklar va real misollar bilan.',
     indexH1: 'Blog',
     indexLede: 'Mahsulot metrikalari bo‘yicha chuqur qo‘llanmalar: formulalar, soha benchmarklari, amaliy qo‘llash. Har bir maqolada interaktiv kalkulyator bor.',
@@ -184,7 +184,7 @@ const TEMPLATE = (meta, html, slug, lang, altLinks, ogImage) => {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>${meta.title} | MetricTree Blog</title>
+<title>${meta.title} | MetricsTree Blog</title>
 <meta name="description" content="${meta.description}">
 <meta name="keywords" content="${meta.keywords || ''}">
 <link rel="canonical" href="${url}">${altLinks}
@@ -208,7 +208,7 @@ ${JSON.stringify({
   description: meta.description,
   datePublished: meta.date,
   author: { '@type': 'Person', name: L.author, url: 'https://www.linkedin.com/in/rodion-latipov' },
-  publisher: { '@type': 'Organization', name: 'MetricTree', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/og-image.png` } },
+  publisher: { '@type': 'Organization', name: 'MetricsTree', url: SITE, logo: { '@type': 'ImageObject', url: `${SITE}/og-image.png` } },
   image: ogImage,
   mainEntityOfPage: { '@type': 'WebPage', '@id': url },
   keywords: meta.keywords,
@@ -257,7 +257,7 @@ em { color: var(--text-1); }
 </head>
 <body>
 <nav class="nav">
-  <a href="${L.homeHref}" class="brand"><span class="brand-mark"></span> MetricTree</a>
+  <a href="${L.homeHref}" class="brand"><span class="brand-mark"></span> MetricsTree</a>
   <div><a href="${L.blogHref}">Blog</a> · <a href="${L.homeHref}">${L.navCalc}</a></div>
 </nav>
 <article>
@@ -329,7 +329,7 @@ h1 { font-size: 2.2rem; margin: 0.5rem 0 0.5rem; letter-spacing:-0.02em; }
 </head>
 <body>
 <nav class="nav">
-  <a href="${L.homeHref}" class="brand"><span class="brand-mark"></span> MetricTree</a>
+  <a href="${L.homeHref}" class="brand"><span class="brand-mark"></span> MetricsTree</a>
   <div><a href="${L.homeHref}">${L.navCalc}</a></div>
 </nav>
 <main class="wrap">

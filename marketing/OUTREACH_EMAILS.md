@@ -1,6 +1,6 @@
 # Outreach Email Drafts — для тебя, копируй и отправляй
 
-30 готовых email-драфтов разделены на 4 группы. Все заточены под MetricTree и твой подкаст «PRO Финансы». Подмени `[имя]` и отправь.
+30 готовых email-драфтов разделены на 4 группы. Все заточены под MetricsTree и твой подкаст «PRO Финансы». Подмени `[имя]` и отправь.
 
 ---
 
@@ -12,7 +12,7 @@
 
 Hi Lenny,
 
-Big fan of the newsletter — your post on metrics-driven PM-ing finally got me to build the tool I always wanted: **MetricTree** — a free open-source calculator for 69 product metrics (LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40, Sales Velocity, Quick Ratio, etc.).
+Big fan of the newsletter — your post on metrics-driven PM-ing finally got me to build the tool I always wanted: **MetricsTree** — a free open-source calculator for 69 product metrics (LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40, Sales Velocity, Quick Ratio, etc.).
 
 What's different:
 - 69 metrics in one place (vs Profitwell's 6 free)
@@ -50,7 +50,7 @@ Includes goal mode (reverse-calc) + benchmarks + What-If sliders. Cited you as s
 
 Patrick,
 
-Long-time admirer of Profitwell's content. Was inspired to build a free open-source companion for the metrics you cover: **MetricTree** (https://metricstree.vercel.app/) — 69 metrics, no signup, embed mode, Goal mode for reverse calculations.
+Long-time admirer of Profitwell's content. Was inspired to build a free open-source companion for the metrics you cover: **MetricsTree** (https://metricstree.vercel.app/) — 69 metrics, no signup, embed mode, Goal mode for reverse calculations.
 
 Positioned as «when ProfitWell is overkill» — for fast calculations during pitch prep, board-decks, scenario modeling. Most users won't have Stripe data ready (pre-revenue, advisory, learning).
 
@@ -85,7 +85,7 @@ Rodion
 
 Hiten,
 
-Built **MetricTree** — free open-source calculator for 69 product metrics: https://metricstree.vercel.app/
+Built **MetricsTree** — free open-source calculator for 69 product metrics: https://metricstree.vercel.app/
 
 Was inspired by your decade of content on SaaS metrics + KISSmetrics analytics tooling. The killer feature is Goal mode (reverse-calc): «I want LTV:CAC = 3, my LTV is $15k — what's max CAC?» (4× cheaper than Causal, instant vs minutes).
 
@@ -101,7 +101,7 @@ Rodion · CEO Boxette · PRO Финансы podcast
 
 Tomasz,
 
-Built **MetricTree** — free open-source calc for 69 SaaS metrics, including everything you cover (Burn Multiple, Magic Number, Quick Ratio, Net Magic Number, T2D3, Rule of 40, NRR cohort decay).
+Built **MetricsTree** — free open-source calc for 69 SaaS metrics, including everything you cover (Burn Multiple, Magic Number, Quick Ratio, Net Magic Number, T2D3, Rule of 40, NRR cohort decay).
 
 Live + embed: https://metricstree.vercel.app/
 
@@ -115,11 +115,11 @@ Rodion
 
 ### 7. Christoph Janz (Point Nine Capital, T2D3 author)
 **To:** christoph@pointninecap.com
-**Subject:** MetricTree — free open-source SaaS metrics calculator (includes T2D3)
+**Subject:** MetricsTree — free open-source SaaS metrics calculator (includes T2D3)
 
 Christoph,
 
-Long-time reader of your blog. Built **MetricTree** — free open-source calculator for 69 SaaS metrics including a T2D3-checker (MRR Growth Rate with annualized projection + your benchmark).
+Long-time reader of your blog. Built **MetricsTree** — free open-source calculator for 69 SaaS metrics including a T2D3-checker (MRR Growth Rate with annualized projection + your benchmark).
 
 Reading: https://metricstree.vercel.app/blog/mrr-growth-rate-yc — cites T2D3 model
 
@@ -141,7 +141,7 @@ Built a free Quick Ratio calculator + deep post citing you as source:
 - https://metricstree.vercel.app/quickRatio
 - https://metricstree.vercel.app/blog/quick-ratio-saas
 
-Part of MetricTree — 69 SaaS metrics, no signup, MIT open source. Would value any feedback or RT 🙏
+Part of MetricsTree — 69 SaaS metrics, no signup, MIT open source. Would value any feedback or RT 🙏
 
 Rodion
 
@@ -153,7 +153,7 @@ Rodion
 
 Jason,
 
-Built **MetricTree** for pre-revenue SaaS founders who don't yet have data in Stripe for Profitwell/Baremetrics: https://metricstree.vercel.app/
+Built **MetricsTree** for pre-revenue SaaS founders who don't yet have data in Stripe for Profitwell/Baremetrics: https://metricstree.vercel.app/
 
 69 metrics, Goal mode, What-If sliders, scenario modeling. Free, no signup, MIT.
 
@@ -171,7 +171,7 @@ Rodion
 
 Andrew,
 
-Built MetricTree — free 69-metric calc including AARRR, K-factor, growth metrics: https://metricstree.vercel.app/
+Built MetricsTree — free 69-metric calc including AARRR, K-factor, growth metrics: https://metricstree.vercel.app/
 
 Cited your network-effects posts in benchmark sources. Would love any feedback or X RT 🙏 — open source MIT.
 
@@ -187,7 +187,7 @@ Rodion
 
 Илья, привет!
 
-Построил **MetricTree** — бесплатный open-source калькулятор 69 продуктовых метрик на русском (плюс EN/UZ): https://metricstree.vercel.app/
+Построил **MetricsTree** — бесплатный open-source калькулятор 69 продуктовых метрик на русском (плюс EN/UZ): https://metricstree.vercel.app/
 
 Killer-фичи:
 - Goal mode (обратный расчёт): «хочу LTV:CAC = 3, какой max CAC?»
@@ -205,7 +205,7 @@ Killer-фичи:
 
 ### 12. Михаил Карпов (Russian PM newsletter)
 **To:** DM Telegram
-**Subject:** MetricTree — бесплатный калькулятор 69 продуктовых метрик
+**Subject:** MetricsTree — бесплатный калькулятор 69 продуктовых метрик
 
 Михаил, привет!
 
@@ -226,7 +226,7 @@ Killer feature — Goal mode для обратного расчёта. Open sour
 
 Денис, привет!
 
-Построил **MetricTree** (https://metricstree.vercel.app/) — бесплатный калькулятор 69 продуктовых метрик. Возможно подойдёт студентам как дополнительный инструмент к программе:
+Построил **MetricsTree** (https://metricstree.vercel.app/) — бесплатный калькулятор 69 продуктовых метрик. Возможно подойдёт студентам как дополнительный инструмент к программе:
 - 69 метрик с формулами + бенчмарками + интерпретацией
 - Goal mode для практики
 - Embed в Notion для домашек
@@ -245,7 +245,7 @@ Open source, можно self-host на свой домен. Бесплатно �
 
 Андрей, привет!
 
-Запустил MetricTree (https://metricstree.vercel.app/) — бесплатный калькулятор 69 продуктовых метрик. Open source, без signup. Использую для board-meeting'ов и моделирования. Может пригодится твоей команде.
+Запустил MetricsTree (https://metricstree.vercel.app/) — бесплатный калькулятор 69 продуктовых метрик. Open source, без signup. Использую для board-meeting'ов и моделирования. Может пригодится твоей команде.
 
 Доступен embed-режим для встраивания в Notion / блог. Думал — может полезно для каких-то твоих статей про unit-экономику.
 
@@ -279,7 +279,7 @@ CEO Boxette · подкаст PRO Финансы
 
 Привет!
 
-MetricTree — бесплатный open-source калькулятор 69 SaaS-метрик с поддержкой RU: https://metricstree.vercel.app/
+MetricsTree — бесплатный open-source калькулятор 69 SaaS-метрик с поддержкой RU: https://metricstree.vercel.app/
 
 Думаю интересно вашей аудитории. Закроет все формулы Burn Multiple / Quick Ratio / NRR / Rule of 40 в одном месте. Embed для встраивания в посты канала.
 
@@ -312,7 +312,7 @@ MetricTree — бесплатный open-source калькулятор 69 SaaS-�
 
 Здравствуйте!
 
-Хочу опубликовать на Habr техническую статью о MetricTree: https://metricstree.vercel.app/
+Хочу опубликовать на Habr техническую статью о MetricsTree: https://metricstree.vercel.app/
 
 Темы:
 - Vanilla JS без фреймворков — почему 1 HTML на 580 КБ быстрее React-app
@@ -328,11 +328,11 @@ MetricTree — бесплатный open-source калькулятор 69 SaaS-�
 
 ### 19. Илья Кочаков (Spot.uz / редактор тех-сегмента)
 **To:** ilya@spot.uz
-**Subject:** MetricTree — open-source калькулятор для CIS-стартапов
+**Subject:** MetricsTree — open-source калькулятор для CIS-стартапов
 
 Илья, привет!
 
-Запустил MetricTree (https://metricstree.vercel.app/) — бесплатный калькулятор 69 продуктовых метрик. Единственный в категории с поддержкой узбекского + русского.
+Запустил MetricsTree (https://metricstree.vercel.app/) — бесплатный калькулятор 69 продуктовых метрик. Единственный в категории с поддержкой узбекского + русского.
 
 Думаю это уникальная новость для CIS-tech-комьюнити — стартап из Ташкента запускает open-source SaaS-инструмент с глобальной аудиторией. Можно сделать материал в стиле «как фаундер из УЗ делает open source».
 
@@ -344,11 +344,11 @@ MetricTree — бесплатный open-source калькулятор 69 SaaS-�
 
 ### 20. ProductHunt CIS Telegram-канал
 **To:** через @ProductHunt_CIS_bot или DM
-**Subject:** Поддержка PH-запуска MetricTree
+**Subject:** Поддержка PH-запуска MetricsTree
 
 Здравствуйте!
 
-Запускаю MetricTree на ProductHunt — бесплатный open-source калькулятор 69 продуктовых метрик с поддержкой русского и узбекского: https://metricstree.vercel.app/
+Запускаю MetricsTree на ProductHunt — бесплатный open-source калькулятор 69 продуктовых метрик с поддержкой русского и узбекского: https://metricstree.vercel.app/
 
 Был бы благодарен за анонс в канале в день launch (планирую запуск через ~10 дней). Готов прислать assets pack + точную дату.
 
@@ -362,14 +362,14 @@ MetricTree — бесплатный open-source калькулятор 69 SaaS-�
 
 ### 21. Никита Маклахов (Будет Сделано! подкаст)
 **To:** через Telegram / Instagram DM
-**Subject:** Гость в подкаст — основатель MetricTree (69 product metrics)
+**Subject:** Гость в подкаст — основатель MetricsTree (69 product metrics)
 
 Никита, привет!
 
 Слежу за «Будет Сделано!» давно. Могу быть интересным гостем для одного из выпусков:
 - CEO Boxette Uzbekistan (cargo + retail)
 - Веду подкаст «PRO Финансы»
-- Запустил MetricTree (open-source калькулятор продуктовых метрик) — 14 блог-постов, embed в Notion, Telegram bot
+- Запустил MetricsTree (open-source калькулятор продуктовых метрик) — 14 блог-постов, embed в Notion, Telegram bot
 - История про сторону-проект который не отвлёк от core business
 
 Темы: unit-экономика SaaS-сторон-проектов, продуктивность фаундера, AI-инструменты для соло-фаундеров.
@@ -404,7 +404,7 @@ MetricTree — бесплатный open-source калькулятор 69 SaaS-�
 
 Hi team,
 
-I'm Rodion Latypov, CEO of Boxette Uzbekistan. Recently launched **MetricTree** — free open-source calculator for 69 SaaS metrics: https://metricstree.vercel.app/
+I'm Rodion Latypov, CEO of Boxette Uzbekistan. Recently launched **MetricsTree** — free open-source calculator for 69 SaaS metrics: https://metricstree.vercel.app/
 
 Interesting podcast guest because:
 1. Unusual location (Tashkent) building global open-source SaaS tool
@@ -424,7 +424,7 @@ Rodion
 
 Jason,
 
-Built **MetricTree** — free open-source 69-metric SaaS calculator covering all your framework references (NRR, Burn Multiple, Quick Ratio, Rule of 40, T2D3, etc.).
+Built **MetricsTree** — free open-source 69-metric SaaS calculator covering all your framework references (NRR, Burn Multiple, Quick Ratio, Rule of 40, T2D3, etc.).
 
 https://metricstree.vercel.app/
 
@@ -445,7 +445,7 @@ Rodion
 
 Hi Lenny,
 
-Already emailed about MetricTree. Want to offer specifically as a podcast guest:
+Already emailed about MetricsTree. Want to offer specifically as a podcast guest:
 - Why I built 69-metric open-source tool (most calc-tools cover ~6)
 - Insights from 100s of founders who used it (pre-launch beta)
 - Building from Tashkent — perspective on global open source
@@ -465,7 +465,7 @@ Rodion
 
 Hi team,
 
-I built MetricTree (https://metricstree.vercel.app/) — free open-source calc for 69 SaaS metrics with embed iframe support.
+I built MetricsTree (https://metricstree.vercel.app/) — free open-source calc for 69 SaaS metrics with embed iframe support.
 
 If you're publishing posts on growth/metrics on Telegram blog, you can embed live calculator widgets:
 `<iframe src="https://metricstree.vercel.app/mrr?embed=1" ...></iframe>`
@@ -484,7 +484,7 @@ Rodion
 
 Hi Atlas team,
 
-Built MetricTree — free open-source 69-metric calculator with embed-iframe for blogs: https://metricstree.vercel.app/
+Built MetricsTree — free open-source 69-metric calculator with embed-iframe for blogs: https://metricstree.vercel.app/
 
 Could be useful for your Atlas Guides on metrics (LTV, CAC, MRR, churn) — embed interactive widget instead of static formula. Free, no signup, MIT.
 
@@ -500,7 +500,7 @@ Rodion · CEO Boxette UZ
 
 Hi team,
 
-Built MetricTree — calculator for 69 SaaS metrics that embeds natively in Notion via /embed block: https://metricstree.vercel.app/
+Built MetricsTree — calculator for 69 SaaS metrics that embeds natively in Notion via /embed block: https://metricstree.vercel.app/
 
 Already templated for use in:
 - SaaS investor template

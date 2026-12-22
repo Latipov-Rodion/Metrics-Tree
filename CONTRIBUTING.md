@@ -1,6 +1,6 @@
-# Contributing to MetricTree
+# Contributing to MetricsTree
 
-Thanks for your interest! MetricTree is a deliberately **zero-framework,
+Thanks for your interest! MetricsTree is a deliberately **zero-framework,
 no-bundler static site** — there is no `package.json`, no `node_modules`, and no
 build framework. Build steps are plain Node ESM scripts run directly with `node`.
 Please keep changes in that spirit (no new runtime dependencies unless discussed).

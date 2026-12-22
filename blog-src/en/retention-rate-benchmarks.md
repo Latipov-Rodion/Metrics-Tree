@@ -30,7 +30,7 @@ The key step is subtracting new customers. Otherwise a strong sales month masks 
 
 A cohort is everyone who started on the same day or week. You track D1, D7, D30, D90. This is the standard in mobile and product analytics (it's how Amplitude, Mixpanel and AppsFlyer report it).
 
-The MetricTree calculator at [/en/retention](/en/retention) computes the base version: users active at the end of the period / cohort users at the start.
+The MetricsTree calculator at [/en/retention](/en/retention) computes the base version: users active at the end of the period / cohort users at the start.
 
 ## Worked example: SaaS
 
@@ -57,7 +57,7 @@ D30 = 6% is **normal** for mobile apps (the market median sits around 4–6%). W
 
 ## Retention benchmarks by industry
 
-These thresholds match the ones the MetricTree calculator uses when you pick an industry:
+These thresholds match the ones the MetricsTree calculator uses when you pick an industry:
 
 | Industry | What is measured | Poor | Normal | Good |
 |----------|------------------|------|--------|------|

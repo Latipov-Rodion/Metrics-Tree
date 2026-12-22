@@ -12,7 +12,7 @@
 
 ### 1a. Создай бота через @BotFather
 1. Открой Telegram → найди **@BotFather** → `/newbot`
-2. Имя: `MetricTree Leads` (или любое)
+2. Имя: `MetricsTree Leads` (или любое)
 3. Username (должен оканчиваться на `bot`): например `metrictree_leads_bot`
 4. BotFather пришлёт токен типа: `8123456789:AAEexxxxxxxxxxxxx`
 5. **Скопируй токен** — это `TELEGRAM_BOT_TOKEN`
@@ -34,7 +34,7 @@
 2. Подтверди email
 3. Resend сразу даст тебе sandbox-домен `onboarding@resend.dev` — можно отправлять C него БЕЗ домена (3000 писем/мес бесплатно)
 4. Перейди **https://resend.com/api-keys** → "Create API Key"
-5. Name: `MetricTree Production`
+5. Name: `MetricsTree Production`
 6. Permission: **Sending access** (или Full Access — пофиг для нашего кейса)
 7. Domain: оставь "All Domains"
 8. **Скопируй ключ** (`re_xxxxxxx`) — это `RESEND_API_KEY`. Он показывается ОДИН раз!
@@ -77,8 +77,8 @@
 
 1. Открой https://metricstree.vercel.app/ → меню (⋯) → "Тарифы" → "Получить -50% при запуске" → введи свой email → "Подписаться"
 2. Через 1-2 секунды должно прилететь:
-   - **Telegram**: сообщение в чате с твоим ботом «🎯 MetricTree lead — pro-waitlist · email: rodion.121093@gmail.com · tier: pro»
-   - **Email** на rodion.121093@gmail.com с темой «🎯 MetricTree lead — PRO waitlist — rodion.121093@gmail.com»
+   - **Telegram**: сообщение в чате с твоим ботом «🎯 MetricsTree lead — pro-waitlist · email: rodion.121093@gmail.com · tier: pro»
+   - **Email** на rodion.121093@gmail.com с темой «🎯 MetricsTree lead — PRO waitlist — rodion.121093@gmail.com»
 
 Если **ничего не пришло** — открой DevTools (F12) → Network → найди POST `/api/lead` → посмотри ответ:
 - `200 OK` — всё ок, но env var может быть не задана. Проверь Vercel → Deployments → последний deploy → Functions → `api/lead` → Logs.
@@ -161,7 +161,7 @@ Vercel → Deployments → ⋯ → Redeploy
 ## Когда лид падает в Telegram — что увидишь
 
 ```
-🎯 MetricTree lead — pro-waitlist
+🎯 MetricsTree lead — pro-waitlist
 
 📧 Email: rodion.121093@gmail.com
 💎 Tier: pro

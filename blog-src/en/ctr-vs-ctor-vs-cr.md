@@ -44,7 +44,7 @@ CR (from delivered) = 90 / 20,000 = **0.45%**
 
 Check: 22% × 13.6% ≈ 3% ✓
 
-By MetricTree's thresholds: a 22% open rate is normal (15–25%), a 13.6% CTOR is normal (10–20%); for e-commerce promo emails the guideline is 8–15%. To lift CTR, figure out which factor is weaker: the subject line and sender reputation (open rate) or the content (CTOR).
+By MetricsTree's thresholds: a 22% open rate is normal (15–25%), a 13.6% CTOR is normal (10–20%); for e-commerce promo emails the guideline is 8–15%. To lift CTR, figure out which factor is weaker: the subject line and sender reputation (open rate) or the content (CTOR).
 
 ### The Apple Mail Privacy Protection trap
 Apple MPP pre-loads emails automatically and marks them as opened. Reported open rates in lists with lots of iPhone users are often 35–45%. Say the report shows **8,000** opens instead of 4,400. Then CTOR = 600 / 8,000 = **7.5%** — formally "poor" (<10%), even though the email hasn't changed. That's why CTOR and open rate are now more reliable for tracking one list over time, while clicks and CTR from delivered are better for comparing campaigns.
@@ -64,7 +64,7 @@ Two creative versions, the same **200,000** impressions at a **$9.60** CPM → *
 
 Creative B is clickbait: twice the CTR, clicks at half the price. But it attracts people who aren't planning to buy, and the final cost per order is 25% higher.
 
-By MetricTree's e-commerce thresholds: CTR A (1.2%) is normal (1–2%), CTR B (2.4%) is good (>2%). CR A (2.5%) is normal (1–4%), CR B (1%) sits at the bottom of normal. Both CPAs are within the $5–$40 per purchase guideline, but B is right at the edge. Optimizing for CTR, you'd pick the worse option.
+By MetricsTree's e-commerce thresholds: CTR A (1.2%) is normal (1–2%), CTR B (2.4%) is good (>2%). CR A (2.5%) is normal (1–4%), CR B (1%) sits at the bottom of normal. Both CPAs are within the $5–$40 per purchase guideline, but B is right at the edge. Optimizing for CTR, you'd pick the worse option.
 
 ## Comparison table
 
@@ -78,7 +78,7 @@ By MetricTree's e-commerce thresholds: CTR A (1.2%) is normal (1–2%), CTR B (2
 
 ## Benchmarks
 
-Guidelines from the industry thresholds in MetricTree's calculators:
+Guidelines from the industry thresholds in MetricsTree's calculators:
 
 | Industry | CTR (ads) | CR | CTOR |
 |----------|-----------|----|------|

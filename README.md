@@ -1,4 +1,4 @@
-# MetricTree — Калькулятор продуктовых метрик
+# MetricsTree — Калькулятор продуктовых метрик
 
 [![Live](https://img.shields.io/badge/live-metricstree.vercel.app-2A6DF4)](https://metricstree.vercel.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)

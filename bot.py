@@ -1,5 +1,5 @@
 """
-MetricTree Telegram bot — quick calculator for product metrics.
+MetricsTree Telegram bot — quick calculator for product metrics.
 
 Setup:
   1. Get a bot token from @BotFather → /newbot
@@ -42,7 +42,7 @@ WEB = 'https://metricstree.vercel.app'
 TOKEN = os.environ.get('BOT_TOKEN')
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(name)s: %(message)s')
-log = logging.getLogger('metrictree-bot')
+log = logging.getLogger('metricstree-bot')
 
 
 # ====== Metric calculators ======
@@ -138,7 +138,7 @@ def _kb_main():
 
 async def cmd_start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     text = (
-        '<b>📊 MetricTree bot</b>\n\n'
+        '<b>📊 MetricsTree bot</b>\n\n'
         'Quick calculators for 9 popular product metrics. Tap a button for usage, '
         'or send <code>/ltv 2500 4 3</code> directly.\n\n'
         f'For the full 70-metric calculator with Goal mode, What-If, and 3 languages: {WEB}'
@@ -205,7 +205,7 @@ async def callback_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
         )
     elif q.data == 'back':
         await q.edit_message_text(
-            '<b>📊 MetricTree bot</b>\n\nTap a metric for usage:',
+            '<b>📊 MetricsTree bot</b>\n\nTap a metric for usage:',
             parse_mode='HTML',
             reply_markup=_kb_main()
         )
@@ -222,7 +222,7 @@ def main():
     for cmd in METRICS.keys():
         app.add_handler(CommandHandler(cmd, metric_handler))
     app.add_handler(CallbackQueryHandler(callback_handler))
-    log.info('MetricTree bot started')
+    log.info('MetricsTree bot started')
     app.run_polling()
 
 

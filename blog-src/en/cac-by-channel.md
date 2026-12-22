@@ -42,7 +42,7 @@ Blended CAC always looks better than paid CAC because organic customers "for fre
 | Referral program (rewards) | $4,000 | 20 | **$200** |
 | **Total (blended)** | **$109,000** | **156** | **≈ $699** |
 
-Blended CAC ≈ $699 is "average" on the MetricTree calculator's base scale ($300–$800; good is <$300, poor is >$800). But the spread between channels is more than 7×.
+Blended CAC ≈ $699 is "average" on the MetricsTree calculator's base scale ($300–$800; good is <$300, poor is >$800). But the spread between channels is more than 7×.
 
 ## CAC alone doesn't tell you which channel is best
 
@@ -74,7 +74,7 @@ Absolute CAC depends heavily on niche, geography and deal size, so universal "pe
 - **Paid social** — cheap clicks, often lower conversion to paying customers in B2B.
 - **Outbound and sales** — high CAC but larger deals; judge them only by payback.
 
-Intermediate benchmarks from the MetricTree calculators for B2B SaaS: CPC of $2–$8 is normal, CPL of $20–$200 per MQL, CPA per trial or demo of $30–$150. On their own they decide nothing: a cheap lead that never converts into a customer costs more than an expensive one that does. Reports on CAC by industry and channel are published by, for example, First Page Sage and HubSpot (State of Marketing) — treat them only as rough guidance, since everyone's methodology differs.
+Intermediate benchmarks from the MetricsTree calculators for B2B SaaS: CPC of $2–$8 is normal, CPL of $20–$200 per MQL, CPA per trial or demo of $30–$150. On their own they decide nothing: a cheap lead that never converts into a customer costs more than an expensive one that does. Reports on CAC by industry and channel are published by, for example, First Page Sage and HubSpot (State of Marketing) — treat them only as rough guidance, since everyone's methodology differs.
 
 ## Common mistakes
 

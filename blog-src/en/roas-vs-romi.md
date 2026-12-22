@@ -66,7 +66,7 @@ Calculate this number once for your product mix and keep it in view. Anything be
 
 ## ROAS benchmarks by industry
 
-The industry thresholds used by the MetricTree [/en/roas](/en/roas) calculator:
+The industry thresholds used by the MetricsTree [/en/roas](/en/roas) calculator:
 
 | Industry | Poor | Normal | Good |
 |----------|------|--------|------|

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Churn rate vs retention rate — отток клиентов и отток выручки: что считать | MetricTree Blog</title>
+<title>Churn rate vs retention rate — отток клиентов и отток выручки: что считать | MetricsTree Blog</title>
 <meta name="description" content="Churn и retention — не просто «100% минус друг друга». Customer churn, revenue churn, GRR и NRR на одном примере, как месячный отток превращается в годовой, нормы по индустриям и типичные ошибки.">
 <meta name="keywords" content="churn vs retention, churn rate vs retention rate, отток и удержание разница, customer churn, revenue churn, отток выручки, формула оттока, retention rate формула">
 <link rel="canonical" href="https://metricstree.vercel.app/blog/churn-rate-vs-retention-rate">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://metricstree.vercel.app/blog/churn-rate-vs-retention-rate">
-<meta property="og:image" content="https://metricstree.vercel.app/og-image.png">
+<meta property="og:image" content="https://metricstree.vercel.app/blog-og/churn-rate-vs-retention-rate.png">
 <meta property="article:published_time" content="2026-09-27">
 <meta property="article:author" content="Родион Латыпов">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Churn rate vs retention rate — отток клиентов и отток выручки: что считать">
-<meta name="twitter:image" content="https://metricstree.vercel.app/og-image.png">
+<meta name="twitter:image" content="https://metricstree.vercel.app/blog-og/churn-rate-vs-retention-rate.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,14 +36,14 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MetricTree",
+    "name": "MetricsTree",
     "url": "https://metricstree.vercel.app",
     "logo": {
       "@type": "ImageObject",
       "url": "https://metricstree.vercel.app/og-image.png"
     }
   },
-  "image": "https://metricstree.vercel.app/og-image.png",
+  "image": "https://metricstree.vercel.app/blog-og/churn-rate-vs-retention-rate.png",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://metricstree.vercel.app/blog/churn-rate-vs-retention-rate"
@@ -90,12 +90,12 @@ em { color: var(--text-1); }
 .share-row a { background:transparent; padding: 0.3rem 0.7rem; border:1px solid var(--border); border-radius: 0.4rem; font-size: 0.85rem; }
 .share-row a:hover { border-color: var(--accent); }
 </style>
-<script src="/theme-sync.js?v=ec79991f" defer></script>
+<script src="/theme-sync.js?v=07aedc92" defer></script>
 <script src="/metrika.js?v=8c1d8a7e" defer></script>
 </head>
 <body>
 <nav class="nav">
-  <a href="/" class="brand"><span class="brand-mark"></span> MetricTree</a>
+  <a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a>
   <div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div>
 </nav>
 <article>
@@ -135,7 +135,7 @@ em { color: var(--text-1); }
 
 <p>Customer churn = 30 / 1 000 = <strong>3%</strong><br>CRR = (1 030 − 60) / 1 000 = <strong>97%</strong><br>«Наивный» retention = 1 030 / 1 000 = 103% — ошибка: в нём спрятаны новые клиенты<br>Gross revenue churn = (4 000 + 1 000) / 100 000 = <strong>5%</strong> → GRR = <strong>95%</strong><br>NRR = (100 000 + 4 000 − 4 000 − 1 000) / 100 000 = <strong>99%</strong></p>
 
-<p>Что говорят эти цифры:<br><ul><li>Отток выручки (5%) выше оттока клиентов (3%). Средний MRR ушедшего клиента — $133 против $100 по базе: уходят более крупные аккаунты. Одна только customer churn это бы скрыла.</li><li>Апселлы почти компенсируют потери, но NRR всё равно ниже 100%: без новых продаж выручка сжимается.</li><li>По порогам MetricTree для SaaS отток 3% в месяц — это «плохо» (>2%). Норма для SaaS — 0.5–2% в месяц, отлично — <0.5%. По универсальной шкале (<5% хорошо) те же 3% выглядели бы нормально — поэтому важно сравнивать со своей индустрией.</li></ul></p>
+<p>Что говорят эти цифры:<br><ul><li>Отток выручки (5%) выше оттока клиентов (3%). Средний MRR ушедшего клиента — $133 против $100 по базе: уходят более крупные аккаунты. Одна только customer churn это бы скрыла.</li><li>Апселлы почти компенсируют потери, но NRR всё равно ниже 100%: без новых продаж выручка сжимается.</li><li>По порогам MetricsTree для SaaS отток 3% в месяц — это «плохо» (>2%). Норма для SaaS — 0.5–2% в месяц, отлично — <0.5%. По универсальной шкале (<5% хорошо) те же 3% выглядели бы нормально — поэтому важно сравнивать со своей индустрией.</li></ul></p>
 
 <h2>Месячный отток × 12 ≠ годовой</h2>
 
@@ -153,7 +153,7 @@ em { color: var(--text-1); }
 <table><thead><tr><th>Метрика</th><th>Что считает</th><th>Может быть >100%?</th><th>Для чего</th></tr></thead><tbody><tr><td>Customer churn</td><td>Долю ушедших клиентов</td><td>Нет</td><td>Здоровье базы, расчёт LTV</td></tr><tr><td>Customer retention (CRR)</td><td>Долю оставшихся клиентов</td><td>Нет (если вычесть новых)</td><td>То же, в позитивной формулировке</td></tr><tr><td>Gross revenue churn / GRR</td><td>Потерю выручки без апселлов</td><td>GRR — нет</td><td>Качество продукта и удержания в деньгах</td></tr><tr><td>NRR</td><td>Выручку базы с апселлами</td><td>Да</td><td>Рост без новых продаж, оценка SaaS</td></tr><tr><td>Когортный retention</td><td>Активность когорты через N дней</td><td>Нет</td><td>Продукт, онбординг, привычка</td></tr></tbody></table>
 <h2>Нормы по индустриям</h2>
 
-<p>Месячный customer churn по порогам MetricTree:</p>
+<p>Месячный customer churn по порогам MetricsTree:</p>
 
 <table><thead><tr><th>Индустрия</th><th>Отлично</th><th>Норма</th><th>Плохо</th></tr></thead><tbody><tr><td><strong>SaaS</strong></td><td><0.5%</td><td>0.5–2%</td><td>>2%</td></tr><tr><td><strong>E-commerce</strong></td><td><3%</td><td>3–8%</td><td>>8%</td></tr><tr><td><strong>Мобильные приложения</strong></td><td><5%</td><td>5–15%</td><td>>15%</td></tr><tr><td><strong>Медиа</strong></td><td><2%</td><td>2–7%</td><td>>7%</td></tr></tbody></table>
 GRR для SaaS: <85% плохо, 85–95% норма, >95% хорошо, >97% отлично. NRR для SaaS: <90% плохо, 90–100% норма, 100–120% хорошо, >130% отлично.
@@ -195,7 +195,7 @@ End / start при растущей базе даёт «удержание» б�
 
 <div class="embed-cta">
   <strong>🧮 Считай прямо здесь:</strong>
-  <iframe src="https://metricstree.vercel.app/churn?embed=1" width="100%" height="650" loading="lazy" title="MetricTree churn калькулятор"></iframe>
+  <iframe src="https://metricstree.vercel.app/churn?embed=1" width="100%" height="650" loading="lazy" title="MetricsTree churn калькулятор"></iframe>
   <p style="font-size:0.85rem;color:var(--text-3);margin-top:0.6rem;">Открыть в полной версии: <a href="https://metricstree.vercel.app/churn" target="_blank">https://metricstree.vercel.app/churn</a></p>
 </div>
 <div class="share-row">

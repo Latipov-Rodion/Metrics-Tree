@@ -42,7 +42,7 @@ Blended CAC har doim paid CAC’dan yaxshiroq ko‘rinadi, chunki organik mijozl
 | Referal dastur (mukofotlar) | $4 000 | 20 | **$200** |
 | **Jami (blended)** | **$109 000** | **156** | **≈ $699** |
 
-Blended CAC ≈ $699 — MetricTree kalkulyatorining asosiy shkalasi bo‘yicha «o‘rtacha» ($300–$800; yaxshi — <$300, yomon — >$800). Lekin kanallar o‘rtasidagi farq 7 baravardan ko‘p.
+Blended CAC ≈ $699 — MetricsTree kalkulyatorining asosiy shkalasi bo‘yicha «o‘rtacha» ($300–$800; yaxshi — <$300, yomon — >$800). Lekin kanallar o‘rtasidagi farq 7 baravardan ko‘p.
 
 ## CAC o‘zi qaysi kanal yaxshiroq ekanini aytmaydi
 
@@ -74,7 +74,7 @@ CAC’ning mutlaq raqamlari nisha, geografiya va chek hajmiga qattiq bog‘liq, 
 - **Ijtimoiy tarmoqlarda target** — arzon klik, B2B’da ko‘pincha to‘lovchiga konversiya pastroq.
 - **Outbound va sotuvlar** — yuqori CAC, lekin chek ham kattaroq; faqat qoplanish orqali baholang.
 
-B2B SaaS uchun MetricTree kalkulyatorlaridan oraliq mo‘ljallar: CPC — $2–$8 norma, CPL — MQL uchun $20–$200, trial yoki demo uchun CPA — $30–$150. Ularning o‘zi hech narsani hal qilmaydi: mijozga aylanmaydigan arzon lid aylanadigan qimmat liddan qimmatroq. Sohalar va kanallar bo‘yicha CAC hisobotlarini, masalan, First Page Sage va HubSpot (State of Marketing) chop etadi — ulardan faqat taxminiy mo‘ljal sifatida foydalaning: hisoblash metodikalari hammada har xil.
+B2B SaaS uchun MetricsTree kalkulyatorlaridan oraliq mo‘ljallar: CPC — $2–$8 norma, CPL — MQL uchun $20–$200, trial yoki demo uchun CPA — $30–$150. Ularning o‘zi hech narsani hal qilmaydi: mijozga aylanmaydigan arzon lid aylanadigan qimmat liddan qimmatroq. Sohalar va kanallar bo‘yicha CAC hisobotlarini, masalan, First Page Sage va HubSpot (State of Marketing) chop etadi — ulardan faqat taxminiy mo‘ljal sifatida foydalaning: hisoblash metodikalari hammada har xil.
 
 ## Odatiy xatolar
 

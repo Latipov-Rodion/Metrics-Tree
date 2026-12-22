@@ -156,7 +156,7 @@ function faqSchema(faqs) {
 
 function buildHub() {
   const crumbs = [
-    { name: 'MetricTree', url: SITE },
+    { name: 'MetricsTree', url: SITE },
     { name: 'Industries', url: `${SITE}/industries/` }
   ];
   const cards = Object.entries(INDUSTRIES).map(([slug, ind]) => `
@@ -171,7 +171,7 @@ function buildHub() {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Метрики по индустриям — SaaS, E-commerce, Mobile, Marketplace, B2B | MetricTree</title>
+<title>Метрики по индустриям — SaaS, E-commerce, Mobile, Marketplace, B2B | MetricsTree</title>
 <meta name="description" content="Какие метрики трекать в зависимости от индустрии. 5 отраслей × топ-10 метрик каждой = 50+ industry-specific страниц с бенчмарками от OpenView, Bessemer, a16z.">
 <link rel="canonical" href="${SITE}/industries/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -184,7 +184,7 @@ function buildHub() {
 ${HEAD_EXTRA}
 </head>
 <body>
-<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricTree</a><div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div></nav>
+<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a><div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div></nav>
 <div class="crumbs"><a href="/">Главная</a> › Industries</div>
 <main class="wrap">
 <h1>Метрики по индустриям</h1>
@@ -208,7 +208,7 @@ ${HEAD_EXTRA}
 
 function buildIndustry(slug, ind) {
   const crumbs = [
-    { name: 'MetricTree', url: SITE },
+    { name: 'MetricsTree', url: SITE },
     { name: 'Industries', url: `${SITE}/industries/` },
     { name: ind.nameRu, url: `${SITE}/industries/${slug}/` }
   ];
@@ -233,7 +233,7 @@ function buildIndustry(slug, ind) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>${ind.emoji} Метрики для ${ind.nameRu} — топ-10 с бенчмарками | MetricTree</title>
+<title>${ind.emoji} Метрики для ${ind.nameRu} — топ-10 с бенчмарками | MetricsTree</title>
 <meta name="description" content="${ind.descriptionRu} Топ-10 метрик с industry бенчмарками от OpenView, Bessemer, a16z. Бесплатные калькуляторы.">
 <link rel="canonical" href="${SITE}/industries/${slug}/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -247,7 +247,7 @@ function buildIndustry(slug, ind) {
 ${HEAD_EXTRA}
 </head>
 <body>
-<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricTree</a><div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div></nav>
+<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a><div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div></nav>
 <div class="crumbs"><a href="/">Главная</a> › <a href="/industries/">Industries</a> › ${ind.nameRu}</div>
 <main class="wrap">
 <h1>${ind.emoji} Метрики для ${ind.nameRu}</h1>
@@ -274,7 +274,7 @@ ${faqs.map(f => `<details><summary>${f.q}</summary><p>${f.a}</p></details>`).joi
 function buildIndustryMetric(industrySlug, ind, metricId) {
   const metricName = METRIC_NAMES[metricId] || metricId;
   const crumbs = [
-    { name: 'MetricTree', url: SITE },
+    { name: 'MetricsTree', url: SITE },
     { name: 'Industries', url: `${SITE}/industries/` },
     { name: ind.nameRu, url: `${SITE}/industries/${industrySlug}/` },
     { name: metricName, url: `${SITE}/industries/${industrySlug}/${metricId}` }
@@ -292,7 +292,7 @@ function buildIndustryMetric(industrySlug, ind, metricId) {
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>${metricName} для ${ind.nameRu} — бенчмарк ${bench ? bench.healthy : 'и формула'} | MetricTree</title>
+<title>${metricName} для ${ind.nameRu} — бенчмарк ${bench ? bench.healthy : 'и формула'} | MetricsTree</title>
 <meta name="description" content="${metricName} в контексте ${ind.nameRu}. ${bench ? `Норма: ${bench.healthy}. Источник: ${bench.source}.` : ''} Бесплатный калькулятор + Goal mode.">
 <link rel="canonical" href="${SITE}/industries/${industrySlug}/${metricId}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -306,7 +306,7 @@ function buildIndustryMetric(industrySlug, ind, metricId) {
 ${HEAD_EXTRA}
 </head>
 <body>
-<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricTree</a><div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div></nav>
+<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a><div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div></nav>
 <div class="crumbs"><a href="/">Главная</a> › <a href="/industries/">Industries</a> › <a href="/industries/${industrySlug}/">${ind.nameRu}</a> › ${metricName}</div>
 <main class="wrap">
 <h1>${ind.emoji} ${metricName} в ${ind.nameRu}</h1>

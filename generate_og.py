@@ -62,10 +62,10 @@ def main():
     # Brand mark + label
     pad_x = 70
     d.rounded_rectangle((pad_x, 60, pad_x + 26, 86), radius=4, fill=ACCENT)
-    d.text((pad_x + 38, 58), 'METRICTREE', fill=MUTED, font=load_font(26, bold=True))
+    d.text((pad_x + 38, 58), 'METRICSTREE', fill=MUTED, font=load_font(26, bold=True))
 
     # Metric name (huge)
-    d.text((pad_x, 140), 'MetricTree', fill=TEXT, font=load_font(120, bold=True))
+    d.text((pad_x, 140), 'MetricsTree', fill=TEXT, font=load_font(120, bold=True))
 
     # Subtitle
     d.text((pad_x, 290), '70 product metrics calculator', fill=TEXT, font=load_font(40))

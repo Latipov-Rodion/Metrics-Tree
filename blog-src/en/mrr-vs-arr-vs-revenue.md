@@ -73,7 +73,7 @@ Net New MRR = 3,000 + 600 − 1,200 − 200 = **$2,200**
 Ending April MRR = 28,000 + 2,200 = **$30,200**
 MoM growth = 2,200 / 28,000 ≈ **7.9%**
 
-By MetricTree's SaaS thresholds that's **normal** (MoM growth >5%), but not yet "good" (>15%) or "excellent" (>25%). The universal scale: normal >5%, good >10%, excellent >20%.
+By MetricsTree's SaaS thresholds that's **normal** (MoM growth >5%), but not yet "good" (>15%) or "excellent" (>25%). The universal scale: normal >5%, good >10%, excellent >20%.
 
 ## Comparison table
 

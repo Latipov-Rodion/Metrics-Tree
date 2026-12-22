@@ -11,7 +11,7 @@ const SITE = 'https://metricstree.vercel.app';
 
 test('llms.txt starts with an H1 and a summary blockquote', () => {
   const lines = txt.split('\n');
-  assert.equal(lines[0], '# MetricTree');
+  assert.equal(lines[0], '# MetricsTree');
   assert.ok(lines.find(l => l.startsWith('> ')), 'summary blockquote missing');
 });
 
@@ -36,7 +36,7 @@ test('llms.txt links stay on the site', () => {
 
 test('llms-full.txt covers every metric listed in llms.txt with formula and calculator link', () => {
   const full = fs.readFileSync(path.join(ROOT, 'llms-full.txt'), 'utf8');
-  assert.ok(full.startsWith('# MetricTree'));
+  assert.ok(full.startsWith('# MetricsTree'));
   assert.ok(txt.includes(`${SITE}/llms-full.txt`), 'llms.txt must link llms-full.txt');
   const ids = [...txt.matchAll(/^- \[[^\]]+\]\(https:\/\/metricstree\.vercel\.app\/([A-Za-z_0-9]+)\):/gm)].map(m => m[1])
     .filter(id => !['tree', 'unit', 'benchmarks', 'industries', 'glossary', 'api-docs', 'blog'].includes(id));

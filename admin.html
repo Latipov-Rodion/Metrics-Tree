@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Admin · Leads — MetricTree</title>
+<title>Admin · Leads — MetricsTree</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <style>
@@ -50,11 +50,11 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
 .footer { text-align:center; color:var(--text-3); margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--border); font-size:0.8rem; }
 </style>
 
-<script src="/theme-sync.js?v=ec79991f" defer></script>
+<script src="/theme-sync.js?v=07aedc92" defer></script>
 </head>
 <body>
 <nav class="nav">
-  <a href="/" class="brand"><span class="brand-mark"></span> MetricTree</a>
+  <a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a>
   <span class="pill">Admin</span>
 </nav>
 
@@ -206,7 +206,7 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
       const blob = await r.blob();
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
-      a.download = `metrictree-leads-${new Date().toISOString().slice(0, 10)}.csv`;
+      a.download = `metricstree-leads-${new Date().toISOString().slice(0, 10)}.csv`;
       document.body.appendChild(a); a.click(); a.remove();
       URL.revokeObjectURL(a.href);
     } catch (err) {

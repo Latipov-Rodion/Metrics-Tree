@@ -1,4 +1,4 @@
-# MetricTree — robots.txt
+# MetricsTree — robots.txt
 # Public site, all content indexable except API endpoints.
 
 User-agent: *

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>CTR vs CTOR vs CR — в чём разница в email и рекламе | MetricTree Blog</title>
+<title>CTR vs CTOR vs CR — в чём разница в email и рекламе | MetricsTree Blog</title>
 <meta name="description" content="CTR — клики от показов или доставленных писем, CTOR — клики от открытий, CR — конверсия в целевое действие. Формулы, пример email-рассылки и рекламной кампании, нормы и почему высокий CTR бывает плохим знаком.">
 <meta name="keywords" content="ctr vs ctor, ctr vs cr, ctor что это, click to open rate, кликабельность, конверсия, ctr email, ctr формула, ctor формула">
 <link rel="canonical" href="https://metricstree.vercel.app/blog/ctr-vs-ctor-vs-cr">
@@ -16,12 +16,12 @@
 <meta property="og:type" content="article">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://metricstree.vercel.app/blog/ctr-vs-ctor-vs-cr">
-<meta property="og:image" content="https://metricstree.vercel.app/og-image.png">
+<meta property="og:image" content="https://metricstree.vercel.app/blog-og/ctr-vs-ctor-vs-cr.png">
 <meta property="article:published_time" content="2026-09-28">
 <meta property="article:author" content="Родион Латыпов">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="CTR vs CTOR vs CR — в чём разница в email и рекламе">
-<meta name="twitter:image" content="https://metricstree.vercel.app/og-image.png">
+<meta name="twitter:image" content="https://metricstree.vercel.app/blog-og/ctr-vs-ctor-vs-cr.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,14 +36,14 @@
   },
   "publisher": {
     "@type": "Organization",
-    "name": "MetricTree",
+    "name": "MetricsTree",
     "url": "https://metricstree.vercel.app",
     "logo": {
       "@type": "ImageObject",
       "url": "https://metricstree.vercel.app/og-image.png"
     }
   },
-  "image": "https://metricstree.vercel.app/og-image.png",
+  "image": "https://metricstree.vercel.app/blog-og/ctr-vs-ctor-vs-cr.png",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://metricstree.vercel.app/blog/ctr-vs-ctor-vs-cr"
@@ -90,12 +90,12 @@ em { color: var(--text-1); }
 .share-row a { background:transparent; padding: 0.3rem 0.7rem; border:1px solid var(--border); border-radius: 0.4rem; font-size: 0.85rem; }
 .share-row a:hover { border-color: var(--accent); }
 </style>
-<script src="/theme-sync.js?v=ec79991f" defer></script>
+<script src="/theme-sync.js?v=07aedc92" defer></script>
 <script src="/metrika.js?v=8c1d8a7e" defer></script>
 </head>
 <body>
 <nav class="nav">
-  <a href="/" class="brand"><span class="brand-mark"></span> MetricTree</a>
+  <a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a>
   <div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div>
 </nav>
 <article>
@@ -131,7 +131,7 @@ em { color: var(--text-1); }
 
 <p>Проверка: 22% × 13.6% ≈ 3% ✓</p>
 
-<p>По порогам MetricTree: Open Rate 22% — норма (15–25%), CTOR 13.6% — норма (10–20%), для промо-рассылок e-commerce ориентир 8–15%. Чтобы поднять CTR, нужно понять, какой множитель слабее: тема письма и репутация отправителя (open rate) или содержимое (CTOR).</p>
+<p>По порогам MetricsTree: Open Rate 22% — норма (15–25%), CTOR 13.6% — норма (10–20%), для промо-рассылок e-commerce ориентир 8–15%. Чтобы поднять CTR, нужно понять, какой множитель слабее: тема письма и репутация отправителя (open rate) или содержимое (CTOR).</p>
 
 <h3>Ловушка Apple Mail Privacy Protection</h3>
 Apple MPP загружает письма автоматически и отмечает их как открытые. Отчётный open rate в базах с большой долей iPhone часто 35–45%. Допустим, в отчёте не 4 400, а <strong>8 000</strong> открытий. Тогда CTOR = 600 / 8 000 = <strong>7.5%</strong> — формально «плохо» (<10%), хотя письмо осталось тем же. Поэтому CTOR и open rate в последние годы надёжнее сравнивать внутри одной базы во времени, а клики и CTR от доставленных — между рассылками.
@@ -143,14 +143,14 @@ Apple MPP загружает письма автоматически и отме
 <table><thead><tr><th>Креатив A</th><th>Креатив B</th></tr></thead><tbody><tr><td>CTR</td><td>1.2%</td><td>2.4%</td></tr><tr><td>Клики</td><td>2 400</td><td>4 800</td></tr><tr><td>Фактический CPC</td><td>$0.80</td><td>$0.40</td></tr><tr><td>CR (клик → заказ)</td><td>2.5%</td><td>1%</td></tr><tr><td>Заказы</td><td>60</td><td>48</td></tr><tr><td>CPA</td><td><strong>$32</strong></td><td><strong>$40</strong></td></tr></tbody></table>
 Креатив B — «кликбейт»: CTR вдвое выше, клики вдвое дешевле. Но он привлекает людей, которые не собираются покупать, и итоговая цена заказа на 25% выше.
 
-<p>По порогам MetricTree для e-commerce: CTR A (1.2%) — норма (1–2%), CTR B (2.4%) — хорошо (>2%). CR A (2.5%) — норма (1–4%), CR B (1%) — нижняя граница нормы. CPA обоих — в пределах ориентира $5–$40 за покупку, но B — на самом краю. Оптимизируя по CTR, вы выбрали бы худший вариант.</p>
+<p>По порогам MetricsTree для e-commerce: CTR A (1.2%) — норма (1–2%), CTR B (2.4%) — хорошо (>2%). CR A (2.5%) — норма (1–4%), CR B (1%) — нижняя граница нормы. CPA обоих — в пределах ориентира $5–$40 за покупку, но B — на самом краю. Оптимизируя по CTR, вы выбрали бы худший вариант.</p>
 
 <h2>Сравнительная таблица</h2>
 
 <table><thead><tr><th>CTR</th><th>CTOR</th><th>CR</th></tr></thead><tbody><tr><td>Числитель</td><td>Клики</td><td>Уникальные клики</td><td>Целевые действия</td></tr><tr><td>Знаменатель</td><td>Показы / доставленные письма</td><td>Уникальные открытия</td><td>Посетители / клики</td></tr><tr><td>Где применяется</td><td>Реклама и email</td><td>Только email</td><td>Сайт, лендинг, воронка</td></tr><tr><td>Что измеряет</td><td>Привлекательность объявления или письма целиком</td><td>Качество контента письма</td><td>Способность страницы и оффера продать</td></tr><tr><td>На что влияет</td><td>Цена клика, объём трафика</td><td>CTR рассылки</td><td>CPA, CAC, выручка</td></tr></tbody></table>
 <h2>Нормы</h2>
 
-<p>Ориентиры из отраслевых порогов калькуляторов MetricTree:</p>
+<p>Ориентиры из отраслевых порогов калькуляторов MetricsTree:</p>
 
 <table><thead><tr><th>Индустрия</th><th>CTR (реклама)</th><th>CR</th><th>CTOR</th></tr></thead><tbody><tr><td><strong>Универсально</strong></td><td><0.5% плохо, 0.5–2% норма, >2% хорошо</td><td><1% плохо, 1–3% норма, >3% хорошо</td><td><10% плохо, 10–20% норма, >20% хорошо</td></tr><tr><td><strong>SaaS</strong></td><td><1% плохо, 2–5% норма, >5% хорошо</td><td><2% плохо, 2–8% норма, >8% хорошо</td><td>B2B: 10–20%, триггерные письма выше</td></tr><tr><td><strong>E-commerce</strong></td><td><0.5% плохо, 1–2% норма, >2% хорошо</td><td><1% плохо, 1–4% норма, >4% хорошо</td><td>промо: 8–15%</td></tr><tr><td><strong>Мобильные приложения</strong></td><td><0.5% плохо, 1–3% норма, >3% хорошо</td><td><1% плохо, 1–5% норма, >5% хорошо</td><td>onboarding-серии: 15–25%</td></tr><tr><td><strong>Медиа</strong></td><td><2% плохо, 3–8% норма, >8% хорошо</td><td><0.5% плохо, 0.5–2% норма, >2% хорошо</td><td>newsletters: 12–22%</td></tr></tbody></table>
 CTR сильно зависит от формата: для баннеров ориентир — выше 0.1%, для поисковой рекламы — выше 2%.
@@ -192,7 +192,7 @@ CTR сильно зависит от формата: для баннеров о�
 
 <div class="embed-cta">
   <strong>🧮 Считай прямо здесь:</strong>
-  <iframe src="https://metricstree.vercel.app/ctr?embed=1" width="100%" height="650" loading="lazy" title="MetricTree ctr калькулятор"></iframe>
+  <iframe src="https://metricstree.vercel.app/ctr?embed=1" width="100%" height="650" loading="lazy" title="MetricsTree ctr калькулятор"></iframe>
   <p style="font-size:0.85rem;color:var(--text-3);margin-top:0.6rem;">Открыть в полной версии: <a href="https://metricstree.vercel.app/ctr" target="_blank">https://metricstree.vercel.app/ctr</a></p>
 </div>
 <div class="share-row">

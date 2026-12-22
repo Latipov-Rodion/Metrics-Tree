@@ -6,7 +6,7 @@
 
 ## TWITTER / X — 5 готовых тредов
 
-### Thread 1: «Зачем я построил MetricTree» (launch thread)
+### Thread 1: «Зачем я построил MetricsTree» (launch thread)
 
 1/ Каждую неделю я гуглил одни и те же продуктовые формулы:
 - Что такое Burn Multiple?
@@ -16,7 +16,7 @@
 
 Десятки калькуляторов знают по 5 формул. Никто не знает все 69. 🧵
 
-2/ Поэтому построил **MetricTree** — бесплатный open-source калькулятор 69 продуктовых метрик: https://metricstree.vercel.app/
+2/ Поэтому построил **MetricsTree** — бесплатный open-source калькулятор 69 продуктовых метрик: https://metricstree.vercel.app/
 
 Killer features:
 🎯 Goal mode — обратный расчёт
@@ -29,7 +29,7 @@ Killer features:
 ✗ Profitwell — 6 калькуляторов за signup
 ✗ Baremetrics — $129/мес для дашборда
 ✗ Causal — полная фин-модель платформа
-✓ MetricTree — $0 навсегда, 69 метрик, MIT open source
+✓ MetricsTree — $0 навсегда, 69 метрик, MIT open source
 
 4/ Бенчмарки цитируют первоисточники:
 - Burn Multiple ← David Sacks
@@ -246,7 +246,7 @@ Deep guide: https://metricstree.vercel.app/blog/runway-when-fundraise
 
 Десятки калькуляторов знают по 5 формул. Никто не знает все 69.
 
-Поэтому собрал **MetricTree** — open-source калькулятор 69 продуктовых метрик: https://metricstree.vercel.app/
+Поэтому собрал **MetricsTree** — open-source калькулятор 69 продуктовых метрик: https://metricstree.vercel.app/
 
 🎯 Goal mode (обратный расчёт): «хочу LTV:CAC = 3, какой max CAC?»
 💡 What-if слайдеры — drag input → live-пересчёт
@@ -274,7 +274,7 @@ For 3 years I've been Googling the same product metric formulas every single wee
 - What's the Burn Multiple threshold (David Sacks)?
 - LTV:CAC for early-stage SaaS?
 
-Got tired of it. Built **MetricTree** — free open-source calculator for 69 product metrics: https://metricstree.vercel.app/
+Got tired of it. Built **MetricsTree** — free open-source calculator for 69 product metrics: https://metricstree.vercel.app/
 
 What's different:
 ✓ 69 metrics in one place (vs Profitwell's 6 free)
@@ -372,7 +372,7 @@ Deep dive: https://metricstree.vercel.app/blog/nrr-vs-grr
 
 Заметил тренд: блогеры всё чаще используют интерактивные виджеты вместо статических таблиц с формулами в постах про unit-экономику.
 
-Поэтому добавил в MetricTree **Embed Builder** (https://metricstree.vercel.app/embed):
+Поэтому добавил в MetricsTree **Embed Builder** (https://metricstree.vercel.app/embed):
 
 Выбираешь:
 - Метрику (любая из 69)
@@ -399,14 +399,14 @@ Builder: https://metricstree.vercel.app/embed
 
 ## HACKER NEWS «Show HN»
 
-**Title:** Show HN: MetricTree – Open-source calculator for 69 product metrics
+**Title:** Show HN: MetricsTree – Open-source calculator for 69 product metrics
 
 **URL:** https://metricstree.vercel.app/
 
 **Text:**
 Hi HN,
 
-I'm Rodion, CEO of a logistics startup in Tashkent. For 3 years I've been re-Googling the same product metric formulas every week — what's a healthy SaaS Quick Ratio, what's the Burn Multiple threshold, LTV:CAC for early-stage. Got tired of it, built MetricTree.
+I'm Rodion, CEO of a logistics startup in Tashkent. For 3 years I've been re-Googling the same product metric formulas every week — what's a healthy SaaS Quick Ratio, what's the Burn Multiple threshold, LTV:CAC for early-stage. Got tired of it, built MetricsTree.
 
 What it is: free open-source calculator for 69 product metrics (LTV, CAC, MRR, NRR, NPS, Burn Multiple, Rule of 40, Magic Number, Quick Ratio, Sales Velocity, and more) with industry benchmarks cited from OpenView, Bessemer, David Sacks, Mamoon Hamid.
 
@@ -437,7 +437,7 @@ Happy to answer questions.
 
 **Title:** I built a free open-source calculator for 69 SaaS metrics — would love your feedback
 
-After 3 years of Googling the same formulas every week (Burn Multiple, Quick Ratio, Rule of 40, etc.), I built MetricTree: https://metricstree.vercel.app/
+After 3 years of Googling the same formulas every week (Burn Multiple, Quick Ratio, Rule of 40, etc.), I built MetricsTree: https://metricstree.vercel.app/
 
 What's there:
 - 69 metrics including all the SaaS classics (LTV, CAC, MRR, NRR, GRR, Churn, Burn Multiple, Magic Number, Quick Ratio, Rule of 40)
@@ -477,7 +477,7 @@ What's missing for your workflow?
 
 For founders pre-revenue or who just want quick calculations without setting up dashboards:
 
-MetricTree (https://metricstree.vercel.app/) — 69 product metrics, Goal mode, What-If sliders, Forecast charts, embed for blogs.
+MetricsTree (https://metricstree.vercel.app/) — 69 product metrics, Goal mode, What-If sliders, Forecast charts, embed for blogs.
 
 Cited benchmarks (OpenView, Bessemer, Sacks, Hamid).
 
@@ -491,7 +491,7 @@ Feedback welcome, especially on what metrics are missing for your stage.
 
 ### Анонс в канал «Продакты»:
 
-📊 **MetricTree — открытый калькулятор 69 продуктовых метрик**
+📊 **MetricsTree — открытый калькулятор 69 продуктовых метрик**
 
 Бесплатно, без регистрации, на 3 языках (RU/EN/UZ).
 
@@ -514,13 +514,13 @@ Open source MIT.
 
 Запустилась бесплатная альтернатива Profitwell / Baremetrics / Causal — для тех, у кого ещё нет Stripe-данных для дашбордов, но нужны точные SaaS-расчёты:
 
-**MetricTree** — 69 метрик, Goal mode, embed для блогов: metricstree.vercel.app
+**MetricsTree** — 69 метрик, Goal mode, embed для блогов: metricstree.vercel.app
 
 14 deep блог-постов по топ-метрикам уже там. Free, MIT.
 
 ### Анонс в Hunting ProductHunt CIS:
 
-Запускаем MetricTree на ProductHunt [дата TBD].
+Запускаем MetricsTree на ProductHunt [дата TBD].
 
 Open-source калькулятор 69 продуктовых метрик с поддержкой русского + узбекского. Уникальное позиционирование — первый CIS-локализованный SaaS-инструмент в категории.
 

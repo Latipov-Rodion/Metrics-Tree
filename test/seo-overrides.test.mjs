@@ -40,5 +40,5 @@ for (const [file, h1, question] of CASES) {
 }
 
 test('pages without an override keep the generated EN head', () => {
-  assert.ok(read('en/ltv.html').includes('Calculator — formula, benchmarks &amp; examples | MetricTree</title>'));
+  assert.ok(read('en/ltv.html').includes('Calculator — formula, benchmarks &amp; examples | MetricsTree</title>'));
 });
