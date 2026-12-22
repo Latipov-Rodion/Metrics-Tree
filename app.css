@@ -2112,6 +2112,7 @@
 .pr-cta p { margin: 0 0 0.6rem; }
 .pr-cta button { background: #2A6DF4; color: #fff; border: 0; border-radius: 0.4rem; padding: 0.5rem 0.95rem; font: inherit; font-weight: 600; cursor: pointer; }
 .pr-cta-ok { color: #176B28; font-weight: 600; }
+.pr-cta-ok.pr-cta-err { color: #B71C1C; }
 .pr-foot { margin-top: 1.5rem; padding-top: 0.7rem; border-top: 1px solid #E1E4E8; color: #666; font-size: 0.72rem; }
 @media (max-width: 640px) {
     .pdfreport-doc { margin: 0; padding: 1.1rem 0.9rem; }
