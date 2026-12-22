@@ -201,6 +201,45 @@
         .ok { color: var(--green); font-weight: 600; font-size: 0.9rem; margin-top: 0.6rem; }
         .err { color: var(--red); font-size: 0.85rem; margin-top: 0.6rem; }
         .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+        [hidden] { display: none !important; }
+        .pdf-box { border-top: 1px solid var(--border); padding-top: 0.9rem; }
+        .pdf-box form { display: grid; grid-template-columns: 1fr auto; gap: 0.5rem; margin-top: 0.6rem; }
+        @media (max-width: 600px) { .pdf-box form { grid-template-columns: 1fr; } }
+        .pdf-box input[type=email] { background: var(--bg-input); border: 1px solid var(--border-input); border-radius: var(--radius-sm); color: var(--text-1); font: inherit; font-size: 0.92rem; padding: 0.55rem 0.7rem; min-width: 0; }
+        .pdf-note { color: var(--text-3); font-size: 0.8rem; margin: 0.5rem 0 0; }
+        #printReport { display: none; }
+        @media print {
+            @page { size: A4; margin: 12mm; }
+            html, body { background: #fff !important; color: #1A1C1F !important; height: auto !important; }
+            body > *:not(#printReport) { display: none !important; }
+            #printReport { display: block; font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-size: 9.6pt; line-height: 1.4; color: #1A1C1F; }
+            #printReport a { color: #1A56DB; text-decoration: none; }
+            #printReport .p-head { display: flex; justify-content: space-between; align-items: flex-end; border-bottom: 2px solid #2A6DF4; padding-bottom: 6pt; margin-bottom: 10pt; }
+            #printReport .p-brand { font-size: 14pt; font-weight: 800; }
+            #printReport .p-meta { color: #666; font-size: 9pt; }
+            #printReport h1 { font-size: 17pt; margin: 0 0 2pt; }
+            #printReport h2 { font-size: 11pt; margin: 10pt 0 4pt; padding-bottom: 2pt; border-bottom: 1px solid #E1E4E8; break-after: avoid; }
+            #printReport .p-sub { color: #555; margin: 0 0 9pt; }
+            #printReport .p-verdict { border-radius: 5pt; padding: 7pt 9pt; border: 1px solid #C9CDD3; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            #printReport .p-verdict b { font-size: 12.5pt; display: block; }
+            #printReport .p-good { background: #EAF6EC; border-color: #9BD3A4; } #printReport .p-mid { background: #FFF6DD; border-color: #E6C766; } #printReport .p-bad { background: #FDECEA; border-color: #EDA29B; }
+            #printReport .p-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6pt; margin-top: 8pt; }
+            #printReport .p-kpi { border: 1px solid #E1E4E8; border-radius: 5pt; padding: 6pt 8pt; break-inside: avoid; }
+            #printReport .p-kpi span { display: block; font-size: 7.5pt; text-transform: uppercase; letter-spacing: 0.04em; color: #666; font-weight: 700; }
+            #printReport .p-kpi b { display: block; font-size: 14pt; }
+            #printReport .p-kpi small { color: #555; font-size: 8pt; }
+            #printReport .t-good { color: #176B28; } #printReport .t-mid { color: #8A5300; } #printReport .t-bad { color: #B71C1C; }
+            #printReport table { width: 100%; border-collapse: collapse; font-size: 9pt; }
+            #printReport th { text-align: left; font-size: 7.5pt; text-transform: uppercase; letter-spacing: 0.04em; color: #666; border-bottom: 1px solid #C9CDD3; padding: 3pt 4pt; }
+            #printReport td { border-bottom: 1px solid #ECEEF1; padding: 3pt 4pt; }
+            #printReport tr { break-inside: avoid; }
+            #printReport td.n, #printReport th.n { text-align: right; white-space: nowrap; }
+            #printReport ol { margin: 0; padding-left: 14pt; }
+            #printReport li { margin-bottom: 4pt; }
+            #printReport .p-cta { background: #F0F5FF; border-left: 3px solid #2A6DF4; border-radius: 4pt; padding: 7pt 10pt; margin-top: 10pt; break-inside: avoid; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+            #printReport .p-cta b { display: block; margin-bottom: 2pt; }
+            #printReport .p-foot { margin-top: 9pt; padding-top: 6pt; border-top: 1px solid #E1E4E8; color: #666; font-size: 8pt; }
+        }
         .faq { margin-top: 2rem; max-width: 820px; }
         .faq h2 { font-size: 1.1rem; }
         .faq details { border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-card); padding: 0.55rem 0.8rem; margin-bottom: 0.5rem; }
@@ -266,6 +305,20 @@
             <section class="card" id="resultCard" aria-live="polite">
                 <h2>Результат</h2>
                 <div id="resultBody"><p class="empty">Заполните 5 полей слева или нажмите «Подставить пример».</p></div>
+                <div class="pdf-box" id="pdfBox" hidden>
+                    <button type="button" class="btn primary" id="pdfBtn">📑 Скачать PDF-отчёт</button>
+                    <form action="/api/lead" method="POST" id="pdfForm" hidden>
+                        <input type="hidden" name="source" value="pdf_report_unit">
+                        <input type="hidden" name="_subject" value="MetricTree: PDF-отчёт по юнит-экономике">
+                        <input type="hidden" name="summary" id="pdfSummary" value="">
+                        <input type="hidden" name="url" id="pdfUrl" value="">
+                        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="vh" aria-hidden="true">
+                        <label for="pdfEmail" class="vh">Email</label>
+                        <input type="email" id="pdfEmail" name="email" required placeholder="you@company.com" autocomplete="email">
+                        <button type="submit" class="btn primary">Получить отчёт</button>
+                    </form>
+                    <p class="pdf-note" id="pdfNote">Отчёт на одну страницу: ваши цифры, вердикт, 3 шага и что изменится, если сдвинуть отток, платёж, маржу или расходы.</p>
+                </div>
             </section>
         </div>
 
@@ -300,6 +353,8 @@
                 <p>Да, если считать «платёж в месяц» как средние траты клиента в месяц, а «отток» — как долю клиентов, которые не вернулись за месяц. Для точного расчёта по покупкам используйте <a href="/ltv">калькулятор LTV</a> и <a href="/repeatPurchaseRate">Repeat Purchase Rate</a>.</p></details>
         </section>
     </main>
+
+    <div id="printReport" aria-hidden="true"></div>
 
     <footer>
         Часть проекта <a href="/">MetricTree</a> — 70 калькуляторов продуктовых метрик с формулами и нормами. <a href="/tree">Дерево метрик</a> · <a href="/benchmarks">Бенчмарки</a> · <a href="/glossary">Глоссарий</a>
@@ -389,6 +444,7 @@
                 last = null;
                 el('copyLinkBtn').disabled = true;
                 el('reviewCta').hidden = true;
+                el('pdfBox').hidden = true;
                 el('resultBody').innerHTML = '<p class="empty">Заполните 5 полей слева или нажмите «Подставить пример».</p>';
                 return;
             }
@@ -413,10 +469,13 @@
             el('resultBody').innerHTML = html;
             el('copyLinkBtn').disabled = false;
             el('reviewCta').hidden = false;
-            last = { v: v, r: r, title: vt };
+            el('pdfBox').hidden = false;
+            last = { v: v, r: r, g: g, title: vt, text: vp, cls: vcls };
             var url = shareUrl(v);
             el('reviewUrl').value = url;
+            el('pdfUrl').value = url;
             el('reviewSummary').value = vt + ' · LTV:CAC ' + fmt(r.ratio) + ':1 · окупаемость ' + fmt(r.payback) + ' мес · отток ' + fmt(v.churn) + '% · маржа ' + fmt(v.gm) + '%';
+            el('pdfSummary').value = el('reviewSummary').value;
             try { history.replaceState(null, '', url.replace(location.origin, '')); } catch (e) {}
         }
         function shareUrl(v) {
@@ -452,6 +511,77 @@
                 f.hidden = true; el('reviewOk').hidden = false;
                 if (window.track) window.track('lead', { source: 'unit_review' });
             }).catch(function () { el('reviewErr').hidden = false; });
+        });
+        // ---- PDF report: email once → one-page printable report of these numbers ----
+        var LS_PDF = 'mt_pdf_report_v1';
+        function pdfEmail() { try { return localStorage.getItem(LS_PDF) || ''; } catch (e) { return ''; } }
+        function buildReport() {
+            var v = last.v, r = last.r, g = last.g;
+            var tone = { good: 't-good', mid: 't-mid', bad: 't-bad' };
+            var row = function (name, x) {
+                var c = compute(x);
+                return '<tr><td>' + name + '</td><td class="n">' + fmt(c.ltv) + ' $</td><td class="n">' + fmt(c.cac) + ' $</td><td class="n">' + fmt(c.ratio) + ' : 1</td><td class="n">' + fmt(c.payback) + ' мес</td></tr>';
+            };
+            var mod = function (k, val) { var x = {}; F.forEach(function (f) { x[f] = v[f]; }); x[k] = val; return x; };
+            var norm = function (name, val, ok, cls) { return '<tr><td>' + name + '</td><td class="n ' + tone[cls] + '">' + val + '</td><td>' + ok + '</td></tr>'; };
+            return '<div class="p-head"><span class="p-brand">🌳 MetricTree</span><span class="p-meta">' + new Date().toLocaleDateString('ru-RU') + '</span></div>' +
+                '<h1>Юнит-экономика: отчёт по вашим цифрам</h1>' +
+                '<p class="p-sub">Расчёт за месяц на metricstree.vercel.app/unit</p>' +
+                '<div class="p-verdict p-' + last.cls.replace('v-', '') + '"><b>' + esc(last.title) + '</b>' + esc(last.text) + '</div>' +
+                '<div class="p-kpis">' +
+                '<div class="p-kpi"><span>LTV : CAC</span><b class="' + tone[g.ratio] + '">' + fmt(r.ratio) + ' : 1</b><small>' + NOTE.ratio[g.ratio] + '</small></div>' +
+                '<div class="p-kpi"><span>Окупаемость</span><b class="' + tone[g.payback] + '">' + fmt(r.payback) + ' мес</b><small>' + NOTE.payback[g.payback] + '</small></div>' +
+                '<div class="p-kpi"><span>LTV</span><b>' + fmt(r.ltv) + ' $</b><small>~' + fmt(r.life) + ' мес жизни клиента</small></div>' +
+                '<div class="p-kpi"><span>CAC</span><b>' + fmt(r.cac) + ' $</b><small>' + NOTE.cac + '</small></div>' +
+                '</div>' +
+                '<h2>Ваши цифры и ориентиры</h2><table><thead><tr><th>Показатель</th><th class="n">У вас</th><th>Ориентир</th></tr></thead><tbody>' +
+                '<tr><td>Средний платёж клиента в месяц</td><td class="n">' + fmt(v.arpu) + ' $</td><td>—</td></tr>' +
+                norm('Валовая маржа', fmt(v.gm) + '%', 'от 70% хорошо, ниже 50% мало', g.gm) +
+                norm('Отток клиентов в месяц', fmt(v.churn) + '%', 'до 3% хорошо, выше 7% много', g.churn) +
+                '<tr><td>Расходы на маркетинг и продажи</td><td class="n">' + fmt(v.sm) + ' $</td><td>—</td></tr>' +
+                '<tr><td>Новых клиентов за месяц</td><td class="n">' + fmt(v.newc) + '</td><td>—</td></tr>' +
+                norm('LTV : CAC', fmt(r.ratio) + ' : 1', 'от 3 : 1', g.ratio) +
+                norm('Окупаемость клиента', fmt(r.payback) + ' мес', 'до 12 мес хорошо, до 18 допустимо', g.payback) +
+                '</tbody></table>' +
+                '<h2>Что сделать в первую очередь</h2><ol>' + recs(r, v, g).map(function (x) { return '<li>' + x.t.replace(/<a [^>]*>|<\/a>/g, '') + '</li>'; }).join('') + '</ol>' +
+                '<h2>Что изменится, если сдвинуть один рычаг</h2><table><thead><tr><th>Сценарий</th><th class="n">LTV</th><th class="n">CAC</th><th class="n">LTV : CAC</th><th class="n">Окупаемость</th></tr></thead><tbody>' +
+                row('Сейчас', v) +
+                row('Отток ниже на 20% (' + fmt(v.churn * 0.8) + '%)', mod('churn', v.churn * 0.8)) +
+                row('Средний платёж выше на 10% (' + fmt(v.arpu * 1.1) + ' $)', mod('arpu', v.arpu * 1.1)) +
+                row('Расходы на привлечение ниже на 20%', mod('sm', v.sm * 0.8)) +
+                (v.gm < 95 ? row('Маржа выше на 5 п.п. (' + fmt(v.gm + 5) + '%)', mod('gm', v.gm + 5)) : '') +
+                '</tbody></table>' +
+                '<div class="p-cta"><b>Бесплатный 20-минутный разбор этих цифр</b>Автор MetricTree Родион Латыпов посмотрит расчёт и подскажет, какой рычаг даст больше всего. Заявка и ваш расчёт: <a href="' + esc(shareUrl(v)) + '">' + esc(shareUrl(v)) + '</a></div>' +
+                '<div class="p-foot">Формулы: срок жизни = 1 / отток; LTV = платёж × маржа × срок жизни; CAC = расходы / новые клиенты; окупаемость = CAC / (платёж × маржа). Расчёты ориентировочные и не являются финансовой рекомендацией. MetricTree · metricstree.vercel.app</div>';
+        }
+        function printReport() {
+            if (!last) return;
+            el('printReport').innerHTML = buildReport();
+            if (window.track) window.track('pdf_report_print', { metric: 'unit' });
+            window.print();
+        }
+        el('pdfBtn').addEventListener('click', function () {
+            if (!last) return;
+            if (window.track) window.track('pdf_report_click', { origin: 'unit' });
+            if (pdfEmail()) { printReport(); return; }
+            el('pdfForm').hidden = false;
+            el('pdfBtn').hidden = true;
+            el('pdfEmail').focus();
+        });
+        el('pdfForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            var f = e.target;
+            if (!f.reportValidity() || !last) return;
+            var fd = new FormData(f);
+            try { localStorage.setItem(LS_PDF, String(fd.get('email') || '').trim()); } catch (err) {}
+            // The report opens regardless of delivery: the visitor already did their part.
+            fetch('/api/lead', { method: 'POST', body: fd }).then(function (r) {
+                if (r.ok && window.track) window.track('lead', { source: 'pdf_report_unit' });
+            }).catch(function () {});
+            f.hidden = true;
+            el('pdfBtn').hidden = false;
+            el('pdfNote').textContent = 'В окне печати выберите «Сохранить как PDF». Кнопка выше откроет отчёт ещё раз, в том числе после правки цифр.';
+            printReport();
         });
         // Prefill from share URL (?arpu=…&gm=…)
         var p = new URLSearchParams(location.search), any = false;

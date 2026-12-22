@@ -189,8 +189,39 @@ window.I18N_UI = {
     'about.author': 'Created by <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank" rel="noopener">Rodion Latipov</a> — BizDev, Sales, Product, Troubleshooter, Advisor, Consultant.',
     'about.no_signup': 'no signup, no personal data tracking',
     'menu.pricing': '💎 Pro / Team plans',
-    'menu.pdf': '📑 PDF report',
-    'pdf.coming_soon': 'PDF report is a Pro feature. Join the waitlist for early access.',
+    'menu.pdf': '📑 PDF report on my numbers',
+    'btn.pdf': 'PDF report',
+    'btn.pdf_tt': 'PDF report on every metric you have calculated',
+    'pdfreport.title': '📑 PDF report on your numbers',
+    'pdfreport.sub': 'The report will include {n}: result, verdict and industry benchmark for each, plus what to fix first.',
+    'pdfreport.sub_more': ' Calculate more metrics or load a template to get the full picture.',
+    'pdfreport.submit': 'Open the report',
+    'pdfreport.note': 'The report opens right away and can be saved as PDF. We use the email for a review of your numbers and rare updates, no spam.',
+    'pdfreport.empty': 'Calculate at least one metric first: the report is built from your numbers.',
+    'pdfreport.toolbar': '📑 Your report is ready',
+    'pdfreport.print': 'Save as PDF',
+    'pdfreport.close': 'Close',
+    'pdfreport.doc_title': 'Metrics report',
+    'pdfreport.doc_sub': 'Built from your numbers at metricstree.vercel.app. Benchmarks: {ind}.',
+    'pdfreport.ind_universal': 'universal',
+    'pdfreport.tile_total': 'metrics calculated',
+    'pdfreport.tile_good': 'on track',
+    'pdfreport.tile_warn': 'need attention',
+    'pdfreport.tile_bad': 'critical',
+    'pdfreport.focus': 'What to fix first',
+    'pdfreport.focus_none': 'No critical values among the calculated metrics. Add more metrics to stress-test the picture.',
+    'pdfreport.th_metric': 'Metric',
+    'pdfreport.th_inputs': 'Your inputs',
+    'pdfreport.th_result': 'Result',
+    'pdfreport.th_verdict': 'Verdict',
+    'pdfreport.th_bench': 'Benchmark',
+    'pdfreport.cta_title': 'Free review of these numbers',
+    'pdfreport.cta_text': 'The author of MetricTree will look at your report and suggest 1-2 growth levers. Reply within 1-2 days.',
+    'pdfreport.cta_btn': 'Request a review',
+    'pdfreport.cta_ok': '✓ Request received. We will reply within 1-2 days.',
+    'pdfreport.cta_err': 'Could not send. Please try again in a minute.',
+    'pdfreport.cta_print': 'Request a review: metricstree.vercel.app',
+    'pdfreport.foot': 'MetricTree — free calculator for 70 product metrics · metricstree.vercel.app. Calculations are indicative and are not financial advice.',
     'about.h_pricing': 'Plans',
     'about.pricing_intro': 'The calculator is free forever. Pro and Team are for teams and advanced workflows (PDF reports, custom-branded embed, API, cross-device sync, weekly digest).',
     'about.pricing_cta': '💎 See plans and join the waitlist →',
@@ -259,7 +290,7 @@ window.I18N_UI = {
     'pricing.f_all_free': '✓ Everything in Free',
     'pricing.f_account': '✓ Account + sync across devices',
     'pricing.f_unlimited_snaps': '✓ Unlimited snapshots',
-    'pricing.f_pdf': '✓ <strong>PDF multi-metric reports</strong> (board / investor)',
+    'pricing.f_pdf': '✓ <strong>Custom-branded PDF reports</strong> (board / investor)',
     'pricing.f_brand_embed': '✓ <strong>Custom-branded embed</strong> (your logo / color)',
     'pricing.f_no_watermark': '✓ No MetricTree watermark in embed',
     'pricing.f_api_1k': '✓ API 1,000 calls/mo',
@@ -475,8 +506,39 @@ window.I18N_UI = {
     'about.author': 'Yaratuvchi: <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank" rel="noopener">Rodion Latipov</a> — BizDev, Sales, Product, Troubleshooter, Advisor, Consultant.',
     'about.no_signup': 'ro‘yxatdan o‘tishsiz, shaxsiy ma’lumotlarni kuzatishsiz',
     'menu.pricing': '💎 Pro / Team tariflar',
-    'menu.pdf': '📑 PDF-hisobot',
-    'pdf.coming_soon': 'PDF-hisobot — Pro xususiyat. Erta kirish uchun waitlist ga obuna bo\'ling.',
+    'menu.pdf': '📑 Raqamlarim bo‘yicha PDF-hisobot',
+    'btn.pdf': 'PDF-hisobot',
+    'btn.pdf_tt': 'Siz hisoblagan barcha metrikalar bo‘yicha PDF-hisobot',
+    'pdfreport.title': '📑 Raqamlaringiz bo‘yicha PDF-hisobot',
+    'pdfreport.sub': 'Hisobotga {n} kiradi: har biri bo‘yicha natija, xulosa va soha me’yori, shuningdek birinchi navbatda nimani tuzatish kerakligi.',
+    'pdfreport.sub_more': ' To‘liq manzara uchun yana metrikalarni hisoblang yoki shablonni yuklang.',
+    'pdfreport.submit': 'Hisobotni ochish',
+    'pdfreport.note': 'Hisobot darhol ochiladi, uni PDF sifatida saqlash mumkin. Email raqamlaringiz tahlili va kamdan-kam yangiliklar uchun kerak, spamsiz.',
+    'pdfreport.empty': 'Avval kamida bitta metrikani hisoblang: hisobot sizning raqamlaringizdan yig‘iladi.',
+    'pdfreport.toolbar': '📑 Hisobotingiz tayyor',
+    'pdfreport.print': 'PDF sifatida saqlash',
+    'pdfreport.close': 'Yopish',
+    'pdfreport.doc_title': 'Metrikalar bo‘yicha hisobot',
+    'pdfreport.doc_sub': 'metricstree.vercel.app da sizning raqamlaringiz asosida tuzildi. Me’yorlar: {ind}.',
+    'pdfreport.ind_universal': 'universal',
+    'pdfreport.tile_total': 'metrika hisoblandi',
+    'pdfreport.tile_good': 'me’yorda',
+    'pdfreport.tile_warn': 'e’tibor talab qiladi',
+    'pdfreport.tile_bad': 'kritik',
+    'pdfreport.focus': 'Birinchi navbatda nimani tuzatish kerak',
+    'pdfreport.focus_none': 'Hisoblangan metrikalar orasida kritik qiymatlar yo‘q. Manzarani tekshirish uchun yana metrikalar qo‘shing.',
+    'pdfreport.th_metric': 'Metrika',
+    'pdfreport.th_inputs': 'Kiritilgan qiymatlar',
+    'pdfreport.th_result': 'Natija',
+    'pdfreport.th_verdict': 'Xulosa',
+    'pdfreport.th_bench': 'Me’yor',
+    'pdfreport.cta_title': 'Ushbu raqamlarning bepul tahlili',
+    'pdfreport.cta_text': 'MetricTree muallifi hisobotingizni ko‘rib, o‘sishning 1-2 dastagini taklif qiladi. 1-2 kun ichida javob beramiz.',
+    'pdfreport.cta_btn': 'Tahlil so‘rash',
+    'pdfreport.cta_ok': '✓ So‘rov qabul qilindi. 1-2 kun ichida javob beramiz.',
+    'pdfreport.cta_err': 'Yuborib bo‘lmadi. Bir daqiqadan keyin qayta urinib ko‘ring.',
+    'pdfreport.cta_print': 'Tahlil so‘rash: metricstree.vercel.app',
+    'pdfreport.foot': 'MetricTree — 70 ta mahsulot metrikasi uchun bepul kalkulyator · metricstree.vercel.app. Hisob-kitoblar taxminiy va moliyaviy maslahat emas.',
     'about.h_pricing': 'Tariflar',
     'about.pricing_intro': 'Kalkulyator abadiy bepul. Pro va Team — jamoalar va ilg\'or stsenariylar uchun (PDF-hisobotlar, brendli embed, API, qurilmalar orasida sync, haftalik digest).',
     'about.pricing_cta': '💎 Tariflarni ko\'rish va waitlist ga yozilish →',
@@ -545,7 +607,7 @@ window.I18N_UI = {
     'pricing.f_all_free': '✓ Free dagi hammasi',
     'pricing.f_account': '✓ Akkaunt + qurilmalar orasida sync',
     'pricing.f_unlimited_snaps': '✓ Cheksiz snapshotlar',
-    'pricing.f_pdf': '✓ <strong>PDF ko\'p-metrikali hisobotlar</strong> (board / investor)',
+    'pricing.f_pdf': '✓ <strong>Brendingiz ostidagi PDF-hisobotlar</strong> (board / investor)',
     'pricing.f_brand_embed': '✓ <strong>Brendli embed</strong> (sizning logo/rang)',
     'pricing.f_no_watermark': '✓ Embed da MetricTree watermark siz',
     'pricing.f_api_1k': '✓ API 1,000 call/oy',
@@ -4927,13 +4989,9 @@ window._tGoal = function(ruText) {
             const ov = document.getElementById('pricingOverlay');
             if (ov) ov.classList.add('show');
         });
-        // PDF report — Pro feature, opens pricing modal as paywall
+        // PDF report on the visitor's own numbers (email → printable report).
         const pdfBtn = document.getElementById('pdfExportBtn');
-        if (pdfBtn) pdfBtn.addEventListener('click', () => {
-            const ov = document.getElementById('pricingOverlay');
-            if (ov) ov.classList.add('show');
-            showToast(window._t ? window._t('pdf.coming_soon', 'PDF-отчёт — Pro-фича. Подпишитесь на waitlist для раннего доступа.') : 'PDF — Pro feature, join waitlist', 'success');
-        });
+        if (pdfBtn) pdfBtn.addEventListener('click', () => openPdfReport('menu'));
         const embedMenu = document.getElementById('embedMenuBtn');
         if (embedMenu) embedMenu.addEventListener('click', () => {
             const m = currentMetricId || 'ltv';
@@ -5511,6 +5569,180 @@ window._tGoal = function(ruText) {
                 const row = postCalcCta.querySelector('.postcalc-row');
                 if (row) row.hidden = true;
             } });
+    }
+
+    // ---- PDF REPORT (email → printable report of the visitor's own numbers) ----
+    // Every metric the visitor has fully filled in (storedValues) goes into one report:
+    // result, verdict, benchmark for the chosen industry, and what to fix first. The email
+    // is asked once (source=pdf_report); the report is rendered in-page and saved through
+    // the browser's «Print → Save as PDF», so it works for all 70 metrics with no server.
+    const LS_PDFREPORT = 'mt_pdf_report_v1';
+    function pdfReportEmail() { try { return localStorage.getItem(LS_PDFREPORT) || ''; } catch (e) { return ''; } }
+    function collectReportRows() {
+        const rows = [];
+        Object.entries(metricsData).forEach(([sid, section]) => {
+            section.metrics.forEach(metric => {
+                const saved = storedValues[metric.id] || {};
+                const vals = {};
+                let allFilled = metric.inputs.length > 0;
+                metric.inputs.forEach(inp => {
+                    const raw = saved[inp.key];
+                    const num = raw !== undefined && raw !== '' ? parseFloat(String(raw).replace(/[\u00A0 ]/g, '')) : null;
+                    if (num === null || isNaN(num)) allFilled = false;
+                    vals[inp.key] = num;
+                });
+                if (!allFilled) return;
+                let result;
+                try { result = metric.calculate(vals); } catch (e) { return; }
+                const isInf = result === Infinity;
+                const num = isInf ? Infinity : parseFloat(result);
+                if (result === null || result === undefined || (!isInf && isNaN(num))) return;
+                let verdict = '', insightText = '';
+                if (metric.insight) {
+                    const ins = metric.insight(num);
+                    verdict = verdictKey(ins.color);
+                    insightText = window._tInsight ? window._tInsight(ins.text) : ins.text;
+                }
+                const thr = getThreshold(metric);
+                rows.push({
+                    sid, sectionName: section.name, id: metric.id,
+                    name: tm(metric.id, 'name', metric.name),
+                    formula: tm(metric.id, 'formula', metric.formula),
+                    inputs: metric.inputs.map(inp => inputLabel(metric.id, inp).split(',')[0].trim() + ': ' + formatNum(String(vals[inp.key]))).join(' · '),
+                    value: (isInf ? '∞' : formatSmart(num)) + (metric.unit ? ' ' + localizeUnit(metric.unit) : ''),
+                    verdict, insightText,
+                    bench: thr ? (window._tThresh ? window._tThresh(thr) : thr) : ''
+                });
+            });
+        });
+        return rows;
+    }
+    function pdfReportSummary(rows) {
+        const mark = { good: '+', warn: '~', bad: '!' };
+        const s = rows.length + ': ' + rows.map(r => (mark[r.verdict] || '') + r.name + ' ' + r.value).join('; ');
+        return s.length > 480 ? s.slice(0, 477) + '…' : s;
+    }
+    function renderPdfReport(rows) {
+        const e = escapeHtml;
+        const cnt = v => rows.filter(r => r.verdict === v).length;
+        const indBtn = document.querySelector('[data-industry].active');
+        const indName = currentIndustry === 'universal' || !indBtn ? t('pdfreport.ind_universal', 'универсальные') : indBtn.textContent.trim();
+        const date = new Date().toLocaleDateString(currentLang === 'en' ? 'en-US' : 'ru-RU');
+        const focus = rows.filter(r => r.verdict === 'bad').concat(rows.filter(r => r.verdict === 'warn')).slice(0, 5);
+        const cls = v => v ? 'pr-' + v : 'pr-info';
+        let html = `<div class="pr-head"><span class="pr-brand">🌳 MetricTree</span><span class="pr-meta">${e(date)}</span></div>
+            <h1>${e(t('pdfreport.doc_title', 'Отчёт по метрикам'))}</h1>
+            <p class="pr-sub">${e(t('pdfreport.doc_sub', 'Собран по вашим цифрам на metricstree.vercel.app. Ориентиры: {ind}.').replace('{ind}', indName))}</p>
+            <div class="pr-tiles">
+                <div class="pr-tile"><b>${rows.length}</b><span>${e(t('pdfreport.tile_total', 'метрик рассчитано'))}</span></div>
+                <div class="pr-tile"><b class="pr-good">${cnt('good')}</b><span>${e(t('pdfreport.tile_good', 'в норме'))}</span></div>
+                <div class="pr-tile"><b class="pr-warn">${cnt('warn')}</b><span>${e(t('pdfreport.tile_warn', 'требуют внимания'))}</span></div>
+                <div class="pr-tile"><b class="pr-bad">${cnt('bad')}</b><span>${e(t('pdfreport.tile_bad', 'критично'))}</span></div>
+            </div>
+            <h2>${e(t('pdfreport.focus', 'Что исправить в первую очередь'))}</h2>`;
+        html += focus.length
+            ? '<ol class="pr-focus">' + focus.map(r => `<li><b>${e(r.name)}: <span class="${cls(r.verdict)}">${e(r.value)}</span>.</b> ${e(r.insightText)}</li>`).join('') + '</ol>'
+            : `<p>${e(t('pdfreport.focus_none', 'Среди рассчитанных метрик нет критичных значений. Добавьте ещё метрик, чтобы проверить картину целиком.'))}</p>`;
+        const bySection = {};
+        rows.forEach(r => { (bySection[r.sid] = bySection[r.sid] || []).push(r); });
+        Object.values(bySection).forEach(list => {
+            html += `<h2>${e(list[0].sectionName)}</h2><table class="pr-table"><thead><tr>
+                <th>${e(t('pdfreport.th_metric', 'Метрика'))}</th><th>${e(t('pdfreport.th_result', 'Результат'))}</th>
+                <th>${e(t('pdfreport.th_verdict', 'Вывод'))}</th><th>${e(t('pdfreport.th_bench', 'Ориентир'))}</th></tr></thead><tbody>` +
+                list.map(r => `<tr>
+                    <td><div class="pr-name">${e(r.name)}</div><div class="pr-formula">${e(r.formula)}</div><div class="pr-inputs">${e(t('pdfreport.th_inputs', 'Ваши данные'))}: ${e(r.inputs)}</div></td>
+                    <td class="pr-val ${cls(r.verdict)}">${r.verdict ? '<span class="pr-dot"></span>' : ''}${e(r.value)}</td>
+                    <td>${e(r.insightText)}</td><td>${e(r.bench)}</td></tr>`).join('') + '</tbody></table>';
+        });
+        html += `<div class="pr-cta"><h2>${e(t('pdfreport.cta_title', 'Бесплатный разбор этих цифр'))}</h2>
+            <p>${e(t('pdfreport.cta_text', 'Автор MetricTree посмотрит ваш отчёт и подскажет 1-2 рычага роста. Ответ в течение 1-2 дней.'))}</p>
+            <button type="button" class="pr-noprint" id="pdfReportReviewBtn">${e(t('pdfreport.cta_btn', 'Хочу разбор'))}</button>
+            <span class="pr-cta-ok" id="pdfReportReviewMsg" role="status"></span>
+            <a class="pr-printonly" href="https://metricstree.vercel.app${currentLang === 'ru' ? '/unit' : '/' + currentLang}">${e(t('pdfreport.cta_print', 'Оставить заявку: metricstree.vercel.app/unit'))}</a></div>
+            <div class="pr-foot">${e(t('pdfreport.foot', 'MetricTree — бесплатный калькулятор 70 продуктовых метрик · metricstree.vercel.app. Расчёты ориентировочные и не являются финансовой рекомендацией.'))}</div>`;
+        return html;
+    }
+    function sendPdfReportLead(source, email, summary) {
+        const fd = new FormData();
+        fd.set('email', email); fd.set('source', source); fd.set('summary', summary);
+        fd.set('_subject', 'MetricTree: ' + source);
+        saveLeadLocally(source, fd);
+        return fetch('/api/lead', { method: 'POST', headers: { Accept: 'application/json' }, body: fd })
+            .then(r => { if (r.ok && window.track) window.track('lead', { source }); return r.ok; }, () => false);
+    }
+    function showPdfReport(rows) {
+        const view = document.getElementById('pdfReportView');
+        const doc = document.getElementById('pdfReportDoc');
+        if (!view || !doc) return;
+        doc.innerHTML = renderPdfReport(rows);
+        view.hidden = false;
+        view.scrollTop = 0;
+        document.body.classList.add('pdfreport-open');
+        if (window.track) window.track('pdf_report_open', { metrics: rows.length, lang: currentLang });
+        const btn = document.getElementById('pdfReportReviewBtn');
+        const msg = document.getElementById('pdfReportReviewMsg');
+        if (btn) btn.addEventListener('click', () => {
+            btn.disabled = true;
+            sendPdfReportLead('pdf_report_review', pdfReportEmail(), pdfReportSummary(rows)).then(ok => {
+                if (ok) { btn.hidden = true; msg.textContent = t('pdfreport.cta_ok', '✓ Заявка принята. Напишем вам в течение 1-2 дней.'); }
+                else { btn.disabled = false; msg.textContent = t('pdfreport.cta_err', 'Не получилось отправить. Попробуйте ещё раз через минуту.'); }
+            });
+        });
+    }
+    function closePdfReport() {
+        const view = document.getElementById('pdfReportView');
+        if (view) view.hidden = true;
+        document.body.classList.remove('pdfreport-open');
+    }
+    function openPdfReport(origin) {
+        saveCurrentValues();
+        const rows = collectReportRows();
+        if (!rows.length) {
+            showToast(t('pdfreport.empty', 'Сначала рассчитайте хотя бы одну метрику: отчёт собирается из ваших цифр.'), 'error');
+            return;
+        }
+        if (window.track) window.track('pdf_report_click', { origin: origin || '', metrics: rows.length });
+        if (pdfReportEmail()) { showPdfReport(rows); return; }
+        const ov = document.getElementById('pdfReportOverlay');
+        const sub = document.getElementById('pdfReportSub');
+        if (!ov) return;
+        if (sub) sub.textContent = t('pdfreport.sub', 'В отчёт попадут {n}: результат, вывод и отраслевой ориентир по каждой, плюс что исправить в первую очередь.')
+            .replace('{n}', currentLang === 'ru' ? rows.length + ' ' + pluralRu(rows.length, ['рассчитанная метрика', 'рассчитанные метрики', 'рассчитанных метрик']) : metricsCountText(rows.length))
+            + (rows.length < 3 ? t('pdfreport.sub_more', ' Рассчитайте ещё метрики или загрузите шаблон, чтобы картина была полной.') : '');
+        ov.classList.add('show');
+        const em = document.getElementById('pdfReportEmail');
+        if (em) setTimeout(() => em.focus(), 50);
+    }
+    // Called from bindLateModalLinks(): the gate modal and the report view sit AFTER this script.
+    function bindPdfReport() {
+        const form = document.getElementById('pdfReportForm');
+        const ov = document.getElementById('pdfReportOverlay');
+        const resultBtn = document.getElementById('pdfReportBtn');
+        if (resultBtn) resultBtn.addEventListener('click', () => openPdfReport('result'));
+        if (form) form.addEventListener('submit', (ev) => {
+            ev.preventDefault();
+            const fd = new FormData(form);
+            if (fd.get('_gotcha')) { if (ov) ov.classList.remove('show'); return; }
+            const email = String(fd.get('email') || '').trim();
+            if (!email) return;
+            const rows = collectReportRows();
+            try { localStorage.setItem(LS_PDFREPORT, email); } catch (e) {}
+            // The report opens regardless of delivery: the visitor already did their part.
+            sendPdfReportLead('pdf_report', email, pdfReportSummary(rows));
+            if (ov) ov.classList.remove('show');
+            showPdfReport(rows);
+        });
+        const printBtn = document.getElementById('pdfReportPrint');
+        if (printBtn) printBtn.addEventListener('click', () => {
+            if (window.track) window.track('pdf_report_print', { lang: currentLang });
+            window.print();
+        });
+        const closeBtn = document.getElementById('pdfReportClose');
+        if (closeBtn) closeBtn.addEventListener('click', closePdfReport);
+        document.addEventListener('keydown', (ev) => {
+            const view = document.getElementById('pdfReportView');
+            if (ev.key === 'Escape' && view && !view.hidden) closePdfReport();
+        });
     }
 
     // ---- PNG EXPORT ----
@@ -7850,6 +8082,7 @@ window._tGoal = function(ruText) {
     }
     // Footer + about-modal newsletters + About→Pricing CTA — all reference HTML AFTER this script.
     function bindLateModalLinks() {
+        bindPdfReport();
         bindFormspreeForm(document.getElementById('newsletterFormAbout'), document.getElementById('newsletterAboutSuccess'), 'about');
         bindFormspreeForm(document.getElementById('newsletterFormFooter'), null, 'footer');
         // Lead magnet: free PDF benchmarks cheat sheet. Same /api/lead path (saveLeadLocally
