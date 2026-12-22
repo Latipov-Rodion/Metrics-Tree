@@ -279,7 +279,7 @@ window.I18N_UI = {
     'pricing.cta_waitlist': 'Get -50% on launch →',
     'pricing.cta_waitlist_team': 'Get -50% on launch →',
     'pricing.f_47': '✓ All 70 metrics',
-    'pricing.f_goal': '✓ Goal mode (32 reverse-calc)',
+    'pricing.f_goal': '✓ Goal mode (34 reverse-calc)',
     'pricing.f_whatif': '✓ What-if sliders',
     'pricing.f_industry': '✓ Industry benchmarks (5 verticals)',
     'pricing.f_3lang': '✓ 3 languages (RU / EN / UZ)',
@@ -309,6 +309,14 @@ window.I18N_UI = {
     'waitlist.submit': 'Subscribe to waitlist',
     'waitlist.success': '✓ Thanks! Email will arrive 7 days before launch.',
     'toast.link_copied': '🔗 Link copied',
+    'toast.copied': '✓ Result copied',
+    'toast.calc_first': 'Calculate the metric first',
+    'toast.embed_copied': '🔗 Embed code copied',
+    'toast.demo_loaded': '▶ LTV:CAC demo loaded',
+    'toast.mail_opened': '📧 Mail app opened — send the email',
+    'error.cannot_calc': 'Cannot calculate: check the values you entered.',
+    'png.result': 'RESULT',
+    'header.author': 'Rodion Latipov',
     'share.text': 'My {name} = {value}{verdict} — calculated with MetricsTree',
     'share.text_empty': '{name} — calculate yours with MetricsTree',
     'verdict.good': 'good',
@@ -367,7 +375,7 @@ window.I18N_UI = {
     'forecast.delta': 'O\'zgarish',
     'forecast.empty': 'Bu metrika uchun prognoz sozlanmagan.',
     'forecast.fill_first': 'Prognoz qurish uchun metrika qiymatlarini to\'ldiring.',
-    'sources.label': 'Bencharklar manbalari',
+    'sources.label': 'Benchmarklar manbalari',
     'menu.csv_import': '📥 CSV dan import',
     'menu.compare2': '🔀 2 ta metrikani taqqoslash',
     'csvimport.title': '📥 CSV dan qiymatlarni import qilish',
@@ -434,7 +442,7 @@ window.I18N_UI = {
     'help.feat_clean_urls': 'Har bir metrika alohida sahifa: /ltv, /cac, …',
     'help.feat_currency_label': '💱 Valyuta',
     'help.feat_currency': '$ / € / ₽ / £ — shapkadagi pereklyuchatel',
-    'onboard.headline': '👋 70 ta metrika, formulalar, soha bo‘yicha bencharklar. Bepul, ro‘yxatdan o‘tishsiz.',
+    'onboard.headline': '👋 70 ta metrika, formulalar, soha bo‘yicha benchmarklar. Bepul, ro‘yxatdan o‘tishsiz.',
     'onboard.step_pick': 'Metrikani tanlang',
     'onboard.step_enter': 'Sonlarni kiriting',
     'onboard.step_insight': 'Insight oling',
@@ -466,7 +474,7 @@ window.I18N_UI = {
     'templates.metrics_count': 'To‘ldiradi: ',
     'templates.metrics_count_suffix': ' ta metrika',
     'about.title': 'MetricsTree haqida',
-    'about.intro': 'MetricsTree — bu mahsulot menejerlari, marketologlar, analitiklar va asoschilar uchun 70 ta mahsulot metrikasini hisoblovchi bepul onlayn kalkulyator. LTV, CAC, MRR, ARR, Churn, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity va boshqalarni formulalar, soha bencharklari va natija talqini bilan hisoblang.',
+    'about.intro': 'MetricsTree — bu mahsulot menejerlari, marketologlar, analitiklar va asoschilar uchun 70 ta mahsulot metrikasini hisoblovchi bepul onlayn kalkulyator. LTV, CAC, MRR, ARR, Churn, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity va boshqalarni formulalar, soha benchmarklari va natija talqini bilan hisoblang.',
     'about.h_sections': 'Bo‘limlar bo‘yicha metrikalar',
     'about.h_features': 'Imkoniyatlar',
     'about.h_faq': 'Tez-tez beriladigan savollar',
@@ -478,7 +486,7 @@ window.I18N_UI = {
     'about.s_growth': 'O‘sish:',
     'about.s_qa': 'QA:',
     'about.s_support': 'Qo‘llab-quvvatlash:',
-    'about.feat_thresholds': '<strong>Soha bencharklari</strong> 70 ta metrika uchun (SaaS / E-tijorat / Mobil / Media / universal).',
+    'about.feat_thresholds': '<strong>Soha benchmarklari</strong> 70 ta metrika uchun (SaaS / E-tijorat / Mobil / Media / universal).',
     'about.feat_goal': '<strong>🎯 Maqsad rejimi</strong> — 26 ta metrika uchun teskari hisob (34 ta stsenariy): "LTV:CAC=3 kerak — maksimal CAC qancha?"',
     'about.feat_whatif': '<strong>💡 What-if tahlili</strong> — har bir kirish uchun sliderlar real vaqtda.',
     'about.feat_templates': '<strong>📦 Shablonlar</strong> — 5 ta tayyor stsenariy (Startap SaaS, Yetuk SaaS, E-tijorat, Mobil, Media).',
@@ -543,7 +551,7 @@ window.I18N_UI = {
     'about.pricing_intro': 'Kalkulyator abadiy bepul. Pro va Team — jamoalar va ilg\'or stsenariylar uchun (PDF-hisobotlar, brendli embed, API, qurilmalar orasida sync, haftalik digest).',
     'about.pricing_cta': '💎 Tariflarni ko\'rish va waitlist ga yozilish →',
     'about.h_newsletter': '📬 Hafta metrikasi',
-    'about.newsletter_intro': 'Haftada bir marta — bitta metrika bo\'yicha chuqur tahlil: tarix, keyslar, anti-patternlar, soha bencharklari. Bepul, spam yo\'q.',
+    'about.newsletter_intro': 'Haftada bir marta — bitta metrika bo\'yicha chuqur tahlil: tarix, keyslar, anti-patternlar, soha benchmarklari. Bepul, spam yo\'q.',
     'newsletter.subscribe': 'Obuna bo\'lish',
     'newsletter.success': '✓ Obuna rasmiylashtirildi. Birinchi son bir necha kun ichida keladi.',
     'footer.about': 'Mahsulot',
@@ -596,9 +604,9 @@ window.I18N_UI = {
     'pricing.cta_waitlist': 'Ishga tushganda -50% olish →',
     'pricing.cta_waitlist_team': 'Ishga tushganda -50% olish →',
     'pricing.f_47': '✓ Barcha 70 metrika',
-    'pricing.f_goal': '✓ Maqsad rejimi (32 teskari hisob)',
+    'pricing.f_goal': '✓ Maqsad rejimi (34 ta teskari hisob)',
     'pricing.f_whatif': '✓ What-if sliderlari',
-    'pricing.f_industry': '✓ Soha bencharklari (5 vertikal)',
+    'pricing.f_industry': '✓ Soha benchmarklari (5 vertikal)',
     'pricing.f_3lang': '✓ 3 til (RU / EN / UZ)',
     'pricing.f_snaps': '✓ Bir metrikaga 8 snapshotgacha (lokal)',
     'pricing.f_csv': '✓ CSV eksport',
@@ -626,6 +634,14 @@ window.I18N_UI = {
     'waitlist.submit': 'Waitlist ga obuna bo\'lish',
     'waitlist.success': '✓ Rahmat! Email reliz oldidan 7 kun avval keladi.',
     'toast.link_copied': '🔗 Havola nusxalandi',
+    'toast.copied': '✓ Natija nusxalandi',
+    'toast.calc_first': 'Avval metrikani hisoblang',
+    'toast.embed_copied': '🔗 Embed kod nusxalandi',
+    'toast.demo_loaded': '▶ LTV:CAC demosi yuklandi',
+    'toast.mail_opened': '📧 Pochta ochildi — xatni yuboring',
+    'error.cannot_calc': 'Hisoblab bo‘lmadi: kiritilgan qiymatlarni tekshiring.',
+    'png.result': 'NATIJA',
+    'header.author': 'Rodion Latipov',
     'share.text': 'Mening {name} = {value}{verdict} — MetricsTree’da hisoblandi',
     'share.text_empty': '{name} — o‘zingiznikini MetricsTree’da hisoblang',
     'verdict.good': 'yaxshi',
@@ -1692,7 +1708,7 @@ window.I18N_THRESH = {
   'Плохо: <20%, Средне: 20–40%, Хорошо: >40%': { en: 'Bad: <20%, Average: 20–40%, Good: >40%', uz: 'Yomon: <20%, O‘rtacha: 20–40%, Yaxshi: >40%' },
   'Плохо: <$5k, Средне: $5k–$20k, Хорошо: >$20k': { en: 'Bad: <$5k, Average: $5k–$20k, Good: >$20k', uz: 'Yomon: <$5k, O‘rtacha: $5k–$20k, Yaxshi: >$20k' },
   'Плохо: <80%, Средне: 80–95%, Хорошо: >95%': { en: 'Bad: <80%, Average: 80–95%, Good: >95%', uz: 'Yomon: <80%, O‘rtacha: 80–95%, Yaxshi: >95%' },
-  'Плохо: >24 мес, Средне: 12–24 мес, Хорошо: <12 мес': { en: 'Bad: >24 мес, Average: 12–24 мес, Good: <12 мес', uz: 'Yomon: >24 мес, O‘rtacha: 12–24 мес, Yaxshi: <12 мес' },
+  'Плохо: >24 мес, Средне: 12–24 мес, Хорошо: <12 мес': { en: 'Bad: >24 mo, Average: 12–24 mo, Good: <12 mo', uz: 'Yomon: >24 oy, O‘rtacha: 12–24 oy, Yaxshi: <12 oy' },
   'Плохо: <0%, Средне: 0–10%, Хорошо: >10%': { en: 'Bad: <0%, Average: 0–10%, Good: >10%', uz: 'Yomon: <0%, O‘rtacha: 0–10%, Yaxshi: >10%' },
   'Плохо: <0.5, Средне: 0.5–1, Хорошо: >1 (elite)': { en: 'Bad: <0.5, Average: 0.5–1, Good: >1 (elite)', uz: 'Yomon: <0.5, O‘rtacha: 0.5–1, Yaxshi: >1 (elite)' },
   'Плохо: <0.5, Средне: 0.5–1, Хорошо: >1': { en: 'Bad: <0.5, Average: 0.5–1, Good: >1', uz: 'Yomon: <0.5, O‘rtacha: 0.5–1, Yaxshi: >1' },
@@ -4565,7 +4581,7 @@ window._tGoal = function(ruText) {
         const rawResult = metric.calculate(values);
 
         if (rawResult === null || rawResult === undefined || (typeof rawResult === 'number' && isNaN(rawResult))) {
-            validationError.textContent = 'Невозможно вычислить: проверьте введённые значения.';
+            validationError.textContent = t('error.cannot_calc', 'Невозможно вычислить: проверьте введённые значения.');
             validationError.classList.add('show');
             resultBlock.style.display = 'none';
             return;
@@ -4576,7 +4592,13 @@ window._tGoal = function(ruText) {
         // «15000.00» → «15 000»: нулевые копейки — визуальный шум
         const displayResult = rawResult === Infinity ? '∞' : String(rawResult).replace(/\.0+$/, '');
         let displayHtml = formatNum(displayResult);
-        if (metric.unit) displayHtml += ` <small>${localizeUnit(metric.unit)}</small>`;
+        if (metric.unit) {
+            // RU: «3 дня», «1 день», «90 дней» вместо всегда «дней»
+            const isDays = currentLang === 'ru' && metric.unit === 'дней' && rawResult !== Infinity;
+            const n = parseFloat(rawResult);
+            const unitText = isDays ? (Number.isInteger(n) ? pluralRu(n, ['день', 'дня', 'дней']) : 'дня') : localizeUnit(metric.unit);
+            displayHtml += ` <small>${unitText}</small>`;
+        }
         resultValue.innerHTML = displayHtml;
 
         const isFinite = numericResult === Infinity || (!isNaN(numericResult) && Number.isFinite(numericResult));
@@ -4829,7 +4851,7 @@ window._tGoal = function(ruText) {
         const rawText = resultValue.textContent || resultValue.innerText || '';
         const insightText = insightMessage.textContent;
         const textToCopy = metric ? `${metric.name}: ${rawText.trim()}${insightText ? ' | ' + insightText : ''}` : rawText.trim();
-        const onOk = () => showToast('✓ Результат скопирован', 'success');
+        const onOk = () => showToast(t('toast.copied', '✓ Результат скопирован'), 'success');
         navigator.clipboard.writeText(textToCopy).then(onOk).catch(() => {
             const ta = document.createElement('textarea');
             ta.value = textToCopy;
@@ -4962,7 +4984,7 @@ window._tGoal = function(ruText) {
         if (snapMenu) snapMenu.addEventListener('click', () => {
             const realSnap = document.getElementById('snapshotBtn');
             if (realSnap && resultBlock.style.display !== 'none') realSnap.click();
-            else showToast('Сначала рассчитайте метрику', 'error');
+            else showToast(t('toast.calc_first', 'Сначала рассчитайте метрику'), 'error');
         });
         const searchMenu = document.getElementById('searchMenuBtn');
         if (searchMenu) searchMenu.addEventListener('click', () => searchInput.focus());
@@ -5007,7 +5029,7 @@ window._tGoal = function(ruText) {
                 : lang === 'uz' ? `${name} kalkulyatori — MetricsTree`
                 : `Калькулятор ${name} — MetricsTree`;
             const iframe = `<iframe src="${embedUrl}" width="100%" height="640" style="border:1px solid #ddd;border-radius:8px;" loading="lazy" title="MetricsTree — ${m}"></iframe>\n<p style="font-size:12px;margin:4px 0 0;"><a href="${pageUrl}">${anchor}</a></p>`;
-            const onOk = () => showToast('🔗 Embed-код скопирован', 'success');
+            const onOk = () => showToast(t('toast.embed_copied', '🔗 Embed-код скопирован'), 'success');
             if (window.track) window.track('embed_copy', { metric: m });
             navigator.clipboard.writeText(iframe).then(onOk).catch(() => {
                 const ta = document.createElement('textarea');
@@ -5684,8 +5706,8 @@ window._tGoal = function(ruText) {
         if (btn) btn.addEventListener('click', () => {
             btn.disabled = true;
             sendPdfReportLead('pdf_report_review', pdfReportEmail(), pdfReportSummary(rows)).then(ok => {
-                if (ok) { btn.hidden = true; msg.textContent = t('pdfreport.cta_ok', '✓ Заявка принята. Напишем вам в течение 1-2 дней.'); }
-                else { btn.disabled = false; msg.textContent = t('pdfreport.cta_err', 'Не получилось отправить. Попробуйте ещё раз через минуту.'); }
+                if (ok) { btn.hidden = true; msg.classList.remove('pr-cta-err'); msg.textContent = t('pdfreport.cta_ok', '✓ Заявка принята. Напишем вам в течение 1-2 дней.'); }
+                else { btn.disabled = false; msg.classList.add('pr-cta-err'); msg.textContent = t('pdfreport.cta_err', 'Не получилось отправить. Попробуйте ещё раз через минуту.'); }
             });
         });
     }
@@ -5802,7 +5824,7 @@ window._tGoal = function(ruText) {
 
         // Result label
         ctx.font = `600 11px ${sans}`; ctx.fillStyle = isDark ? '#6b6f75' : '#9299A6';
-        ctx.fillText('РЕЗУЛЬТАТ', P, 208);
+        ctx.fillText(t('png.result', 'РЕЗУЛЬТАТ'), P, 208);
 
         // Result value
         const rawText = (resultValue.textContent || '').trim();
@@ -5825,7 +5847,7 @@ window._tGoal = function(ruText) {
 
         // Branding
         ctx.font = `400 12px ${sans}`; ctx.fillStyle = isDark ? '#3a3d42' : '#C8CBD2';
-        ctx.fillText('metrics-tree  ·  Родион Латыпов', P, H - 22);
+        ctx.fillText('MetricsTree  ·  ' + t('header.author', 'Родион Латыпов'), P, H - 22);
 
         const link = document.createElement('a');
         link.download = `${metric.id.replace(/[^a-z0-9]/gi, '-')}.png`;
@@ -6204,7 +6226,7 @@ window._tGoal = function(ruText) {
             renderMetricCard();
             bar.style.display = 'none';
             localStorage.setItem(LS_ONBOARD, '1');
-            showToast('▶ Демо LTV:CAC загружено', 'success');
+            showToast(t('toast.demo_loaded', '▶ Демо LTV:CAC загружено'), 'success');
         });
 
         const helpCta = document.getElementById('onboardingHelpBtn');
@@ -8073,7 +8095,7 @@ window._tGoal = function(ruText) {
                     successEl.style.display = 'block';
                     successEl.innerHTML = `📧 Открыли почту — отправьте письмо, чтобы попасть в waitlist. <br>Или напишите вручную: <a href="mailto:${FALLBACK_EMAIL}" style="color:var(--accent);">${FALLBACK_EMAIL}</a>`;
                 }
-                showToast('📧 Открыли почту — отправьте письмо', 'success');
+                showToast(t('toast.mail_opened', '📧 Открыли почту — отправьте письмо'), 'success');
             }
             if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = origText; }
             busy = false;
@@ -8366,7 +8388,7 @@ window._tGoal = function(ruText) {
                         successEl.style.display = 'block';
                         successEl.innerHTML = `📧 Открыли почту — отправьте письмо, чтобы попасть в waitlist. <br>Или напишите вручную: <a href="mailto:${FALLBACK_EMAIL}" style="color:var(--accent);">${FALLBACK_EMAIL}</a>`;
                     }
-                    showToast('📧 Открыли почту — отправьте письмо', 'success');
+                    showToast(t('toast.mail_opened', '📧 Открыли почту — отправьте письмо'), 'success');
                 }
                 if (submit) { submit.disabled = false; submit.textContent = window._t ? window._t('waitlist.submit', 'Подписаться на waitlist') : 'Подписаться на waitlist'; }
             });

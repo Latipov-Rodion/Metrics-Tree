@@ -389,7 +389,9 @@ function main() {
     const L = LANGS[lang];
     if (!fs.existsSync(L.out)) fs.mkdirSync(L.out, { recursive: true });
     for (const p of posts) {
-      const html = md2html(p.body);
+      // The template prints the title as the page <h1>; the Markdown body repeats it as
+      // a leading "# Title", which gave every post two identical H1s. Drop the body copy.
+      const html = md2html(p.body.replace(/^\s*# .+\n+/, ''));
       const alts = hreflangLinks(p.slug, slugLangs[p.slug]);
       const ogRel = lang === 'ru' ? `blog-og/${p.slug}.png` : `blog-og/${lang}/${p.slug}.png`;
       const ogImage = fs.existsSync(path.join(ROOT, ogRel)) ? `${SITE}/${ogRel}` : `${SITE}/og-image.png`;

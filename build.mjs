@@ -935,6 +935,13 @@ function generateBenchmarksPage(dataSrc) {
 <title>${count} продуктовых метрик: формулы и бенчмарки — шпаргалка | MetricsTree</title>
 <meta name="description" content="Бесплатная PDF-шпаргалка: формулы и отраслевые пороги для ${count} продуктовых метрик (LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40 и др.). От MetricsTree.">
 <link rel="canonical" href="${SITE}/benchmarks">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MetricsTree">
+<meta property="og:title" content="${count} продуктовых метрик: формулы и бенчмарки — шпаргалка">
+<meta property="og:description" content="Формулы и отраслевые ориентиры для ${count} продуктовых метрик на одной странице. Можно сохранить в PDF.">
+<meta property="og:url" content="${SITE}/benchmarks">
+<meta property="og:image" content="${SITE}/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root { --ink:#0A0C0E; --muted:#5b6068; --line:#e3e6ea; --accent:#2A6DF4; }
   * { box-sizing: border-box; }

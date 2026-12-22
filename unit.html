@@ -157,10 +157,10 @@
         .hero { margin-bottom: 1.25rem; }
         .hero .lede b { color: var(--text-1); }
         .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 1.25rem; align-items: start; }
-        @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } }
+        @media (max-width: 860px) { .layout { grid-template-columns: minmax(0, 1fr); } }
         .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.25rem; }
         .card h2 { font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: -0.01em; }
-        .step { display: grid; grid-template-columns: 1.9rem 1fr; gap: 0.2rem 0.7rem; margin-bottom: 0.95rem; }
+        .step { display: grid; grid-template-columns: 1.9rem minmax(0, 1fr); gap: 0.2rem 0.7rem; margin-bottom: 0.95rem; }
         .step-n { grid-row: span 3; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--accent-dim); color: var(--accent); font-weight: 700; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; margin-top: 0.1rem; }
         .step label { font-weight: 600; font-size: 0.92rem; }
         .step .hint { font-size: 0.78rem; color: var(--text-3); }
@@ -249,8 +249,8 @@
         footer a { color: var(--text-2); }
     </style>
 
-<script src="/theme-sync.js?v=07aedc92" defer></script>
-<script src="/metrika.js?v=8c1d8a7e" defer></script>
+<script src="/theme-sync.js?v=61b0a1d0" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#main">К содержанию</a>
@@ -445,7 +445,18 @@
                 el('copyLinkBtn').disabled = true;
                 el('reviewCta').hidden = true;
                 el('pdfBox').hidden = true;
-                el('resultBody').innerHTML = '<p class="empty">Заполните 5 полей слева или нажмите «Подставить пример».</p>';
+                // All five fields filled but out of range: say what to fix instead of the generic prompt.
+                var filled = F.every(function (k) { return String(el(k).value).trim() !== ''; });
+                var why = '';
+                if (filled) {
+                    if (F.some(function (k) { return !isFinite(v[k]); })) why = 'В полях должны быть только числа.';
+                    else if (!(v.gm > 0 && v.gm <= 100)) why = 'Валовая маржа должна быть больше 0 и не выше 100%.';
+                    else if (!(v.churn > 0 && v.churn <= 100)) why = 'Отток должен быть больше 0 и не выше 100%. Если клиенты почти не уходят, поставьте 0,5.';
+                    else if (!(v.arpu > 0)) why = 'Средний платёж должен быть больше нуля.';
+                    else if (!(v.newc > 0)) why = 'Новых клиентов должно быть больше нуля.';
+                    else if (!(v.sm >= 0)) why = 'Расходы не могут быть отрицательными.';
+                }
+                el('resultBody').innerHTML = '<p class="empty">' + (why ? 'Проверьте цифры. ' + why : 'Заполните 5 полей слева или нажмите «Подставить пример».') + '</p>';
                 return;
             }
             var r = compute(v), g = grade(r, v);

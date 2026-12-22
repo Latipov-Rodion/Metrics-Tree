@@ -18,3 +18,15 @@ window.ym(window.YM_ID, 'init', {
   accurateTrackBounce: true,
   webvisor: true
 });
+
+// Цели: события приложения (calc, share, lead, pdf_report_click/open/print, ai_insight, embed_copy)
+// дублируются в Метрику как reachGoal. Vercel Analytics на бесплатном плане кастомные события
+// не показывает, поэтому без этого заявки и PDF-отчёты в аналитике не видны.
+// Страницы без своего window.track (блог, дерево, квиз) получают его здесь.
+(function () {
+  var prev = window.track;
+  window.track = function (name, data) {
+    try { window.ym(window.YM_ID, 'reachGoal', String(name), data || {}); } catch (e) {}
+    if (typeof prev === 'function') { try { prev(name, data); } catch (e) {} }
+  };
+})();

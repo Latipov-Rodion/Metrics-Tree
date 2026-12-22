@@ -95,7 +95,32 @@
 
     updateIcon();
     rightDiv.appendChild(btn);
+    // Keep the links and the toggle on one line: on a 375px phone the toggle used to
+    // wrap under the links and the links ran into the logo.
+    if (rightDiv !== nav) {
+      rightDiv.style.display = 'flex';
+      rightDiv.style.alignItems = 'center';
+      rightDiv.style.gap = '.35rem';
+      rightDiv.style.whiteSpace = 'nowrap';
+      rightDiv.style.fontSize = '.92rem';
+      btn.style.marginLeft = '.25rem';
+      nav.style.gap = '.6rem';
+    }
   }
+
+  // Phones: wide tables (blog, comparisons, press kit, benchmarks) and long inline code
+  // used to stretch the page sideways. Tables now scroll inside themselves.
+  function setupMobileGuards() {
+    if (document.getElementById('mt-mobile-guards')) return;
+    var st = document.createElement('style');
+    st.id = 'mt-mobile-guards';
+    st.textContent = '@media screen and (max-width: 640px) {' +
+      ' table { display: block; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }' +
+      ' p code, li code, td code { overflow-wrap: anywhere; word-break: break-word; }' +
+      ' }';
+    (document.head || document.documentElement).appendChild(st);
+  }
+  setupMobileGuards();
 
   // Listen for theme changes from OTHER tabs (cross-tab sync)
   window.addEventListener('storage', function (e) {
