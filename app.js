@@ -216,12 +216,12 @@ window.I18N_UI = {
     'pdfreport.th_verdict': 'Verdict',
     'pdfreport.th_bench': 'Benchmark',
     'pdfreport.cta_title': 'Free review of these numbers',
-    'pdfreport.cta_text': 'The author of MetricTree will look at your report and suggest 1-2 growth levers. Reply within 1-2 days.',
+    'pdfreport.cta_text': 'The author of MetricsTree will look at your report and suggest 1-2 growth levers. Reply within 1-2 days.',
     'pdfreport.cta_btn': 'Request a review',
     'pdfreport.cta_ok': '✓ Request received. We will reply within 1-2 days.',
     'pdfreport.cta_err': 'Could not send. Please try again in a minute.',
     'pdfreport.cta_print': 'Request a review: metricstree.vercel.app',
-    'pdfreport.foot': 'MetricTree — free calculator for 70 product metrics · metricstree.vercel.app. Calculations are indicative and are not financial advice.',
+    'pdfreport.foot': 'MetricsTree — free calculator for 70 product metrics · metricstree.vercel.app. Calculations are indicative and are not financial advice.',
     'about.h_pricing': 'Plans',
     'about.pricing_intro': 'The calculator is free forever. Pro and Team are for teams and advanced workflows (PDF reports, custom-branded embed, API, cross-device sync, weekly digest).',
     'about.pricing_cta': '💎 See plans and join the waitlist →',
@@ -533,12 +533,12 @@ window.I18N_UI = {
     'pdfreport.th_verdict': 'Xulosa',
     'pdfreport.th_bench': 'Me’yor',
     'pdfreport.cta_title': 'Ushbu raqamlarning bepul tahlili',
-    'pdfreport.cta_text': 'MetricTree muallifi hisobotingizni ko‘rib, o‘sishning 1-2 dastagini taklif qiladi. 1-2 kun ichida javob beramiz.',
+    'pdfreport.cta_text': 'MetricsTree muallifi hisobotingizni ko‘rib, o‘sishning 1-2 dastagini taklif qiladi. 1-2 kun ichida javob beramiz.',
     'pdfreport.cta_btn': 'Tahlil so‘rash',
     'pdfreport.cta_ok': '✓ So‘rov qabul qilindi. 1-2 kun ichida javob beramiz.',
     'pdfreport.cta_err': 'Yuborib bo‘lmadi. Bir daqiqadan keyin qayta urinib ko‘ring.',
     'pdfreport.cta_print': 'Tahlil so‘rash: metricstree.vercel.app',
-    'pdfreport.foot': 'MetricTree — 70 ta mahsulot metrikasi uchun bepul kalkulyator · metricstree.vercel.app. Hisob-kitoblar taxminiy va moliyaviy maslahat emas.',
+    'pdfreport.foot': 'MetricsTree — 70 ta mahsulot metrikasi uchun bepul kalkulyator · metricstree.vercel.app. Hisob-kitoblar taxminiy va moliyaviy maslahat emas.',
     'about.h_pricing': 'Tariflar',
     'about.pricing_intro': 'Kalkulyator abadiy bepul. Pro va Team — jamoalar va ilg\'or stsenariylar uchun (PDF-hisobotlar, brendli embed, API, qurilmalar orasida sync, haftalik digest).',
     'about.pricing_cta': '💎 Tariflarni ko\'rish va waitlist ga yozilish →',
@@ -5630,7 +5630,7 @@ window._tGoal = function(ruText) {
         const date = new Date().toLocaleDateString(currentLang === 'en' ? 'en-US' : 'ru-RU');
         const focus = rows.filter(r => r.verdict === 'bad').concat(rows.filter(r => r.verdict === 'warn')).slice(0, 5);
         const cls = v => v ? 'pr-' + v : 'pr-info';
-        let html = `<div class="pr-head"><span class="pr-brand">🌳 MetricTree</span><span class="pr-meta">${e(date)}</span></div>
+        let html = `<div class="pr-head"><span class="pr-brand">🌳 MetricsTree</span><span class="pr-meta">${e(date)}</span></div>
             <h1>${e(t('pdfreport.doc_title', 'Отчёт по метрикам'))}</h1>
             <p class="pr-sub">${e(t('pdfreport.doc_sub', 'Собран по вашим цифрам на metricstree.vercel.app. Ориентиры: {ind}.').replace('{ind}', indName))}</p>
             <div class="pr-tiles">
@@ -5655,17 +5655,17 @@ window._tGoal = function(ruText) {
                     <td>${e(r.insightText)}</td><td>${e(r.bench)}</td></tr>`).join('') + '</tbody></table>';
         });
         html += `<div class="pr-cta"><h2>${e(t('pdfreport.cta_title', 'Бесплатный разбор этих цифр'))}</h2>
-            <p>${e(t('pdfreport.cta_text', 'Автор MetricTree посмотрит ваш отчёт и подскажет 1-2 рычага роста. Ответ в течение 1-2 дней.'))}</p>
+            <p>${e(t('pdfreport.cta_text', 'Автор MetricsTree посмотрит ваш отчёт и подскажет 1-2 рычага роста. Ответ в течение 1-2 дней.'))}</p>
             <button type="button" class="pr-noprint" id="pdfReportReviewBtn">${e(t('pdfreport.cta_btn', 'Хочу разбор'))}</button>
             <span class="pr-cta-ok" id="pdfReportReviewMsg" role="status"></span>
             <a class="pr-printonly" href="https://metricstree.vercel.app${currentLang === 'ru' ? '/unit' : '/' + currentLang}">${e(t('pdfreport.cta_print', 'Оставить заявку: metricstree.vercel.app/unit'))}</a></div>
-            <div class="pr-foot">${e(t('pdfreport.foot', 'MetricTree — бесплатный калькулятор 70 продуктовых метрик · metricstree.vercel.app. Расчёты ориентировочные и не являются финансовой рекомендацией.'))}</div>`;
+            <div class="pr-foot">${e(t('pdfreport.foot', 'MetricsTree — бесплатный калькулятор 70 продуктовых метрик · metricstree.vercel.app. Расчёты ориентировочные и не являются финансовой рекомендацией.'))}</div>`;
         return html;
     }
     function sendPdfReportLead(source, email, summary) {
         const fd = new FormData();
         fd.set('email', email); fd.set('source', source); fd.set('summary', summary);
-        fd.set('_subject', 'MetricTree: ' + source);
+        fd.set('_subject', 'MetricsTree: ' + source);
         saveLeadLocally(source, fd);
         return fetch('/api/lead', { method: 'POST', headers: { Accept: 'application/json' }, body: fd })
             .then(r => { if (r.ok && window.track) window.track('lead', { source }); return r.ok; }, () => false);
