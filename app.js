@@ -2295,8 +2295,18 @@ window._tGoal = function(ruText) {
     let storedValues = loadFromLS();
 
     // ---- Валидация числа ----
+    // «7,5» → «7.5»: на русской и узбекской раскладке десятичный знак — запятая, parseFloat её не понимает
+    // и молча отбрасывает дробную часть. Несколько запятых («1,234,567») — разделители тысяч, их убираем.
+    function normDecimal(value) {
+        const s = String(value).replace(/[\u00A0 ]/g, '');
+        const commas = (s.match(/,/g) || []).length;
+        if (commas === 0) return s;
+        if (commas > 1 || s.indexOf('.') !== -1) return s.replace(/,/g, '');
+        return s.replace(',', '.');
+    }
+
     function sanitizeNumber(value) {
-        const clean = String(value).replace(/[\u00A0 ]/g, '');
+        const clean = normDecimal(value);
         const num = parseFloat(clean);
         return isNaN(num) ? null : num;
     }
@@ -2311,7 +2321,7 @@ window._tGoal = function(ruText) {
         const raw = el.value;
         const pos = el.selectionStart;
         const digitsBefore = raw.slice(0, pos).replace(/\D/g, '').length;
-        const clean = raw.replace(/[\u00A0 ]/g, '');
+        const clean = normDecimal(raw);
         if (!clean) return;
         const formatted = formatNum(clean);
         if (formatted === raw) return;
@@ -2323,6 +2333,8 @@ window._tGoal = function(ruText) {
             if (count === digitsBefore && digitsBefore > 0) { newPos = i + 1; break; }
         }
         if (digitsBefore === 0) newPos = 0;
+        // Курсор стоял сразу после десятичного знака («7,» → «7.»): оставляем его за точкой, иначе следующая цифра встанет перед ней.
+        if (pos > 0 && /[.,]/.test(raw[pos - 1]) && formatted[newPos] === '.') newPos++;
         el.setSelectionRange(newPos, newPos);
     }
 
@@ -2443,7 +2455,7 @@ window._tGoal = function(ruText) {
                     description: 'Соотношение ценности клиента к стоимости его привлечения. Норма >3:1. При <1:1 бизнес убыточен.',
                     threshold: 'Плохо: <1, Средне: 1–3, Хорошо: >3',
                     inputs: [
-                        { label: 'LTV (ценность клиента), $', placeholder: '15000', key: 'ltv', min: 0 },
+                        { label: 'LTV (ценность клиента), $', placeholder: '4000', key: 'ltv', min: 0 },
                         { label: 'CAC (стоимость привлечения), $', placeholder: '1000', key: 'cac', min: 1 }
                     ],
                     calculate: v => {
@@ -4416,7 +4428,7 @@ window._tGoal = function(ruText) {
     }
 
     function getFieldErrorMessage(inp, val) {
-        const clean = val.replace(/[\u00A0 ]/g, '');
+        const clean = normDecimal(val);
         const num = parseFloat(clean);
         if (clean === '') return null;
         if (isNaN(num)) return 'Введите числовое значение';
@@ -4441,7 +4453,7 @@ window._tGoal = function(ruText) {
             const errEl = document.getElementById(`err-${inp.key}`);
             if (!el) return;
 
-            const val = el.value.replace(/[\u00A0 ]/g, '');
+            const val = normDecimal(el.value);
             const errMsg = getFieldErrorMessage(inp, val);
 
             if (val !== '') hasAnyValue = true;
@@ -4550,7 +4562,7 @@ window._tGoal = function(ruText) {
         const values = {};
         metric.inputs.forEach(inp => {
             const el = document.getElementById(`input-${inp.key}`);
-            if (el) values[inp.key] = el.value.replace(/[\u00A0 ]/g, '');
+            if (el) values[inp.key] = normDecimal(el.value);
         });
         storedValues[currentMetricId] = values;
         saveToLS(storedValues);
@@ -5512,7 +5524,7 @@ window._tGoal = function(ruText) {
                 let allFilled = metric.inputs.length > 0;
                 metric.inputs.forEach(inp => {
                     const raw = saved[inp.key];
-                    const num = raw !== undefined && raw !== '' ? parseFloat(String(raw).replace(/[\u00A0 ]/g, '')) : null;
+                    const num = raw !== undefined && raw !== '' ? parseFloat(normDecimal(raw)) : null;
                     if (num === null || isNaN(num)) allFilled = false;
                     vals[inp.key] = num;
                 });
@@ -5937,7 +5949,7 @@ window._tGoal = function(ruText) {
                 let allFilled = true;
                 metric.inputs.forEach(inp => {
                     const raw = saved[inp.key];
-                    const num = raw !== undefined && raw !== '' ? parseFloat(String(raw).replace(/[\u00A0 ]/g, '')) : null;
+                    const num = raw !== undefined && raw !== '' ? parseFloat(normDecimal(raw)) : null;
                     if (num === null || isNaN(num)) allFilled = false;
                     vals[inp.key] = num;
                 });
@@ -6018,7 +6030,7 @@ window._tGoal = function(ruText) {
                 const inputs = [];
                 metric.inputs.forEach(inp => {
                     const el = document.getElementById(`input-${inp.key}`);
-                    const v = el ? el.value.replace(/[\u00A0 ]/g, '') : '';
+                    const v = el ? normDecimal(el.value) : '';
                     vals[inp.key] = parseFloat(v) || 0;
                     inputs.push({ key: inp.key, label: inp.label.split(',')[0], val: v || '—' });
                 });
@@ -6148,7 +6160,7 @@ window._tGoal = function(ruText) {
             const saved = storedValues[metric.id] || {};
             const allFilled = metric.inputs.length > 0 && metric.inputs.every(inp => {
                 const v = saved[inp.key];
-                return v !== undefined && v !== '' && !isNaN(parseFloat(String(v).replace(/[\u00A0 ]/g, '')));
+                return v !== undefined && v !== '' && !isNaN(parseFloat(normDecimal(v)));
             });
             if (allFilled) filled++;
         });
@@ -6492,7 +6504,7 @@ window._tGoal = function(ruText) {
                 let allFilled = true;
                 metric.inputs.forEach(inp => {
                     const raw = saved[inp.key];
-                    const num = raw !== undefined && raw !== '' ? parseFloat(String(raw).replace(/[\u00A0 ]/g, '')) : null;
+                    const num = raw !== undefined && raw !== '' ? parseFloat(normDecimal(raw)) : null;
                     if (num === null || isNaN(num)) allFilled = false;
                     vals[inp.key] = num;
                 });
@@ -6689,7 +6701,7 @@ window._tGoal = function(ruText) {
         const baseValues = {};
         metric.inputs.forEach(inp => {
             const el = document.getElementById(`input-${inp.key}`);
-            const raw = el ? el.value.replace(/[\u00A0 ]/g, '') : '';
+            const raw = el ? normDecimal(el.value) : '';
             baseValues[inp.key] = parseFloat(raw) || 0;
         });
 

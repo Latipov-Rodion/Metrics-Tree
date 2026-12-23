@@ -42,6 +42,7 @@ td .tier-pill { display:inline-block; padding: 0.1rem 0.5rem; border-radius: 999
 .tier-pill.pro { background: rgba(42,109,244,0.15); color: var(--accent); }
 .tier-pill.team { background: rgba(76,175,80,0.15); color: var(--green); }
 .tier-pill.newsletter { background: rgba(255,193,7,0.15); color: var(--yellow); }
+td.details { font-size: 0.78rem; color: var(--text-2); max-width: 420px; white-space: pre-wrap; overflow-wrap: anywhere; }
 td .src { color: var(--text-3); font-size: 0.78rem; }
 td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
 .empty-state { text-align: center; padding: 4rem 1rem; color: var(--text-3); }
@@ -81,7 +82,7 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
     <a class="btn" id="debug-btn" href="#" title="Show which env vars Vercel sees">🔍 Debug</a>
     <a class="btn" id="logout-btn" href="#">Logout</a>
   </div>
-  <div id="leads-area"></div>
+  <div id="leads-area" style="overflow-x:auto;"></div>
 </div>
 
 <div class="footer">
@@ -115,7 +116,7 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
       const r = await fetch('/api/leads', { headers: { Authorization: 'Bearer ' + secret } });
       const j = await r.json();
       if (!r.ok) {
-        $('error-area').innerHTML = `<div class="error-box"><strong>${j.error}</strong>${j.hint ? `<div class="hint">${j.hint}</div>` : ''}</div>`;
+        $('error-area').innerHTML = `<div class="error-box"><strong>${escapeHtml(j.error)}</strong>${j.hint ? `<div class="hint">${escapeHtml(j.hint)}</div>` : ''}</div>`;
         if (r.status === 401) {
           localStorage.removeItem(LS_KEY); secret = '';
           setTimeout(showAuth, 1500);
@@ -166,7 +167,7 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
       return;
     }
     const html = `<table>
-      <thead><tr><th>When</th><th>Email</th><th>Tier / Source</th><th>Role</th><th>URL</th></tr></thead>
+      <thead><tr><th>When</th><th>Email</th><th>Tier / Source</th><th>Contact</th><th>Details</th><th>URL</th></tr></thead>
       <tbody>
       ${filtered.map(l => {
         const tier = l.tier || l.source || '';
@@ -175,7 +176,8 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
           <td><span class="ts">${l.ts ? new Date(l.ts).toLocaleString('ru-RU', { dateStyle: 'short', timeStyle: 'short' }) : ''}</span></td>
           <td class="email">${escapeHtml(l.email || '')}</td>
           <td>${tier ? `<span class="tier-pill ${tierClass}">${escapeHtml(tier)}</span>` : ''}${l.source && l.source !== tier ? `<div class="src">${escapeHtml(l.source)}</div>` : ''}</td>
-          <td>${escapeHtml(l.role || '')}</td>
+          <td>${escapeHtml([l.contact, l.role, l.company].filter(Boolean).join(' · '))}</td>
+          <td class="details">${escapeHtml(l.summary || l.message || [l.weakest_metric, l.answers].filter(Boolean).join(' — ') || '')}</td>
           <td><span class="src" title="${escapeHtml(l.url || '')}">${escapeHtml((l.url || '').replace(/^https?:\/\//, '').slice(0, 40))}</span></td>
         </tr>`;
       }).join('')}
