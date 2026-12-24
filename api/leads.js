@@ -98,7 +98,7 @@ export default async function handler(req) {
 
   if (csvMode) {
     // CSV export
-    const cols = ['ts', 'email', 'tier', 'source', 'role', 'company', 'url', 'ip'];
+    const cols = ['ts', 'email', 'tier', 'source', 'contact', 'role', 'company', 'summary', 'message', 'weakest_metric', 'url', 'ip'];
     const rows = [cols.join(',')];
     leads.forEach(l => {
       rows.push(cols.map(c => {

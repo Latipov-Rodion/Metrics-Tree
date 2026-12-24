@@ -195,15 +195,17 @@ export default async function handler(req) {
     } catch (e) { /* throttle must never block legitimate delivery */ }
   }
 
+  let stored = false;
   if (kvUrl && kvToken) {
     try {
       lead.ts = new Date().toISOString();
       lead.id = `${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
       // Push to a Redis list "leads" (newest first). Capped at 1000 entries.
-      await fetch(`${kvUrl}/lpush/leads/${encodeURIComponent(JSON.stringify(lead))}`, {
+      const saved = await fetch(`${kvUrl}/lpush/leads/${encodeURIComponent(JSON.stringify(lead))}`, {
         method: 'POST',
         headers: { Authorization: `Bearer ${kvToken}` }
       });
+      stored = saved.ok;
       await fetch(`${kvUrl}/ltrim/leads/0/999`, {
         method: 'POST',
         headers: { Authorization: `Bearer ${kvToken}` }
@@ -227,8 +229,8 @@ export default async function handler(req) {
     ));
   }
 
-  // No channels configured at all
-  if (!promises.length) {
+  // No channels configured at all. A lead saved to KV is still delivered: it is visible in /admin.
+  if (!promises.length && !stored) {
     return new Response(JSON.stringify({
       error: 'no delivery channels configured',
       hint: 'set TELEGRAM_BOT_TOKEN+TELEGRAM_CHAT_ID and/or RESEND_API_KEY+RESEND_TO_EMAIL in Vercel env vars',
@@ -239,10 +241,12 @@ export default async function handler(req) {
   }
 
   await Promise.all(promises);
-  const anyOk = results.some(r => r.ok);
+  // Saved to KV counts as success: the visitor must not see an error when the lead is in /admin.
+  const anyOk = stored || results.some(r => r.ok);
 
   return new Response(JSON.stringify({
     ok: anyOk,
+    stored,
     results,
   }), {
     status: anyOk ? 200 : 502,
