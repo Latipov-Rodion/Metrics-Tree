@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>MRR, ARR va tushum — farqi nimada va raqamlarni qanday oshirib yubormaslik kerak | MetricsTree Blog</title>
+<meta name="description" content="MRR — obunalardan oylik takroriy tushum, ARR = MRR × 12, P&L’dagi tushum va hisobdagi pul esa — boshqa raqamlar. Formulalar, bitta ma’lumot asosidagi misol, nimani kiritish va kiritmaslik kerak, odatiy xatolar.">
+<meta name="keywords" content="mrr va arr farqi, mrr va arr, arr va tushum farqi, mrr formulasi, arr formulasi, takroriy tushum, recurring revenue, mrr qanday hisoblanadi">
+<link rel="canonical" href="https://metrics.rodion.uz/uz/blog/mrr-vs-arr-vs-revenue">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/blog/mrr-vs-arr-vs-revenue">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/blog/mrr-vs-arr-vs-revenue">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/blog/mrr-vs-arr-vs-revenue">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/blog/mrr-vs-arr-vs-revenue">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:title" content="MRR, ARR va tushum — farqi nimada va raqamlarni qanday oshirib yubormaslik kerak">
+<meta property="og:description" content="MRR — obunalardan oylik takroriy tushum, ARR = MRR × 12, P&L’dagi tushum va hisobdagi pul esa — boshqa raqamlar. Formulalar, bitta ma’lumot asosidagi misol, nimani kiritish va kiritmaslik kerak, odatiy xatolar.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:url" content="https://metrics.rodion.uz/uz/blog/mrr-vs-arr-vs-revenue">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
+<meta property="article:published_time" content="2026-09-26">
+<meta property="article:author" content="Rodion Latipov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MRR, ARR va tushum — farqi nimada va raqamlarni qanday oshirib yubormaslik kerak">
+<meta name="twitter:image" content="https://metrics.rodion.uz/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "MRR, ARR va tushum — farqi nimada va raqamlarni qanday oshirib yubormaslik kerak",
+  "description": "MRR — obunalardan oylik takroriy tushum, ARR = MRR × 12, P&L’dagi tushum va hisobdagi pul esa — boshqa raqamlar. Formulalar, bitta ma’lumot asosidagi misol, nimani kiritish va kiritmaslik kerak, odatiy xatolar.",
+  "datePublished": "2026-09-26",
+  "author": {
+    "@type": "Person",
+    "name": "Rodion Latipov",
+    "url": "https://www.linkedin.com/in/rodion-latipov"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "MetricsTree",
+    "url": "https://metrics.rodion.uz",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://metrics.rodion.uz/og-image.png"
+    }
+  },
+  "image": "https://metrics.rodion.uz/og-image.png",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://metrics.rodion.uz/uz/blog/mrr-vs-arr-vs-revenue"
+  },
+  "keywords": "mrr va arr farqi, mrr va arr, arr va tushum farqi, mrr formulasi, arr formulasi, takroriy tushum, recurring revenue, mrr qanday hisoblanadi",
+  "inLanguage": "uz"
+}
+</script>
+<style>
+:root { color-scheme: light dark; --bg:#0A0C0E; --bg-card:#1A1C1F; --border:#2C2F33; --text-1:#E8EAED; --text-2:#B0B3B8; --text-3:#85898f; --accent:#2A6DF4; --green:#4CAF50; }
+html[data-theme="light"] { --bg:#F0F2F5; --bg-card:#fff; --border:#E1E4E8; --text-1:#1A1C1F; --text-2:#4A4E55; --text-3:#6e6e6e; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text-1); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.7; }
+.nav { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.25rem; max-width:760px; margin:0 auto; }
+.brand { display:flex; align-items:center; gap:0.5rem; font-weight:700; font-size:1.05rem; text-decoration:none; color:var(--text-1); }
+.brand-mark { width:24px; height:24px; background:var(--accent); border-radius:6px; }
+.nav a { color:var(--text-2); text-decoration:none; }
+article { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 2.2rem; line-height:1.2; margin: 0.5rem 0 0.5rem; letter-spacing:-0.02em; }
+.meta { color: var(--text-3); font-size: 0.9rem; margin-bottom: 2rem; }
+h2 { font-size: 1.4rem; margin: 2rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 1.4rem 0 0.4rem; }
+p { margin: 0.85rem 0; }
+a { color: var(--accent-text,var(--accent)); text-decoration: none; }
+a:hover { text-decoration: underline; }
+article a { color: var(--accent-text,var(--accent)); text-decoration: underline; text-underline-offset: 2px; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0.3rem 0; }
+code { background: rgba(0,0,0,0.3); padding: 0.12rem 0.4rem; border-radius: 0.25rem; font-size: 0.92em; }
+pre { background: #0d1117; padding: 0.9rem 1rem; border-radius: 0.6rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.5; border:1px solid var(--border); }
+pre code { background:none; padding:0; }
+blockquote { border-left: 3px solid var(--accent); padding: 0.3rem 0 0.3rem 1rem; margin: 1.2rem 0; color: var(--text-2); }
+table { width:100%; border-collapse: collapse; margin: 1.2rem 0; font-size: 0.92rem; background: var(--bg-card); border:1px solid var(--border); border-radius: 0.5rem; overflow:hidden; }
+th, td { padding: 0.5rem 0.8rem; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: rgba(42,109,244,0.06); font-weight: 700; }
+tr:last-child td { border-bottom: 0; }
+strong { color: var(--text-1); font-weight: 700; }
+em { color: var(--text-1); }
+.embed-cta { background: var(--bg-card); border:1px solid var(--border); border-radius: 0.75rem; padding: 1.25rem 1.4rem; margin: 2rem 0 1rem; }
+.embed-cta a.btn { display:inline-block; background:var(--accent); color:#fff; padding:0.55rem 1rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-top:0.4rem; }
+.embed-cta iframe { border:1px solid var(--border); border-radius:0.5rem; margin-top: 0.8rem; }
+.footer { text-align:center; color:var(--text-3); margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--border); font-size:0.85rem; }
+.share-row { margin: 1.5rem 0; padding: 0.85rem 1rem; background: var(--bg-card); border:1px solid var(--border); border-radius: 0.5rem; display:flex; gap: 0.8rem; align-items:center; flex-wrap:wrap; }
+.share-row a { background:transparent; padding: 0.3rem 0.7rem; border:1px solid var(--border); border-radius: 0.4rem; font-size: 0.85rem; }
+.share-row a:hover { border-color: var(--accent); }
+</style>
+<script src="/theme-sync.js?v=3e31c542" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
+</head>
+<body>
+<nav class="nav">
+  <a href="/uz" class="brand"><span class="brand-mark"></span> MetricsTree</a>
+  <div><span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn" data-lang="ru" href="/blog/mrr-vs-arr-vs-revenue" hreflang="ru" title="Русский" aria-label="Русский"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn active" data-lang="uz" href="/uz/blog/mrr-vs-arr-vs-revenue" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn" data-lang="en" href="/en/blog/mrr-vs-arr-vs-revenue" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span> <a href="/uz/blog/">Blog</a> · <a href="/uz">Kalkulyator →</a></div>
+</nav>
+<article>
+<h1>MRR, ARR va tushum — farqi nimada va raqamlarni qanday oshirib yubormaslik kerak</h1>
+<div class="meta">2026-yil 26-sentabr · muallif: <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a></div>
+<p>SaaS’da «tushum» deb ataladigan kamida to‘rtta raqam bor: MRR, ARR, foyda va zararlar hisobotidagi tushum hamda hisobga kelib tushgan pul. Yaxshi oyda ular bir-biridan bir yarim-ikki baravar farq qilishi mumkin. Investorlar buni biladi — va birinchi navbatda ulardan qaysi birini ARR sifatida ko‘rsatayotganingizni tekshiradi.</p>
+
+<h2>Ta’riflar va formulalar</h2>
+
+<p><strong>MRR (Monthly Recurring Revenue) = Faol obunalar bo‘yicha normallashtirilgan oylik to‘lovlar yig‘indisi</strong></p>
+
+<p>Faqat takroriy qism: oyga qayta hisoblangan obunalar, chegirmalar ayirilgan va soliqlarsiz. $4 800 lik yillik shartnoma to‘lov oyida $4 800 emas, har oy $400 MRR beradi.</p>
+
+<p><strong>ARR (Annual Recurring Revenue) = MRR × 12</strong></p>
+
+<p>Bu o‘sha MRR, faqat yillik miqyosda — takroriy tushumning bugungi «tezligi» surati, prognoz ham, yillik fakt ham emas.</p>
+
+<p><strong>Tushum (revenue)</strong> — hisobda davr uchun tan olingan tushum: obunalar (xizmat muddati bo‘yicha teng taqsimlangan) va barcha takroriy bo‘lmagan narsalar — joriy etish, konsalting, bir martalik to‘lovlar. Tan olishning aniq qoidalari hisob standartiga bog‘liq, bu buxgalterga beriladigan savol.</p>
+
+<p><strong>Tushumlar (cash)</strong> — hisobga kelib tushgan pul. Yillik oldindan to‘lov bu yerga to‘lov oyida to‘liq tushadi.</p>
+
+<h2>Misol: bitta mart — to‘rtta raqam</h2>
+
+<p>SaaS kompaniya:<br><ul><li>Oylik tarifda $200 dan <strong>100</strong> mijoz</li><li>Yillik tarifda yiliga $4 800 dan <strong>20</strong> mijoz; ulardan <strong>5</strong> tasi martda uzaytirdi va bir yilni oldindan to‘ladi</li><li>Martda ko‘rsatilgan bir martalik xizmatlar (joriy etish, o‘qitish): <strong>$8 000</strong></li></ul></p>
+
+<p>MRR = 100 × 200 + 20 × (4 800 / 12) = 20 000 + 8 000 = <strong>$28 000</strong><br>ARR = 28 000 × 12 = <strong>$336 000</strong><br>Mart tushumi = 28 000 + 8 000 = <strong>$36 000</strong><br>Mart tushumlari (cash) = 20 000 + 5 × 4 800 + 8 000 = <strong>$52 000</strong></p>
+
+<p>Endi o‘sha ma’lumotlar bo‘yicha «ARR’ni hisoblash»ning uchta ommabop usuli:</p>
+
+<table><thead><tr><th>Usul</th><th>Natija</th><th>Nimasi noto‘g‘ri</th></tr></thead><tbody><tr><td>MRR × 12</td><td><strong>$336 000</strong></td><td>To‘g‘ri</td></tr><tr><td>Mart tushumi × 12</td><td>$432 000</td><td>Bir martalik xizmatlar takroriy deb ko‘rsatilgan</td></tr><tr><td>Mart tushumlari (cash) × 12</td><td>$624 000</td><td>Yillik oldindan to‘lovlar oylik deb hisoblangan</td></tr></tbody></table>
+Halol ARR bilan «kassa» ARR’i orasidagi farq — deyarli ikki baravar. Bunday ARR birinchi due diligence’dayoq parchalanadi.
+
+<h2>MRR’ga nimani kiritish kerak, nimani yo‘q</h2>
+
+<table><thead><tr><th>Modda</th><th>MRR’gami?</th></tr></thead><tbody><tr><td>Oylik obunalar</td><td>Ha</td></tr><tr><td>Yillik va ko‘p yillik shartnomalar</td><td>Ha, oylar soniga bo‘lingan holda</td></tr><tr><td>Chegirmalar va promokodlar</td><td>Ayiriladi</td></tr><tr><td>Joriy etish va o‘qitish uchun bir martalik to‘lovlar</td><td>Yo‘q</td></tr><tr><td>Konsalting va maxsus ishlab chiqish</td><td>Yo‘q</td></tr><tr><td>Bepul triallar</td><td>Yo‘q, to‘lov bo‘lmaguncha</td></tr><tr><td>QQS va boshqa soliqlar</td><td>Yo‘q</td></tr><tr><td>Usage-based to‘lov</td><td>Bahsli: barqaror bo‘lsa — o‘rtachasini kiritish mumkin, lekin alohida ko‘rsating</td></tr></tbody></table>
+<h2>MRR qanday o‘zgaradi: Net New MRR</h2>
+
+<p>Oy oxiridagi MRR = oy boshidagi MRR + New + Expansion − Churned − Contraction.</p>
+
+<p>Misolni davom ettiramiz. Aprelda:<br><ul><li>New MRR (yangi mijozlar): <strong>$3 000</strong></li><li>Expansion MRR (tarif ko‘tarishlar): <strong>$600</strong></li><li>Churned MRR (ketganlar): <strong>$1 200</strong></li><li>Contraction MRR (tarif pasaytirishlar): <strong>$200</strong></li></ul></p>
+
+<p>Net New MRR = 3 000 + 600 − 1 200 − 200 = <strong>$2 200</strong><br>Aprel oxiridagi MRR = 28 000 + 2 200 = <strong>$30 200</strong><br>MoM o‘sish = 2 200 / 28 000 ≈ <strong>7.9%</strong></p>
+
+<p>MetricsTree’ning SaaS chegaralari bo‘yicha bu <strong>me’yor</strong> (MoM o‘sish >5%), lekin hali «yaxshi» (>15%) ham, «a’lo» (>25%) ham emas. Universal shkala: me’yor >5%, yaxshi >10%, a’lo >20%.</p>
+
+<h2>Taqqoslash jadvali</h2>
+
+<table><thead><tr><th>MRR</th><th>ARR</th><th>Tushum (P&L)</th><th>Tushumlar (cash)</th></tr></thead><tbody><tr><td>Nimani ko‘rsatadi</td><td>Oylik takroriy tushum tezligini</td><td>Xuddi shuni yillik miqyosda</td><td>Davrda ishlab topilganni</td><td>Hisobdagi pulni</td></tr><tr><td>Bir martalik to‘lovlar</td><td>Yo‘q</td><td>Yo‘q</td><td>Ha</td><td>Ha</td></tr><tr><td>Yillik oldindan to‘lov</td><td>Oyiga 1/12</td><td>1/12 × 12</td><td>Muddat bo‘yicha teng</td><td>To‘lov oyida to‘liq</td></tr><tr><td>Nima uchun</td><td>Operatsion o‘sish, Net New MRR</td><td>Kompaniya miqyosi, baholash, T2D3</td><td>Hisobot, foyda</td><td>Runway, burn rate</td></tr></tbody></table>
+<h2>Qachon qaysi metrikadan foydalanish kerak</h2>
+
+<ul><li><strong>MRR</strong> — o‘sishni har oy boshqarish: new/expansion/churn’ga ajratish, MoM o‘sish, <a href="/uz/nrr">NRR</a>.</li><li><strong>ARR</strong> — miqyos va baholash haqidagi suhbat. Yosh SaaS uchun T2D3 mo‘ljali foydali: $1–2M ARR’dan keyin ketma-ket ikki yil uch baravar, so‘ng uch yil ikki baravar o‘sish.</li><li><strong>Tushum</strong> — hisobot, soliqlar, yalpi marja va foyda.</li><li><strong>Tushumlar (cash)</strong> — pulga tegishli hamma narsa: runway va burn rate. Yillik oldindan to‘lovlar cash’ni yaxshilaydi, lekin MRR’ni emas.</li></ul>
+
+<h2>Odatiy xatolar</h2>
+
+<h3>1. Yillik to‘lovni MRR’ga to‘liq kiritish</h3>
+Eng ko‘p uchraydigan xato. Yillik shartnomalar uzaytiriladigan oy rekorddek, keyingisi esa qulashdek ko‘rinadi. 12 ga normallashtiring.
+
+<h3>2. Bir martalik to‘lovlarni ARR’ga kiritish</h3>
+$50 000 lik joriy etish takrorlanmaydi. Xizmatlarni alohida qatorda ko‘rsating — ularning marjasi ham boshqa.
+
+<h3>3. ARR’ni eng yaxshi oy tushumidan hisoblash</h3>
+«Dekabr × 12» — ARR emas, eng optimistik ssenariy. ARR aniq sanadagi MRR’dan hisoblanadi.
+
+<h3>4. Chegirmalarni ayirmaslik</h3>
+Preyskurant bo‘yicha $200, 30% chegirma bilan to‘laydigan mijoz $200 emas, $140 MRR beradi.
+
+<h3>5. Allaqachon bekor qilingan obunalar MRR’ini hisoblash</h3>
+Mijoz oy oxirida tugaydigan qilib «bekor qilish»ni bosgan bo‘lsa, ko‘p jamoalar uni prognoz MRR’dan darhol chiqaradi. Asosiysi — yagona qoida va izchillik.
+
+<h3>6. ARR va shartnoma qiymatini adashtirish</h3>
+Imzolangan, lekin hali boshlanmagan shartnoma — ARR emas. Ayrim kompaniyalar uni «shartnomalangan ARR» sifatida alohida ko‘rsatadi, lekin ularni bitta raqamda aralashtirmang.
+
+<h2>Ko‘p beriladigan savollar</h2>
+
+<h3>ARR — bu yillik tushummi?</h3>
+Yo‘q. ARR — sanadagi takroriy tushum surati, 12 ga ko‘paytirilgan. Yillik haqiqiy tushum kamroq ham (o‘sish yil oxiriga to‘g‘ri kelgan bo‘lsa), ko‘proq ham (bir martalik xizmatlar bo‘lgan bo‘lsa) bo‘lishi mumkin.
+
+<h3>Barcha mijozlar oylik tarifda bo‘lsa, ARR kerakmi?</h3>
+Boshqaruv metrikasi sifatida — yo‘q, MRR yetarli. Lekin investorlar va bozor bilan solishtirish uchun ARR — standart miqyos birligi.
+
+<h2>Xulosa</h2>
+
+<p>MRR va ARR — turli miqyosdagi bitta takroriy tushum. P&L’dagi tushum va tushumlar (cash) — boshqa raqamlar, har birining o‘z vazifasi bor. Halol ARR = MRR × 12, bir martalik to‘lovlarsiz, «shu ondagi» yillik oldindan to‘lovlarsiz va chegirmalar ayirilgan holda.</p>
+
+<p><strong>MRR’ingizni quyidagi kalkulyatorda hisoblang</strong>, keyin ARR va Net New MRR’ni. MRR, ARR, NRR va yana 66 ta metrikaning formula va chegaralari bepul <a href="/uz/benchmarks">PDF-shpargalkada</a> jamlangan.</p>
+
+<p>---</p>
+
+<h3>Qo‘shimcha resurslar</h3>
+
+<ul><li><a href="/uz/arr">/uz/arr</a> — ARR kalkulyatori</li><li><a href="/uz/netNewMrr">/uz/netNewMrr</a> — Net New MRR</li><li><a href="/uz/mrrGrowthRate">/uz/mrrGrowthRate</a> — MRR o‘sish sur’ati</li><li><a href="/uz/nrr">/uz/nrr</a> — Net Revenue Retention</li><li><a href="/uz/blog/mrr-growth-rate-yc">/uz/blog/mrr-growth-rate-yc</a> — qanday MRR o‘sishi yaxshi hisoblanadi</li></ul>
+
+<div class="embed-cta">
+  <strong>🧮 Shu yerning o‘zida hisoblang:</strong>
+  <iframe src="https://metrics.rodion.uz/uz/mrr?embed=1" width="100%" height="650" loading="lazy" title="MetricsTree mrr kalkulyatori"></iframe>
+  <p style="font-size:0.85rem;color:var(--text-3);margin-top:0.6rem;">To‘liq versiyasini ochish: <a href="https://metrics.rodion.uz/uz/mrr" target="_blank">https://metrics.rodion.uz/uz/mrr</a></p>
+</div>
+<div class="share-row">
+  Ulashish:
+  <a href="https://twitter.com/intent/tweet?text=MRR%2C%20ARR%20va%20tushum%20%E2%80%94%20farqi%20nimada%20va%20raqamlarni%20qanday%20oshirib%20yubormaslik%20kerak&url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fmrr-vs-arr-vs-revenue" target="_blank">𝕏 / Twitter</a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fmrr-vs-arr-vs-revenue" target="_blank">LinkedIn</a>
+  <a href="https://t.me/share/url?url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fmrr-vs-arr-vs-revenue&text=MRR%2C%20ARR%20va%20tushum%20%E2%80%94%20farqi%20nimada%20va%20raqamlarni%20qanday%20oshirib%20yubormaslik%20kerak" target="_blank">Telegram</a>
+</div>
+</article>
+<div class="footer">
+  © 2026 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a> · <a href="/uz/blog/">Barcha maqolalar</a> · <a href="/uz">Kalkulyator</a> · <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">GitHub</a>
+</div>
+</body>
+</html>

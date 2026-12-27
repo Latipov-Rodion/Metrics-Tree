@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>DAU/MAU Stickiness — mahsulotingiz qanchalik «yopishqoq» | MetricsTree Blog</title>
+<meta name="description" content="Stickiness = DAU / MAU × 100%. 20% va 50% nimani anglatadi, mahsulot turlari bo‘yicha benchmarklar (ijtimoiy tarmoqlar, SaaS, utilitalar) va nega yuqori stickiness MAU o‘sishidan muhimroq.">
+<meta name="keywords" content="dau mau, stickiness, mahsulot yopishqoqligi, stickiness formulasi, engagement metrikasi">
+<link rel="canonical" href="https://metrics.rodion.uz/uz/blog/dau-mau-stickiness">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/blog/dau-mau-stickiness">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/blog/dau-mau-stickiness">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/blog/dau-mau-stickiness">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/blog/dau-mau-stickiness">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:title" content="DAU/MAU Stickiness — mahsulotingiz qanchalik «yopishqoq»">
+<meta property="og:description" content="Stickiness = DAU / MAU × 100%. 20% va 50% nimani anglatadi, mahsulot turlari bo‘yicha benchmarklar (ijtimoiy tarmoqlar, SaaS, utilitalar) va nega yuqori stickiness MAU o‘sishidan muhimroq.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:url" content="https://metrics.rodion.uz/uz/blog/dau-mau-stickiness">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
+<meta property="article:published_time" content="2026-05-22">
+<meta property="article:author" content="Rodion Latipov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DAU/MAU Stickiness — mahsulotingiz qanchalik «yopishqoq»">
+<meta name="twitter:image" content="https://metrics.rodion.uz/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "DAU/MAU Stickiness — mahsulotingiz qanchalik «yopishqoq»",
+  "description": "Stickiness = DAU / MAU × 100%. 20% va 50% nimani anglatadi, mahsulot turlari bo‘yicha benchmarklar (ijtimoiy tarmoqlar, SaaS, utilitalar) va nega yuqori stickiness MAU o‘sishidan muhimroq.",
+  "datePublished": "2026-05-22",
+  "author": {
+    "@type": "Person",
+    "name": "Rodion Latipov",
+    "url": "https://www.linkedin.com/in/rodion-latipov"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "MetricsTree",
+    "url": "https://metrics.rodion.uz",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://metrics.rodion.uz/og-image.png"
+    }
+  },
+  "image": "https://metrics.rodion.uz/og-image.png",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://metrics.rodion.uz/uz/blog/dau-mau-stickiness"
+  },
+  "keywords": "dau mau, stickiness, mahsulot yopishqoqligi, stickiness formulasi, engagement metrikasi",
+  "inLanguage": "uz"
+}
+</script>
+<style>
+:root { color-scheme: light dark; --bg:#0A0C0E; --bg-card:#1A1C1F; --border:#2C2F33; --text-1:#E8EAED; --text-2:#B0B3B8; --text-3:#85898f; --accent:#2A6DF4; --green:#4CAF50; }
+html[data-theme="light"] { --bg:#F0F2F5; --bg-card:#fff; --border:#E1E4E8; --text-1:#1A1C1F; --text-2:#4A4E55; --text-3:#6e6e6e; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text-1); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.7; }
+.nav { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.25rem; max-width:760px; margin:0 auto; }
+.brand { display:flex; align-items:center; gap:0.5rem; font-weight:700; font-size:1.05rem; text-decoration:none; color:var(--text-1); }
+.brand-mark { width:24px; height:24px; background:var(--accent); border-radius:6px; }
+.nav a { color:var(--text-2); text-decoration:none; }
+article { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 2.2rem; line-height:1.2; margin: 0.5rem 0 0.5rem; letter-spacing:-0.02em; }
+.meta { color: var(--text-3); font-size: 0.9rem; margin-bottom: 2rem; }
+h2 { font-size: 1.4rem; margin: 2rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 1.4rem 0 0.4rem; }
+p { margin: 0.85rem 0; }
+a { color: var(--accent-text,var(--accent)); text-decoration: none; }
+a:hover { text-decoration: underline; }
+article a { color: var(--accent-text,var(--accent)); text-decoration: underline; text-underline-offset: 2px; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0.3rem 0; }
+code { background: rgba(0,0,0,0.3); padding: 0.12rem 0.4rem; border-radius: 0.25rem; font-size: 0.92em; }
+pre { background: #0d1117; padding: 0.9rem 1rem; border-radius: 0.6rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.5; border:1px solid var(--border); }
+pre code { background:none; padding:0; }
+blockquote { border-left: 3px solid var(--accent); padding: 0.3rem 0 0.3rem 1rem; margin: 1.2rem 0; color: var(--text-2); }
+table { width:100%; border-collapse: collapse; margin: 1.2rem 0; font-size: 0.92rem; background: var(--bg-card); border:1px solid var(--border); border-radius: 0.5rem; overflow:hidden; }
+th, td { padding: 0.5rem 0.8rem; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: rgba(42,109,244,0.06); font-weight: 700; }
+tr:last-child td { border-bottom: 0; }
+strong { color: var(--text-1); font-weight: 700; }
+em { color: var(--text-1); }
+.embed-cta { background: var(--bg-card); border:1px solid var(--border); border-radius: 0.75rem; padding: 1.25rem 1.4rem; margin: 2rem 0 1rem; }
+.embed-cta a.btn { display:inline-block; background:var(--accent); color:#fff; padding:0.55rem 1rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-top:0.4rem; }
+.embed-cta iframe { border:1px solid var(--border); border-radius:0.5rem; margin-top: 0.8rem; }
+.footer { text-align:center; color:var(--text-3); margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--border); font-size:0.85rem; }
+.share-row { margin: 1.5rem 0; padding: 0.85rem 1rem; background: var(--bg-card); border:1px solid var(--border); border-radius: 0.5rem; display:flex; gap: 0.8rem; align-items:center; flex-wrap:wrap; }
+.share-row a { background:transparent; padding: 0.3rem 0.7rem; border:1px solid var(--border); border-radius: 0.4rem; font-size: 0.85rem; }
+.share-row a:hover { border-color: var(--accent); }
+</style>
+<script src="/theme-sync.js?v=3e31c542" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
+</head>
+<body>
+<nav class="nav">
+  <a href="/uz" class="brand"><span class="brand-mark"></span> MetricsTree</a>
+  <div><span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn" data-lang="ru" href="/blog/dau-mau-stickiness" hreflang="ru" title="Русский" aria-label="Русский"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn active" data-lang="uz" href="/uz/blog/dau-mau-stickiness" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn" data-lang="en" href="/en/blog/dau-mau-stickiness" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span> <a href="/uz/blog/">Blog</a> · <a href="/uz">Kalkulyator →</a></div>
+</nav>
+<article>
+<h1>DAU/MAU Stickiness — mahsulotingiz qanchalik «yopishqoq»</h1>
+<div class="meta">2026-yil 22-may · muallif: <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a></div>
+<p>Stickiness («yopishqoqlik») oylik auditoriyaning qancha qismi mahsulotga har kuni qaytishini ko‘rsatadi. Bu jalb qilinganlikning eng halol ko‘rsatkichi: MAU o‘sishini reklama bilan sotib olish mumkin, stickiness’ni esa sotib olib bo‘lmaydi — u mahsulotning haqiqiy qiymatini aks ettiradi.</p>
+
+<p>> <strong>Stickiness = DAU / MAU × 100%</strong></p>
+
+<p>DAU — kunlik noyob foydalanuvchilarning o‘rtacha soni. MAU — oylik noyob foydalanuvchilar. Natija: oylik foydalanuvchilarning necha foizi odatiy kunda kiradi.</p>
+
+<h2>Raqamni qanday o‘qish kerak</h2>
+
+<p>Stickiness 20% — o‘rtacha foydalanuvchi <strong>30 kundan 6 kunida</strong> faol degani. Stickiness 50% → 30 kundan 15 kun → mahsulot kundalik odatning bir qismiga aylangan.</p>
+
+<table><thead><tr><th>Stickiness</th><th>Bu nimani anglatadi</th></tr></thead><tbody><tr><td><10%</td><td>Past jalb qilinganlik — mahsulot kamdan-kam «esga tushadi»</td></tr><tr><td>10-20%</td><td>Ko‘pchilik SaaS va kontent ilovalari uchun me’yor</td></tr><tr><td>20-50%</td><td>Yuqori jalb qilinganlik — odat shakllanmoqda</td></tr><tr><td>>50%</td><td>Kundalik odat mahsuloti (messenjerlar, ijtimoiy tarmoqlar)</td></tr></tbody></table>
+<h2>Mahsulot turlari bo‘yicha benchmarklar</h2>
+
+<table><thead><tr><th>Mahsulot turi</th><th>Odatiy Stickiness</th><th>Misollar</th></tr></thead><tbody><tr><td><strong>Messenjerlar / ijtimoiy tarmoqlar</strong></td><td>50-60%</td><td>WhatsApp, Instagram</td></tr><tr><td><strong>Kundalik utilitalar</strong></td><td>30-50%</td><td>Xaritalar, ob-havo, bank</td></tr><tr><td><strong>Mahsuldorlik / SaaS</strong></td><td>20-40%</td><td>Slack, Notion (ish kunlari!)</td></tr><tr><td><strong>Kontent / media</strong></td><td>15-30%</td><td>YouTube, yangiliklar</td></tr><tr><td><strong>B2B SaaS (tor yo‘nalish)</strong></td><td>10-20%</td><td>Analitika, CRM</td></tr><tr><td><strong>Tranzaksion xizmatlar</strong></td><td><10%</td><td>Marketplace’lar, yetkazib berish, sayohat</td></tr></tbody></table>
+<strong>Muhim</strong>: past stickiness har doim ham yomon emas. Soliq xizmati yoki aviachipta saytiga kundalik foydalanish kerak emas — u yerda kerakli paytdagi chastota muhimroq. Instagram bilan emas, <strong>o‘z mahsulot turingiz</strong> me’yori bilan solishtiring.
+
+<h2>Nega stickiness MAU o‘sishidan muhimroq</h2>
+
+<p>Reklamaga $1M quyib, MAU’ni bir oyda ikki baravar oshirish mumkin. Lekin bu yangi foydalanuvchilar qaytmasa — DAU o‘smaydi, stickiness tushadi, bir oydan keyin MAU yana qisqaradi. Bu — «teshik chelak».</p>
+
+<p><strong>Yuqori stickiness = tasdiqlangan product-market fit.</strong> Avval mavjud foydalanuvchilar qaytadigan qiling, keyin jalb qilishni kengaytiring. Tushayotgan stickiness fonidagi o‘sish — illyuziya.</p>
+
+<h2>Nozik joyi: ish kunlari B2B’ni buzib ko‘rsatadi</h2>
+
+<p>B2B vositalarida (Slack, Jira, CRM) foydalanuvchilar haftada 7 emas, 5 kun faol. Ular uchun stickiness shifti tuzilma jihatdan ~71% (5/7), real «a’lo» raqam esa 50%+ emas, 30-40%.</p>
+
+<p>Bunday mahsulotlar uchun <strong>DAU/WAU</strong>’ni (Weekly Active Users) yoki faqat ish kunlari bo‘yicha stickiness’ni hisoblang — shunisi halolroq.</p>
+
+<h2>Stickiness’ni oshirishning 4 richagi</h2>
+
+<h3>1. Onboarding’da time-to-value’ni qisqartiring</h3>
+Birinchi sessiyadayoq qiymat olgan foydalanuvchi bir necha baravar ko‘p qaytadi. Ro‘yxatdan o‘tish bilan «aha-lahza» orasidagi to‘siqlarni olib tashlang.
+
+<h3>2. Qaytish triggerlari</h3>
+<ul><li>Real hodisalar bo‘yicha foydali (spam bo‘lmagan) push va email’lar</li><li>Kundalik mexanikalar: striklar, kunlik vazifalar, dayjestlar</li><li>Kundalik ish jarayoniga integratsiya (Slack-bot, brauzer kengaytmasi)</li></ul>
+
+<h3>3. Odat halqalari</h3>
+Trigger → harakat → o‘zgaruvchan mukofot → sarmoya. Halqa qanchalik tez-tez aylansa, odat shunchalik kuchli. Ijtimoiy tarmoqlar buning ustasi; SaaS buni yumshoq shaklda joriy qilishi mumkin (metrikalarning kundalik xulosasi).
+
+<h3>4. Foydalanish ssenariylarini kengaytiring</h3>
+Bitta ssenariy = ahyon-ahyonda foydalanishadi. Bir nechta bog‘liq ssenariy = tez-tez kirishga sabab. Notion eslatmalardan «ikkinchi miya»ga aynan shunday o‘sgan.
+
+<h2>Amalda: teshik chelak matematikasi</h2>
+
+<p><strong>A mahsulot:</strong> MAU 100k, stickiness 10% → DAU 10k<br><strong>B mahsulot:</strong> MAU 50k, stickiness 40% → DAU 20k</p>
+
+<p>B mahsulotning MAU’si ikki baravar kam, lekin <strong>DAU’si ikki baravar ko‘p</strong>, monetizatsiya va retention’i esa bir necha baravar yuqori. Investorlar va reklama beruvchilar «ro‘yxatdan o‘tganlar» uchun emas, DAU va jalb qilinganlik uchun to‘laydi.</p>
+
+<h2>Stickiness qachon CHALG‘ITADI</h2>
+
+<p>1. <strong>Mahsulot turi</strong> — tranzaksion xizmatlar uchun past stickiness — me’yor<br>2. <strong>Ish kunlari</strong> — B2B shifti ~71%, 7 kunlik mahsulotlar bilan solishtirmang<br>3. <strong>Botlar va frod</strong> — sun’iy oshirilgan DAU stickiness’ni ko‘tarib ko‘rsatadi<br>4. <strong>«Faol» ta’rifi</strong> — push’ni ochish ≠ haqiqiy sessiya; «faol»ning halol ta’rifini belgilab qo‘ying</p>
+
+<h2>Boshqa metrikalar bilan bog‘liqligi</h2>
+
+<table><thead><tr><th>Metrika</th><th>Stickiness bilan bog‘liqligi</th></tr></thead><tbody><tr><td><strong>DAU / MAU</strong></td><td>Formulaning o‘z tarkibiy qismlari</td></tr><tr><td><strong>Retention</strong></td><td>Yuqori retention → yuqori stickiness</td></tr><tr><td><strong>ARPDAU</strong></td><td>Stickiness × monetizatsiya = foydalanuvchiga daromad</td></tr><tr><td><strong>Churn</strong></td><td>Past stickiness — kelajakdagi churn’ning erta bashoratchisi</td></tr></tbody></table>
+<h2>Xulosa</h2>
+
+<p>Stickiness — <strong>haqiqiy odat detektori</strong>. O‘z mahsulot turingiz bilan solishtiring (ijtimoiy tarmoqlar bilan emas), B2B uchun ish kunlarini hisobga oling. Avval mavjud foydalanuvchilarning yopishqoqligini oshiring, keyin MAU’ni kengaytiring — aks holda teshik chelakka suv quyasiz. O‘sayotgan stickiness — mahsulot chindan ham kerakligining eng yaxshi tasdig‘i.</p>
+
+<p><strong>Stickiness’ingizni quyida hisoblang</strong> — ichki kalkulyator foiz va izohni ko‘rsatadi.</p>
+
+<p>---</p>
+
+<h3>Qo‘shimcha resurslar</h3>
+
+<ul><li><a href="/uz/dau">/uz/dau</a> — DAU alohida</li><li><a href="/uz/mau">/uz/mau</a> — MAU alohida</li><li><a href="/uz/retention">/uz/retention</a> — Retention</li><li><a href="/uz/blog/arpdau-mobile-games">/uz/blog/arpdau-mobile-games</a> — ARPDAU (stickiness × monetizatsiya)</li></ul>
+
+<div class="embed-cta">
+  <strong>🧮 Shu yerning o‘zida hisoblang:</strong>
+  <iframe src="https://metrics.rodion.uz/uz/stickiness?embed=1" width="100%" height="650" loading="lazy" title="MetricsTree stickiness kalkulyatori"></iframe>
+  <p style="font-size:0.85rem;color:var(--text-3);margin-top:0.6rem;">To‘liq versiyasini ochish: <a href="https://metrics.rodion.uz/uz/stickiness" target="_blank">https://metrics.rodion.uz/uz/stickiness</a></p>
+</div>
+<div class="share-row">
+  Ulashish:
+  <a href="https://twitter.com/intent/tweet?text=DAU%2FMAU%20Stickiness%20%E2%80%94%20mahsulotingiz%20qanchalik%20%C2%AByopishqoq%C2%BB&url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fdau-mau-stickiness" target="_blank">𝕏 / Twitter</a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fdau-mau-stickiness" target="_blank">LinkedIn</a>
+  <a href="https://t.me/share/url?url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fdau-mau-stickiness&text=DAU%2FMAU%20Stickiness%20%E2%80%94%20mahsulotingiz%20qanchalik%20%C2%AByopishqoq%C2%BB" target="_blank">Telegram</a>
+</div>
+</article>
+<div class="footer">
+  © 2026 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a> · <a href="/uz/blog/">Barcha maqolalar</a> · <a href="/uz">Kalkulyator</a> · <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">GitHub</a>
+</div>
+</body>
+</html>

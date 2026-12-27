@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>SaaS metrikalari prognozi Excel’siz — 6–24 oyga | MetricsTree Blog</title>
+<meta name="description" content="MRR, ARR va o‘sishni jadvalsiz qanday prognoz qilish mumkin: joriy qiymat va sur’atni kiriting, 6–24 oylik egri chiziqni ko‘ring va $1M ARR rejasi real yoki yo‘qligini tekshiring.">
+<meta name="keywords" content="mrr prognozi, saas metrikalari prognozi, tushum o‘sishi prognozi, t2d3, excel’siz arr proyeksiyasi">
+<link rel="canonical" href="https://metrics.rodion.uz/uz/blog/forecast-saas-metrics">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/blog/forecast-saas-metrics">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/blog/forecast-saas-metrics">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/blog/forecast-saas-metrics">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/blog/forecast-saas-metrics">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:title" content="SaaS metrikalari prognozi Excel’siz — 6–24 oyga">
+<meta property="og:description" content="MRR, ARR va o‘sishni jadvalsiz qanday prognoz qilish mumkin: joriy qiymat va sur’atni kiriting, 6–24 oylik egri chiziqni ko‘ring va $1M ARR rejasi real yoki yo‘qligini tekshiring.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:url" content="https://metrics.rodion.uz/uz/blog/forecast-saas-metrics">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
+<meta property="article:published_time" content="2026-06-01">
+<meta property="article:author" content="Rodion Latipov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SaaS metrikalari prognozi Excel’siz — 6–24 oyga">
+<meta name="twitter:image" content="https://metrics.rodion.uz/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "SaaS metrikalari prognozi Excel’siz — 6–24 oyga",
+  "description": "MRR, ARR va o‘sishni jadvalsiz qanday prognoz qilish mumkin: joriy qiymat va sur’atni kiriting, 6–24 oylik egri chiziqni ko‘ring va $1M ARR rejasi real yoki yo‘qligini tekshiring.",
+  "datePublished": "2026-06-01",
+  "author": {
+    "@type": "Person",
+    "name": "Rodion Latipov",
+    "url": "https://www.linkedin.com/in/rodion-latipov"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "MetricsTree",
+    "url": "https://metrics.rodion.uz",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://metrics.rodion.uz/og-image.png"
+    }
+  },
+  "image": "https://metrics.rodion.uz/og-image.png",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://metrics.rodion.uz/uz/blog/forecast-saas-metrics"
+  },
+  "keywords": "mrr prognozi, saas metrikalari prognozi, tushum o‘sishi prognozi, t2d3, excel’siz arr proyeksiyasi",
+  "inLanguage": "uz"
+}
+</script>
+<style>
+:root { color-scheme: light dark; --bg:#0A0C0E; --bg-card:#1A1C1F; --border:#2C2F33; --text-1:#E8EAED; --text-2:#B0B3B8; --text-3:#85898f; --accent:#2A6DF4; --green:#4CAF50; }
+html[data-theme="light"] { --bg:#F0F2F5; --bg-card:#fff; --border:#E1E4E8; --text-1:#1A1C1F; --text-2:#4A4E55; --text-3:#6e6e6e; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text-1); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.7; }
+.nav { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.25rem; max-width:760px; margin:0 auto; }
+.brand { display:flex; align-items:center; gap:0.5rem; font-weight:700; font-size:1.05rem; text-decoration:none; color:var(--text-1); }
+.brand-mark { width:24px; height:24px; background:var(--accent); border-radius:6px; }
+.nav a { color:var(--text-2); text-decoration:none; }
+article { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 2.2rem; line-height:1.2; margin: 0.5rem 0 0.5rem; letter-spacing:-0.02em; }
+.meta { color: var(--text-3); font-size: 0.9rem; margin-bottom: 2rem; }
+h2 { font-size: 1.4rem; margin: 2rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 1.4rem 0 0.4rem; }
+p { margin: 0.85rem 0; }
+a { color: var(--accent-text,var(--accent)); text-decoration: none; }
+a:hover { text-decoration: underline; }
+article a { color: var(--accent-text,var(--accent)); text-decoration: underline; text-underline-offset: 2px; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0.3rem 0; }
+code { background: rgba(0,0,0,0.3); padding: 0.12rem 0.4rem; border-radius: 0.25rem; font-size: 0.92em; }
+pre { background: #0d1117; padding: 0.9rem 1rem; border-radius: 0.6rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.5; border:1px solid var(--border); }
+pre code { background:none; padding:0; }
+blockquote { border-left: 3px solid var(--accent); padding: 0.3rem 0 0.3rem 1rem; margin: 1.2rem 0; color: var(--text-2); }
+table { width:100%; border-collapse: collapse; margin: 1.2rem 0; font-size: 0.92rem; background: var(--bg-card); border:1px solid var(--border); border-radius: 0.5rem; overflow:hidden; }
+th, td { padding: 0.5rem 0.8rem; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: rgba(42,109,244,0.06); font-weight: 700; }
+tr:last-child td { border-bottom: 0; }
+strong { color: var(--text-1); font-weight: 700; }
+em { color: var(--text-1); }
+.embed-cta { background: var(--bg-card); border:1px solid var(--border); border-radius: 0.75rem; padding: 1.25rem 1.4rem; margin: 2rem 0 1rem; }
+.embed-cta a.btn { display:inline-block; background:var(--accent); color:#fff; padding:0.55rem 1rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-top:0.4rem; }
+.embed-cta iframe { border:1px solid var(--border); border-radius:0.5rem; margin-top: 0.8rem; }
+.footer { text-align:center; color:var(--text-3); margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--border); font-size:0.85rem; }
+.share-row { margin: 1.5rem 0; padding: 0.85rem 1rem; background: var(--bg-card); border:1px solid var(--border); border-radius: 0.5rem; display:flex; gap: 0.8rem; align-items:center; flex-wrap:wrap; }
+.share-row a { background:transparent; padding: 0.3rem 0.7rem; border:1px solid var(--border); border-radius: 0.4rem; font-size: 0.85rem; }
+.share-row a:hover { border-color: var(--accent); }
+</style>
+<script src="/theme-sync.js?v=3e31c542" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
+</head>
+<body>
+<nav class="nav">
+  <a href="/uz" class="brand"><span class="brand-mark"></span> MetricsTree</a>
+  <div><span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn" data-lang="ru" href="/blog/forecast-saas-metrics" hreflang="ru" title="Русский" aria-label="Русский"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn active" data-lang="uz" href="/uz/blog/forecast-saas-metrics" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn" data-lang="en" href="/en/blog/forecast-saas-metrics" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span> <a href="/uz/blog/">Blog</a> · <a href="/uz">Kalkulyator →</a></div>
+</nav>
+<article>
+<h1>SaaS metrikalari prognozi Excel’siz — 6–24 oyga</h1>
+<div class="meta">2026-yil 1-iyun · muallif: <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a></div>
+<p>«$1M ARR’ga qachon yetamiz?» — bu savol har bir board-meeting’da beriladi. Odatda javob murakkab foiz formulasi yozilgan Excel jadvalida yashaydi va uni muallifidan boshqa hech kim tushunmaydi.</p>
+
+<p>O‘sish prognozi — bitta formula, unga Excel kerak emas. Joriy qiymat va oylik sur’at yetarli.</p>
+
+<h2>Prognoz matematikasi bir qatorda</h2>
+
+<p>> <strong>N oydan keyingi MRR = hozirgi MRR × (1 + sur’at)^N</strong></p>
+
+<p>Bu murakkab foiz. Aynan shuning uchun oylik sur’atdagi kichik farq bir yildan keyin ulkan farqqa aylanadi:</p>
+
+<table><thead><tr><th>MoM sur’at</th><th>12 oydan keyin</th><th>24 oydan keyin</th></tr></thead><tbody><tr><td>5%</td><td>×1.80</td><td>×3.23</td></tr><tr><td>10%</td><td>×3.14</td><td>×9.85</td></tr><tr><td>15%</td><td>×5.35</td><td>×28.6</td></tr><tr><td>20%</td><td>×8.92</td><td>×79.5</td></tr></tbody></table>
+Oylik sur’atning har bir +1 foiz punkti bir yillik masofada o‘nlab foiz farq beradi — shuning uchun sur’atni «yetkazib olish» ko‘ringanidan muhimroq.
+
+<h2>Prognozni bir daqiqada qanday qurish mumkin</h2>
+
+<p>1. <a href="/uz/mrrGrowthRate">MRR Growth Rate</a> kalkulyatorini oching.<br>2. Oy boshi va oy oxiridagi MRR’ni kiriting — kalkulyator <strong>MoM sur’atingizni</strong> ko‘rsatadi.<br>3. Proyeksiyaga qarang: shu sur’atda tushum 6–24 oydan keyin qayerga chiqadi.<br>4. Sur’atni o‘zgartirib, egri chiziq qanday o‘zgarishini ko‘ring — bu bitta ham formulasiz What-If ssenariylari.</p>
+
+<p><strong>Maslahat:</strong> oxirgi oyni emas, sur’atning <strong>oxirgi 3 oylik o‘rtachasini</strong> (trailing 3-month average) oling — bitta katta shartnoma prognozni buzib yuboradi.</p>
+
+<h2>T2D3 bilan solishtirish — $100M ga yo‘l realmi</h2>
+
+<p><strong>T2D3</strong> (Triple, Triple, Double, Double, Double) — 5 yilda $1M → $100M ARR’ning etalon trayektoriyasi:</p>
+
+<table><thead><tr><th>Yil</th><th>ARR</th><th>YoY</th><th>≈ MoM</th></tr></thead><tbody><tr><td>1</td><td>$3M</td><td>3×</td><td>~9.5%</td></tr><tr><td>2</td><td>$9M</td><td>3×</td><td>~9.5%</td></tr><tr><td>3</td><td>$18M</td><td>2×</td><td>~6%</td></tr><tr><td>4</td><td>$36M</td><td>2×</td><td>~6%</td></tr><tr><td>5</td><td>$72M</td><td>2×</td><td>~6%</td></tr></tbody></table>
+Agar joriy sur’atdagi prognozingiz bu egri chiziqdan ancha pastga ketsa — bu board uchun signal: yo o‘sishni tezlatish, yo raund maqsadini qayta ko‘rib chiqish kerak. Prognoz «o‘samiz deb umid qilamiz»ni aniq raqam va sanaga aylantiradi.
+
+<h2>Prognoz qayerda CHALG‘ITADI</h2>
+
+<p>1. <strong>Sur’at doimiy emas</strong> — miqyos oshgani sari egri chiziq doim sekinlashadi ($100M ARR’da 20% MoM ushlab bo‘lmaydi). Qat’iy sur’atli prognoz uzoq masofada haddan tashqari optimistik.<br>2. <strong>Kichik baza</strong> — $5k→$7k = 40% MoM, lekin bu takrorlanmaydi.<br>3. <strong>Mavsumiylik</strong> — e-commerce’ning 4-choragi ≠ SaaS’ning 1-choragi; normallashtiring.<br>4. <strong>Sof o‘sish prognozida churn hisobga olinmagan</strong> — yuqori churn bilan yuqori MoM = mo‘rt o‘sish (<a href="/uz/quickRatio">Quick Ratio</a> bilan solishtiring).</p>
+
+<p>Shuning uchun prognoz — va’da emas, balki <strong>ssenariylar oralig‘i</strong>: konservativ (churn ta’siri bilan), bazaviy (trailing average) va optimistik.</p>
+
+<h2>Xulosa</h2>
+
+<p>SaaS metrikalari prognozi Excel’ni talab qilmaydi — bu bitta murakkab foiz formulasi, uni kalkulyator siz uchun 6–24 oyga quradi. Joriy qiymat va trailing sur’atni kiriting, egri chiziqni T2D3 bilan solishtiring, ssenariylar uchun sur’atni o‘zgartiring — shunda board-meeting’da «umid qilamiz» o‘rniga halol raqam paydo bo‘ladi.</p>
+
+<p><strong>MRR Growth va prognozingizni quyida hisoblang</strong> — ichki kalkulyator sur’at, proyeksiya va bosqich bo‘yicha benchmarkni ko‘rsatadi.</p>
+
+<p>---</p>
+
+<h3>Qo‘shimcha resurslar</h3>
+
+<ul><li><a href="/uz/mrrGrowthRate">/uz/mrrGrowthRate</a> — MRR Growth Rate + proyeksiya</li><li><a href="/uz/mrr">/uz/mrr</a> — MRR · <a href="/uz/arr">/uz/arr</a> — ARR (MRR × 12)</li><li><a href="/uz/quickRatio">/uz/quickRatio</a> — Quick Ratio (o‘sish barqarorligi)</li><li><a href="/uz/blog/mrr-growth-rate-yc">/uz/blog/mrr-growth-rate-yc</a> — nega YC 5-7% MoM talab qiladi</li></ul>
+
+<div class="embed-cta">
+  <strong>🧮 Shu yerning o‘zida hisoblang:</strong>
+  <iframe src="https://metrics.rodion.uz/uz/mrrGrowthRate?embed=1" width="100%" height="650" loading="lazy" title="MetricsTree mrrGrowthRate kalkulyatori"></iframe>
+  <p style="font-size:0.85rem;color:var(--text-3);margin-top:0.6rem;">To‘liq versiyasini ochish: <a href="https://metrics.rodion.uz/uz/mrrGrowthRate" target="_blank">https://metrics.rodion.uz/uz/mrrGrowthRate</a></p>
+</div>
+<div class="share-row">
+  Ulashish:
+  <a href="https://twitter.com/intent/tweet?text=SaaS%20metrikalari%20prognozi%20Excel%E2%80%99siz%20%E2%80%94%206%E2%80%9324%20oyga&url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fforecast-saas-metrics" target="_blank">𝕏 / Twitter</a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fforecast-saas-metrics" target="_blank">LinkedIn</a>
+  <a href="https://t.me/share/url?url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fforecast-saas-metrics&text=SaaS%20metrikalari%20prognozi%20Excel%E2%80%99siz%20%E2%80%94%206%E2%80%9324%20oyga" target="_blank">Telegram</a>
+</div>
+</article>
+<div class="footer">
+  © 2026 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a> · <a href="/uz/blog/">Barcha maqolalar</a> · <a href="/uz">Kalkulyator</a> · <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">GitHub</a>
+</div>
+</body>
+</html>
