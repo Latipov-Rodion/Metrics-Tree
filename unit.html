@@ -43,11 +43,28 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Бесплатный разбор юнит-экономики",
+      "serviceType": "Разбор юнит-экономики",
+      "url": "https://metricstree.vercel.app/unit#razbor",
+      "inLanguage": "ru",
+      "description": "20-минутный разбор ваших цифр с автором MetricsTree Родионом Латыповым: смотрим расчёт (LTV, CAC, LTV:CAC, срок окупаемости клиента) и находим 1-2 рычага, которые дадут больше всего денег. Бесплатно. Ответ на заявку в течение 1-2 дней.",
+      "provider": { "@type": "Person", "name": "Родион Латыпов", "url": "https://www.linkedin.com/in/rodion-latipov" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://metricstree.vercel.app/unit#razbor", "description": "Бесплатно: без оплаты, без карты, без регистрации." },
+      "availableChannel": { "@type": "ServiceChannel", "serviceUrl": "https://metricstree.vercel.app/unit", "processingTime": "P2D" }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Как быстро проверить юнит-экономику?", "acceptedAnswer": { "@type": "Answer", "text": "Нужно 5 цифр за месяц: средний платёж клиента, валовая маржа, отток клиентов, расходы на маркетинг и продажи, число новых клиентов. Из них считаются LTV = платёж × маржа / отток, CAC = расходы / новые клиенты, LTV:CAC и срок окупаемости = CAC / (платёж × маржа)." } },
         { "@type": "Question", "name": "Какое соотношение LTV:CAC считается здоровым?", "acceptedAnswer": { "@type": "Answer", "text": "Ориентир — от 3:1. Ниже 1:1 каждый новый клиент приносит убыток, выше 5:1 бизнес, скорее всего, недоинвестирует в рост." } },
-        { "@type": "Question", "name": "За сколько месяцев должен окупаться клиент?", "acceptedAnswer": { "@type": "Answer", "text": "Для подписочного бизнеса хороший срок окупаемости CAC — до 12 месяцев, допустимый — до 18. Дольше 18 месяцев рост съедает деньги быстрее, чем возвращает." } }
+        { "@type": "Question", "name": "За сколько месяцев должен окупаться клиент?", "acceptedAnswer": { "@type": "Answer", "text": "Для подписочного бизнеса хороший срок окупаемости CAC — до 12 месяцев, допустимый — до 18. Дольше 18 месяцев рост съедает деньги быстрее, чем возвращает." } },
+        { "@type": "Question", "name": "Сколько стоит разбор юнит-экономики на MetricsTree?", "acceptedAnswer": { "@type": "Answer", "text": "Бесплатно: и калькулятор, и разбор. Без оплаты, без карты, без регистрации." } },
+        { "@type": "Question", "name": "Как быстро ответят на заявку на разбор?", "acceptedAnswer": { "@type": "Answer", "text": "Отвечаем на заявку в течение 1-2 дней." } },
+        { "@type": "Question", "name": "Что входит в бесплатный разбор?", "acceptedAnswer": { "@type": "Answer", "text": "20-минутный разбор ваших цифр с автором MetricsTree Родионом Латыповым (BizDev, продажи, продукт): смотрим ваш расчёт (LTV, CAC, LTV:CAC, срок окупаемости клиента) и находим 1-2 рычага, которые дадут больше всего денег." } }
       ]
     }
     </script>
@@ -240,6 +257,11 @@
             #printReport .p-cta b { display: block; margin-bottom: 2pt; }
             #printReport .p-foot { margin-top: 9pt; padding-top: 6pt; border-top: 1px solid #E1E4E8; color: #666; font-size: 8pt; }
         }
+        .terms { margin-top: 2rem; max-width: 820px; }
+        .terms h2 { font-size: 1.1rem; }
+        .terms dl { margin: 0; }
+        .terms dt { font-weight: 600; font-size: 0.92rem; margin-top: 0.7rem; }
+        .terms dd { margin: 0.2rem 0 0; color: var(--text-2); font-size: 0.9rem; }
         .faq { margin-top: 2rem; max-width: 820px; }
         .faq h2 { font-size: 1.1rem; }
         .faq details { border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-card); padding: 0.55rem 0.8rem; margin-bottom: 0.5rem; }
@@ -339,6 +361,20 @@
             </form>
             <div class="ok" id="reviewOk" hidden>✓ Заявка отправлена. Напишем вам в течение 1-2 дней.</div>
             <div class="err" id="reviewErr" hidden>Не получилось отправить. Попробуйте ещё раз через минуту.</div>
+        </section>
+
+        <section class="terms" id="razbor">
+            <h2>Бесплатный разбор: цена, срок и что входит</h2>
+            <dl>
+                <dt>Цена</dt>
+                <dd>Бесплатно: и калькулятор, и разбор. Без оплаты, без карты, без регистрации.</dd>
+                <dt>Срок ответа</dt>
+                <dd>Отвечаем на заявку в течение 1-2 дней.</dd>
+                <dt>Что входит</dt>
+                <dd>20-минутный разбор ваших цифр с автором MetricsTree Родионом Латыповым (BizDev, продажи, продукт): смотрим ваш расчёт (LTV, CAC, LTV:CAC, срок окупаемости клиента) и находим 1-2 рычага, которые дадут больше всего денег.</dd>
+                <dt>Как получить</dt>
+                <dd>Введите 5 цифр выше: расчёт появится сразу, а под ним форма заявки. Достаточно email, Telegram по желанию.</dd>
+            </dl>
         </section>
 
         <section class="faq">
