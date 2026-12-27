@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Юнит-экономика за 6 минут — калькулятор LTV, CAC, окупаемости | MetricsTree</title>
-    <meta name="description" content="Бесплатная проверка юнит-экономики за 6 минут: 5 цифр — и вы видите LTV, CAC, LTV:CAC, срок окупаемости клиента, вердикт и 3 шага, что улучшить. Без регистрации.">
+    <meta name="description" content="Бесплатная проверка юнит-экономики за 6 минут: 6 цифр — и вы видите LTV, CAC, LTV:CAC, срок окупаемости клиента, точку безубыточности, вердикт и 3 шага, что улучшить. Без регистрации.">
     <meta name="keywords" content="юнит-экономика калькулятор, расчёт юнит-экономики онлайн, LTV CAC калькулятор, окупаемость клиента, CAC payback, юнит-экономика стартапа">
     <meta name="author" content="Родион Латыпов">
     <meta name="theme-color" content="#0A0C0E" media="(prefers-color-scheme: dark)">
@@ -15,7 +15,7 @@
     <link rel="manifest" href="/manifest.webmanifest">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
     <meta property="og:title" content="Юнит-экономика за 6 минут | MetricsTree">
-    <meta property="og:description" content="5 цифр — и вы видите LTV, CAC, окупаемость клиента, вердикт и 3 шага, что улучшить. Бесплатно, без регистрации.">
+    <meta property="og:description" content="6 цифр — и вы видите LTV, CAC, окупаемость клиента, точку безубыточности, вердикт и 3 шага, что улучшить. Бесплатно, без регистрации.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://metricstree.vercel.app/unit">
     <meta property="og:site_name" content="MetricsTree">
@@ -25,7 +25,7 @@
     <meta property="og:locale" content="ru_RU">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Юнит-экономика за 6 минут | MetricsTree">
-    <meta name="twitter:description" content="5 цифр — LTV, CAC, окупаемость, вердикт и 3 шага, что улучшить.">
+    <meta name="twitter:description" content="6 цифр — LTV, CAC, окупаемость, точка безубыточности, вердикт и 3 шага, что улучшить.">
     <meta name="twitter:image" content="https://metricstree.vercel.app/og-image.png">
     <script type="application/ld+json">
     {
@@ -37,7 +37,7 @@
       "operatingSystem": "Web",
       "inLanguage": "ru",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "description": "Проверка юнит-экономики по 5 цифрам: LTV, CAC, LTV:CAC, срок окупаемости клиента, вердикт и рекомендации."
+      "description": "Проверка юнит-экономики по 6 цифрам: LTV, CAC, LTV:CAC, срок окупаемости клиента, точка безубыточности, вердикт и рекомендации."
     }
     </script>
     <script type="application/ld+json">
@@ -59,9 +59,10 @@
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "mainEntity": [
-        { "@type": "Question", "name": "Как быстро проверить юнит-экономику?", "acceptedAnswer": { "@type": "Answer", "text": "Нужно 5 цифр за месяц: средний платёж клиента, валовая маржа, отток клиентов, расходы на маркетинг и продажи, число новых клиентов. Из них считаются LTV = платёж × маржа / отток, CAC = расходы / новые клиенты, LTV:CAC и срок окупаемости = CAC / (платёж × маржа)." } },
+        { "@type": "Question", "name": "Как быстро проверить юнит-экономику?", "acceptedAnswer": { "@type": "Answer", "text": "Нужно 6 цифр за месяц: средний платёж клиента, валовая маржа, отток клиентов, расходы на маркетинг и продажи, число новых клиентов, постоянные расходы. Из них считаются LTV = платёж × маржа / отток, CAC = расходы на маркетинг и продажи / новые клиенты, LTV:CAC, срок окупаемости = CAC / (платёж × маржа) и точка безубыточности = (постоянные расходы + расходы на маркетинг и продажи) / (платёж × маржа)." } },
         { "@type": "Question", "name": "Какое соотношение LTV:CAC считается здоровым?", "acceptedAnswer": { "@type": "Answer", "text": "Ориентир — от 3:1. Ниже 1:1 каждый новый клиент приносит убыток, выше 5:1 бизнес, скорее всего, недоинвестирует в рост." } },
         { "@type": "Question", "name": "За сколько месяцев должен окупаться клиент?", "acceptedAnswer": { "@type": "Answer", "text": "Для подписочного бизнеса хороший срок окупаемости CAC — до 12 месяцев, допустимый — до 18. Дольше 18 месяцев рост съедает деньги быстрее, чем возвращает." } },
+        { "@type": "Question", "name": "Сколько платящих клиентов нужно, чтобы бизнес вышел в плюс?", "acceptedAnswer": { "@type": "Answer", "text": "Точка безубыточности = (постоянные расходы + расходы на маркетинг и продажи) / (средний платёж × валовая маржа). Столько платящих клиентов покрывают все расходы месяца. Калькулятор сравнивает это число с базой, к которой бизнес придёт при текущих притоке и оттоке: новые клиенты за месяц / отток." } },
         { "@type": "Question", "name": "Сколько стоит разбор юнит-экономики на MetricsTree?", "acceptedAnswer": { "@type": "Answer", "text": "Бесплатно: и калькулятор, и разбор. Без оплаты, без карты, без регистрации." } },
         { "@type": "Question", "name": "Как быстро ответят на заявку на разбор?", "acceptedAnswer": { "@type": "Answer", "text": "Отвечаем на заявку в течение 1-2 дней." } },
         { "@type": "Question", "name": "Что входит в бесплатный разбор?", "acceptedAnswer": { "@type": "Answer", "text": "20-минутный разбор ваших цифр с автором MetricsTree Родионом Латыповым (BizDev, продажи, продукт): смотрим ваш расчёт (LTV, CAC, LTV:CAC, срок окупаемости клиента) и находим 1-2 рычага, которые дадут больше всего денег." } }
@@ -202,6 +203,8 @@
         .kpi .k-name { font-size: 0.75rem; color: var(--text-3); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
         .kpi .k-val { font-size: 1.45rem; font-weight: 800; letter-spacing: -0.02em; margin: 0.1rem 0; }
         .kpi .k-note { font-size: 0.78rem; color: var(--text-2); }
+        .kpi.wide { grid-column: 1 / -1; }
+        .be-hint { font-size: 0.85rem; color: var(--text-3); margin: -0.4rem 0 1rem; }
         .dot { display: inline-block; width: 0.55rem; height: 0.55rem; border-radius: 50%; margin-right: 0.35rem; vertical-align: middle; }
         .d-good { background: var(--green); } .d-mid { background: var(--yellow); } .d-bad { background: var(--red); }
         .recs { margin: 0 0 1rem; padding: 0; list-style: none; counter-reset: r; }
@@ -245,6 +248,15 @@
             #printReport .p-kpi span { display: block; font-size: 7.5pt; text-transform: uppercase; letter-spacing: 0.04em; color: #666; font-weight: 700; }
             #printReport .p-kpi b { display: block; font-size: 14pt; }
             #printReport .p-kpi small { color: #555; font-size: 8pt; }
+            /* с шестой цифрой: пятая плитка и чуть плотнее, чтобы отчёт остался на одной странице */
+            #printReport .p-six { font-size: 9.2pt; line-height: 1.35; }
+            #printReport .p-six .p-kpis { grid-template-columns: repeat(5, 1fr); }
+            #printReport .p-six .p-kpi { padding: 5pt 6pt; }
+            #printReport .p-six .p-kpi b { font-size: 12.5pt; }
+            #printReport .p-six h2 { margin-top: 8pt; }
+            #printReport .p-six .p-cta { margin-top: 8pt; padding: 6pt 10pt; }
+            #printReport .p-six .p-foot { margin-top: 7pt; padding-top: 5pt; font-size: 7.6pt; }
+            #printReport .p-six td { padding: 2.6pt 4pt; }
             #printReport .t-good { color: #176B28; } #printReport .t-mid { color: #8A5300; } #printReport .t-bad { color: #B71C1C; }
             #printReport table { width: 100%; border-collapse: collapse; font-size: 9pt; }
             #printReport th { text-align: left; font-size: 7.5pt; text-transform: uppercase; letter-spacing: 0.04em; color: #666; border-bottom: 1px solid #C9CDD3; padding: 3pt 4pt; }
@@ -287,7 +299,7 @@
     <main id="main">
         <section class="hero">
             <h1>Юнит-экономика за 6 минут</h1>
-            <p class="lede">Введите <b>5 цифр за последний месяц</b> — и сразу увидите, зарабатываете ли вы на каждом клиенте, за сколько он окупается и что улучшить в первую очередь. Бесплатно, без регистрации, расчёт идёт в браузере.</p>
+            <p class="lede">Введите <b>6 цифр за последний месяц</b> — и сразу увидите, зарабатываете ли вы на каждом клиенте, за сколько он окупается, сколько клиентов нужно, чтобы весь бизнес вышел в плюс, и что улучшить в первую очередь. Бесплатно, без регистрации, расчёт идёт в браузере.</p>
         </section>
 
         <div class="layout">
@@ -318,6 +330,11 @@
                     <div class="field"><input id="newc" name="newc" inputmode="decimal" placeholder="40"><span class="unit">шт</span></div>
                     <span class="hint">Только впервые заплатившие</span>
                 </div>
+                <div class="step"><span class="step-n">6</span>
+                    <label for="fixed">Постоянные расходы в месяц</label>
+                    <div class="field"><input id="fixed" name="fixed" inputmode="decimal" placeholder="15000"><span class="unit">$ / мес</span></div>
+                    <span class="hint">Аренда, зарплаты команды, сервисы: всё, что не вошло в п. 4 и в прямые затраты на клиента. Нужны для точки безубыточности</span>
+                </div>
                 <div class="row-actions">
                     <button type="button" class="btn" id="exampleBtn">Подставить пример</button>
                     <button type="button" class="btn" id="copyLinkBtn" disabled>Скопировать ссылку с цифрами</button>
@@ -326,7 +343,7 @@
 
             <section class="card" id="resultCard" aria-live="polite">
                 <h2>Результат</h2>
-                <div id="resultBody"><p class="empty">Заполните 5 полей слева или нажмите «Подставить пример».</p></div>
+                <div id="resultBody"><p class="empty">Заполните 6 полей слева или нажмите «Подставить пример».</p></div>
                 <div class="pdf-box" id="pdfBox" hidden>
                     <button type="button" class="btn primary" id="pdfBtn">📑 Скачать PDF-отчёт</button>
                     <form action="/api/lead" method="POST" id="pdfForm" hidden>
@@ -339,7 +356,7 @@
                         <input type="email" id="pdfEmail" name="email" required placeholder="you@company.com" autocomplete="email">
                         <button type="submit" class="btn primary">Получить отчёт</button>
                     </form>
-                    <p class="pdf-note" id="pdfNote">Отчёт на одну страницу: ваши цифры, вердикт, 3 шага и что изменится, если сдвинуть отток, платёж, маржу или расходы.</p>
+                    <p class="pdf-note" id="pdfNote">Отчёт на одну страницу: ваши цифры, вердикт, точка безубыточности, 3 шага и что изменится, если сдвинуть отток, платёж, маржу или расходы.</p>
                 </div>
             </section>
         </div>
@@ -373,7 +390,7 @@
                 <dt>Что входит</dt>
                 <dd>20-минутный разбор ваших цифр с автором MetricsTree Родионом Латыповым (BizDev, продажи, продукт): смотрим ваш расчёт (LTV, CAC, LTV:CAC, срок окупаемости клиента) и находим 1-2 рычага, которые дадут больше всего денег.</dd>
                 <dt>Как получить</dt>
-                <dd>Введите 5 цифр выше: расчёт появится сразу, а под ним форма заявки. Достаточно email, Telegram по желанию.</dd>
+                <dd>Введите 6 цифр выше: расчёт появится сразу, а под ним форма заявки. Достаточно email, Telegram по желанию.</dd>
             </dl>
         </section>
 
@@ -381,6 +398,8 @@
             <h2>Как считается</h2>
             <details><summary>Какие формулы используются?</summary>
                 <p>Срок жизни клиента = 1 / отток. LTV = платёж × маржа × срок жизни. CAC = расходы на маркетинг и продажи / новые клиенты. Окупаемость CAC = CAC / (платёж × маржа). Подробно — на страницах <a href="/ltv">LTV</a>, <a href="/cac">CAC</a>, <a href="/ltv_cac">LTV:CAC</a>, <a href="/cacPayback">окупаемости CAC</a>.</p></details>
+            <details id="bezubytochnost"><summary>Как считается точка безубыточности?</summary>
+                <p>Точка безубыточности = (постоянные расходы + расходы на маркетинг и продажи) / (платёж × маржа). Столько платящих клиентов покрывают все расходы месяца. Рядом показываем базу, к которой вы придёте при текущих притоке и оттоке: новые клиенты за месяц / отток. Если она меньше точки безубыточности, бизнес в плюс не выйдет, пока не изменятся цифры. Без шестой цифры остальной расчёт работает как раньше. Пока вы ниже этой точки, следите за запасом денег: <a href="/runway">Runway</a>, <a href="/burnRate">Burn Rate</a>.</p></details>
             <details><summary>Какое соотношение LTV:CAC здоровое?</summary>
                 <p>Ориентир — от 3:1. Ниже 1:1 каждый новый клиент приносит убыток. Выше 5:1 бизнес, скорее всего, недоинвестирует в рост и может тратить на привлечение смелее.</p></details>
             <details><summary>За сколько месяцев должен окупаться клиент?</summary>
@@ -400,7 +419,9 @@
     (function () {
         "use strict";
         var F = ['arpu', 'gm', 'churn', 'sm', 'newc'];
-        var EXAMPLE = { arpu: 50, gm: 70, churn: 5, sm: 10000, newc: 40 };
+        var OPT = 'fixed';                             // шестая цифра: без неё расчёт прежний, без точки безубыточности
+        var ALL = F.concat([OPT]);
+        var EXAMPLE = { arpu: 50, gm: 70, churn: 5, sm: 10000, newc: 40, fixed: 15000 };
         var el = function (id) { return document.getElementById(id); };
         var last = null;
 
@@ -422,10 +443,11 @@
 
         function read() {
             var v = {};
-            for (var i = 0; i < F.length; i++) v[F[i]] = num(el(F[i]).value);
+            for (var i = 0; i < ALL.length; i++) v[ALL[i]] = num(el(ALL[i]).value);
             return v;
         }
         function valid(v) {
+            if (String(el(OPT).value).trim() !== '' && !(v.fixed >= 0)) return false;
             return v.arpu > 0 && v.gm > 0 && v.gm <= 100 && v.churn > 0 && v.churn <= 100 && v.sm >= 0 && v.newc > 0;
         }
         function compute(v) {
@@ -436,6 +458,13 @@
             var ratio = cac > 0 ? ltv / cac : Infinity;
             var payback = margin > 0 ? cac / margin : Infinity;
             return { margin: margin, life: life, ltv: ltv, cac: cac, ratio: ratio, payback: payback };
+        }
+        function breakeven(v) {
+            if (!(v.fixed >= 0)) return null;            // постоянные расходы не заданы
+            var margin = v.arpu * v.gm / 100;
+            var clients = (v.fixed + v.sm) / margin;     // платящих клиентов, чтобы месяц вышел в ноль
+            var steady = v.newc * 100 / v.churn;         // база при текущих притоке и оттоке
+            return { clients: clients, steady: steady, reach: steady >= clients ? 'good' : 'bad' };
         }
         function grade(r, v) {
             return {
@@ -448,6 +477,8 @@
         function recs(r, v, g) {
             var out = [];
             var m = v.arpu * v.gm / 100;
+            var be = breakeven(v);
+            if (be && be.reach === 'bad') out.push({ w: 1.5, t: '<b>До безубыточности не хватает ' + fmt(Math.ceil(be.clients) - Math.floor(be.steady), 0) + ' клиентов.</b> Нужно ' + beVal(be) + ' платящих клиентов, а при текущих притоке и оттоке база остановится на ' + fmt(Math.floor(be.steady), 0) + '. Помогут больше новых клиентов, меньше отток или ниже расходы.' });
             if (g.ratio === 'bad') out.push({ w: 0, t: '<b>Остановите масштабирование рекламы.</b> Каждый новый клиент сейчас приносит убыток: LTV ' + fmt(r.ltv) + ' $ меньше CAC ' + fmt(r.cac) + ' $. Сначала поднимите удержание или цену, потом бюджет.' });
             if (g.churn !== 'good') {
                 var target = Math.max(2, Math.round(v.churn * 0.6 * 10) / 10);
@@ -472,8 +503,11 @@
             ratio: { good: 'здоровое, ориентир от 3:1', mid: 'ниже нормы 3:1', bad: 'клиент приносит убыток' },
             payback: { good: 'хорошо, до 12 мес', mid: 'допустимо, 12-18 мес', bad: 'слишком долго, больше 18 мес' },
             ltv: 'маржа с клиента за всё время',
-            cac: 'стоимость одного нового клиента'
+            cac: 'стоимость одного нового клиента',
+            be: { good: 'при ваших притоке и оттоке база дойдёт до ~{s}: хватает', bad: 'при ваших притоке и оттоке база остановится на ~{s}: не хватает' }
         };
+        function beNote(be) { return NOTE.be[be.reach].replace('{s}', fmt(Math.floor(be.steady), 0)); }
+        function beVal(be) { return fmt(Math.ceil(be.clients), 0); }
         function render() {
             var v = read();
             if (!valid(v)) {
@@ -485,17 +519,18 @@
                 var filled = F.every(function (k) { return String(el(k).value).trim() !== ''; });
                 var why = '';
                 if (filled) {
-                    if (F.some(function (k) { return !isFinite(v[k]); })) why = 'В полях должны быть только числа.';
+                    if (ALL.some(function (k) { return String(el(k).value).trim() !== '' && !isFinite(v[k]); })) why = 'В полях должны быть только числа.';
                     else if (!(v.gm > 0 && v.gm <= 100)) why = 'Валовая маржа должна быть больше 0 и не выше 100%.';
                     else if (!(v.churn > 0 && v.churn <= 100)) why = 'Отток должен быть больше 0 и не выше 100%. Если клиенты почти не уходят, поставьте 0,5.';
                     else if (!(v.arpu > 0)) why = 'Средний платёж должен быть больше нуля.';
                     else if (!(v.newc > 0)) why = 'Новых клиентов должно быть больше нуля.';
                     else if (!(v.sm >= 0)) why = 'Расходы не могут быть отрицательными.';
+                    else if (v.fixed < 0) why = 'Постоянные расходы не могут быть отрицательными.';
                 }
-                el('resultBody').innerHTML = '<p class="empty">' + (why ? 'Проверьте цифры. ' + why : 'Заполните 5 полей слева или нажмите «Подставить пример».') + '</p>';
+                el('resultBody').innerHTML = '<p class="empty">' + (why ? 'Проверьте цифры. ' + why : 'Заполните 6 полей слева или нажмите «Подставить пример».') + '</p>';
                 return;
             }
-            var r = compute(v), g = grade(r, v);
+            var r = compute(v), g = grade(r, v), be = breakeven(v);
             var bad = ['ratio', 'payback', 'churn', 'gm'].filter(function (k) { return g[k] === 'bad'; }).length;
             var mid = ['ratio', 'payback', 'churn', 'gm'].filter(function (k) { return g[k] === 'mid'; }).length;
             var vcls, vt, vp;
@@ -511,33 +546,35 @@
                 kpi('/cacPayback', 'Окупаемость', fmt(r.payback) + ' мес', g.payback, NOTE.payback[g.payback]) +
                 kpi('/ltv', 'LTV', fmt(r.ltv) + ' $', '', NOTE.ltv + ', ~' + fmt(r.life) + ' мес жизни') +
                 kpi('/cac', 'CAC', fmt(r.cac) + ' $', '', NOTE.cac) +
+                (be ? kpi('#bezubytochnost', 'Точка безубыточности', beVal(be) + ' платящих клиентов', be.reach, 'покрывают постоянные расходы и маркетинг; ' + beNote(be)).replace('class="kpi"', 'class="kpi wide"') : '') +
                 '</div>' +
+                (be ? '' : '<p class="be-hint">Добавьте шестую цифру, постоянные расходы, и увидите, сколько платящих клиентов нужно, чтобы весь бизнес вышел в плюс.</p>') +
                 '<h2>Что сделать в первую очередь</h2><ol class="recs">' + recs(r, v, g).map(function (x) { return '<li>' + x.t + '</li>'; }).join('') + '</ol>';
             el('resultBody').innerHTML = html;
             el('copyLinkBtn').disabled = false;
             el('reviewCta').hidden = false;
             el('pdfBox').hidden = false;
-            last = { v: v, r: r, g: g, title: vt, text: vp, cls: vcls };
+            last = { v: v, r: r, g: g, be: be, title: vt, text: vp, cls: vcls };
             var url = shareUrl(v);
             el('reviewUrl').value = url;
             el('pdfUrl').value = url;
-            el('reviewSummary').value = vt + ' · LTV:CAC ' + fmt(r.ratio) + ':1 · окупаемость ' + fmt(r.payback) + ' мес · отток ' + fmt(v.churn) + '% · маржа ' + fmt(v.gm) + '%';
+            el('reviewSummary').value = vt + ' · LTV:CAC ' + fmt(r.ratio) + ':1 · окупаемость ' + fmt(r.payback) + ' мес · отток ' + fmt(v.churn) + '% · маржа ' + fmt(v.gm) + '%' + (be ? ' · безубыточность ' + beVal(be) + ' клиентов (база ~' + fmt(Math.floor(be.steady), 0) + ')' : '');
             el('pdfSummary').value = el('reviewSummary').value;
             try { history.replaceState(null, '', url.replace(location.origin, '')); } catch (e) {}
         }
         function shareUrl(v) {
-            var q = F.map(function (k) { return k + '=' + encodeURIComponent(v[k]); }).join('&');
+            var q = (v.fixed >= 0 ? ALL : F).map(function (k) { return k + '=' + encodeURIComponent(v[k]); }).join('&');
             return location.origin + '/unit?' + q;
         }
         var tracked = false;
-        F.forEach(function (k) {
+        ALL.forEach(function (k) {
             el(k).addEventListener('input', function () {
                 render();
                 if (!tracked && last && window.track) { tracked = true; window.track('calc', { metric: 'unit' }); }
             });
         });
         el('exampleBtn').addEventListener('click', function () {
-            F.forEach(function (k) { el(k).value = EXAMPLE[k]; });
+            ALL.forEach(function (k) { el(k).value = EXAMPLE[k]; });
             render();
         });
         el('copyLinkBtn').addEventListener('click', function () {
@@ -563,15 +600,15 @@
         var LS_PDF = 'mt_pdf_report_v1';
         function pdfEmail() { try { return localStorage.getItem(LS_PDF) || ''; } catch (e) { return ''; } }
         function buildReport() {
-            var v = last.v, r = last.r, g = last.g;
+            var v = last.v, r = last.r, g = last.g, be = last.be;
             var tone = { good: 't-good', mid: 't-mid', bad: 't-bad' };
             var row = function (name, x) {
-                var c = compute(x);
-                return '<tr><td>' + name + '</td><td class="n">' + fmt(c.ltv) + ' $</td><td class="n">' + fmt(c.cac) + ' $</td><td class="n">' + fmt(c.ratio) + ' : 1</td><td class="n">' + fmt(c.payback) + ' мес</td></tr>';
+                var c = compute(x), b = breakeven(x);
+                return '<tr><td>' + name + '</td><td class="n">' + fmt(c.ltv) + ' $</td><td class="n">' + fmt(c.cac) + ' $</td><td class="n">' + fmt(c.ratio) + ' : 1</td><td class="n">' + fmt(c.payback) + ' мес</td>' + (b ? '<td class="n ' + tone[b.reach] + '">' + beVal(b) + ' из ~' + fmt(Math.floor(b.steady), 0) + '</td>' : '') + '</tr>';
             };
-            var mod = function (k, val) { var x = {}; F.forEach(function (f) { x[f] = v[f]; }); x[k] = val; return x; };
+            var mod = function (k, val) { var x = {}; ALL.forEach(function (f) { x[f] = v[f]; }); x[k] = val; return x; };
             var norm = function (name, val, ok, cls) { return '<tr><td>' + name + '</td><td class="n ' + tone[cls] + '">' + val + '</td><td>' + ok + '</td></tr>'; };
-            return '<div class="p-head"><span class="p-brand">🌳 MetricsTree</span><span class="p-meta">' + new Date().toLocaleDateString('ru-RU') + '</span></div>' +
+            return (be ? '<div class="p-six">' : '<div>') + '<div class="p-head"><span class="p-brand">🌳 MetricsTree</span><span class="p-meta">' + new Date().toLocaleDateString('ru-RU') + '</span></div>' +
                 '<h1>Юнит-экономика: отчёт по вашим цифрам</h1>' +
                 '<p class="p-sub">Расчёт за месяц на metricstree.vercel.app/unit</p>' +
                 '<div class="p-verdict p-' + last.cls.replace('v-', '') + '"><b>' + esc(last.title) + '</b>' + esc(last.text) + '</div>' +
@@ -580,6 +617,7 @@
                 '<div class="p-kpi"><span>Окупаемость</span><b class="' + tone[g.payback] + '">' + fmt(r.payback) + ' мес</b><small>' + NOTE.payback[g.payback] + '</small></div>' +
                 '<div class="p-kpi"><span>LTV</span><b>' + fmt(r.ltv) + ' $</b><small>~' + fmt(r.life) + ' мес жизни клиента</small></div>' +
                 '<div class="p-kpi"><span>CAC</span><b>' + fmt(r.cac) + ' $</b><small>' + NOTE.cac + '</small></div>' +
+                (be ? '<div class="p-kpi"><span>Безубыточность</span><b class="' + tone[be.reach] + '">' + beVal(be) + '</b><small>платящих клиентов; база ~' + fmt(Math.floor(be.steady), 0) + ': ' + (be.reach === 'good' ? 'хватает' : 'не хватает') + '</small></div>' : '') +
                 '</div>' +
                 '<h2>Ваши цифры и ориентиры</h2><table><thead><tr><th>Показатель</th><th class="n">У вас</th><th>Ориентир</th></tr></thead><tbody>' +
                 '<tr><td>Средний платёж клиента в месяц</td><td class="n">' + fmt(v.arpu) + ' $</td><td>—</td></tr>' +
@@ -587,11 +625,12 @@
                 norm('Отток клиентов в месяц', fmt(v.churn) + '%', 'до 3% хорошо, выше 7% много', g.churn) +
                 '<tr><td>Расходы на маркетинг и продажи</td><td class="n">' + fmt(v.sm) + ' $</td><td>—</td></tr>' +
                 '<tr><td>Новых клиентов за месяц</td><td class="n">' + fmt(v.newc) + '</td><td>—</td></tr>' +
+                (be ? '<tr><td>Постоянные расходы в месяц</td><td class="n">' + fmt(v.fixed) + ' $</td><td>—</td></tr>' : '') +
                 norm('LTV : CAC', fmt(r.ratio) + ' : 1', 'от 3 : 1', g.ratio) +
                 norm('Окупаемость клиента', fmt(r.payback) + ' мес', 'до 12 мес хорошо, до 18 допустимо', g.payback) +
                 '</tbody></table>' +
                 '<h2>Что сделать в первую очередь</h2><ol>' + recs(r, v, g).map(function (x) { return '<li>' + x.t.replace(/<a [^>]*>|<\/a>/g, '') + '</li>'; }).join('') + '</ol>' +
-                '<h2>Что изменится, если сдвинуть один рычаг</h2><table><thead><tr><th>Сценарий</th><th class="n">LTV</th><th class="n">CAC</th><th class="n">LTV : CAC</th><th class="n">Окупаемость</th></tr></thead><tbody>' +
+                '<h2>Что изменится, если сдвинуть один рычаг</h2><table><thead><tr><th>Сценарий</th><th class="n">LTV</th><th class="n">CAC</th><th class="n">LTV : CAC</th><th class="n">Окупаемость</th>' + (be ? '<th class="n">Безубыточность</th>' : '') + '</tr></thead><tbody>' +
                 row('Сейчас', v) +
                 row('Отток ниже на 20% (' + fmt(v.churn * 0.8) + '%)', mod('churn', v.churn * 0.8)) +
                 row('Средний платёж выше на 10% (' + fmt(v.arpu * 1.1) + ' $)', mod('arpu', v.arpu * 1.1)) +
@@ -599,7 +638,7 @@
                 (v.gm < 95 ? row('Маржа выше на 5 п.п. (' + fmt(v.gm + 5) + '%)', mod('gm', v.gm + 5)) : '') +
                 '</tbody></table>' +
                 '<div class="p-cta"><b>Бесплатный 20-минутный разбор этих цифр</b>Автор MetricsTree Родион Латыпов посмотрит расчёт и подскажет, какой рычаг даст больше всего. Заявка и ваш расчёт: <a href="' + esc(shareUrl(v)) + '">' + esc(shareUrl(v)) + '</a></div>' +
-                '<div class="p-foot">Формулы: срок жизни = 1 / отток; LTV = платёж × маржа × срок жизни; CAC = расходы / новые клиенты; окупаемость = CAC / (платёж × маржа). Расчёты ориентировочные и не являются финансовой рекомендацией. MetricsTree · metricstree.vercel.app</div>';
+                '<div class="p-foot">Формулы: срок жизни = 1 / отток; LTV = платёж × маржа × срок жизни; CAC = расходы / новые клиенты; окупаемость = CAC / (платёж × маржа)' + (be ? '; безубыточность = (постоянные расходы + маркетинг и продажи) / (платёж × маржа); база = новые клиенты / отток' : '') + '. Расчёты ориентировочные и не являются финансовой рекомендацией. MetricsTree · metricstree.vercel.app</div></div>';
         }
         function printReport() {
             if (!last) return;
@@ -632,7 +671,7 @@
         });
         // Prefill from share URL (?arpu=…&gm=…)
         var p = new URLSearchParams(location.search), any = false;
-        F.forEach(function (k) { var x = num(p.get(k)); if (isFinite(x)) { el(k).value = String(x); any = true; } });
+        ALL.forEach(function (k) { var x = num(p.get(k)); if (isFinite(x)) { el(k).value = String(x); any = true; } });
         if (any) render();
 
         el('themeToggle').addEventListener('click', function () {
@@ -642,7 +681,9 @@
             html.setAttribute('data-theme', next);
             try { localStorage.setItem('mt-theme', next); } catch (e) {}
         });
-        window.__unit = { compute: compute, grade: grade };
+        // Плитка «Точка безубыточности» ведёт к объяснению в FAQ: раскрываем его.
+        window.addEventListener('hashchange', function () { var d = location.hash === '#bezubytochnost' && el('bezubytochnost'); if (d) d.open = true; });
+        window.__unit = { compute: compute, grade: grade, breakeven: breakeven };
     })();
     </script>
 </body>

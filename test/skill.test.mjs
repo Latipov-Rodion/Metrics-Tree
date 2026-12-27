@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
-import { compute, grade, verdict, review, validate, num, shareUrl, scenarios } from '../skill/unit-economics-review/scripts/unit.mjs';
+import { compute, grade, verdict, review, validate, num, shareUrl, scenarios, breakeven } from '../skill/unit-economics-review/scripts/unit.mjs';
 import { buildZip, ZIP_PATH, SKILL_DIR } from '../build-skill.mjs';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -26,6 +26,7 @@ function pageFn(name) {
 }
 const pageCompute = pageFn('compute');
 const pageGrade = pageFn('grade');
+const pageBreakeven = pageFn('breakeven');
 
 const CASES = [
   { arpu: 50, gm: 70, churn: 5, sm: 10000, newc: 40 },      // пример со страницы
@@ -48,6 +49,33 @@ test('skill formulas match unit.html compute()', () => {
 test('skill thresholds match unit.html grade()', () => {
   for (const v of CASES) {
     assert.deepEqual({ ...grade(compute(v), v) }, { ...pageGrade(pageCompute(v), v) }, JSON.stringify(v));
+  }
+});
+
+test('break-even matches unit.html breakeven(), and is absent without the sixth number', () => {
+  for (const v of CASES) {
+    assert.equal(breakeven(v), null);
+    assert.equal(pageBreakeven(v), null);
+    for (const fixed of [0, 15000, 250000]) {
+      const x = { ...v, fixed };
+      assert.deepEqual({ ...breakeven(x) }, { ...pageBreakeven(x) }, JSON.stringify(x));
+    }
+  }
+  // пример со страницы: (15000 + 10000) / 35 = 714,3 → 715 клиентов; база 40 / 5% = 800
+  const out = review({ ...CASES[0], fixed: 15000 });
+  assert.deepEqual(out.breakeven, { clients: 715, steady_base: 800, reach: 'good' });
+  assert.equal(review({ ...CASES[0], fixed: 30000 }).breakeven.reach, 'bad');
+  assert.equal(review(CASES[0]).breakeven, null);
+  assert.equal(out.scenarios[0].breakeven_clients, 715);
+  assert.equal('breakeven_clients' in review(CASES[0]).scenarios[0], false);
+});
+
+test('the sixth number does not change LTV, CAC, payback, grades or verdict', () => {
+  for (const v of CASES) {
+    const a = review(v), b = review({ ...v, fixed: 15000 });
+    assert.deepEqual(b.result, a.result);
+    assert.deepEqual(b.grades, a.grades);
+    assert.deepEqual(b.verdict, a.verdict);
   }
 });
 
@@ -77,7 +105,10 @@ test('validation rejects the same inputs the page rejects', () => {
   assert.match(validate({ ...CASES[0], gm: 120 }), /маржа/);
   assert.match(validate({ ...CASES[0], newc: 0 }), /клиентов/);
   assert.match(validate({ ...CASES[0], sm: -1 }), /Расходы/);
-  assert.match(validate({ ...CASES[0], arpu: NaN }), /5 чисел/);
+  assert.match(validate({ ...CASES[0], arpu: NaN }), /Нужны числа/);
+  assert.match(validate({ ...CASES[0], fixed: -5 }), /Постоянные/);
+  assert.equal(validate({ ...CASES[0], fixed: 0 }), '');
+  assert.equal(validate({ ...CASES[0], fixed: NaN }), '');
   assert.equal(review({ ...CASES[0], churn: 0 }).ok, false);
   assert.equal(num('1 234,5'), 1234.5);
 });
@@ -87,6 +118,11 @@ test('share link opens /unit with the same field keys the page reads', () => {
   const pageFields = m[1].replace(/['\s]/g, '').split(',');
   const q = new URL(shareUrl(CASES[0])).searchParams;
   assert.deepEqual([...q.keys()], pageFields);
+  // шестая цифра попадает в ссылку только когда задана; старые ссылки с 5 цифрами остаются как были
+  const opt = unitHtml.match(/var OPT = '([a-z]+)'/)[1];
+  const q6 = new URL(shareUrl({ ...CASES[0], fixed: 15000 })).searchParams;
+  assert.deepEqual([...q6.keys()], [...pageFields, opt]);
+  assert.ok(unitHtml.includes(`id="${opt}"`), 'sixth input missing on unit.html');
   assert.ok(unitHtml.includes('id="razbor"'), 'review anchor #razbor missing on unit.html');
 });
 
