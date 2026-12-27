@@ -1,0 +1,326 @@
+{
+ "Калькулятор →": {
+  "en": "Calculator →",
+  "uz": "Kalkulyator →"
+ },
+ "Открыть MetricsTree →": {
+  "en": "Open MetricsTree →",
+  "uz": "MetricsTree’ni ochish →"
+ },
+ "Сравнение по фичам": {
+  "en": "Feature comparison",
+  "uz": "Imkoniyatlar boʻyicha taqqoslash"
+ },
+ "Фича": {
+  "en": "Feature",
+  "uz": "Imkoniyat"
+ },
+ "Цена": {
+  "en": "Price",
+  "uz": "Narx"
+ },
+ "$0 навсегда": {
+  "en": "$0 forever",
+  "uz": "$0, har doim"
+ },
+ "✓ 6–24 мес": {
+  "en": "✓ 6–24 mo",
+  "uz": "✓ 6–24 oy"
+ },
+ "Количество метрик": {
+  "en": "Number of metrics",
+  "uz": "Metrikalar soni"
+ },
+ "Goal mode (обратный расчёт)": {
+  "en": "Goal mode (reverse calculation)",
+  "uz": "Goal mode (teskari hisob)"
+ },
+ "Embed iframe в блог": {
+  "en": "Embed iframe in a blog",
+  "uz": "Blogga embed iframe"
+ },
+ "Когда выбирать MetricsTree": {
+  "en": "When to choose MetricsTree",
+  "uz": "Qachon MetricsTree tanlanadi"
+ },
+ "Нужен": {
+  "en": "You need",
+  "uz": "Sizga kerak —"
+ },
+ "обратный расчёт": {
+  "en": "a reverse calculation",
+  "uz": "teskari hisob"
+ },
+ "Хочешь": {
+  "en": "You want",
+  "uz": "Maqsadingiz —"
+ },
+ "встроить калькулятор": {
+  "en": "to embed a calculator",
+  "uz": "kalkulyatorni joylash"
+ },
+ "Родион Латыпов": {
+  "en": "Rodion Latipov",
+  "uz": "Rodion Latipov"
+ },
+ "Главная": {
+  "en": "Home",
+  "uz": "Bosh sahifa"
+ },
+ "Можно ли использовать MetricsTree бесплатно?": {
+  "en": "Can I use MetricsTree for free?",
+  "uz": "MetricsTree’dan bepul foydalansa boʻladimi?"
+ },
+ "Бесплатно навсегда": {
+  "en": "Free forever",
+  "uz": "Har doim bepul"
+ },
+ "Без регистрации": {
+  "en": "No signup",
+  "uz": "Roʻyxatdan oʻtishsiz"
+ },
+ "✓ 32 сценария": {
+  "en": "✓ 32 scenarios",
+  "uz": "✓ 32 ssenariy"
+ },
+ "What-If слайдеры": {
+  "en": "What-If sliders",
+  "uz": "What-If slayderlari"
+ },
+ "3 языка (RU / EN / UZ)": {
+  "en": "3 languages (RU / EN / UZ)",
+  "uz": "3 til (RU / EN / UZ)"
+ },
+ "разовый расчёт": {
+  "en": "a one-off calculation",
+  "uz": "bir martalik hisob:"
+ },
+ "Считаешь метрику": {
+  "en": "You calculate a metric",
+  "uz": "Metrikani hisoblayapsiz:"
+ },
+ "Команда": {
+  "en": "Your team",
+  "uz": "Jamoa"
+ },
+ "не англоязычная": {
+  "en": "is not English-speaking",
+  "uz": "ingliz tilida ishlamaydi"
+ },
+ "— нужен русский или узбекский": {
+  "en": "— you need Russian or Uzbek",
+  "uz": "— rus yoki oʻzbek tili kerak"
+ },
+ "Нужны": {
+  "en": "You need",
+  "uz": "Sizga kerak —"
+ },
+ "69 метрик, embed, 3 языка": {
+  "en": "69 metrics, embed, 3 languages",
+  "uz": "69 ta metrika, embed, 3 til"
+ },
+ "Попробуй прямо сейчас:": {
+  "en": "Try it right now:",
+  "uz": "Hoziroq sinab koʻring:"
+ },
+ "калькулятор уже заполнен примерными значениями — увидишь результат + инсайт за 1 секунду.": {
+  "en": "the calculator is already filled with sample values, so you will see a result + insight in 1 second.",
+  "uz": "kalkulyator namunaviy qiymatlar bilan toʻldirilgan — natija + insaytni 1 soniyada koʻrasiz."
+ },
+ "Можно ли встроить MetricsTree в блог?": {
+  "en": "Can I embed MetricsTree in a blog?",
+  "uz": "MetricsTree’ni blogga joylasa boʻladimi?"
+ },
+ "Да, MIT-лицензия. Код на": {
+  "en": "Yes, it is MIT-licensed. The code is on",
+  "uz": "Ha, MIT litsenziyasi. Kod manzili:"
+ },
+ ". Можно self-host на свой домен.": {
+  "en": ". You can self-host it on your own domain.",
+  "uz": ". Oʻz domeningizda self-host qilish mumkin."
+ },
+ "MetricsTree vs ProfitWell: бесплатная альтернатива с 69 метриками | MetricsTree": {
+  "en": "MetricsTree vs ProfitWell: a free alternative with 69 metrics | MetricsTree",
+  "uz": "MetricsTree vs ProfitWell: 69 ta metrikali bepul muqobil | MetricsTree"
+ },
+ "Сравнение MetricsTree и ProfitWell Free Calculators: 69 метрик vs 6, без регистрации, 3 языка (RU/EN/UZ), Goal mode, embed для блогов. Open-source MIT.": {
+  "en": "MetricsTree vs ProfitWell Free Calculators compared: 69 metrics vs 6, no signup, 3 languages (RU/EN/UZ), Goal mode, embed for blogs. Open-source MIT.",
+  "uz": "MetricsTree va ProfitWell Free Calculators taqqoslanishi: 69 ta metrika vs 6 ta, roʻyxatdan oʻtishsiz, 3 til (RU/EN/UZ), Goal mode, bloglar uchun embed. Open-source MIT."
+ },
+ "ProfitWell даёт 6 калькуляторов за регистрацию. MetricsTree — 69 метрик без signup, на 3 языках, с обратным расчётом и embed-режимом.": {
+  "en": "ProfitWell gives 6 calculators in exchange for signing up. MetricsTree gives 69 metrics with no signup, in 3 languages, with reverse calculation and an embed mode.",
+  "uz": "ProfitWell roʻyxatdan oʻtish evaziga 6 ta kalkulyator beradi. MetricsTree — roʻyxatdan oʻtishsiz 69 ta metrika, 3 tilda, teskari hisob va embed-rejim bilan."
+ },
+ "Чем MetricsTree отличается от ProfitWell?": {
+  "en": "How is MetricsTree different from ProfitWell?",
+  "uz": "MetricsTree ProfitWell’dan nimasi bilan farq qiladi?"
+ },
+ "MetricsTree — открытый бесплатный калькулятор 69 продуктовых метрик без регистрации, на 3 языках (русский, английский, узбекский). ProfitWell (Paddle) предлагает ~6 калькуляторов за email + signup. MetricsTree также включает Goal mode (обратный расчёт), What-If слайдеры, Forecast графики и embed-режим для встраивания в блоги.": {
+  "en": "MetricsTree is an open, free calculator of 69 product metrics with no signup, in 3 languages (Russian, English, Uzbek). ProfitWell (Paddle) offers about 6 calculators in exchange for an email + signup. MetricsTree also includes Goal mode (reverse calculation), What-If sliders, Forecast charts and an embed mode for blogs.",
+  "uz": "MetricsTree — roʻyxatdan oʻtishsiz 69 ta mahsulot metrikasining ochiq bepul kalkulyatori, 3 tilda (rus, ingliz, oʻzbek). ProfitWell (Paddle) email + roʻyxatdan oʻtish evaziga ~6 ta kalkulyator taklif qiladi. MetricsTree’da yana Goal mode (teskari hisob), What-If slayderlari, Forecast grafiklari va bloglarga joylash uchun embed-rejim bor."
+ },
+ "Да, MetricsTree полностью бесплатный навсегда, open-source MIT-лицензия. Регистрация не требуется. PDF-отчёт по вашим цифрам тоже бесплатный, за email.": {
+  "en": "Yes, MetricsTree is completely free forever, under the open-source MIT licence. No signup is required. The PDF report on your numbers is free too, in exchange for an email.",
+  "uz": "Ha, MetricsTree butunlay bepul, har doim, open-source MIT litsenziyasi. Roʻyxatdan oʻtish talab qilinmaydi. Raqamlaringiz boʻyicha PDF-hisobot ham bepul, email evaziga."
+ },
+ "Какие метрики покрывает MetricsTree?": {
+  "en": "Which metrics does MetricsTree cover?",
+  "uz": "MetricsTree qaysi metrikalarni qamrab oladi?"
+ },
+ "69 метрик в 7 разделах: B2C (DAU, MAU, LTV, CAC, Churn, AOV), B2B SaaS (MRR, ARR, NRR, GRR, Burn Multiple, Magic Number, Rule of 40, Quick Ratio), AARRR (Pirate Metrics), Growth (CR, ROAS, CPC, CTR), Finance & Sales (Runway, Sales Velocity, Win Rate), QA (Test Coverage, Defect Density), Support (CSAT, NPS, FCR, SLA).": {
+  "en": "69 metrics in 7 sections: B2C (DAU, MAU, LTV, CAC, Churn, AOV), B2B SaaS (MRR, ARR, NRR, GRR, Burn Multiple, Magic Number, Rule of 40, Quick Ratio), AARRR (Pirate Metrics), Growth (CR, ROAS, CPC, CTR), Finance & Sales (Runway, Sales Velocity, Win Rate), QA (Test Coverage, Defect Density), Support (CSAT, NPS, FCR, SLA).",
+  "uz": "7 boʻlimda 69 ta metrika: B2C (DAU, MAU, LTV, CAC, Churn, AOV), B2B SaaS (MRR, ARR, NRR, GRR, Burn Multiple, Magic Number, Rule of 40, Quick Ratio), AARRR (Pirate Metrics), Growth (CR, ROAS, CPC, CTR), Finance & Sales (Runway, Sales Velocity, Win Rate), QA (Test Coverage, Defect Density), Support (CSAT, NPS, FCR, SLA)."
+ },
+ "Да, любую метрику можно встроить через iframe в блог, Notion, Substack. В меню → «Скопировать embed-код» формируется готовый": {
+  "en": "Yes, any metric can be embedded via an iframe in a blog, Notion or Substack. The menu → “Copy embed code” generates a ready",
+  "uz": "Ha, istalgan metrikani iframe orqali blog, Notion, Substack’ga joylash mumkin. Menyuda → «Embed-kodni nusxalash» orqali tayyor"
+ },
+ "с нужной метрикой. ProfitWell такой возможности не предоставляет.": {
+  "en": "with the metric you need. ProfitWell does not offer this.",
+  "uz": "kerakli metrika bilan hosil boʻladi. ProfitWell bunday imkoniyat bermaydi."
+ },
+ "MetricsTree vs ProfitWell — бесплатная альтернатива с 69 метриками": {
+  "en": "MetricsTree vs ProfitWell — a free alternative with 69 metrics",
+  "uz": "MetricsTree vs ProfitWell — 69 ta metrikali bepul muqobil"
+ },
+ "ProfitWell даёт 6 калькуляторов за регистрацию. MetricsTree — 69 метрик без signup, на 3 языках, с обратным расчётом и embed для блогов. Полностью open-source.": {
+  "en": "ProfitWell gives 6 calculators in exchange for signing up. MetricsTree gives 69 metrics with no signup, in 3 languages, with reverse calculation and embed for blogs. Fully open-source.",
+  "uz": "ProfitWell roʻyxatdan oʻtish evaziga 6 ta kalkulyator beradi. MetricsTree — roʻyxatdan oʻtishsiz 69 ta metrika, 3 tilda, teskari hisob va bloglar uchun embed bilan. Toʻliq open-source."
+ },
+ "Если тебе нужен быстрый расчёт LTV, CAC, MRR, NRR, Burn Multiple или Rule of 40 — открой MetricsTree и считай, ничего не подписывая. Если ProfitWell — это закрытая дашборд-платформа за подписку, то MetricsTree — открытый калькулятор для разовых решений.": {
+  "en": "If you need a quick calculation of LTV, CAC, MRR, NRR, Burn Multiple or Rule of 40, open MetricsTree and calculate without signing up for anything. ProfitWell is a closed dashboard platform by subscription, while MetricsTree is an open calculator for one-off decisions.",
+  "uz": "LTV, CAC, MRR, NRR, Burn Multiple yoki Rule of 40’ni tez hisoblash kerak boʻlsa — MetricsTree’ni oching va hech narsaga obuna boʻlmasdan hisoblang. ProfitWell — obunali yopiq dashbord-platforma, MetricsTree esa bir martalik qarorlar uchun ochiq kalkulyator."
+ },
+ "✓ 5 шаблонов": {
+  "en": "✓ 5 templates",
+  "uz": "✓ 5 ta shablon"
+ },
+ "4 валюты ($/€/₽/£)": {
+  "en": "4 currencies ($/€/₽/£)",
+  "uz": "4 valyuta ($/€/₽/£)"
+ },
+ "Источники бенчмарков": {
+  "en": "Benchmark sources",
+  "uz": "Benchmark manbalari"
+ },
+ "редко": {
+  "en": "rarely",
+  "uz": "kamdan-kam"
+ },
+ "Подключение твоего Stripe/биллинга": {
+  "en": "Connecting your Stripe/billing",
+  "uz": "Stripe/billingingizni ulash"
+ },
+ "(не дашборд)": {
+  "en": "(not a dashboard)",
+  "uz": "(dashbord emas)"
+ },
+ "Автоматический сбор данных": {
+  "en": "Automatic data collection",
+  "uz": "Maʼlumotlarni avtomatik yigʻish"
+ },
+ "метрики для презентации, board-meeting, инвестор-апдейта": {
+  "en": "of a metric for a presentation, board meeting or investor update",
+  "uz": "taqdimot, board-meeting, investorlar uchun yangilanishga metrika"
+ },
+ "Не хочешь": {
+  "en": "You do not want",
+  "uz": "Istamaysiz:"
+ },
+ "подключать Stripe": {
+  "en": "to connect Stripe",
+  "uz": "Stripe’ni ulash"
+ },
+ "или давать доступ к биллингу": {
+  "en": "or give access to billing",
+  "uz": "yoki billingga ruxsat berish"
+ },
+ "вручную из данных в Excel/Notion": {
+  "en": "by hand from data in Excel/Notion",
+  "uz": "Excel/Notion’dagi maʼlumotlardan qoʻlda"
+ },
+ "и хочешь правильную формулу + бенчмарк": {
+  "en": "and want the right formula + benchmark",
+  "uz": "— toʻgʻri formula + benchmark xohlaysiz"
+ },
+ "в свой блог или Notion-страницу как интерактивный виджет": {
+  "en": "in your blog or Notion page as an interactive widget",
+  "uz": "blogingiz yoki Notion sahifangizga, interaktiv vidjet sifatida"
+ },
+ ": «какой максимум CAC я могу позволить при target LTV:CAC = 3?»": {
+  "en": ": “what is the maximum CAC I can afford at a target LTV:CAC of 3?”",
+  "uz": ": «maqsadli LTV:CAC = 3 boʻlsa, qancha maksimal CAC’ga yoʻl qoʻya olaman?»"
+ },
+ "на свой домен для команды/клиентов": {
+  "en": "on your own domain for your team/clients",
+  "uz": "jamoa/mijozlar uchun oʻz domeningizda"
+ },
+ "Когда выбирать ProfitWell": {
+  "en": "When to choose ProfitWell",
+  "uz": "Qachon ProfitWell tanlanadi"
+ },
+ "автоматический дашборд": {
+  "en": "an automatic dashboard",
+  "uz": "avtomatik dashbord:"
+ },
+ "SaaS-метрик с реальными данными из Stripe": {
+  "en": "of SaaS metrics with real data from Stripe",
+  "uz": "Stripe’dagi real maʼlumotlar bilan SaaS metrikalari"
+ },
+ "cohort retention графики": {
+  "en": "cohort retention charts",
+  "uz": "kogorta retention grafiklari"
+ },
+ "на реальных пользователях": {
+  "en": "on real users",
+  "uz": "real foydalanuvchilar boʻyicha"
+ },
+ "fully англоязычная": {
+  "en": "is fully English-speaking",
+  "uz": "toʻliq ingliz tilida ishlaydi"
+ },
+ "и готова на ежемесячную подписку": {
+  "en": "and ready for a monthly subscription",
+  "uz": "va oylik obunaga tayyor"
+ },
+ "(инструмент dunning от Paddle для failed payments)": {
+  "en": "(Paddle’s dunning tool for failed payments)",
+  "uz": "(oʻtmagan toʻlovlar uchun Paddle’ning dunning vositasi)"
+ },
+ "Эти продукты не взаимоисключающие — можешь использовать MetricsTree для расчётов «на бумаге», ProfitWell — для постоянного мониторинга.": {
+  "en": "These products are not mutually exclusive: you can use MetricsTree for calculations “on paper” and ProfitWell for ongoing monitoring.",
+  "uz": "Bu mahsulotlar bir-birini istisno qilmaydi — MetricsTree’dan «qogʻozdagi» hisoblar uchun, ProfitWell’dan doimiy monitoring uchun foydalanishingiz mumkin."
+ },
+ "$0 с регистрацией": {
+  "en": "$0 with signup",
+  "uz": "$0, roʻyxatdan oʻtish bilan"
+ },
+ "6 калькуляторов": {
+  "en": "6 calculators",
+  "uz": "6 ta kalkulyator"
+ },
+ "$0 с подключением Stripe (collect data)": {
+  "en": "$0 with Stripe connected (collect data)",
+  "uz": "$0, Stripe ulangan holda (collect data)"
+ },
+ "MetricsTree — открытый бесплатный калькулятор 69 продуктовых метрик без регистрации, на 3 языках. ProfitWell (Paddle) — закрытая SaaS-платформа с 6 free калькуляторами + платными дашбордами. MetricsTree включает Goal mode (обратный расчёт), Forecast, Compare-2, embed-режим.": {
+  "en": "MetricsTree is an open, free calculator of 69 product metrics with no signup, in 3 languages. ProfitWell (Paddle) is a closed SaaS platform with 6 free calculators + paid dashboards. MetricsTree includes Goal mode (reverse calculation), Forecast, Compare-2 and an embed mode.",
+  "uz": "MetricsTree — roʻyxatdan oʻtishsiz 69 ta mahsulot metrikasining ochiq bepul kalkulyatori, 3 tilda. ProfitWell (Paddle) — 6 ta bepul kalkulyator + pulli dashbordlarga ega yopiq SaaS-platforma. MetricsTree’da Goal mode (teskari hisob), Forecast, Compare-2, embed-rejim bor."
+ },
+ "Да, полностью бесплатно навсегда, open-source MIT. PDF-отчёт по вашим цифрам тоже бесплатный, за email.": {
+  "en": "Yes, completely free forever, open-source MIT. The PDF report on your numbers is free too, in exchange for an email.",
+  "uz": "Ha, butunlay bepul, har doim, open-source MIT. Raqamlaringiz boʻyicha PDF-hisobot ham bepul, email evaziga."
+ },
+ "69 метрик в 7 разделах: B2C (LTV, CAC, DAU, MAU, Churn, AOV...), B2B SaaS (MRR, ARR, NRR, Burn Multiple, Rule of 40, Quick Ratio...), AARRR, Growth, Finance & Sales, QA, Support. Полный список — на главной.": {
+  "en": "69 metrics in 7 sections: B2C (LTV, CAC, DAU, MAU, Churn, AOV...), B2B SaaS (MRR, ARR, NRR, Burn Multiple, Rule of 40, Quick Ratio...), AARRR, Growth, Finance & Sales, QA, Support. The full list is on the home page.",
+  "uz": "7 boʻlimda 69 ta metrika: B2C (LTV, CAC, DAU, MAU, Churn, AOV...), B2B SaaS (MRR, ARR, NRR, Burn Multiple, Rule of 40, Quick Ratio...), AARRR, Growth, Finance & Sales, QA, Support. Toʻliq roʻyxat — bosh sahifada."
+ },
+ "Да, в меню → «Скопировать embed-код» формируется готовый iframe. Работает в Notion, Substack, Medium, WordPress, любом блоге.": {
+  "en": "Yes, the menu → “Copy embed code” generates a ready iframe. It works in Notion, Substack, Medium, WordPress and any blog.",
+  "uz": "Ha, menyuda → «Embed-kodni nusxalash» tayyor iframe hosil qiladi. Notion, Substack, Medium, WordPress va istalgan blogda ishlaydi."
+ },
+ "Русский": {
+  "en": "Russian",
+  "uz": "Ruscha"
+ }
+}

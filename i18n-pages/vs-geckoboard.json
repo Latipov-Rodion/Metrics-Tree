@@ -1,0 +1,330 @@
+{
+ "Калькулятор →": {
+  "en": "Calculator →",
+  "uz": "Kalkulyator →"
+ },
+ "Открыть MetricsTree →": {
+  "en": "Open MetricsTree →",
+  "uz": "MetricsTree’ni ochish →"
+ },
+ "Сравнение по фичам": {
+  "en": "Feature comparison",
+  "uz": "Imkoniyatlar boʻyicha taqqoslash"
+ },
+ "Фича": {
+  "en": "Feature",
+  "uz": "Imkoniyat"
+ },
+ "Цена": {
+  "en": "Price",
+  "uz": "Narx"
+ },
+ "$0 навсегда": {
+  "en": "$0 forever",
+  "uz": "$0, har doim"
+ },
+ "✓ 6–24 мес": {
+  "en": "✓ 6–24 mo",
+  "uz": "✓ 6–24 oy"
+ },
+ "Goal mode (обратный расчёт)": {
+  "en": "Goal mode (reverse calculation)",
+  "uz": "Goal mode (teskari hisob)"
+ },
+ "Когда выбирать MetricsTree": {
+  "en": "When to choose MetricsTree",
+  "uz": "Qachon MetricsTree tanlanadi"
+ },
+ "Нужен": {
+  "en": "You need",
+  "uz": "Sizga kerak —"
+ },
+ "обратный расчёт": {
+  "en": "a reverse calculation",
+  "uz": "teskari hisob"
+ },
+ "Хочешь": {
+  "en": "You want",
+  "uz": "Maqsadingiz —"
+ },
+ "Родион Латыпов": {
+  "en": "Rodion Latipov",
+  "uz": "Rodion Latipov"
+ },
+ "Главная": {
+  "en": "Home",
+  "uz": "Bosh sahifa"
+ },
+ "Можно ли использовать MetricsTree бесплатно?": {
+  "en": "Can I use MetricsTree for free?",
+  "uz": "MetricsTree’dan bepul foydalansa boʻladimi?"
+ },
+ "Можно ли встроить MetricsTree в блог или Notion?": {
+  "en": "Can I embed MetricsTree in a blog or Notion?",
+  "uz": "MetricsTree’ni blog yoki Notion’ga joylasa boʻladimi?"
+ },
+ "Бесплатно навсегда": {
+  "en": "Free forever",
+  "uz": "Har doim bepul"
+ },
+ "Без регистрации": {
+  "en": "No signup",
+  "uz": "Roʻyxatdan oʻtishsiz"
+ },
+ "Готовые калькуляторы метрик": {
+  "en": "Ready-made metric calculators",
+  "uz": "Tayyor metrika kalkulyatorlari"
+ },
+ "Интерпретация результата": {
+  "en": "Result interpretation",
+  "uz": "Natija izohi"
+ },
+ "✓ порог + инсайт": {
+  "en": "✓ threshold + insight",
+  "uz": "✓ chegara + insayt"
+ },
+ "✓ 32 сценария": {
+  "en": "✓ 32 scenarios",
+  "uz": "✓ 32 ssenariy"
+ },
+ "What-If слайдеры": {
+  "en": "What-If sliders",
+  "uz": "What-If slayderlari"
+ },
+ "через данные": {
+  "en": "via data",
+  "uz": "maʼlumotlar orqali"
+ },
+ "Embed iframe в блог / Notion": {
+  "en": "Embed iframe in a blog / Notion",
+  "uz": "Blog / Notion’ga embed iframe"
+ },
+ "3 языка (RU / EN / UZ)": {
+  "en": "3 languages (RU / EN / UZ)",
+  "uz": "3 til (RU / EN / UZ)"
+ },
+ "Интеграции с источниками данных": {
+  "en": "Integrations with data sources",
+  "uz": "Maʼlumot manbalari bilan integratsiyalar"
+ },
+ "разовый расчёт": {
+  "en": "a one-off calculation",
+  "uz": "bir martalik hisob:"
+ },
+ "метрики для презентации, board-meeting или инвестор-апдейта": {
+  "en": "of a metric for a presentation, board meeting or investor update",
+  "uz": "taqdimot, board-meeting yoki investorlar uchun yangilanishga metrika"
+ },
+ "Хочешь понять": {
+  "en": "You want to understand",
+  "uz": "Tushunmoqchisiz:"
+ },
+ "формулу и норму": {
+  "en": "the formula and the norm",
+  "uz": "formula va meʼyor"
+ },
+ ": «какой Burn Multiple считается здоровым в 2026?»": {
+  "en": ": “what Burn Multiple counts as healthy in 2026?”",
+  "uz": ": «2026-yilda qanday Burn Multiple sogʻlom hisoblanadi?»"
+ },
+ "Считаешь метрику": {
+  "en": "You calculate a metric",
+  "uz": "Metrikani hisoblayapsiz:"
+ },
+ "из данных в Excel/Notion": {
+  "en": "from data in Excel/Notion",
+  "uz": "Excel/Notion’dagi maʼlumotlardan"
+ },
+ "и нужна правильная формула + бенчмарк": {
+  "en": "and need the right formula + benchmark",
+  "uz": "— toʻgʻri formula + benchmark kerak"
+ },
+ ": «какой max CAC при target LTV:CAC = 3?»": {
+  "en": ": “what is the max CAC at a target LTV:CAC of 3?”",
+  "uz": ": «maqsadli LTV:CAC = 3 boʻlsa, maksimal CAC qancha?»"
+ },
+ "встраиваемый виджет": {
+  "en": "an embeddable widget",
+  "uz": "joylanadigan vidjet:"
+ },
+ "калькулятора в блог или Notion": {
+  "en": "of the calculator for a blog or Notion",
+  "uz": "kalkulyator blog yoki Notion uchun"
+ },
+ "Команда": {
+  "en": "Your team",
+  "uz": "Jamoa"
+ },
+ "не англоязычная": {
+  "en": "is not English-speaking",
+  "uz": "ingliz tilida ishlamaydi"
+ },
+ "— нужен русский или узбекский": {
+  "en": "— you need Russian or Uzbek",
+  "uz": "— rus yoki oʻzbek tili kerak"
+ },
+ "постоянный дашборд": {
+  "en": "an always-on dashboard",
+  "uz": "doimiy dashbord"
+ },
+ "Нужны": {
+  "en": "You need",
+  "uz": "Sizga kerak —"
+ },
+ "авто-обновляемые": {
+  "en": "auto-updating",
+  "uz": "avto-yangilanadigan"
+ },
+ "метрики без ручного ввода": {
+  "en": "metrics with no manual input",
+  "uz": "metrikalar, qoʻlda kiritishsiz"
+ },
+ "Команда готова на": {
+  "en": "Your team is ready for",
+  "uz": "Jamoa tayyor:"
+ },
+ "69 метрик, embed, 3 языка": {
+  "en": "69 metrics, embed, 3 languages",
+  "uz": "69 ta metrika, embed, 3 til"
+ },
+ "Попробуй прямо сейчас:": {
+  "en": "Try it right now:",
+  "uz": "Hoziroq sinab koʻring:"
+ },
+ "калькулятор уже заполнен примерными значениями — увидишь результат + инсайт за 1 секунду.": {
+  "en": "the calculator is already filled with sample values, so you will see a result + insight in 1 second.",
+  "uz": "kalkulyator namunaviy qiymatlar bilan toʻldirilgan — natija + insaytni 1 soniyada koʻrasiz."
+ },
+ "Можно ли встроить MetricsTree в блог?": {
+  "en": "Can I embed MetricsTree in a blog?",
+  "uz": "MetricsTree’ni blogga joylasa boʻladimi?"
+ },
+ "Да, в меню → «Скопировать embed-код» формируется готовый iframe. Работает в Notion, Substack, Medium, WordPress.": {
+  "en": "Yes, the menu → “Copy embed code” generates a ready iframe. It works in Notion, Substack, Medium and WordPress.",
+  "uz": "Ha, menyuda → «Embed-kodni nusxalash» tayyor iframe hosil qiladi. Notion, Substack, Medium, WordPress’da ishlaydi."
+ },
+ "Да, MIT-лицензия. Код на": {
+  "en": "Yes, it is MIT-licensed. The code is on",
+  "uz": "Ha, MIT litsenziyasi. Kod manzili:"
+ },
+ ". Можно self-host на свой домен.": {
+  "en": ". You can self-host it on your own domain.",
+  "uz": ". Oʻz domeningizda self-host qilish mumkin."
+ },
+ "MetricsTree vs Geckoboard: бесплатный калькулятор метрик vs платный дашборд | MetricsTree": {
+  "en": "MetricsTree vs Geckoboard: a free metrics calculator vs a paid dashboard | MetricsTree",
+  "uz": "MetricsTree vs Geckoboard: bepul metrikalar kalkulyatori vs pulli dashbord | MetricsTree"
+ },
+ "Сравнение MetricsTree и Geckoboard: 69 метрик с формулами и бенчмарками без регистрации vs live-дашборды по подписке. Что выбрать для расчёта vs мониторинга.": {
+  "en": "MetricsTree vs Geckoboard compared: 69 metrics with formulas and benchmarks and no signup vs live dashboards by subscription. What to choose for calculation vs monitoring.",
+  "uz": "MetricsTree va Geckoboard taqqoslanishi: roʻyxatdan oʻtishsiz formulalar va benchmarklarga ega 69 ta metrika vs obuna asosidagi jonli dashbordlar. Hisoblash va monitoring uchun nimani tanlash kerak."
+ },
+ "Geckoboard — платная дашборд-платформа для мониторинга KPI на экранах. MetricsTree — бесплатный калькулятор 69 метрик с формулами и бенчмарками, без signup.": {
+  "en": "Geckoboard is a paid dashboard platform for monitoring KPIs on screens. MetricsTree is a free calculator of 69 metrics with formulas and benchmarks, no signup.",
+  "uz": "Geckoboard — KPI’larni ekranlarda kuzatish uchun pulli dashbord-platforma. MetricsTree — formulalar va benchmarklarga ega 69 ta metrikaning bepul kalkulyatori, roʻyxatdan oʻtishsiz."
+ },
+ "Чем MetricsTree отличается от Geckoboard?": {
+  "en": "How is MetricsTree different from Geckoboard?",
+  "uz": "MetricsTree Geckoboard’dan nimasi bilan farq qiladi?"
+ },
+ "MetricsTree — бесплатный калькулятор 69 продуктовых метрик с формулами, отраслевыми бенчмарками и интерпретацией, без регистрации, на 3 языках. Geckoboard — платная дашборд-платформа, которая подключается к источникам данных (Stripe, Google Analytics, таблицы) и выводит KPI на TV-экраны для мониторинга. MetricsTree отвечает на вопрос «как посчитать и какая норма», Geckoboard — «как показать команде live-метрики».": {
+  "en": "MetricsTree is a free calculator of 69 product metrics with formulas, industry benchmarks and interpretation, with no signup, in 3 languages. Geckoboard is a paid dashboard platform that connects to data sources (Stripe, Google Analytics, spreadsheets) and puts KPIs on TV screens for monitoring. MetricsTree answers “how to calculate it and what is normal”, Geckoboard answers “how to show the team live metrics”.",
+  "uz": "MetricsTree — formulalar, soha benchmarklari va izohlarga ega 69 ta mahsulot metrikasining bepul kalkulyatori, roʻyxatdan oʻtishsiz, 3 tilda. Geckoboard — maʼlumot manbalariga (Stripe, Google Analytics, jadvallar) ulanadigan va KPI’larni monitoring uchun TV-ekranlarga chiqaradigan pulli dashbord-platforma. MetricsTree «qanday hisoblash va meʼyor qanday» degan savolga, Geckoboard esa «jamoaga jonli metrikalarni qanday koʻrsatish» degan savolga javob beradi."
+ },
+ "Да, MetricsTree полностью бесплатный навсегда, open-source MIT. Регистрация и подключение биллинга не требуются. Geckoboard — подписка от ~$49/мес за дашборды.": {
+  "en": "Yes, MetricsTree is completely free forever, open-source MIT. No signup or billing connection is required. Geckoboard is a subscription from about $49/mo for dashboards.",
+  "uz": "Ha, MetricsTree butunlay bepul, har doim, open-source MIT. Roʻyxatdan oʻtish va billingni ulash talab qilinmaydi. Geckoboard — dashbordlar uchun oyiga ~$49 dan boshlanadigan obuna."
+ },
+ "Считает ли Geckoboard метрики по формулам?": {
+  "en": "Does Geckoboard calculate metrics by formulas?",
+  "uz": "Geckoboard metrikalarni formulalar boʻyicha hisoblaydimi?"
+ },
+ "Geckoboard визуализирует данные из подключённых источников, но не объясняет формулы и не даёт отраслевых бенчмарков. MetricsTree даёт формулу, порог (плохо/средне/хорошо), интерпретацию и обратный расчёт (Goal mode) для каждой из 69 метрик.": {
+  "en": "Geckoboard visualises data from connected sources, but it does not explain formulas or give industry benchmarks. MetricsTree gives the formula, the threshold (bad/average/good), the interpretation and a reverse calculation (Goal mode) for each of the 69 metrics.",
+  "uz": "Geckoboard ulangan manbalardagi maʼlumotlarni vizuallashtiradi, lekin formulalarni tushuntirmaydi va soha benchmarklarini bermaydi. MetricsTree 69 ta metrikaning har biri uchun formula, chegara (yomon/oʻrtacha/yaxshi), izoh va teskari hisobni (Goal mode) beradi."
+ },
+ "Да, любую метрику можно встроить через iframe в блог, Notion, Substack. В меню → «Скопировать embed-код». Geckoboard ориентирован на внутренние дашборды, а не на встраиваемые публичные калькуляторы.": {
+  "en": "Yes, any metric can be embedded via an iframe in a blog, Notion or Substack. In the menu → “Copy embed code”. Geckoboard is aimed at internal dashboards, not embeddable public calculators.",
+  "uz": "Ha, istalgan metrikani iframe orqali blog, Notion, Substack’ga joylash mumkin. Menyuda → «Embed-kodni nusxalash». Geckoboard ichki dashbordlarga moʻljallangan, joylanadigan ochiq kalkulyatorlarga emas."
+ },
+ "MetricsTree vs Geckoboard — калькулятор метрик vs дашборд": {
+  "en": "MetricsTree vs Geckoboard — a metrics calculator vs a dashboard",
+  "uz": "MetricsTree vs Geckoboard — metrikalar kalkulyatori vs dashbord"
+ },
+ "Geckoboard — платная платформа для вывода live-KPI на экраны команды. MetricsTree — бесплатный калькулятор 69 метрик с формулами и бенчмарками, без регистрации. Это инструменты для разных задач: расчёт vs постоянный мониторинг.": {
+  "en": "Geckoboard is a paid platform for putting live KPIs on the team’s screens. MetricsTree is a free calculator of 69 metrics with formulas and benchmarks, no signup. These are tools for different jobs: calculation vs ongoing monitoring.",
+  "uz": "Geckoboard — jonli KPI’larni jamoa ekranlariga chiqarish uchun pulli platforma. MetricsTree — formulalar va benchmarklarga ega 69 ta metrikaning bepul kalkulyatori, roʻyxatdan oʻtishsiz. Bular turli vazifalar uchun vositalar: hisoblash vs doimiy monitoring."
+ },
+ "Нужно посчитать LTV, CAC, NRR, Burn Multiple или Rule of 40 и понять, нормальный ли это результат — открой MetricsTree, ничего не подключая. Нужно вывести метрики из Stripe/GA на дашборд в офисе — это Geckoboard. Инструменты не конкурируют напрямую: один считает «на бумаге», другой мониторит данные.": {
+  "en": "Need to calculate LTV, CAC, NRR, Burn Multiple or Rule of 40 and see whether the result is normal? Open MetricsTree without connecting anything. Need to put metrics from Stripe/GA on a dashboard in the office? That is Geckoboard. The tools do not compete directly: one calculates “on paper”, the other monitors data.",
+  "uz": "LTV, CAC, NRR, Burn Multiple yoki Rule of 40’ni hisoblab, natija meʼyorda yoki yoʻqligini bilish kerakmi — hech narsa ulamasdan MetricsTree’ni oching. Stripe/GA’dagi metrikalarni ofisdagi dashbordga chiqarish kerakmi — bu Geckoboard. Vositalar bevosita raqobat qilmaydi: biri «qogʻozda» hisoblaydi, ikkinchisi maʼlumotlarni kuzatadi."
+ },
+ "от ~$49/мес": {
+  "en": "from ~$49/mo",
+  "uz": "oyiga ~$49 dan"
+ },
+ "Формулы + бенчмарки": {
+  "en": "Formulas + benchmarks",
+  "uz": "Formulalar + benchmarklar"
+ },
+ "Live-дашборды на TV": {
+  "en": "Live dashboards on TV",
+  "uz": "TV’da jonli dashbordlar"
+ },
+ "Авто-обновление KPI в реальном времени": {
+  "en": "Real-time KPI auto-refresh",
+  "uz": "KPI’larni real vaqtda avto-yangilash"
+ },
+ "Когда выбирать Geckoboard": {
+  "en": "When to choose Geckoboard",
+  "uz": "Qachon Geckoboard tanlanadi"
+ },
+ "с живыми данными из Stripe, GA, CRM, таблиц": {
+  "en": "with live data from Stripe, GA, CRM and spreadsheets",
+  "uz": "Stripe, GA, CRM, jadvallardagi jonli maʼlumotlar bilan"
+ },
+ "Хочешь вывести KPI команды": {
+  "en": "You want to put the team’s KPIs",
+  "uz": "Jamoa KPI’larini chiqarmoqchisiz —"
+ },
+ "на TV-экран": {
+  "en": "on a TV screen",
+  "uz": "TV-ekranga"
+ },
+ "в офисе": {
+  "en": "in the office",
+  "uz": "(ofisda)"
+ },
+ "ежемесячную подписку": {
+  "en": "a monthly subscription",
+  "uz": "oylik obuna"
+ },
+ "за визуализацию": {
+  "en": "for visualisation",
+  "uz": "— vizuallashtirish uchun"
+ },
+ "Эти продукты дополняют друг друга: MetricsTree — чтобы понять формулу и норму метрики, Geckoboard — чтобы потом отслеживать её вживую.": {
+  "en": "These products complement each other: MetricsTree to understand the formula and the norm of a metric, Geckoboard to then track it live.",
+  "uz": "Bu mahsulotlar bir-birini toʻldiradi: MetricsTree — metrika formulasi va meʼyorini tushunish uchun, Geckoboard — keyin uni jonli kuzatish uchun."
+ },
+ "Live-дашборды, интеграции, TV-режим": {
+  "en": "Live dashboards, integrations, TV mode",
+  "uz": "Jonli dashbordlar, integratsiyalar, TV-rejim"
+ },
+ "MetricsTree — бесплатный калькулятор 69 метрик с формулами, бенчмарками и интерпретацией, без регистрации, на 3 языках. Geckoboard — платная дашборд-платформа для вывода live-KPI на экраны. MetricsTree отвечает «как посчитать и какая норма», Geckoboard — «как показать команде данные».": {
+  "en": "MetricsTree is a free calculator of 69 metrics with formulas, benchmarks and interpretation, with no signup, in 3 languages. Geckoboard is a paid dashboard platform for putting live KPIs on screens. MetricsTree answers “how to calculate it and what is normal”, Geckoboard answers “how to show the team the data”.",
+  "uz": "MetricsTree — formulalar, benchmarklar va izohlarga ega 69 ta metrikaning bepul kalkulyatori, roʻyxatdan oʻtishsiz, 3 tilda. Geckoboard — jonli KPI’larni ekranlarga chiqarish uchun pulli dashbord-platforma. MetricsTree «qanday hisoblash va meʼyor qanday» degan savolga, Geckoboard esa «jamoaga maʼlumotlarni qanday koʻrsatish» degan savolga javob beradi."
+ },
+ "Да, полностью бесплатно навсегда, open-source MIT. Без подключения биллинга. Geckoboard — подписка от ~$49/мес.": {
+  "en": "Yes, completely free forever, open-source MIT. No billing connection. Geckoboard is a subscription from about $49/mo.",
+  "uz": "Ha, butunlay bepul, har doim, open-source MIT. Billingni ulamasdan. Geckoboard — oyiga ~$49 dan boshlanadigan obuna."
+ },
+ "Нет, Geckoboard визуализирует уже посчитанные данные из источников. Формулы, пороги и бенчмарки даёт MetricsTree.": {
+  "en": "No, Geckoboard visualises data from sources that has already been calculated. Formulas, thresholds and benchmarks come from MetricsTree.",
+  "uz": "Yoʻq, Geckoboard manbalardagi allaqachon hisoblangan maʼlumotlarni vizuallashtiradi. Formulalar, chegaralar va benchmarklarni MetricsTree beradi."
+ },
+ "Русский": {
+  "en": "Russian",
+  "uz": "Ruscha"
+ }
+}

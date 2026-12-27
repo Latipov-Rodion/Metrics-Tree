@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>MetricsTree vs Databox: a free metrics calculator vs a paid dashboard | MetricsTree</title>
+<meta name="description" content="MetricsTree vs Databox compared: 69 metrics with formulas and benchmarks and no signup vs paid KPI dashboards with integrations. What to choose for calculation vs monitoring.">
+<link rel="canonical" href="https://metrics.rodion.uz/en/vs-databox">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/vs-databox">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/vs-databox">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/vs-databox">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/vs-databox">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:title" content="MetricsTree vs Databox — calculator vs dashboard">
+<meta property="og:description" content="Databox is a paid KPI dashboard platform with integrations. MetricsTree is a free calculator of 69 metrics with formulas and benchmarks, no signup.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://metrics.rodion.uz/en/vs-databox">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MetricsTree vs Databox">
+<meta name="twitter:image" content="https://metrics.rodion.uz/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How is MetricsTree different from Databox?", "acceptedAnswer": { "@type": "Answer", "text": "MetricsTree is a free calculator of 69 product metrics with formulas, industry benchmarks and interpretation, with no signup, in 3 languages. Databox is a paid KPI dashboard platform that connects to data sources (Google Analytics, HubSpot, Stripe and others) and gathers metrics on dashboards for ongoing monitoring. MetricsTree answers “how to calculate it and what is normal”, Databox answers “how to bring the team’s data into one dashboard”." } },
+    { "@type": "Question", "name": "Can I use MetricsTree for free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, MetricsTree is completely free forever, open-source MIT, with no signup and no data connection. Databox has a limited free tier, but the full features are on paid plans." } },
+    { "@type": "Question", "name": "Does Databox calculate metrics by formulas with benchmarks?", "acceptedAnswer": { "@type": "Answer", "text": "Databox visualises and aggregates data from connected sources, but it does not explain formulas or give industry thresholds with sources. MetricsTree gives the formula, the threshold (bad/average/good), the interpretation and a reverse calculation (Goal mode) for each of the 69 metrics." } },
+    { "@type": "Question", "name": "Can I embed MetricsTree in a blog or Notion?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, any metric can be embedded via an iframe in a blog, Notion or Substack: in the menu → “Copy embed code”. Databox is aimed at internal dashboards, not embeddable public calculators." } }
+  ]
+}
+</script>
+<style>
+:root { color-scheme: light dark; --bg:#0A0C0E; --bg-card:#1A1C1F; --border:#2C2F33; --text-1:#E8EAED; --text-2:#B0B3B8; --text-3:#85898f; --accent:#2A6DF4; --green:#4CAF50; --red:#F44336; }
+html[data-theme="light"] { --bg:#F0F2F5; --bg-card:#fff; --border:#E1E4E8; --text-1:#1A1C1F; --text-2:#4A4E55; --text-3:#6e6e6e; }
+* { box-sizing: border-box; }
+body { margin:0; padding:0; background:var(--bg); color:var(--text-1); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+.nav { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.25rem; max-width:880px; margin:0 auto; }
+.brand { display:flex; align-items:center; gap:0.5rem; font-weight:700; font-size:1.05rem; text-decoration:none; color:var(--text-1); }
+.brand-mark { width:24px; height:24px; background:var(--accent); border-radius:6px; display:inline-block; }
+.nav a { color:var(--text-2); text-decoration:none; font-weight:500; }
+.nav a:hover { color:var(--text-1); }
+h1 { font-size: 2.2rem; line-height:1.2; margin: 0.5rem 0 0.85rem; letter-spacing:-0.02em; }
+h2 { font-size: 1.4rem; margin: 2rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 1.4rem 0 0.5rem; }
+.lede { font-size: 1.1rem; color: var(--text-2); margin: 0 0 2rem; }
+.cta-box { background: var(--bg-card); border: 1px solid var(--border); border-radius: 1rem; padding: 1.4rem 1.5rem; margin: 1.5rem 0; }
+.cta-box a.btn { display:inline-block; background: var(--accent); color:#fff; padding:0.6rem 1.2rem; border-radius:0.5rem; text-decoration:none; font-weight:600; margin-top:0.5rem; }
+.cta-box a.btn:hover { opacity:0.92; }
+table { width:100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: 0.92rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: 0.75rem; overflow:hidden; }
+th, td { padding: 0.6rem 0.85rem; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: rgba(42,109,244,0.06); font-weight: 700; color: var(--text-1); font-size:0.82rem; text-transform:uppercase; letter-spacing:0.04em; }
+td:not(:first-child) { text-align: center; }
+tr:last-child td { border-bottom: 0; }
+.yes { color: var(--green); font-weight: 700; }
+.no { color: var(--red); font-weight: 700; }
+.partial { color: #FFC107; font-weight: 700; }
+.cell-strong { background: rgba(76,175,80,0.06); }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: 0.4rem; }
+a { color: var(--accent-text,var(--accent)); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.faq { margin-top: 2.5rem; }
+.faq details { background: var(--bg-card); border:1px solid var(--border); border-radius: 0.6rem; padding: 0.85rem 1rem; margin-bottom: 0.5rem; }
+.faq summary { cursor: pointer; font-weight: 600; color: var(--text-1); }
+.faq details[open] summary { margin-bottom: 0.6rem; }
+.footer { text-align: center; color: var(--text-3); margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); font-size: 0.85rem; }
+</style>
+<script src="/theme-sync.js?v=3e31c542" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
+</head>
+<body>
+<nav class="nav">
+  <a href="/en" class="brand"><span class="brand-mark"></span> MetricsTree</a>
+  <div><span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn" data-lang="ru" href="/vs-databox" hreflang="ru" title="Russian" aria-label="Russian"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn" data-lang="uz" href="/uz/vs-databox" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn active" data-lang="en" href="/en/vs-databox" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span> <a href="/en">Calculator →</a></div>
+</nav>
+
+<main class="wrap">
+<h1>MetricsTree vs Databox — a metrics calculator vs a dashboard</h1>
+<p class="lede">Databox is a paid KPI dashboard platform with integrations to data sources. MetricsTree is a free calculator of 69 metrics with formulas and benchmarks, no signup. These are tools for different jobs: a one-off calculation and understanding what is normal vs ongoing data monitoring.</p>
+
+<div class="cta-box">
+  <strong>TL;DR:</strong> Need to calculate LTV, CAC, NRR, Burn Multiple or Rule of 40 and see whether the result is normal? Open MetricsTree without connecting anything. Need to bring metrics from Stripe/GA/HubSpot into a live dashboard for the team? That is Databox. The tools complement each other: one calculates and explains the norm, the other monitors data.
+  <br><a class="btn" href="/en">Open MetricsTree →</a>
+</div>
+
+<h2>Feature comparison</h2>
+<table>
+<thead><tr><th>Feature</th><th>Databox</th><th>MetricsTree</th></tr></thead>
+<tbody>
+<tr><td>Free forever</td><td><span class="partial">limited free tier</span></td><td class="cell-strong"><span class="yes">✓ MIT</span></td></tr>
+<tr><td>No signup</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓</span></td></tr>
+<tr><td>Ready-made metric calculators</td><td><span class="no">✗</span></td><td class="cell-strong"><strong>70</strong></td></tr>
+<tr><td>Formulas + benchmarks with sources</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓ Sacks, Hamid, OpenView</span></td></tr>
+<tr><td>Result interpretation</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓ threshold + insight</span></td></tr>
+<tr><td>Goal mode (reverse calculation)</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓ 32 scenarios</span></td></tr>
+<tr><td>What-If sliders</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓</span></td></tr>
+<tr><td>Forecast charts</td><td><span class="partial">via data</span></td><td class="cell-strong"><span class="yes">✓ 6–24 mo</span></td></tr>
+<tr><td>Embed iframe in a blog / Notion</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓</span></td></tr>
+<tr><td>3 languages (RU / EN / UZ)</td><td><span class="no">EN only</span></td><td class="cell-strong"><span class="yes">✓</span></td></tr>
+<tr><td>Open source</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓ MIT</span></td></tr>
+<tr><td>Live dashboards with auto-refresh</td><td class="cell-strong"><span class="yes">✓</span></td><td><span class="no">✗</span></td></tr>
+<tr><td>Integrations with data sources</td><td class="cell-strong"><span class="yes">✓ 100+</span></td><td><span class="no">✗</span></td></tr>
+<tr><td>Goals / scorecards on real data</td><td class="cell-strong"><span class="yes">✓</span></td><td><span class="no">✗</span></td></tr>
+</tbody>
+</table>
+
+<h2>When to choose MetricsTree</h2>
+<ul>
+<li>You need <strong>a one-off calculation</strong> of a metric for a presentation, board meeting or investor update</li>
+<li>You want to understand <strong>the formula and the norm</strong>: “what Burn Multiple counts as healthy in 2026?”</li>
+<li>You calculate a metric <strong>from data in Excel/Notion</strong> and need the right formula + benchmark</li>
+<li>You need <strong>a reverse calculation</strong>: “what is the max CAC at a target LTV:CAC of 3?”</li>
+<li>You need <strong>an embeddable widget</strong> of the calculator for a blog or Notion</li>
+<li>Your team <strong>is not English-speaking</strong> — you need Russian or Uzbek</li>
+</ul>
+
+<h2>When to choose Databox</h2>
+<ul>
+<li>You need <strong>an always-on dashboard</strong> with live data from Stripe, GA, HubSpot and CRM</li>
+<li>You need <strong>goals and scorecards</strong> on the team’s real data</li>
+<li>You want <strong>auto-updating</strong> metrics with no manual input</li>
+<li>Your team is ready for <strong>a paid plan</strong> for integrations and monitoring</li>
+</ul>
+<p>The tools complement each other: MetricsTree to understand the formula and the norm of a metric, Databox to then track it on a dashboard.</p>
+
+<h2>Price</h2>
+<table>
+<tbody>
+<tr><td><strong>MetricsTree Free</strong></td><td>$0 forever</td><td>69 metrics, embed, 3 languages</td></tr>
+<tr><td>Databox</td><td>free tier + paid plans</td><td>Dashboards, integrations, goals</td></tr>
+</tbody>
+</table>
+
+<div class="cta-box">
+  <strong>Try it right now:</strong> the calculator is already filled with sample values, so you will see a result + insight in 1 second.
+  <br><a class="btn" href="/en">Open MetricsTree →</a>
+</div>
+
+<h2 class="faq">FAQ</h2>
+<div class="faq">
+  <details><summary>How is MetricsTree different from Databox?</summary><p>MetricsTree is a free calculator of 69 metrics with formulas, benchmarks and interpretation, with no signup, in 3 languages. Databox is a paid KPI dashboard platform with integrations. MetricsTree answers “how to calculate it and what is normal”, Databox answers “how to bring the team’s data into a dashboard”.</p></details>
+  <details><summary>Can I use MetricsTree for free?</summary><p>Yes, completely free forever, open-source MIT, with no data connection. Databox has a limited free tier; the full features are on paid plans.</p></details>
+  <details><summary>Does Databox calculate metrics by formulas with benchmarks?</summary><p>No, Databox visualises data from sources. Formulas, thresholds and benchmarks with sources come from MetricsTree.</p></details>
+  <details><summary>Can I embed MetricsTree in a blog?</summary><p>Yes, the menu → “Copy embed code” generates a ready iframe. It works in Notion, Substack, Medium and WordPress.</p></details>
+  <details><summary>MetricsTree open-source?</summary><p>Yes, it is MIT-licensed. The code is on <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank" rel="noopener">GitHub</a>. You can self-host it on your own domain.</p></details>
+</div>
+
+<div class="footer">
+  © 2026 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a> · <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">GitHub</a> · <a href="/en">Home</a>
+</div>
+</main>
+</body>
+</html>
