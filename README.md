@@ -45,6 +45,12 @@
 - ♿ A11y: skip-link, ARIA, focus-visible, prefers-reduced-motion
 - 🚀 PWA-ready, embed mode (`?embed=1`)
 
+## Навык для Claude
+
+В папке [`skill/`](skill/README.md) лежит бесплатный навык Claude «Разбор юнит-экономики»: интервью по 5 цифрам,
+LTV, CAC, окупаемость клиента, вердикт и 3 шага по той же методике, что на `/unit`.
+Архив для загрузки в Claude: `skill/unit-economics-review.zip` (собирается `node build-skill.mjs`).
+
 ## Структура
 
 ```

@@ -104,6 +104,7 @@ Free calculator for product, SaaS and unit-economics metrics with formulas and i
 - [Отраслевые нормы](https://metricstree.vercel.app/industries): бенчмарки по индустриям.
 - [Глоссарий](https://metricstree.vercel.app/glossary): определения терминов.
 - [API](https://metricstree.vercel.app/api-docs): бесплатный JSON API калькуляторов, CORS открыт, без ключа.
+- [Навык Claude «Разбор юнит-экономики»](https://metricstree.vercel.app/skill/unit-economics-review.zip): бесплатный Agent Skill — интервью по 5 цифрам, LTV, CAC, окупаемость, вердикт и 3 шага по методике /unit. Описание: https://metricstree.vercel.app/skill/README.md. EN: free Claude skill for a unit-economics review.
 
 ## Optional
 
