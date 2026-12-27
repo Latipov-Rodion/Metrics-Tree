@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>DAU/MAU va retention — foydalanuvchilar qaytayotganini tushunish uchun nimani kuzatish kerak | MetricsTree Blog</title>
+<meta name="description" content="DAU/MAU foydalanish chastotasini, retention esa vaqt o‘tishi bilan qancha foydalanuvchi qolishini ko‘rsatadi. Formulalar, DAU/MAU bir xil, lekin retention turlicha bo‘lgan ikki ilova misoli, me’yorlar va odatiy xatolar.">
+<meta name="keywords" content="dau mau va retention farqi, stickiness va retention, dau/mau yoki retention, mahsulot yopishqoqligi, foydalanuvchilarni ushlab qolish, kogorta retention, dau/mau formulasi">
+<link rel="canonical" href="https://metrics.rodion.uz/uz/blog/dau-mau-vs-retention">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/blog/dau-mau-vs-retention">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/blog/dau-mau-vs-retention">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/blog/dau-mau-vs-retention">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/blog/dau-mau-vs-retention">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:title" content="DAU/MAU va retention — foydalanuvchilar qaytayotganini tushunish uchun nimani kuzatish kerak">
+<meta property="og:description" content="DAU/MAU foydalanish chastotasini, retention esa vaqt o‘tishi bilan qancha foydalanuvchi qolishini ko‘rsatadi. Formulalar, DAU/MAU bir xil, lekin retention turlicha bo‘lgan ikki ilova misoli, me’yorlar va odatiy xatolar.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:url" content="https://metrics.rodion.uz/uz/blog/dau-mau-vs-retention">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
+<meta property="article:published_time" content="2026-09-28">
+<meta property="article:author" content="Rodion Latipov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DAU/MAU va retention — foydalanuvchilar qaytayotganini tushunish uchun nimani kuzatish kerak">
+<meta name="twitter:image" content="https://metrics.rodion.uz/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "DAU/MAU va retention — foydalanuvchilar qaytayotganini tushunish uchun nimani kuzatish kerak",
+  "description": "DAU/MAU foydalanish chastotasini, retention esa vaqt o‘tishi bilan qancha foydalanuvchi qolishini ko‘rsatadi. Formulalar, DAU/MAU bir xil, lekin retention turlicha bo‘lgan ikki ilova misoli, me’yorlar va odatiy xatolar.",
+  "datePublished": "2026-09-28",
+  "author": {
+    "@type": "Person",
+    "name": "Rodion Latipov",
+    "url": "https://www.linkedin.com/in/rodion-latipov"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "MetricsTree",
+    "url": "https://metrics.rodion.uz",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://metrics.rodion.uz/og-image.png"
+    }
+  },
+  "image": "https://metrics.rodion.uz/og-image.png",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://metrics.rodion.uz/uz/blog/dau-mau-vs-retention"
+  },
+  "keywords": "dau mau va retention farqi, stickiness va retention, dau/mau yoki retention, mahsulot yopishqoqligi, foydalanuvchilarni ushlab qolish, kogorta retention, dau/mau formulasi",
+  "inLanguage": "uz"
+}
+</script>
+<style>
+:root { color-scheme: light dark; --bg:#0A0C0E; --bg-card:#1A1C1F; --border:#2C2F33; --text-1:#E8EAED; --text-2:#B0B3B8; --text-3:#85898f; --accent:#2A6DF4; --green:#4CAF50; }
+html[data-theme="light"] { --bg:#F0F2F5; --bg-card:#fff; --border:#E1E4E8; --text-1:#1A1C1F; --text-2:#4A4E55; --text-3:#6e6e6e; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text-1); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.7; }
+.nav { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.25rem; max-width:760px; margin:0 auto; }
+.brand { display:flex; align-items:center; gap:0.5rem; font-weight:700; font-size:1.05rem; text-decoration:none; color:var(--text-1); }
+.brand-mark { width:24px; height:24px; background:var(--accent); border-radius:6px; }
+.nav a { color:var(--text-2); text-decoration:none; }
+article { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 2.2rem; line-height:1.2; margin: 0.5rem 0 0.5rem; letter-spacing:-0.02em; }
+.meta { color: var(--text-3); font-size: 0.9rem; margin-bottom: 2rem; }
+h2 { font-size: 1.4rem; margin: 2rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 1.4rem 0 0.4rem; }
+p { margin: 0.85rem 0; }
+a { color: var(--accent-text,var(--accent)); text-decoration: none; }
+a:hover { text-decoration: underline; }
+article a { color: var(--accent-text,var(--accent)); text-decoration: underline; text-underline-offset: 2px; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0.3rem 0; }
+code { background: rgba(0,0,0,0.3); padding: 0.12rem 0.4rem; border-radius: 0.25rem; font-size: 0.92em; }
+pre { background: #0d1117; padding: 0.9rem 1rem; border-radius: 0.6rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.5; border:1px solid var(--border); }
+pre code { background:none; padding:0; }
+blockquote { border-left: 3px solid var(--accent); padding: 0.3rem 0 0.3rem 1rem; margin: 1.2rem 0; color: var(--text-2); }
+table { width:100%; border-collapse: collapse; margin: 1.2rem 0; font-size: 0.92rem; background: var(--bg-card); border:1px solid var(--border); border-radius: 0.5rem; overflow:hidden; }
+th, td { padding: 0.5rem 0.8rem; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: rgba(42,109,244,0.06); font-weight: 700; }
+tr:last-child td { border-bottom: 0; }
+strong { color: var(--text-1); font-weight: 700; }
+em { color: var(--text-1); }
+.embed-cta { background: var(--bg-card); border:1px solid var(--border); border-radius: 0.75rem; padding: 1.25rem 1.4rem; margin: 2rem 0 1rem; }
+.embed-cta a.btn { display:inline-block; background:var(--accent); color:#fff; padding:0.55rem 1rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-top:0.4rem; }
+.embed-cta iframe { border:1px solid var(--border); border-radius:0.5rem; margin-top: 0.8rem; }
+.footer { text-align:center; color:var(--text-3); margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--border); font-size:0.85rem; }
+.share-row { margin: 1.5rem 0; padding: 0.85rem 1rem; background: var(--bg-card); border:1px solid var(--border); border-radius: 0.5rem; display:flex; gap: 0.8rem; align-items:center; flex-wrap:wrap; }
+.share-row a { background:transparent; padding: 0.3rem 0.7rem; border:1px solid var(--border); border-radius: 0.4rem; font-size: 0.85rem; }
+.share-row a:hover { border-color: var(--accent); }
+</style>
+<script src="/theme-sync.js?v=3e31c542" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
+</head>
+<body>
+<nav class="nav">
+  <a href="/uz" class="brand"><span class="brand-mark"></span> MetricsTree</a>
+  <div><span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn" data-lang="ru" href="/blog/dau-mau-vs-retention" hreflang="ru" title="Русский" aria-label="Русский"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn active" data-lang="uz" href="/uz/blog/dau-mau-vs-retention" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn" data-lang="en" href="/en/blog/dau-mau-vs-retention" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span> <a href="/uz/blog/">Blog</a> · <a href="/uz">Kalkulyator →</a></div>
+</nav>
+<article>
+<h1>DAU/MAU va retention — foydalanuvchilar qaytayotganini tushunish uchun nimani kuzatish kerak</h1>
+<div class="meta">2026-yil 28-sentabr · muallif: <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a></div>
+<p>«DAU/MAU 20% — foydalanuvchilar qaytyapti» — bu gapda tushunchalar almashtirib qo‘yilgan. DAU/MAU «hozir faol bo‘lganlar qanchalik tez-tez foydalanadi» degan savolga javob beradi. Retention esa — «kelganlarning qanchasi umuman qoldi» degan savolga. Mahsulot tor yadro uchun juda «yopishqoq» bo‘lib, shu bilan birga deyarli barcha yangi foydalanuvchilarni yo‘qotishi mumkin. Va aksincha.</p>
+
+<h2>Ta’riflar va formulalar</h2>
+
+<p><strong>Stickiness = Oydagi o‘rtacha DAU / MAU × 100%</strong></p>
+
+<p>DAU — kunlik noyob faol foydalanuvchilar, MAU — oylik. Qulay talqin: DAU/MAU × 30 ≈ foydalanuvchining oydagi o‘rtacha faol kunlari soni. 20% — bu taxminan 6 kun.</p>
+
+<p><strong>Retention (kogorta bo‘yicha) = N kundan keyin kogortadan faollar / Kogorta hajmi × 100%</strong></p>
+
+<p>Kogorta — bir davrda (kun, hafta, oy) kelgan foydalanuvchilar. D1, D7, D30 retention’i ularning qancha qismi 1, 7 va 30 kundan keyin faol qolganini ko‘rsatadi.</p>
+
+<p>Asosiy farq: stickiness butun joriy auditoriya bo‘yicha hisoblanadi — eski sodiq foydalanuvchilar ham, kechagi yangilar ham aralash. Retention esa aniq bir guruh odamlarni vaqt davomida kuzatadi.</p>
+
+<h2>1-misol: DAU/MAU bir xil, retention turlicha</h2>
+
+<p>Ikki mobil ilova, ikkalasida ham oyiga:<br><ul><li>MAU: <strong>100 000</strong></li><li>O‘rtacha DAU: <strong>20 000</strong></li><li>Stickiness = 20 000 / 100 000 = <strong>20%</strong></li></ul></p>
+
+<p>MetricsTree’ning mobil ilovalar uchun chegaralari bo‘yicha bu me’yor (10–25%). Ilovalar bir xil ko‘rinadi. Endi kogortalarga qaraymiz:</p>
+
+<table><thead><tr><th>A ilova</th><th>B ilova</th></tr></thead><tbody><tr><td>Oyiga yangi foydalanuvchilar</td><td>40 000</td><td>10 000</td></tr><tr><td>D30 retention</td><td>4%</td><td>12%</td></tr><tr><td>D30 bahosi (mobile)</td><td>me’yor (3–8%)</td><td>yaxshi (>8%)</td></tr></tbody></table>
+A ilova DAU/MAU’ni kichik faol yadro hisobiga ushlab turadi, har oy esa pullik jalb qilish orqali yangi foydalanuvchilarni deyarli to‘liq «aylantirib» chiqaradi. 40 000 yangidan 30 kundan keyin 1 600 tasi qoladi. Marketing byudjeti qisqarishi bilan MAU tez tusha boshlaydi.
+
+<p>B ilova 10 000 yangidan 1 200 tasini ushlab qoladi — mutlaq sonda deyarli shuncha, lekin jalb qilish to‘rt baravar kam. Uning auditoriyasi byudjet emas, mahsulot hisobiga o‘sadi.</p>
+
+<p>DAU/MAU bu farqni umuman ko‘rmaydi.</p>
+
+<h2>2-misol: o‘sayotganingizda stickiness tushadi</h2>
+
+<p>Reklama kampaniyasigacha ilova:<br><ul><li>MAU: <strong>60 000</strong>, DAU: <strong>15 000</strong> → stickiness <strong>25%</strong></li></ul></p>
+
+<p>Kampaniyani ishga tushiramiz: oyiga +<strong>40 000</strong> yangi foydalanuvchi, har biri o‘rtacha 30 kundan <strong>2 kun</strong> faol.</p>
+
+<p>O‘rtacha DAU’ga qo‘shimcha ≈ 40 000 × 2 / 30 ≈ <strong>2 667</strong><br>Yangi DAU ≈ 17 667, MAU = 100 000 → stickiness ≈ <strong>17.7%</strong></p>
+
+<p>Stickiness 7 f.p. ga tushdi, garchi mahsulot yadrosiga hech narsa bo‘lmagan bo‘lsa ham: shunchaki maxrajga tashriflari qisqa ko‘plab yangilar tushdi. Faqat DAU/MAU’ga qarasangiz, «mahsulot yomonlashdi» degan xulosaga kelib, noto‘g‘ri narsani tuzatishga kirishish mumkin. Kogorta retention’i eski foydalanuvchilar avvalgidek ekanini, masala esa yangi trafik sifatida ekanini ko‘rsatadi.</p>
+
+<h2>Taqqoslash jadvali</h2>
+
+<table><thead><tr><th>DAU/MAU (stickiness)</th><th>Kogorta retention’i</th></tr></thead><tbody><tr><td>Nimani o‘lchaydi</td><td>Joriy auditoriyaning foydalanish chastotasini</td><td>Kelganlardan qolganlar ulushini</td></tr><tr><td>Tahlil birligi</td><td>Oyning butun auditoriyasi</td><td>Kogorta (kelish sanasi bo‘yicha guruh)</td></tr><tr><td>Yangilar oqimiga sezgirlik</td><td>Yuqori — yangilar metrikani suyultiradi</td><td>Yo‘q — har bir kogorta alohida</td></tr><tr><td>Ufq</td><td>Bir oy</td><td>D1, D7, D30, M3, M12…</td></tr><tr><td>Qaysi savolga javob beradi</td><td>Mahsulot odatga aylandimi?</td><td>Mahsulot o‘z foydalanuvchilarini topdimi?</td></tr><tr><td>Qayerda foydaliroq</td><td>Ijtimoiy tarmoqlar, messenjerlar, o‘yinlar, ish vositalari</td><td>Har qanday mahsulot, ayniqsa PMF izlash bosqichida</td></tr></tbody></table>
+<h2>Me’yorlar</h2>
+
+<p>MetricsTree kalkulyatorlarining soha chegaralaridan mo‘ljallar:</p>
+
+<table><thead><tr><th>Soha</th><th>Stickiness (DAU/MAU)</th><th>Retention</th></tr></thead><tbody><tr><td><strong>Universal</strong></td><td><10% yomon, 10–25% me’yor, >25% yaxshi</td><td><30% yomon, 30–60% me’yor, >60% yaxshi</td></tr><tr><td><strong>SaaS</strong></td><td><15% yomon, 15–30% me’yor, >30% yaxshi, >50% a’lo</td><td>login-kogortalar bo‘yicha D30: <70% yomon, 70–85% me’yor, >85% yaxshi</td></tr><tr><td><strong>E-commerce</strong></td><td><3% yomon, 3–10% me’yor, >10% yaxshi</td><td>90 kun ichida takroriy xarid: <20% yomon, 20–40% me’yor, >40% yaxshi</td></tr><tr><td><strong>Mobil ilovalar</strong></td><td><10% yomon, 10–25% me’yor, >25% yaxshi, >40% a’lo</td><td>D30: <3% yomon, 3–8% me’yor, >8% yaxshi</td></tr><tr><td><strong>Media</strong></td><td><12% yomon, 12–30% me’yor, >30% yaxshi</td><td><25% yomon, 25–50% me’yor, >50% yaxshi</td></tr></tbody></table>
+E-commerce’ga e’tibor bering: do‘kon uchun DAU/MAU 5% — me’yor. Odamlar har kuni xarid qilmaydi va bu mahsulot muammosi emas.
+
+<h2>Nimani kuzatish kerak: amaliy qoida</h2>
+
+<ul><li><strong>Doim — kogorta retention’i.</strong> Bu product-market fit’ning asosiy signali: retention egri chizig‘i nolga tushmasdan, platoga chiqishi kerak.</li><li><strong>DAU/MAU — mahsulot tabiatan kundalik bo‘lsa:</strong> messenjer, ijtimoiy tarmoq, o‘yin, ish vositasi. Ular uchun chastota — qiymatning bir qismi.</li><li><strong>«Kamdan-kam» ishlatiladigan mahsulotlar uchun</strong> (sayohat, soliqlar, ko‘chmas mulk) DAU/MAU deyarli foydasiz. Rasman past qiymat «yomon» zonasiga tushadi, lekin bu ssenariyning xususiyati. Retention’ga tabiiy chastotada qarang — bir oy, chorak, yildan keyin.</li><li><strong>Haftalik ritm uchun</strong> WAU hamda DAU/WAU va WAU/MAU nisbatlaridan foydalaning. Ish vositalarida WAU odatda MAU’ning 50–80% ini tashkil qiladi.</li></ul>
+
+<h2>Odatiy xatolar</h2>
+
+<h3>1. DAU/MAU’ni ushlab qolish metrikasi deb hisoblash</h3>
+Stickiness qancha odam ketganini ko‘rsatmaydi. Ilova yangilarning 95% ini yo‘qotib, yadro hisobiga yaxshi DAU/MAU’ni saqlashi mumkin.
+
+<h3>2. O‘sish paytida stickiness tushganidan vahimaga tushish</h3>
+Yangi foydalanuvchilar oqimi DAU/MAU’ni mexanik ravishda pasaytiradi. Avval kogortalarni tekshiring.
+
+<h3>3. Har qanday loginni «faol» deb hisoblash</h3>
+Avtomatik kirish yoki fon sinxronizatsiyasi DAU’ni oshirib ko‘rsatadi. Faollikni asosiy harakat orqali belgilang.
+
+<h3>4. Barcha kogortalarni o‘rtachalash</h3>
+Butun baza retention’i eski sodiq va yangi foydalanuvchilarni aralashtiradi. Har bir kogortaga alohida qarang va ularni o‘zaro solishtiring.
+
+<h3>5. B2B mahsulotni kalendar kunlari bo‘yicha solishtirish</h3>
+Dam olish kunlari ish vositalari deyarli ishlatilmaydi — bu DAU/MAU’ni pasaytirib ko‘rsatadi. B2B uchun ish kunlari bo‘yicha hisoblang yoki WAU’dan foydalaning.
+
+<h2>Xulosa</h2>
+
+<p>DAU/MAU — odat metrikasi: qolganlar qanchalik tez-tez foydalanadi. Retention — qiymat metrikasi: umuman qolishyaptimi. Birinchisi ikkinchisisiz faqat reklama byudjeti hisobiga yashayotgan mahsulotda sog‘lom manzara ko‘rsatishi mumkin. Kogorta retention’idan boshlang, mahsulot tabiatan kundalik bo‘lsa, DAU/MAU’ni qo‘shing.</p>
+
+<p><strong>Kogortangiz retention’ini quyidagi kalkulyatorda hisoblang</strong>, yopishqoqlikni esa — <a href="/uz/stickiness">/uz/stickiness</a> sahifasida. Retention, DAU/MAU va yana 67 ta metrikaning formula va chegaralari bepul <a href="/uz/benchmarks">PDF-shpargalkada</a> jamlangan.</p>
+
+<p>---</p>
+
+<h3>Qo‘shimcha resurslar</h3>
+
+<ul><li><a href="/uz/stickiness">/uz/stickiness</a> — DAU/MAU kalkulyatori</li><li><a href="/uz/dau">/uz/dau</a> — DAU</li><li><a href="/uz/mau">/uz/mau</a> — MAU</li><li><a href="/uz/wau">/uz/wau</a> — WAU</li><li><a href="/uz/blog/dau-mau-stickiness">/uz/blog/dau-mau-stickiness</a> — DAU/MAU’ni qanday o‘qish va yopishqoqlikni oshirish</li><li><a href="/uz/blog/retention-rate-benchmarks">/uz/blog/retention-rate-benchmarks</a> — sohalar bo‘yicha retention me’yorlari</li></ul>
+
+<div class="embed-cta">
+  <strong>🧮 Shu yerning o‘zida hisoblang:</strong>
+  <iframe src="https://metrics.rodion.uz/uz/retention?embed=1" width="100%" height="650" loading="lazy" title="MetricsTree retention kalkulyatori"></iframe>
+  <p style="font-size:0.85rem;color:var(--text-3);margin-top:0.6rem;">To‘liq versiyasini ochish: <a href="https://metrics.rodion.uz/uz/retention" target="_blank">https://metrics.rodion.uz/uz/retention</a></p>
+</div>
+<div class="share-row">
+  Ulashish:
+  <a href="https://twitter.com/intent/tweet?text=DAU%2FMAU%20va%20retention%20%E2%80%94%20foydalanuvchilar%20qaytayotganini%20tushunish%20uchun%20nimani%20kuzatish%20kerak&url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fdau-mau-vs-retention" target="_blank">𝕏 / Twitter</a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fdau-mau-vs-retention" target="_blank">LinkedIn</a>
+  <a href="https://t.me/share/url?url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fdau-mau-vs-retention&text=DAU%2FMAU%20va%20retention%20%E2%80%94%20foydalanuvchilar%20qaytayotganini%20tushunish%20uchun%20nimani%20kuzatish%20kerak" target="_blank">Telegram</a>
+</div>
+</article>
+<div class="footer">
+  © 2026 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a> · <a href="/uz/blog/">Barcha maqolalar</a> · <a href="/uz">Kalkulyator</a> · <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">GitHub</a>
+</div>
+</body>
+</html>

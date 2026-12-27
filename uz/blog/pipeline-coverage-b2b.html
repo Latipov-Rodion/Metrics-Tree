@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Pipeline Coverage — nega standart 3-4× va uni qanday ushlab turish mumkin | MetricsTree Blog</title>
+<meta name="description" content="Pipeline Coverage = Pipeline Value / Quota. B2B SaaS me’yori 3-4×, <2× bo‘lsa kritik; coverage’ni inbound, outbound va ABM orqali qanday ushlab turish mumkin.">
+<meta name="keywords" content="pipeline coverage, b2b savdo, pipeline-to-quota ratio, pipeline coverage formulasi">
+<link rel="canonical" href="https://metrics.rodion.uz/uz/blog/pipeline-coverage-b2b">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/blog/pipeline-coverage-b2b">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/blog/pipeline-coverage-b2b">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/blog/pipeline-coverage-b2b">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/blog/pipeline-coverage-b2b">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:title" content="Pipeline Coverage — nega standart 3-4× va uni qanday ushlab turish mumkin">
+<meta property="og:description" content="Pipeline Coverage = Pipeline Value / Quota. B2B SaaS me’yori 3-4×, <2× bo‘lsa kritik; coverage’ni inbound, outbound va ABM orqali qanday ushlab turish mumkin.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:url" content="https://metrics.rodion.uz/uz/blog/pipeline-coverage-b2b">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
+<meta property="article:published_time" content="2026-04-03">
+<meta property="article:author" content="Rodion Latipov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pipeline Coverage — nega standart 3-4× va uni qanday ushlab turish mumkin">
+<meta name="twitter:image" content="https://metrics.rodion.uz/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Pipeline Coverage — nega standart 3-4× va uni qanday ushlab turish mumkin",
+  "description": "Pipeline Coverage = Pipeline Value / Quota. B2B SaaS me’yori 3-4×, <2× bo‘lsa kritik; coverage’ni inbound, outbound va ABM orqali qanday ushlab turish mumkin.",
+  "datePublished": "2026-04-03",
+  "author": {
+    "@type": "Person",
+    "name": "Rodion Latipov",
+    "url": "https://www.linkedin.com/in/rodion-latipov"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "MetricsTree",
+    "url": "https://metrics.rodion.uz",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://metrics.rodion.uz/og-image.png"
+    }
+  },
+  "image": "https://metrics.rodion.uz/og-image.png",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://metrics.rodion.uz/uz/blog/pipeline-coverage-b2b"
+  },
+  "keywords": "pipeline coverage, b2b savdo, pipeline-to-quota ratio, pipeline coverage formulasi",
+  "inLanguage": "uz"
+}
+</script>
+<style>
+:root { color-scheme: light dark; --bg:#0A0C0E; --bg-card:#1A1C1F; --border:#2C2F33; --text-1:#E8EAED; --text-2:#B0B3B8; --text-3:#85898f; --accent:#2A6DF4; --green:#4CAF50; }
+html[data-theme="light"] { --bg:#F0F2F5; --bg-card:#fff; --border:#E1E4E8; --text-1:#1A1C1F; --text-2:#4A4E55; --text-3:#6e6e6e; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text-1); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.7; }
+.nav { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.25rem; max-width:760px; margin:0 auto; }
+.brand { display:flex; align-items:center; gap:0.5rem; font-weight:700; font-size:1.05rem; text-decoration:none; color:var(--text-1); }
+.brand-mark { width:24px; height:24px; background:var(--accent); border-radius:6px; }
+.nav a { color:var(--text-2); text-decoration:none; }
+article { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 2.2rem; line-height:1.2; margin: 0.5rem 0 0.5rem; letter-spacing:-0.02em; }
+.meta { color: var(--text-3); font-size: 0.9rem; margin-bottom: 2rem; }
+h2 { font-size: 1.4rem; margin: 2rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 1.4rem 0 0.4rem; }
+p { margin: 0.85rem 0; }
+a { color: var(--accent-text,var(--accent)); text-decoration: none; }
+a:hover { text-decoration: underline; }
+article a { color: var(--accent-text,var(--accent)); text-decoration: underline; text-underline-offset: 2px; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0.3rem 0; }
+code { background: rgba(0,0,0,0.3); padding: 0.12rem 0.4rem; border-radius: 0.25rem; font-size: 0.92em; }
+pre { background: #0d1117; padding: 0.9rem 1rem; border-radius: 0.6rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.5; border:1px solid var(--border); }
+pre code { background:none; padding:0; }
+blockquote { border-left: 3px solid var(--accent); padding: 0.3rem 0 0.3rem 1rem; margin: 1.2rem 0; color: var(--text-2); }
+table { width:100%; border-collapse: collapse; margin: 1.2rem 0; font-size: 0.92rem; background: var(--bg-card); border:1px solid var(--border); border-radius: 0.5rem; overflow:hidden; }
+th, td { padding: 0.5rem 0.8rem; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: rgba(42,109,244,0.06); font-weight: 700; }
+tr:last-child td { border-bottom: 0; }
+strong { color: var(--text-1); font-weight: 700; }
+em { color: var(--text-1); }
+.embed-cta { background: var(--bg-card); border:1px solid var(--border); border-radius: 0.75rem; padding: 1.25rem 1.4rem; margin: 2rem 0 1rem; }
+.embed-cta a.btn { display:inline-block; background:var(--accent); color:#fff; padding:0.55rem 1rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-top:0.4rem; }
+.embed-cta iframe { border:1px solid var(--border); border-radius:0.5rem; margin-top: 0.8rem; }
+.footer { text-align:center; color:var(--text-3); margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--border); font-size:0.85rem; }
+.share-row { margin: 1.5rem 0; padding: 0.85rem 1rem; background: var(--bg-card); border:1px solid var(--border); border-radius: 0.5rem; display:flex; gap: 0.8rem; align-items:center; flex-wrap:wrap; }
+.share-row a { background:transparent; padding: 0.3rem 0.7rem; border:1px solid var(--border); border-radius: 0.4rem; font-size: 0.85rem; }
+.share-row a:hover { border-color: var(--accent); }
+</style>
+<script src="/theme-sync.js?v=3e31c542" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
+</head>
+<body>
+<nav class="nav">
+  <a href="/uz" class="brand"><span class="brand-mark"></span> MetricsTree</a>
+  <div><span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn" data-lang="ru" href="/blog/pipeline-coverage-b2b" hreflang="ru" title="Русский" aria-label="Русский"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn active" data-lang="uz" href="/uz/blog/pipeline-coverage-b2b" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn" data-lang="en" href="/en/blog/pipeline-coverage-b2b" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span> <a href="/uz/blog/">Blog</a> · <a href="/uz">Kalkulyator →</a></div>
+</nav>
+<article>
+<h1>Pipeline Coverage — nega standart 3-4× va uni qanday ushlab turish mumkin</h1>
+<div class="meta">2026-yil 3-aprel · muallif: <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a></div>
+<p>B2B SaaS’da VP Sales yoki CEO bo‘lsangiz — har dushanba ertalab birinchi qaraydiganingiz <strong>Pipeline Coverage</strong>. U choraklik kvota bajarilishini oldindan ko‘rsatadi.</p>
+
+<p>> <strong>Pipeline Coverage = Total Pipeline Value / Quarterly Quota</strong></p>
+
+<p>Pipeline $1.2M va kvota $400k bo‘lsa → Coverage = 3.0×. Sog‘lom.</p>
+
+<h2>Nega aynan 3-4×?</h2>
+
+<p>Matematika oddiy: <strong>B2B SaaS’da o‘rtacha win rate = 25%</strong>. $1 yopish uchun pipeline’da $4 kerak.</p>
+
+<table><thead><tr><th>Win Rate</th><th>Kerakli coverage</th></tr></thead><tbody><tr><td>50%</td><td>2.0×</td></tr><tr><td>33%</td><td>3.0×</td></tr><tr><td>25%</td><td>4.0× ← o‘rtacha B2B SaaS</td></tr><tr><td>20%</td><td>5.0×</td></tr><tr><td>15%</td><td>6.7×</td></tr></tbody></table>
+<strong>Coverage = 1 / Win Rate.</strong> 25% yutsangiz — 4× coverage kerak.
+
+<h2>Benchmarklar</h2>
+
+<table><thead><tr><th>Coverage</th><th>Holat</th></tr></thead><tbody><tr><td><strong><2×</strong></td><td>Kritik — chorak xavf ostida, shoshilinch harakat kerak</td></tr><tr><td><strong>2-3×</strong></td><td>Tor — rejani bajarish mumkin, lekin bitimlarni surish kerak</td></tr><tr><td><strong>3-4×</strong></td><td>Standart SaaS uchun <strong>sog‘lom me’yor</strong></td></tr><tr><td><strong>4-5×</strong></td><td>Kuchli — chorak bajarilishiga ishonch yuqori</td></tr><tr><td><strong>>5×</strong></td><td>Ortiqcha — yo pipeline shishirilgan, yo AE’lar yetarli yuklanmagan</td></tr></tbody></table>
+<h2>Nima «pipeline» hisoblanadi</h2>
+
+<p>3 ta standart ta’rif:</p>
+
+<p>1. <strong>Ochiq opportunity’lar</strong> — yopilmagan barcha bitimlar. Sodda usul, oshirib ko‘rsatadi.</p>
+
+<p>2. <strong>Kvalifikatsiyalangan pipeline</strong> — BANT / MEDDIC saralashidan o‘tgan. Bosqich ≥ Discovery. <strong>Standart usul</strong>.</p>
+
+<p>3. <strong>Prognoz bo‘yicha tortilgan pipeline</strong> — har bir opportunity × yopilish ehtimoli. Eng konservativ usul.</p>
+
+<p>Sanoatda odatda coverage metrikasi uchun <strong>2-usul (kvalifikatsiyalangan pipeline)</strong> ishlatiladi.</p>
+
+<h2>Hisoblash misoli</h2>
+
+<p><strong>SaaS jamoasi, 1-chorak:</strong><br><ul><li>Choraklik kvota: $500k Net New ARR</li><li>Kvalifikatsiyalangan pipeline (bosqich ≥ Discovery): $1.8M</li><li>Coverage = 1800 / 500 = <strong>3.6×</strong> → sog‘lom</li></ul></p>
+
+<p>Lekin: bosqichlar bo‘yicha ajrating.</p>
+
+<table><thead><tr><th>Bosqich</th><th>Pipeline</th><th>Ehtimollik</th><th>Prognozga hissasi</th></tr></thead><tbody><tr><td>Discovery</td><td>$500k</td><td>10%</td><td>$50k</td></tr><tr><td>Demo</td><td>$400k</td><td>25%</td><td>$100k</td></tr><tr><td>Proposal</td><td>$500k</td><td>50%</td><td>$250k</td></tr><tr><td>Negotiation</td><td>$250k</td><td>75%</td><td>$187k</td></tr><tr><td>Verbal</td><td>$150k</td><td>90%</td><td>$135k</td></tr><tr><td><strong>Jami</strong></td><td><strong>$1.8M</strong></td><td>—</td><td><strong>$722k</strong></td></tr></tbody></table>
+<strong>Tortilgan prognoz = $722k > kvota $500k.</strong> Hatto ilgarilab ketyapsiz.
+
+<h2>Nega bitta coverage yetarli emas</h2>
+
+<p>Coverage 4×, lekin taqsimot noto‘g‘ri bo‘lsa — baribir muvaffaqiyatsizlik:</p>
+
+<p><strong>Yomon taqsimot misoli:</strong><br><ul><li>Discovery’da $1.6M (10% ehtimollik) = tortilgan $160k</li><li>Kechki bosqichlarda $200k = tortilgan ~$130k</li><li>Jami tortilgan: $290k</li><li><strong>Coverage 4× → prognoz atigi $290k, kvota $500k = reja bajarilmaydi</strong></li></ul></p>
+
+<p><strong>Yaxshi taqsimot:</strong><br><ul><li>$400k Discovery, $400k Demo, $400k Proposal, $400k Negotiation+</li><li>Tortilgan: 40 + 100 + 200 + 320 = $660k > kvota ✓</li></ul></p>
+
+<p>Pipeline’ning bosqichlar bo‘yicha siljishi coverage’ning mutlaq qiymatidan muhimroq.</p>
+
+<h2>Pipeline’ni qanday ko‘paytirish mumkin</h2>
+
+<p>Pipeline — SDR va marketing mahsuli. Coverage <3× bo‘lsa — voronka tepasiga ko‘proq oqim kerak.</p>
+
+<h3>Kanallar (odatiy ROI bo‘yicha saralangan):</h3>
+
+<p>1. <strong>Inbound (kontent, SEO, pulli reklama)</strong> — uzoq muddatda ROI eng yaxshi, kechikish 3-12 oy<br>2. <strong>Account-based marketing (ABM)</strong> — mos akkauntlar, qimmat, lekin CR yuqori<br>3. <strong>Outbound SDR</strong> — bashorat qilsa bo‘ladi, xodimlar soniga mutanosib o‘sadi<br>4. <strong>Hamkorliklar / tavsiyalar</strong> — eng yaxshi bitimlar, lekin qurish eng sekin<br>5. <strong>Tadbirlar / konferensiyalar</strong> — CAC yuqori, brendni quradi</p>
+
+<p><strong>Amaliy qoida</strong>: har bir AE’ga kvotasidan bir necha baravar ko‘p kvalifikatsiyalangan pipeline kerak. AE kvotasi chorakda $500k bo‘lsa — shu AE uchun taxminan $2M pipeline yaratilishi kerak.</p>
+
+<h2>Lid → opportunity nisbati</h2>
+
+<p>$1 kvotaga $4 pipeline yaratish uchun qancha lid kerak:</p>
+
+<pre><code class="language-">Required leads = Quota × Coverage / (ACV × Lead→Opp Conv × Opp→Closed Conv)
+</code></pre>
+
+<p>Misol:<br><ul><li>Kvota: $500k</li><li>Maqsadli coverage: 4×</li><li>ACV: $30k</li><li>Lid→Opp CR: 20%</li><li>Opp→Closed CR: 25%</li></ul></p>
+
+<p>Kerakli lidlar = $500k × 4 / ($30k × 0.20 × 0.25) = $2M / $1.5k = <strong>chorakda 1,333 ta kvalifikatsiyalangan lid</strong>.</p>
+
+<p>Bu — marketing va SDR uchun <strong>ilgarilovchi metrika</strong>.</p>
+
+<h2>Coverage 5× dan ortiq bo‘lsa — bu ham yomon</h2>
+
+<p>Ko‘p = yaxshi tuyuladi, lekin:</p>
+
+<p>1. <strong>AE haddan tashqari yuklangan</strong> — har bir AE atigi ~50-100 faol opportunity bilan sifatli ishlay oladi. Ko‘proq bo‘lsa — sifat tushadi.</p>
+
+<p>2. <strong>Shishirilgan pipeline</strong> — AE’lar coverage chiroyli ko‘rinishi uchun o‘lik opportunity’larni sun’iy ravishda ochiq tutadi. Aslida ularni yopib bo‘lmaydi.</p>
+
+<p>3. <strong>Kvota juda past</strong> — coverage doim >5× bo‘lsa, kvotangiz haddan tashqari konservativ va o‘sish imkoniyatini boy beryapsiz.</p>
+
+<p>Muntazam >5× bo‘lsa — <strong>kvotani 20% ga oshiring</strong>.</p>
+
+<h2><3× bo‘lganda nima qilish kerak</h2>
+
+<p><3× uchun harakatlar rejasi:</p>
+
+<p><strong>1-hafta</strong>: mavjud opportunity’larni suring — qo‘ng‘iroqlarni Proposal/Negotiation bosqichlariga qarating.</p>
+
+<p><strong>2-hafta</strong>: ICP bo‘yicha top-100 akkauntga SDR hujumi. Har bir SDR kuniga 5 qo‘ng‘iroq + 10 xat.</p>
+
+<p><strong>3-hafta</strong>: marketing kampaniyasi — voronka tepasini kuchaytirish. Vebinar, kontent tarqatish, pulli reklama.</p>
+
+<p><strong>4-hafta</strong>: chorakni qayta baholang. Pipeline hali ham <3× bo‘lsa — chorak qisman bajarilmasligini tan oling va keyingi chorakda tiklash rejasini tuzing.</p>
+
+<h2>Boshqa B2B metrikalar bilan bog‘liqligi</h2>
+
+<table><thead><tr><th>Metrika</th><th>Coverage bilan bog‘liqligi</th></tr></thead><tbody><tr><td><strong>Sales Velocity</strong></td><td>Velocity pipeline’ga bog‘liq. Coverage pipeline hajmini beradi</td></tr><tr><td><strong>Win Rate</strong></td><td>Kerakli coverage’ni belgilaydi (1 / Win Rate)</td></tr><tr><td><strong>Sales Cycle Length</strong></td><td>Uzun sikl yuqoriroq coverage talab qiladi (yaratish va yopish orasidagi kechikish)</td></tr><tr><td><strong>Lead-to-Opp CR</strong></td><td>Maqsadli coverage uchun kerakli lidlar oqimini belgilaydi</td></tr></tbody></table>
+<h2>Coverage qachon CHALG‘ITADI</h2>
+
+<p>1. <strong>Bitta ulkan bitim</strong> — $500k kvotada pipeline’dagi $1M lik opportunity = coverage 2×. Yutsangiz — kvota bajarildi. Yutqazsangiz — chorak tugadi. Bitta bitim xavfi.</p>
+
+<p>2. <strong>Shishirilgan ehtimolliklar</strong> — AE’lar erta bosqichdagi bitimga 75% ehtimollik qo‘yadi. Har chorakda qayta kalibrlang.</p>
+
+<p>3. <strong>Eskirgan opportunity’lar</strong> — pipeline’da 6 oydan beri yotgan bitimlar. Intizom: 60 kundan ortiq harakatsiz opportunity → close-lost.</p>
+
+<p>4. <strong>Chorak oxirida yopilgan bitim</strong> — 4-chorakdagi savdo shturmi 1-chorak kvotasini oson to‘ldiradi → 1-chorak sog‘lomdek soxta taassurot.</p>
+
+<h2>Xulosa</h2>
+
+<p>Pipeline Coverage — chorak natijasining <strong>ilgarilovchi ko‘rsatkichi</strong>. Uni har hafta biling. Me’yor 3-4×. <3× — xavf signali. >5× — kvota juda past. Sifat (bosqichlar bo‘yicha taqsimot) miqdordan muhimroq.</p>
+
+<p><strong>Pipeline Coverage’ingizni quyida hisoblang</strong> — Goal mode bilan (maqsadli chorak uchun kerakli pipeline).</p>
+
+<p>---</p>
+
+<h3>Qo‘shimcha resurslar</h3>
+
+<ul><li><a href="/uz/salesVelocity">/uz/salesVelocity</a> — Sales Velocity (pipeline’dan foydalanadi)</li><li><a href="/uz/winRate">/uz/winRate</a> — Win Rate (kerakli coverage’ni belgilaydi)</li><li><a href="/uz/salesCycleLength">/uz/salesCycleLength</a> — sikl uzunligi</li><li><a href="/uz/blog/sales-velocity-b2b">/uz/blog/sales-velocity-b2b</a> — Sales Velocity batafsil</li></ul>
+
+<div class="embed-cta">
+  <strong>🧮 Shu yerning o‘zida hisoblang:</strong>
+  <iframe src="https://metrics.rodion.uz/uz/pipelineCoverage?embed=1" width="100%" height="650" loading="lazy" title="MetricsTree pipelineCoverage kalkulyatori"></iframe>
+  <p style="font-size:0.85rem;color:var(--text-3);margin-top:0.6rem;">To‘liq versiyasini ochish: <a href="https://metrics.rodion.uz/uz/pipelineCoverage" target="_blank">https://metrics.rodion.uz/uz/pipelineCoverage</a></p>
+</div>
+<div class="share-row">
+  Ulashish:
+  <a href="https://twitter.com/intent/tweet?text=Pipeline%20Coverage%20%E2%80%94%20nega%20standart%203-4%C3%97%20va%20uni%20qanday%20ushlab%20turish%20mumkin&url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fpipeline-coverage-b2b" target="_blank">𝕏 / Twitter</a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fpipeline-coverage-b2b" target="_blank">LinkedIn</a>
+  <a href="https://t.me/share/url?url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fpipeline-coverage-b2b&text=Pipeline%20Coverage%20%E2%80%94%20nega%20standart%203-4%C3%97%20va%20uni%20qanday%20ushlab%20turish%20mumkin" target="_blank">Telegram</a>
+</div>
+</article>
+<div class="footer">
+  © 2026 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a> · <a href="/uz/blog/">Barcha maqolalar</a> · <a href="/uz">Kalkulyator</a> · <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">GitHub</a>
+</div>
+</body>
+</html>

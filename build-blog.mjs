@@ -176,7 +176,16 @@ function hreflangLinks(slug, slugLangs) {
   return '\n' + lines.join('\n');
 }
 
-const TEMPLATE = (meta, html, slug, lang, altLinks, ogImage) => {
+// Flag switcher shared with the app shell: the SVG flags are read from index.html.
+// A language that has no copy of the page links to that language's blog index instead.
+const SHELL = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+function langSwitcher(lang, hrefFor) {
+  const flag = l => (SHELL.match(new RegExp(`data-lang="${l}"[^>]*>(<svg class="lang-flag"[\\s\\S]*?</svg>)`)) || [])[1] || l.toUpperCase();
+  const item = (l, title) => `<a class="lang-btn${l === lang ? ' active' : ''}" data-lang="${l}" href="${hrefFor(l)}" hreflang="${l}" title="${title}" aria-label="${title}">${flag(l)}</a>`;
+  return `<span class="lang-toggle" role="group" aria-label="Language">${item('ru', 'Русский')}${item('uz', 'Oʻzbekcha')}${item('en', 'English')}</span>`;
+}
+
+const TEMPLATE = (meta, html, slug, lang, altLinks, ogImage, slugLangs = [lang]) => {
   const L = LANGS[lang];
   const url = `${SITE}${L.urlBase}/${slug}`;
   return `<!doctype html>
@@ -258,7 +267,7 @@ em { color: var(--text-1); }
 <body>
 <nav class="nav">
   <a href="${L.homeHref}" class="brand"><span class="brand-mark"></span> MetricsTree</a>
-  <div><a href="${L.blogHref}">Blog</a> · <a href="${L.homeHref}">${L.navCalc}</a></div>
+  <div>${langSwitcher(lang, l => slugLangs.includes(l) ? `${LANGS[l].urlBase}/${slug}` : LANGS[l].blogHref)} <a href="${L.blogHref}">Blog</a> · <a href="${L.homeHref}">${L.navCalc}</a></div>
 </nav>
 <article>
 <h1>${meta.title}</h1>
@@ -330,7 +339,7 @@ h1 { font-size: 2.2rem; margin: 0.5rem 0 0.5rem; letter-spacing:-0.02em; }
 <body>
 <nav class="nav">
   <a href="${L.homeHref}" class="brand"><span class="brand-mark"></span> MetricsTree</a>
-  <div><a href="${L.homeHref}">${L.navCalc}</a></div>
+  <div>${langSwitcher(lang, l => LANGS[l].blogHref)} <a href="${L.homeHref}">${L.navCalc}</a></div>
 </nav>
 <main class="wrap">
 <h1>${L.indexH1}</h1>
@@ -395,7 +404,7 @@ function main() {
       const alts = hreflangLinks(p.slug, slugLangs[p.slug]);
       const ogRel = lang === 'ru' ? `blog-og/${p.slug}.png` : `blog-og/${lang}/${p.slug}.png`;
       const ogImage = fs.existsSync(path.join(ROOT, ogRel)) ? `${SITE}/${ogRel}` : `${SITE}/og-image.png`;
-      fs.writeFileSync(path.join(L.out, p.slug + '.html'), TEMPLATE(p.meta, html, p.slug, lang, alts, ogImage));
+      fs.writeFileSync(path.join(L.out, p.slug + '.html'), TEMPLATE(p.meta, html, p.slug, lang, alts, ogImage, slugLangs[p.slug]));
       total++;
     }
     // Sort by date descending, generate per-language index.

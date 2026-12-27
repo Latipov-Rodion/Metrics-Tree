@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>CAC, CPA va CPL — farqi nimada va qaysi metrikani optimallashtirish kerak | MetricsTree Blog</title>
+<meta name="description" content="CPL — lid narxi, CPA — maqsadli harakat narxi, CAC — to‘lovchi mijozning to‘liq narxi. Formulalar, bitta voronkadagi hisob misoli, sohalar bo‘yicha me’yorlar va odatiy xatolar.">
+<meta name="keywords" content="cac va cpa farqi, cpa va cpl farqi, cac cpa cpl farqi, lid narxi, mijozni jalb qilish narxi, cost per acquisition, cost per lead, cac formulasi">
+<link rel="canonical" href="https://metrics.rodion.uz/uz/blog/cac-vs-cpa-vs-cpl">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/blog/cac-vs-cpa-vs-cpl">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/blog/cac-vs-cpa-vs-cpl">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/blog/cac-vs-cpa-vs-cpl">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/blog/cac-vs-cpa-vs-cpl">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:title" content="CAC, CPA va CPL — farqi nimada va qaysi metrikani optimallashtirish kerak">
+<meta property="og:description" content="CPL — lid narxi, CPA — maqsadli harakat narxi, CAC — to‘lovchi mijozning to‘liq narxi. Formulalar, bitta voronkadagi hisob misoli, sohalar bo‘yicha me’yorlar va odatiy xatolar.">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:url" content="https://metrics.rodion.uz/uz/blog/cac-vs-cpa-vs-cpl">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
+<meta property="article:published_time" content="2026-09-26">
+<meta property="article:author" content="Rodion Latipov">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CAC, CPA va CPL — farqi nimada va qaysi metrikani optimallashtirish kerak">
+<meta name="twitter:image" content="https://metrics.rodion.uz/og-image.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "CAC, CPA va CPL — farqi nimada va qaysi metrikani optimallashtirish kerak",
+  "description": "CPL — lid narxi, CPA — maqsadli harakat narxi, CAC — to‘lovchi mijozning to‘liq narxi. Formulalar, bitta voronkadagi hisob misoli, sohalar bo‘yicha me’yorlar va odatiy xatolar.",
+  "datePublished": "2026-09-26",
+  "author": {
+    "@type": "Person",
+    "name": "Rodion Latipov",
+    "url": "https://www.linkedin.com/in/rodion-latipov"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "MetricsTree",
+    "url": "https://metrics.rodion.uz",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://metrics.rodion.uz/og-image.png"
+    }
+  },
+  "image": "https://metrics.rodion.uz/og-image.png",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://metrics.rodion.uz/uz/blog/cac-vs-cpa-vs-cpl"
+  },
+  "keywords": "cac va cpa farqi, cpa va cpl farqi, cac cpa cpl farqi, lid narxi, mijozni jalb qilish narxi, cost per acquisition, cost per lead, cac formulasi",
+  "inLanguage": "uz"
+}
+</script>
+<style>
+:root { color-scheme: light dark; --bg:#0A0C0E; --bg-card:#1A1C1F; --border:#2C2F33; --text-1:#E8EAED; --text-2:#B0B3B8; --text-3:#85898f; --accent:#2A6DF4; --green:#4CAF50; }
+html[data-theme="light"] { --bg:#F0F2F5; --bg-card:#fff; --border:#E1E4E8; --text-1:#1A1C1F; --text-2:#4A4E55; --text-3:#6e6e6e; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text-1); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.7; }
+.nav { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.25rem; max-width:760px; margin:0 auto; }
+.brand { display:flex; align-items:center; gap:0.5rem; font-weight:700; font-size:1.05rem; text-decoration:none; color:var(--text-1); }
+.brand-mark { width:24px; height:24px; background:var(--accent); border-radius:6px; }
+.nav a { color:var(--text-2); text-decoration:none; }
+article { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-size: 2.2rem; line-height:1.2; margin: 0.5rem 0 0.5rem; letter-spacing:-0.02em; }
+.meta { color: var(--text-3); font-size: 0.9rem; margin-bottom: 2rem; }
+h2 { font-size: 1.4rem; margin: 2rem 0 0.75rem; }
+h3 { font-size: 1.1rem; margin: 1.4rem 0 0.4rem; }
+p { margin: 0.85rem 0; }
+a { color: var(--accent-text,var(--accent)); text-decoration: none; }
+a:hover { text-decoration: underline; }
+article a { color: var(--accent-text,var(--accent)); text-decoration: underline; text-underline-offset: 2px; }
+ul, ol { padding-left: 1.4rem; }
+li { margin: 0.3rem 0; }
+code { background: rgba(0,0,0,0.3); padding: 0.12rem 0.4rem; border-radius: 0.25rem; font-size: 0.92em; }
+pre { background: #0d1117; padding: 0.9rem 1rem; border-radius: 0.6rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.5; border:1px solid var(--border); }
+pre code { background:none; padding:0; }
+blockquote { border-left: 3px solid var(--accent); padding: 0.3rem 0 0.3rem 1rem; margin: 1.2rem 0; color: var(--text-2); }
+table { width:100%; border-collapse: collapse; margin: 1.2rem 0; font-size: 0.92rem; background: var(--bg-card); border:1px solid var(--border); border-radius: 0.5rem; overflow:hidden; }
+th, td { padding: 0.5rem 0.8rem; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: rgba(42,109,244,0.06); font-weight: 700; }
+tr:last-child td { border-bottom: 0; }
+strong { color: var(--text-1); font-weight: 700; }
+em { color: var(--text-1); }
+.embed-cta { background: var(--bg-card); border:1px solid var(--border); border-radius: 0.75rem; padding: 1.25rem 1.4rem; margin: 2rem 0 1rem; }
+.embed-cta a.btn { display:inline-block; background:var(--accent); color:#fff; padding:0.55rem 1rem; border-radius:0.5rem; font-weight:600; text-decoration:none; margin-top:0.4rem; }
+.embed-cta iframe { border:1px solid var(--border); border-radius:0.5rem; margin-top: 0.8rem; }
+.footer { text-align:center; color:var(--text-3); margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--border); font-size:0.85rem; }
+.share-row { margin: 1.5rem 0; padding: 0.85rem 1rem; background: var(--bg-card); border:1px solid var(--border); border-radius: 0.5rem; display:flex; gap: 0.8rem; align-items:center; flex-wrap:wrap; }
+.share-row a { background:transparent; padding: 0.3rem 0.7rem; border:1px solid var(--border); border-radius: 0.4rem; font-size: 0.85rem; }
+.share-row a:hover { border-color: var(--accent); }
+</style>
+<script src="/theme-sync.js?v=3e31c542" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
+</head>
+<body>
+<nav class="nav">
+  <a href="/uz" class="brand"><span class="brand-mark"></span> MetricsTree</a>
+  <div><span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn" data-lang="ru" href="/blog/cac-vs-cpa-vs-cpl" hreflang="ru" title="Русский" aria-label="Русский"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn active" data-lang="uz" href="/uz/blog/cac-vs-cpa-vs-cpl" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn" data-lang="en" href="/en/blog/cac-vs-cpa-vs-cpl" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span> <a href="/uz/blog/">Blog</a> · <a href="/uz">Kalkulyator →</a></div>
+</nav>
+<article>
+<h1>CAC, CPA va CPL — farqi nimada va qaysi metrikani optimallashtirish kerak</h1>
+<div class="meta">2026-yil 26-sentabr · muallif: <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a></div>
+<p>«CPL ikki baravar tushdi, marketing zo‘r ishladi» — ikki oydan keyin esa mijozlar kamaygani, CAC o‘sgani ma’lum bo‘ladi. Uchta o‘xshash narx metrikasini adashtirganda shunday bo‘ladi. CPL, CPA va CAC voronkaning turli nuqtalarini o‘lchaydi va birini optimallashtirish ikkinchisini osongina yomonlashtiradi.</p>
+
+<h2>Ta’riflar va formulalar</h2>
+
+<p><strong>CPL (Cost per Lead) = Kanal xarajatlari / Lidlar soni</strong></p>
+
+<p>Lid — ma’lumot qoldirgan kontakt: forma, ariza, obuna, material yuklab olish. CPL «voronkaga kirish qancha turadi» degan savolga javob beradi.</p>
+
+<p><strong>CPA (Cost per Action) = Xarajatlar / Maqsadli harakatlar soni</strong></p>
+
+<p>Maqsadli harakatni o‘zingiz belgilaysiz: ro‘yxatdan o‘tish, trial, demo, birinchi xarid, o‘rnatish. CPA — uchtasidan eng moslashuvchani, shuning uchun uni doim aniqlashtirish kerak: <em>aynan nimaning</em> CPA’si.</p>
+
+<p><strong>CAC (Customer Acquisition Cost) = Jalb qilishning barcha xarajatlari / Yangi to‘lovchi mijozlar soni</strong></p>
+
+<p>Suratda — faqat reklama emas, marketing va savdo maoshlari, agentliklar, vositalar, kreativ ham bor. Maxrajda — faqat to‘laganlar. CAC — uchtasidan LTV bilan bevosita solishtirish mumkin bo‘lgan yagona metrika.</p>
+
+<p>Uchalasi konversiya orqali bog‘langan:</p>
+
+<p><strong>CAC (reklama bo‘yicha) = CPL / lidning mijozga aylanish CR’i</strong></p>
+
+<h2>Misol: bitta voronka — uchta raqam</h2>
+
+<p>B2B SaaS, bir oy:<br><ul><li>Reklama byudjeti: <strong>$20 000</strong></li><li>SDR va marketing maoshlari, vositalar: <strong>$16 000</strong> (jalb qilishning jami xarajati <strong>$36 000</strong>)</li><li>Lidlar (saytdagi arizalar): <strong>400</strong></li><li>O‘tkazilgan demolar (maqsadli harakat): <strong>80</strong></li><li>Yangi to‘lovchi mijozlar: <strong>24</strong></li></ul></p>
+
+<p>CPL = 20 000 / 400 = <strong>$50</strong><br>CPA (demo) = 20 000 / 80 = <strong>$250</strong><br>CAC (faqat reklama) = 20 000 / 24 = <strong>$833</strong><br>CAC (to‘liq) = 36 000 / 24 = <strong>$1 500</strong></p>
+
+<p>Konversiya orqali tekshirish: lid → mijoz = 24 / 400 = 6%. $50 / 0.06 = $833 ✓</p>
+
+<p>Bitta voronka $50 dan $1 500 gacha raqamlar beradi. Hammasi to‘g‘ri — shunchaki turli savollarga javob beradi.</p>
+
+<p>MetricsTree’ning SaaS chegaralari bo‘yicha baholasak:<br><ul><li>CPL <strong>$50</strong> — MQL uchun $20–$200 mo‘ljali doirasida.</li><li>Demo uchun CPA <strong>$250</strong> — trial/demo uchun $30–$150 mo‘ljalidan yuqori. Tor joy — lidning demoga konversiyasi (20%).</li><li>SaaS’da CAC qoplanish muddati orqali baholanadi. ARPA oyiga $150 va gross margin 80% bo‘lsa, CAC Payback = 1 500 / (150 × 0.8) ≈ <strong>12.5 oy</strong> — bu me’yor (6–18 oy), lekin «a’lo» emas (<6 oy).</li></ul></p>
+
+<h2>Nega arzon CPL ≠ arzon mijoz</h2>
+
+<p>Ikkinchi kanalni qo‘shamiz: chek-listli lid-magnit. Byudjet o‘sha $20 000, lekin lidlar endi <strong>1 000</strong> ta — CPL atigi <strong>$20</strong>. Biroq mijozga faqat 1.5% i aylanadi, ya’ni <strong>15</strong> mijoz.</p>
+
+<table><thead><tr><th>Kanal</th><th>CPL</th><th>CR lid → mijoz</th><th>Mijozlar</th><th>CAC (reklama)</th></tr></thead><tbody><tr><td>Demo arizalari</td><td>$50</td><td>6%</td><td>24</td><td>$833</td></tr><tr><td>Lid-magnit</td><td>$20</td><td>1.5%</td><td>15</td><td>$1 333</td></tr></tbody></table>
+CPL bo‘yicha ikkinchi kanal 2.5 baravar yaxshi ko‘rinadi. CAC bo‘yicha — 60% ga yomon. Marketing bonusi CPL’ga bog‘langan bo‘lsa, jamoa noto‘g‘ri kanalni kengaytiradi.
+
+<h2>Taqqoslash jadvali</h2>
+
+<table><thead><tr><th>CPL</th><th>CPA</th><th>CAC</th></tr></thead><tbody><tr><td>Maxrajda nima</td><td>Lidlar</td><td>Istalgan maqsadli harakat</td><td>Yangi to‘lovchi mijozlar</td></tr><tr><td>Suratda nima</td><td>Odatda faqat media</td><td>Odatda faqat media</td><td>Jalb qilishning barcha xarajatlari</td></tr><tr><td>Voronka bosqichi</td><td>Tepa</td><td>O‘rta (yoki past)</td><td>Natija</td></tr><tr><td>Nima uchun</td><td>Kreativ va maydonchalarni baholash</td><td>Reklama kabinetida kampaniyalarni optimallashtirish</td><td>Unit-iqtisodiyot, LTV bilan solishtirish</td></tr><tr><td>Kim egalik qiladi</td><td>Performance-marketing</td><td>Performance-marketing</td><td>Marketing + savdo + moliya</td></tr></tbody></table>
+<h2>Sohalar bo‘yicha me’yorlar</h2>
+
+<p>MetricsTree kalkulyatorlarining soha chegaralaridan mo‘ljallar:</p>
+
+<table><thead><tr><th>Soha</th><th>CPL</th><th>CPA</th><th>CAC</th></tr></thead><tbody><tr><td><strong>SaaS</strong></td><td>MQL uchun $20–$200</td><td>trial/demo uchun $30–$150</td><td>qoplanish: <6 oy a’lo, 6–18 oy me’yor, >18 oy yomon</td></tr><tr><td><strong>E-commerce</strong></td><td>kamroq ahamiyatli</td><td>xarid uchun $5–$40</td><td><$30 a’lo, $30–$100 me’yor, >$100 yomon</td></tr><tr><td><strong>Mobil ilovalar</strong></td><td>kamroq ahamiyatli (CPI hisoblanadi)</td><td>ro‘yxatdan o‘tish / birinchi xarid uchun $1–$20</td><td><$20 a’lo, $20–$60 me’yor, >$60 yomon (to‘lovchi foydalanuvchi)</td></tr><tr><td><strong>Media</strong></td><td>obuna yoki tarqatma lidi uchun $1–$15</td><td>obuna / ro‘yxatdan o‘tish uchun $2–$25</td><td><$2 a’lo, $2–$10 me’yor, >$10 yomon</td></tr></tbody></table>
+CAC’ning universal shkalasi — <$300 yaxshi, $300–$800 o‘rtacha, >$800 yomon — lekin asosiy qoida bitta: CAC LTV’dan kamida 3 baravar kichik bo‘lishi kerak.
+
+<h2>Qachon qaysi metrikadan foydalanish kerak</h2>
+
+<ul><li><strong>CPL</strong> — to‘lovgacha hali uzoq bo‘lganda (uzun B2B sikli) bitta kanal ichidagi kreativ, maydoncha va takliflarni solishtirish uchun.</li><li><strong>CPA</strong> — reklama kabinetida avtostrategiyani sozlash uchun. Harakatni to‘lovga imkon qadar yaqin tanlang: «to‘langan trial» «ro‘yxatdan o‘tish»dan yaxshi.</li><li><strong>CAC</strong> — jalb qilishga umuman qancha sarflash mumkinligini hal qilish, kanallarni o‘zaro solishtirish hamda <a href="/uz/ltv_cac">LTV:CAC</a> va <a href="/uz/cacPayback">qoplanish muddatini</a> hisoblash uchun.</li></ul>
+
+<h2>Odatiy xatolar</h2>
+
+<h3>1. CPA’ni «CAC» deb atash</h3>
+Maxrajda to‘lovlar emas, ro‘yxatdan o‘tishlar bo‘lsa — bu CPA. Uni LTV bilan solishtirib bo‘lmaydi: mijoz qiymatini hech qachon to‘lamasligi mumkin bo‘lgan odamning narxiga bo‘lyapsiz.
+
+<h3>2. CAC’ni faqat reklama bo‘yicha hisoblash</h3>
+B2B’da savdo va marketing maoshlari ko‘pincha media byudjetidan katta. «Reklama» CAC’i kanallarni solishtirish uchun foydali, lekin unit-iqtisodiyot uchun to‘liq CAC kerak.
+
+<h3>3. CPL uchun mukofot berish</h3>
+Jamoa tezda arzon va foydasiz lidlar sotib olishni o‘rganadi. KPI’ga lidning bitimga konversiyasini yoki to‘g‘ridan-to‘g‘ri CAC’ni qo‘shing.
+
+<h3>4. Kechikishni e’tiborsiz qoldirish</h3>
+Mart lidlari may oyida mijozga aylanadi. Mart byudjetini mart mijozlariga bo‘lish — turli kogortalarni aralashtirish degani. Uzun sikl uchun CAC’ni lidlar kogortasi bo‘yicha hisoblang.
+
+<h3>5. Yangi va qaytgan mijozlarni aralashtirish</h3>
+Qayta faollashgan mijozlar va apsellar — «yangi» emas. Ularni qo‘shsangiz, CAC sun’iy past chiqadi.
+
+<h2>Ko‘p beriladigan savollar</h2>
+
+<h3>CPA va CAC — bir xil narsami?</h3>
+Faqat maqsadli harakat birinchi to‘lov bo‘lsa va suratga jalb qilishning barcha xarajatlari kiritilgan bo‘lsa. Qolgan hollarda CPA CAC’dan kichik.
+
+<h3>Qanday CPL yaxshi hisoblanadi?</h3>
+Barcha konversiyalardan keyin CAC o‘zini oqlaydigan CPL. B2B SaaS uchun mo‘ljal — MQL uchun $20–$200, lekin CPL’ni mijozga konversiyasiz baholash ma’nosiz.
+
+<h2>Xulosa</h2>
+
+<p>CPL va CPA — reklamani sozlash uchun operatsion metrikalar. CAC — o‘sishga qancha sarflashni hal qilish uchun moliyaviy metrika. Ular orasidagi bog‘liqlik doim konversiya orqali o‘tadi: CPL’ni pasaytirayotganda CAC o‘smayotganini tekshiring.</p>
+
+<p><strong>CAC’ingizni quyidagi kalkulyatorda hisoblang</strong> va LTV bilan solishtiring. CAC, CPA, CPL va yana 66 ta metrikaning formula va chegaralari bepul <a href="/uz/benchmarks">PDF-shpargalkada</a> jamlangan.</p>
+
+<p>---</p>
+
+<h3>Qo‘shimcha resurslar</h3>
+
+<ul><li><a href="/uz/cpl">/uz/cpl</a> — CPL kalkulyatori</li><li><a href="/uz/cpa">/uz/cpa</a> — CPA kalkulyatori</li><li><a href="/uz/ltv_cac">/uz/ltv_cac</a> — LTV:CAC nisbati</li><li><a href="/uz/cacPayback">/uz/cacPayback</a> — CAC qoplanishi</li><li><a href="/uz/blog/cac-by-channel">/uz/blog/cac-by-channel</a> — kanallar bo‘yicha CAC: har biri uchun qanday hisoblash kerak</li></ul>
+
+<div class="embed-cta">
+  <strong>🧮 Shu yerning o‘zida hisoblang:</strong>
+  <iframe src="https://metrics.rodion.uz/uz/cac?embed=1" width="100%" height="650" loading="lazy" title="MetricsTree cac kalkulyatori"></iframe>
+  <p style="font-size:0.85rem;color:var(--text-3);margin-top:0.6rem;">To‘liq versiyasini ochish: <a href="https://metrics.rodion.uz/uz/cac" target="_blank">https://metrics.rodion.uz/uz/cac</a></p>
+</div>
+<div class="share-row">
+  Ulashish:
+  <a href="https://twitter.com/intent/tweet?text=CAC%2C%20CPA%20va%20CPL%20%E2%80%94%20farqi%20nimada%20va%20qaysi%20metrikani%20optimallashtirish%20kerak&url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fcac-vs-cpa-vs-cpl" target="_blank">𝕏 / Twitter</a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fcac-vs-cpa-vs-cpl" target="_blank">LinkedIn</a>
+  <a href="https://t.me/share/url?url=https%3A%2F%2Fmetrics.rodion.uz%2Fuz%2Fblog%2Fcac-vs-cpa-vs-cpl&text=CAC%2C%20CPA%20va%20CPL%20%E2%80%94%20farqi%20nimada%20va%20qaysi%20metrikani%20optimallashtirish%20kerak" target="_blank">Telegram</a>
+</div>
+</article>
+<div class="footer">
+  © 2026 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a> · <a href="/uz/blog/">Barcha maqolalar</a> · <a href="/uz">Kalkulyator</a> · <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">GitHub</a>
+</div>
+</body>
+</html>
