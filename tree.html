@@ -7,8 +7,8 @@
     <meta name="description" content="Интерактивное дерево метрик (driver-tree): North-Star метрика раскладывается на драйверы. Меняйте листовые показатели — пересчёт каскадом вверх до корня в реальном времени. 3 готовых дерева: выручка e-commerce, Net New MRR → ARR, LTV:CAC.">
     <meta name="keywords" content="дерево метрик, driver tree, дерево драйверов, North Star метрика, декомпозиция метрик, выручка визиты конверсия AOV, Net New MRR ARR, LTV CAC, unit economics, MetricsTree">
     <meta name="author" content="Родион Латыпов">
-    <meta name="theme-color" content="#0A0C0E" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#F0F2F5" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#08070f" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#eef0ff" media="(prefers-color-scheme: light)">
     <link rel="canonical" href="https://metrics.rodion.uz/tree">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="alternate icon" href="/favicon.ico">
@@ -107,7 +107,7 @@
             -webkit-font-smoothing: antialiased;
             line-height: 1.5;
         }
-        a { color: var(--accent); }
+        a { color: var(--accent-text,var(--accent)); }
         .skip-link {
             position: absolute; left: -999px; top: 0; z-index: 100;
             background: var(--accent); color: #fff; padding: 0.6rem 1rem; border-radius: var(--radius-sm);
@@ -132,7 +132,7 @@
             padding: 0.45rem 0.7rem; border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 600;
             cursor: pointer; text-decoration: none; transition: var(--transition);
         }
-        .ghost-btn:hover { border-color: var(--accent); color: var(--accent); }
+        .ghost-btn:hover { border-color: var(--accent); color: var(--accent-text,var(--accent)); }
 
         main { max-width: 1180px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
         .hero h1 { font-size: clamp(1.5rem, 4vw, 2.1rem); margin: 0.5rem 0 0.4rem; letter-spacing: -0.02em; }
@@ -156,7 +156,7 @@
             padding: 1rem 1.2rem; margin-bottom: 1.4rem;
         }
         .root-summary .rs-label { font-size: 0.82rem; color: var(--text-2); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 700; }
-        .root-summary .rs-value { font-size: clamp(1.6rem, 5vw, 2.4rem); font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
+        .root-summary .rs-value { font-size: clamp(1.6rem, 5vw, 2.4rem); font-weight: 800; color: var(--accent-text,var(--accent)); font-variant-numeric: tabular-nums; }
         .root-summary .rs-formula { font-family: 'JetBrains Mono','Menlo',monospace; font-size: 0.82rem; color: var(--text-3); }
 
         /* Tree canvas */
@@ -181,7 +181,7 @@
         .node .n-badge { font-size: 0.62rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.1rem 0.35rem; border-radius: 999px; color: var(--text-2); background: var(--bg-hover); }
         .node .n-formula { font-family: 'JetBrains Mono','Menlo',monospace; font-size: 0.7rem; color: var(--text-3); margin-bottom: 0.4rem; word-break: break-word; }
         .node .n-value { font-size: 1.15rem; font-weight: 800; color: var(--text-1); font-variant-numeric: tabular-nums; }
-        .node.root .n-value { color: var(--accent); }
+        .node.root .n-value { color: var(--accent-text,var(--accent)); }
         .node .n-unit { font-size: 0.72rem; color: var(--text-2); font-weight: 600; margin-left: 0.2rem; }
         .node input[type="number"] {
             width: 100%; margin-top: 0.2rem; padding: 0.4rem 0.5rem;
@@ -209,8 +209,9 @@
         }
     </style>
 
-<script src="/theme-sync.js?v=61b0a1d0" defer></script>
+<script src="/theme-sync.js?v=c4bac511" defer></script>
 <script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=cd8af46d">
 </head>
 <body>
     <a class="skip-link" href="#main" data-i18n="skip">К содержанию</a>

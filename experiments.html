@@ -6,7 +6,7 @@
 <title>A/B Experiments — MetricsTree Admin</title>
 <meta name="robots" content="noindex, nofollow">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<script src="/theme-sync.js?v=61b0a1d0" defer></script>
+<script src="/theme-sync.js?v=c4bac511" defer></script>
 <style>
 :root{color-scheme:light dark;--bg:#0A0C0E;--bg-card:#1A1C1F;--border:#2C2F33;--text-1:#E8EAED;--text-2:#B0B3B8;--text-3:#85898f;--accent:#2A6DF4;--green:#4CAF50;--red:#F44336;--yellow:#FFC107}
 html[data-theme="light"]{--bg:#F0F2F5;--bg-card:#fff;--border:#E1E4E8;--text-1:#1A1C1F;--text-2:#4A4E55;--text-3:#6e6e6e}
@@ -24,13 +24,13 @@ h1{font-size:1.6rem;margin:0.5rem 0 0.4rem}
 .auth-form input{width:100%;padding:.65rem .85rem;background:var(--bg);border:1px solid var(--border);border-radius:.5rem;color:var(--text-1);font-size:.95rem;font-family:monospace}
 .auth-form button{display:block;width:100%;margin-top:.85rem;padding:.65rem;background:var(--accent);color:#fff;border:0;border-radius:.5rem;font-weight:600;font-size:.95rem;cursor:pointer}
 .controls{display:flex;gap:.5rem;align-items:center;margin-bottom:1.2rem;flex-wrap:wrap}
-.controls .btn{padding:.5rem .85rem;background:var(--bg-card);border:1px solid var(--border);border-radius:.5rem;color:var(--accent);font-size:.85rem;text-decoration:none;cursor:pointer}
+.controls .btn{padding:.5rem .85rem;background:var(--bg-card);border:1px solid var(--border);border-radius:.5rem;color:var(--accent-text,var(--accent));font-size:.85rem;text-decoration:none;cursor:pointer}
 .controls .btn:hover{border-color:var(--accent)}
 .summary{background:var(--bg-card);border:1px solid var(--border);border-radius:.6rem;padding:.85rem 1.1rem;margin-bottom:1rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:.88rem}
-.summary strong{color:var(--accent)}
+.summary strong{color:var(--accent-text,var(--accent))}
 .exp-block{background:var(--bg-card);border:1px solid var(--border);border-radius:.85rem;padding:1.25rem 1.4rem;margin-bottom:1.2rem}
 .exp-block h2{margin:0 0 .8rem;font-size:1.1rem;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
-.exp-block .exp-key{font-family:'Menlo',monospace;background:var(--bg);padding:.15rem .45rem;border-radius:.25rem;font-size:.85rem;color:var(--accent)}
+.exp-block .exp-key{font-family:'Menlo',monospace;background:var(--bg);padding:.15rem .45rem;border-radius:.25rem;font-size:.85rem;color:var(--accent-text,var(--accent))}
 .variant-table{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:.6rem}
 .variant-table th,.variant-table td{padding:.5rem .65rem;text-align:left;border-bottom:1px solid var(--border)}
 .variant-table th{background:rgba(42,109,244,.06);font-weight:700;font-size:.7rem;text-transform:uppercase;letter-spacing:.04em;color:var(--text-3)}
@@ -45,8 +45,9 @@ h1{font-size:1.6rem;margin:0.5rem 0 0.4rem}
 .error-box{background:rgba(244,67,54,.08);border:1px solid rgba(244,67,54,.3);border-radius:.5rem;padding:1rem 1.2rem;color:var(--text-1);margin:1rem 0}
 .error-box .hint{font-size:.85rem;color:var(--text-2);margin-top:.4rem}
 .footer{text-align:center;color:var(--text-3);margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.8rem}
-.footer a{color:var(--accent);text-decoration:none}
+.footer a{color:var(--accent-text,var(--accent));text-decoration:none}
 </style>
+<link rel="stylesheet" href="/brand.css?v=cd8af46d">
 </head>
 <body>
 <nav class="nav">

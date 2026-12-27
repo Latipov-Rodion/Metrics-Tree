@@ -1,0 +1,108 @@
+/* brand.css — единый стиль сайтов rodion.uz (вариант 9) для всех страниц MetricsTree.
+ *
+ * Подключается ПОСЛЕДНИМ в <head> каждой страницы (ставит inject-theme-sync.mjs),
+ * поэтому значения отсюда перекрывают токены из app.css и из встроенных <style>.
+ * Менять цвета и шрифты сайта — только здесь.
+ *
+ * Источник токенов: https://rodion.uz/design/9
+ *   --k #08070f фон · --d #100e26 тёмные блоки · chip #1c1940 / #2a2560
+ *   --v #7c5cff фиолетовый · --b #2f4bff синий («Продукты») · --l #cfd3ff лавандовый текст
+ * Шрифты: Sofia Sans (текст) и Sofia Sans Extra Condensed (заголовки, ЗАГЛАВНЫЕ).
+ * Лежат в /fonts (SIL OFL 1.1), с Google не грузятся — CSP разрешает только свои.
+ */
+
+@font-face {
+    font-family: 'Sofia Sans'; font-style: normal; font-weight: 400 800; font-display: swap;
+    src: url(/fonts/sofia-sans-cyrillic.woff2) format('woff2');
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+    font-family: 'Sofia Sans'; font-style: normal; font-weight: 400 800; font-display: swap;
+    src: url(/fonts/sofia-sans-latin.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: 'Sofia Sans Extra Condensed'; font-style: normal; font-weight: 800 900; font-display: swap;
+    src: url(/fonts/sofia-sans-xcond-cyrillic.woff2) format('woff2');
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+    font-family: 'Sofia Sans Extra Condensed'; font-style: normal; font-weight: 800 900; font-display: swap;
+    src: url(/fonts/sofia-sans-xcond-latin.woff2) format('woff2');
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ---------- Токены: тёмная тема (основная, как на rodion.uz) ---------- */
+:root {
+    --brand-k: #08070f;
+    --brand-d: #100e26;
+    --brand-v: #7c5cff;
+    --brand-b: #2f4bff;
+    --brand-l: #cfd3ff;
+    --font-text: 'Sofia Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    --font-head: 'Sofia Sans Extra Condensed', 'Arial Narrow', Impact, sans-serif;
+
+    --bg:           #08070f;
+    --bg-card:      #100e26;
+    --bg-input:     #08070f;
+    --bg-hover:     #1c1940;
+    --bg-active:    #2a2560;
+    --border:       #2a2650;
+    --border-input: #3d3878;
+    --text-1:       #ffffff;
+    --text-2:       #cfd3ff;
+    --text-3:       #9c9fce;
+    --accent:       #2f4bff;
+    --accent-dim:   rgba(124,92,255,0.18);
+    --accent-glow:  rgba(124,92,255,0.32);
+    --accent-text:  #a99bff;
+    --code:         #0c0a1c;
+}
+html[data-theme="light"] {
+    --bg:           #eef0ff;
+    --bg-card:      #ffffff;
+    --bg-input:     #f6f7ff;
+    --bg-hover:     #e6e8ff;
+    --bg-active:    #d9dcff;
+    --border:       #cfd3ff;
+    --border-input: #b3b8f0;
+    --text-1:       #08070f;
+    --text-2:       #3a3861;
+    --text-3:       #5f5d85;
+    --accent:       #2f4bff;
+    --accent-dim:   rgba(47,75,255,0.10);
+    --accent-glow:  rgba(47,75,255,0.22);
+    --accent-text:  #2f4bff;
+    --code:         #f1f2ff;
+}
+
+/* ---------- Шрифты ---------- */
+body, button, input, select, textarea { font-family: var(--font-text); }
+/* Главный заголовок страницы — как блоки на rodion.uz: узкий, жирный, ЗАГЛАВНЫМИ.
+   !important нужен, потому что у каждой страницы свой размер h1 под прежний шрифт. */
+h1 {
+    font-family: var(--font-head);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0;
+    line-height: 0.92 !important;
+    font-size: clamp(2.3rem, 5.4vw, 3.6rem) !important;
+    overflow-wrap: anywhere;
+}
+h2, h3, h4 { font-weight: 800; letter-spacing: 0; }
+
+/* ---------- Формы: кнопки и переключатели — пилюли ---------- */
+a[class*="btn"], button[class*="btn"], a.cta, button.cta,
+.lang-toggle, .currency-toggle, .theme-toggle, .theme-toggle-shared,
+.search-input, .industry-pill { border-radius: 99px !important; }
+
+::selection { background: var(--brand-v); color: #fff; }
+
+/* ---------- Переключатель языка с флагами (как на rodion.uz) ---------- */
+.lang-toggle .lang-btn { display: inline-flex; align-items: center; justify-content: center; padding: 0 7px; opacity: .5; }
+.lang-toggle .lang-btn:hover { opacity: .85; }
+.lang-toggle .lang-btn.active, .lang-toggle .lang-btn[aria-pressed="true"] { opacity: 1; }
+.lang-flag { display: block; width: 22px; height: 15px; border-radius: 3px; box-shadow: 0 0 0 1px rgba(128,128,160,.35); }
+
+/* ---------- Код и формулы: фон по теме (раньше в светлой теме был тёмный фон с тёмным текстом) ---------- */
+pre { background: var(--code); color: var(--text-1); }

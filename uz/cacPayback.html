@@ -6,8 +6,8 @@
     <title>CAC Payback kalkulyatori — formula va soha benchmarklari | MetricsTree</title>
     <meta name="description" content="CAC Payback: CAC / (mijoz boshiga MRR × Marja). Mijozni jalb qilish xarajatlarini qaytarish uchun zarur oylar. Soha benchmarklari va natija talqini bilan bepul onlayn kalkulyator.">
     <meta name="author" content="Родион Латыпов">
-    <meta name="theme-color" content="#0A0C0E" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#F0F2F5" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#08070f" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#eef0ff" media="(prefers-color-scheme: light)">
     <link rel="canonical" href="https://metrics.rodion.uz/uz/cacPayback">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="alternate icon" href="/favicon.ico">
@@ -101,6 +101,7 @@
         window.track = function (name, data) { try { window.va('event', { name: name, data: data || {} }); } catch (e) {} };
     </script>
 <script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=cd8af46d">
 
     <script type="application/ld+json">
 {
@@ -372,9 +373,9 @@
             <span data-t="btn.dashboard">Дашборд</span>
         </button>
         <div class="lang-toggle" role="group" aria-label="Язык интерфейса">
-            <button class="lang-btn active" data-lang="ru" title="Русский">RU</button>
-            <button class="lang-btn" data-lang="en" title="English">EN</button>
-            <button class="lang-btn" data-lang="uz" title="Oʻzbekcha">UZ</button>
+            <button class="lang-btn active" data-lang="ru" title="Русский" aria-label="Русский"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></button>
+            <button class="lang-btn" data-lang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></button>
+            <button class="lang-btn" data-lang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></button>
         </div>
         <div class="currency-toggle" role="group" aria-label="Валюта отображения">
             <button class="currency-btn active" data-currency="$" title="Доллар США" aria-label="Установить валюту: доллар">$</button>
@@ -693,7 +694,7 @@
     </div>
 </div>
 
-<script src="/app.js?v=b6af8573"></script>
+<script src="/app.js?v=4fdc5e49"></script>
 
 <!-- CSV Import modal -->
 <div class="modal-overlay" id="csvImportOverlay" role="dialog" aria-labelledby="csvImportTitle" aria-modal="true">
