@@ -15,7 +15,7 @@ Guidance for AI assistants (Claude Code and others) working in this repository.
 
 ## What this project is
 
-**MetricsTree** (metricstree.vercel.app) is a free online calculator for 69 product
+**MetricsTree** (metrics.rodion.uz) is a free online calculator for 69 product
 metrics (LTV, CAC, MRR, ARR, Churn, DAU/MAU, NPS, Runway, etc.), with formulas,
 industry benchmarks, and result interpretation. It targets product managers,
 marketers, analysts, and founders. UI is trilingual: **Russian (default), English,

@@ -23,8 +23,8 @@ What's different:
 
 Would be honoured to be in a future «Tools» roundup or guest-post on a specific metric. I can write 1500w on any metric you'd like to deep-dive — or send drafts I have ready (Burn Multiple, Rule of 40, Quick Ratio, etc.).
 
-Live: https://metricstree.vercel.app/
-Embed-builder: https://metricstree.vercel.app/embed
+Live: https://metrics.rodion.uz/
+Embed-builder: https://metrics.rodion.uz/embed
 
 Best,
 Rodion
@@ -36,11 +36,11 @@ CEO Boxette Uzbekistan · PRO Финансы podcast host
 **To:** DM on X (@DavidSacks)
 **Channel:** Twitter/X DM
 
-Hey David, built a free **Burn Multiple calculator** inspired by your framework: https://metricstree.vercel.app/burnMultiple
+Hey David, built a free **Burn Multiple calculator** inspired by your framework: https://metrics.rodion.uz/burnMultiple
 
 Includes goal mode (reverse-calc) + benchmarks + What-If sliders. Cited you as source. Would love any feedback. 🙏
 
-(Tweet thread on Burn Multiple in 2026 here if useful: https://metricstree.vercel.app/blog/burn-multiple-saas-2026)
+(Tweet thread on Burn Multiple in 2026 here if useful: https://metrics.rodion.uz/blog/burn-multiple-saas-2026)
 
 ---
 
@@ -50,11 +50,11 @@ Includes goal mode (reverse-calc) + benchmarks + What-If sliders. Cited you as s
 
 Patrick,
 
-Long-time admirer of Profitwell's content. Was inspired to build a free open-source companion for the metrics you cover: **MetricsTree** (https://metricstree.vercel.app/) — 69 metrics, no signup, embed mode, Goal mode for reverse calculations.
+Long-time admirer of Profitwell's content. Was inspired to build a free open-source companion for the metrics you cover: **MetricsTree** (https://metrics.rodion.uz/) — 69 metrics, no signup, embed mode, Goal mode for reverse calculations.
 
 Positioned as «when ProfitWell is overkill» — for fast calculations during pitch prep, board-decks, scenario modeling. Most users won't have Stripe data ready (pre-revenue, advisory, learning).
 
-vs-page comparing both: https://metricstree.vercel.app/vs-profitwell
+vs-page comparing both: https://metrics.rodion.uz/vs-profitwell
 
 Would value your honest take — especially on positioning and what's missing. Always open to a podcast guest swap (I run «PRO Финансы» — top-3 finance podcast in CIS).
 
@@ -68,11 +68,11 @@ Rodion
 
 Hi Maya,
 
-I built a free open-source calculator for 69 SaaS metrics: https://metricstree.vercel.app/
+I built a free open-source calculator for 69 SaaS metrics: https://metrics.rodion.uz/
 
-You can embed any calculator in your blog posts via iframe — interactive widget instead of static formula tables. Already wrote 14 deep posts on the top metrics (here: https://metricstree.vercel.app/blog/) — would love to guest post on your network if there's interest.
+You can embed any calculator in your blog posts via iframe — interactive widget instead of static formula tables. Already wrote 14 deep posts on the top metrics (here: https://metrics.rodion.uz/blog/) — would love to guest post on your network if there's interest.
 
-Worth 30 seconds: https://metricstree.vercel.app/ltv (pre-filled with example, instant aha)
+Worth 30 seconds: https://metrics.rodion.uz/ltv (pre-filled with example, instant aha)
 
 Best,
 Rodion
@@ -85,7 +85,7 @@ Rodion
 
 Hiten,
 
-Built **MetricsTree** — free open-source calculator for 69 product metrics: https://metricstree.vercel.app/
+Built **MetricsTree** — free open-source calculator for 69 product metrics: https://metrics.rodion.uz/
 
 Was inspired by your decade of content on SaaS metrics + KISSmetrics analytics tooling. The killer feature is Goal mode (reverse-calc): «I want LTV:CAC = 3, my LTV is $15k — what's max CAC?» (4× cheaper than Causal, instant vs minutes).
 
@@ -103,7 +103,7 @@ Tomasz,
 
 Built **MetricsTree** — free open-source calc for 69 SaaS metrics, including everything you cover (Burn Multiple, Magic Number, Quick Ratio, Net Magic Number, T2D3, Rule of 40, NRR cohort decay).
 
-Live + embed: https://metricstree.vercel.app/
+Live + embed: https://metrics.rodion.uz/
 
 When you next write about any of these metrics, would value a mention — saves your readers having to set up dashboards just to verify a formula.
 
@@ -121,9 +121,9 @@ Christoph,
 
 Long-time reader of your blog. Built **MetricsTree** — free open-source calculator for 69 SaaS metrics including a T2D3-checker (MRR Growth Rate with annualized projection + your benchmark).
 
-Reading: https://metricstree.vercel.app/blog/mrr-growth-rate-yc — cites T2D3 model
+Reading: https://metrics.rodion.uz/blog/mrr-growth-rate-yc — cites T2D3 model
 
-Calculator: https://metricstree.vercel.app/mrrGrowthRate
+Calculator: https://metrics.rodion.uz/mrrGrowthRate
 
 Open source, MIT. Would love any feedback or a mention in your next blog post / TGI Sunday email.
 
@@ -138,8 +138,8 @@ Rodion · Tashkent
 Hi Mamoon,
 
 Built a free Quick Ratio calculator + deep post citing you as source:
-- https://metricstree.vercel.app/quickRatio
-- https://metricstree.vercel.app/blog/quick-ratio-saas
+- https://metrics.rodion.uz/quickRatio
+- https://metrics.rodion.uz/blog/quick-ratio-saas
 
 Part of MetricsTree — 69 SaaS metrics, no signup, MIT open source. Would value any feedback or RT 🙏
 
@@ -153,7 +153,7 @@ Rodion
 
 Jason,
 
-Built **MetricsTree** for pre-revenue SaaS founders who don't yet have data in Stripe for Profitwell/Baremetrics: https://metricstree.vercel.app/
+Built **MetricsTree** for pre-revenue SaaS founders who don't yet have data in Stripe for Profitwell/Baremetrics: https://metrics.rodion.uz/
 
 69 metrics, Goal mode, What-If sliders, scenario modeling. Free, no signup, MIT.
 
@@ -171,7 +171,7 @@ Rodion
 
 Andrew,
 
-Built MetricsTree — free 69-metric calc including AARRR, K-factor, growth metrics: https://metricstree.vercel.app/
+Built MetricsTree — free 69-metric calc including AARRR, K-factor, growth metrics: https://metrics.rodion.uz/
 
 Cited your network-effects posts in benchmark sources. Would love any feedback or X RT 🙏 — open source MIT.
 
@@ -187,7 +187,7 @@ Rodion
 
 Илья, привет!
 
-Построил **MetricsTree** — бесплатный open-source калькулятор 69 продуктовых метрик на русском (плюс EN/UZ): https://metricstree.vercel.app/
+Построил **MetricsTree** — бесплатный open-source калькулятор 69 продуктовых метрик на русском (плюс EN/UZ): https://metrics.rodion.uz/
 
 Killer-фичи:
 - Goal mode (обратный расчёт): «хочу LTV:CAC = 3, какой max CAC?»
@@ -209,7 +209,7 @@ Killer-фичи:
 
 Михаил, привет!
 
-Запустил **metricstree.vercel.app** — бесплатный калькулятор 69 продуктовых метрик (LTV, CAC, MRR, Burn Multiple, Rule of 40, etc.) на 3 языках, без регистрации.
+Запустил **metrics.rodion.uz** — бесплатный калькулятор 69 продуктовых метрик (LTV, CAC, MRR, Burn Multiple, Rule of 40, etc.) на 3 языках, без регистрации.
 
 Killer feature — Goal mode для обратного расчёта. Open source, MIT.
 
@@ -226,7 +226,7 @@ Killer feature — Goal mode для обратного расчёта. Open sour
 
 Денис, привет!
 
-Построил **MetricsTree** (https://metricstree.vercel.app/) — бесплатный калькулятор 69 продуктовых метрик. Возможно подойдёт студентам как дополнительный инструмент к программе:
+Построил **MetricsTree** (https://metrics.rodion.uz/) — бесплатный калькулятор 69 продуктовых метрик. Возможно подойдёт студентам как дополнительный инструмент к программе:
 - 69 метрик с формулами + бенчмарками + интерпретацией
 - Goal mode для практики
 - Embed в Notion для домашек
@@ -245,7 +245,7 @@ Open source, можно self-host на свой домен. Бесплатно �
 
 Андрей, привет!
 
-Запустил MetricsTree (https://metricstree.vercel.app/) — бесплатный калькулятор 69 продуктовых метрик. Open source, без signup. Использую для board-meeting'ов и моделирования. Может пригодится твоей команде.
+Запустил MetricsTree (https://metrics.rodion.uz/) — бесплатный калькулятор 69 продуктовых метрик. Open source, без signup. Использую для board-meeting'ов и моделирования. Может пригодится твоей команде.
 
 Доступен embed-режим для встраивания в Notion / блог. Думал — может полезно для каких-то твоих статей про unit-экономику.
 
@@ -259,7 +259,7 @@ Open source, можно self-host на свой домен. Бесплатно �
 
 Привет!
 
-Запустил бесплатный калькулятор 69 продуктовых метрик: metricstree.vercel.app. Думаю подойдёт для одного из ваших обзоров инструментов.
+Запустил бесплатный калькулятор 69 продуктовых метрик: metrics.rodion.uz. Думаю подойдёт для одного из ваших обзоров инструментов.
 
 - 69 метрик (B2C, B2B SaaS, AARRR, Growth, Finance, QA, Support)
 - 3 языка (RU/EN/UZ)
@@ -279,7 +279,7 @@ CEO Boxette · подкаст PRO Финансы
 
 Привет!
 
-MetricsTree — бесплатный open-source калькулятор 69 SaaS-метрик с поддержкой RU: https://metricstree.vercel.app/
+MetricsTree — бесплатный open-source калькулятор 69 SaaS-метрик с поддержкой RU: https://metrics.rodion.uz/
 
 Думаю интересно вашей аудитории. Закроет все формулы Burn Multiple / Quick Ratio / NRR / Rule of 40 в одном месте. Embed для встраивания в посты канала.
 
@@ -299,7 +299,7 @@ MetricsTree — бесплатный open-source калькулятор 69 SaaS-
 
 Хочу предложить колонку для vc.ru «Почему я устал гуглить SaaS-формулы и сделал open-source калькулятор 69 метрик» — про процесс, технические решения (Vanilla JS, Vercel Edge, мульти-язычность для CIS-рынка), unit-экономику side-project'а.
 
-Готовый текст ~1500 слов с скриншотами могу прислать по запросу. Calculator живой: https://metricstree.vercel.app/
+Готовый текст ~1500 слов с скриншотами могу прислать по запросу. Calculator живой: https://metrics.rodion.uz/
 
 С уважением,
 Родион Латыпов
@@ -312,7 +312,7 @@ MetricsTree — бесплатный open-source калькулятор 69 SaaS-
 
 Здравствуйте!
 
-Хочу опубликовать на Habr техническую статью о MetricsTree: https://metricstree.vercel.app/
+Хочу опубликовать на Habr техническую статью о MetricsTree: https://metrics.rodion.uz/
 
 Темы:
 - Vanilla JS без фреймворков — почему 1 HTML на 580 КБ быстрее React-app
@@ -332,7 +332,7 @@ MetricsTree — бесплатный open-source калькулятор 69 SaaS-
 
 Илья, привет!
 
-Запустил MetricsTree (https://metricstree.vercel.app/) — бесплатный калькулятор 69 продуктовых метрик. Единственный в категории с поддержкой узбекского + русского.
+Запустил MetricsTree (https://metrics.rodion.uz/) — бесплатный калькулятор 69 продуктовых метрик. Единственный в категории с поддержкой узбекского + русского.
 
 Думаю это уникальная новость для CIS-tech-комьюнити — стартап из Ташкента запускает open-source SaaS-инструмент с глобальной аудиторией. Можно сделать материал в стиле «как фаундер из УЗ делает open source».
 
@@ -348,7 +348,7 @@ MetricsTree — бесплатный open-source калькулятор 69 SaaS-
 
 Здравствуйте!
 
-Запускаю MetricsTree на ProductHunt — бесплатный open-source калькулятор 69 продуктовых метрик с поддержкой русского и узбекского: https://metricstree.vercel.app/
+Запускаю MetricsTree на ProductHunt — бесплатный open-source калькулятор 69 продуктовых метрик с поддержкой русского и узбекского: https://metrics.rodion.uz/
 
 Был бы благодарен за анонс в канале в день launch (планирую запуск через ~10 дней). Готов прислать assets pack + точную дату.
 
@@ -404,7 +404,7 @@ MetricsTree — бесплатный open-source калькулятор 69 SaaS-
 
 Hi team,
 
-I'm Rodion Latypov, CEO of Boxette Uzbekistan. Recently launched **MetricsTree** — free open-source calculator for 69 SaaS metrics: https://metricstree.vercel.app/
+I'm Rodion Latypov, CEO of Boxette Uzbekistan. Recently launched **MetricsTree** — free open-source calculator for 69 SaaS metrics: https://metrics.rodion.uz/
 
 Interesting podcast guest because:
 1. Unusual location (Tashkent) building global open-source SaaS tool
@@ -426,7 +426,7 @@ Jason,
 
 Built **MetricsTree** — free open-source 69-metric SaaS calculator covering all your framework references (NRR, Burn Multiple, Quick Ratio, Rule of 40, T2D3, etc.).
 
-https://metricstree.vercel.app/
+https://metrics.rodion.uz/
 
 Would love to be a podcast guest discussing:
 - Open source as distribution channel for SaaS tools
@@ -465,14 +465,14 @@ Rodion
 
 Hi team,
 
-I built MetricsTree (https://metricstree.vercel.app/) — free open-source calc for 69 SaaS metrics with embed iframe support.
+I built MetricsTree (https://metrics.rodion.uz/) — free open-source calc for 69 SaaS metrics with embed iframe support.
 
 If you're publishing posts on growth/metrics on Telegram blog, you can embed live calculator widgets:
-`<iframe src="https://metricstree.vercel.app/mrr?embed=1" ...></iframe>`
+`<iframe src="https://metrics.rodion.uz/mrr?embed=1" ...></iframe>`
 
 Better than static formula tables — interactive proof.
 
-Embed-builder: https://metricstree.vercel.app/embed
+Embed-builder: https://metrics.rodion.uz/embed
 
 Rodion
 
@@ -484,11 +484,11 @@ Rodion
 
 Hi Atlas team,
 
-Built MetricsTree — free open-source 69-metric calculator with embed-iframe for blogs: https://metricstree.vercel.app/
+Built MetricsTree — free open-source 69-metric calculator with embed-iframe for blogs: https://metrics.rodion.uz/
 
 Could be useful for your Atlas Guides on metrics (LTV, CAC, MRR, churn) — embed interactive widget instead of static formula. Free, no signup, MIT.
 
-Live embed-builder: https://metricstree.vercel.app/embed
+Live embed-builder: https://metrics.rodion.uz/embed
 
 Rodion · CEO Boxette UZ
 
@@ -500,7 +500,7 @@ Rodion · CEO Boxette UZ
 
 Hi team,
 
-Built MetricsTree — calculator for 69 SaaS metrics that embeds natively in Notion via /embed block: https://metricstree.vercel.app/
+Built MetricsTree — calculator for 69 SaaS metrics that embeds natively in Notion via /embed block: https://metrics.rodion.uz/
 
 Already templated for use in:
 - SaaS investor template
@@ -520,11 +520,11 @@ Rodion
 
 Hi team,
 
-I built a free open-source CAC calculator that can be embedded in your blog posts: https://metricstree.vercel.app/cac
+I built a free open-source CAC calculator that can be embedded in your blog posts: https://metrics.rodion.uz/cac
 
-You can also embed: LTV ratio, MRR Growth, NRR, Quick Ratio (Mamoon Hamid), Magic Number, etc. Full builder: https://metricstree.vercel.app/embed
+You can also embed: LTV ratio, MRR Growth, NRR, Quick Ratio (Mamoon Hamid), Magic Number, etc. Full builder: https://metrics.rodion.uz/embed
 
-Positioned as «when ChartMogul is overkill» — pre-revenue, advisors, learning. Already wrote vs-page: https://metricstree.vercel.app/vs-chartmogul
+Positioned as «when ChartMogul is overkill» — pre-revenue, advisors, learning. Already wrote vs-page: https://metrics.rodion.uz/vs-chartmogul
 
 Open source MIT, no competing intent — just complementary.
 
@@ -537,10 +537,10 @@ Rodion
 
 Hi [Name],
 
-Loved your post on [specific metric / topic]. Built a free open-source calculator that embeds directly in Substack posts: https://metricstree.vercel.app/embed
+Loved your post on [specific metric / topic]. Built a free open-source calculator that embeds directly in Substack posts: https://metrics.rodion.uz/embed
 
 For your next post on [X metric], could replace static formula with live widget:
-`<iframe src="https://metricstree.vercel.app/[metric]?embed=1" width="100%" height="600"></iframe>`
+`<iframe src="https://metrics.rodion.uz/[metric]?embed=1" width="100%" height="600"></iframe>`
 
 Open source MIT, no tracking. Just helpful.
 

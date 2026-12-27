@@ -17,7 +17,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]):/, '$1:'));
-const SITE = 'https://metricstree.vercel.app';
+const SITE = 'https://metrics.rodion.uz';
 
 const TOP_URLS = [
   '/',
@@ -48,7 +48,7 @@ async function main() {
   if (domain) {
     console.log('\n📊 Domain-level check (approximate)');
     console.log('  To get accurate count, manually run in Google:');
-    console.log(`    site:metricstree.vercel.app`);
+    console.log(`    site:metrics.rodion.uz`);
     console.log('  Or in Search Console → Coverage report');
     console.log('');
     return;

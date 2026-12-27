@@ -12,7 +12,7 @@
 
 1. **Sitemap не отправлен** — у тебя есть `sitemap.xml` с 80+ URLs, но Google его не видел
 2. **Домен `*.vercel.app`** — субдомен Vercel, у которого Domain Authority (DA) ~28, и **DA подсайтов наследуется частично**. Сайты на vercel.app/netlify.app/herokuapp ранжируются хуже на 30-50% чем на custom domains.
-3. **Нулевые backlinks** — никто не ссылается на metricstree.vercel.app из других сайтов. Без ссылок Google не считает страницу авторитетной.
+3. **Нулевые backlinks** — никто не ссылается на metrics.rodion.uz из других сайтов. Без ссылок Google не считает страницу авторитетной.
 4. **Нулевой traffic** = нулевые engagement-сигналы (CTR, dwell time) → нет данных для ранжирования
 5. **Контент свежий** — Google «выдерживает» новые домены 3-6 месяцев (sandbox effect)
 
@@ -97,9 +97,9 @@
 
 #### 1. Google Search Console (5 мин)
 - Открой **https://search.google.com/search-console**
-- «Add Property» → **URL prefix** → введи `https://metricstree.vercel.app/`
+- «Add Property» → **URL prefix** → введи `https://metrics.rodion.uz/`
 - Верификация через DNS (TXT-запись в Vercel) ИЛИ через HTML-meta-tag — попроси, добавлю tag в `<head>`
-- После верификации: **Sitemaps** → отправь `https://metricstree.vercel.app/sitemap.xml`
+- После верификации: **Sitemaps** → отправь `https://metrics.rodion.uz/sitemap.xml`
 - **Request indexing** для главных страниц вручную: `/`, `/ltv`, `/cac`, `/mrr`, `/burnMultiple`, `/ruleOf40`, `/runway`, `/nrr`, `/churn`, `/nps`
 
 #### 2. Bing Webmaster Tools (5 мин)
@@ -183,7 +183,7 @@
 
 #### КРИТИЧНО: Купить custom domain
 
-`metricstree.vercel.app` → `metrictree.com` / `.io` / `.dev`
+`metrics.rodion.uz` → `metrictree.com` / `.io` / `.dev`
 
 **Почему критично:**
 - DA с `vercel.app` не передаётся полностью → теряешь 30-50% потенциала ранжирования

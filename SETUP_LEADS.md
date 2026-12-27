@@ -39,7 +39,7 @@
 7. Domain: оставь "All Domains"
 8. **Скопируй ключ** (`re_xxxxxxx`) — это `RESEND_API_KEY`. Он показывается ОДИН раз!
 
-> Опционально: позже верифицируешь свой домен `metricstree.vercel.app` и сможешь отправлять с `noreply@metricstree.vercel.app`. Сейчас работает sandbox.
+> Опционально: позже верифицируешь свой домен `metrics.rodion.uz` и сможешь отправлять с `noreply@metrics.rodion.uz`. Сейчас работает sandbox.
 
 ---
 
@@ -75,7 +75,7 @@
 
 ## Шаг 4 — Проверь что работает
 
-1. Открой https://metricstree.vercel.app/ → меню (⋯) → "Тарифы" → "Получить -50% при запуске" → введи свой email → "Подписаться"
+1. Открой https://metrics.rodion.uz/ → меню (⋯) → "Тарифы" → "Получить -50% при запуске" → введи свой email → "Подписаться"
 2. Через 1-2 секунды должно прилететь:
    - **Telegram**: сообщение в чате с твоим ботом «🎯 MetricsTree lead — pro-waitlist · email: rodion.121093@gmail.com · tier: pro»
    - **Email** на rodion.121093@gmail.com с темой «🎯 MetricsTree lead — PRO waitlist — rodion.121093@gmail.com»
@@ -92,7 +92,7 @@
 
 ## Шаг 5 — (Опционально) /admin dashboard + Vercel KV
 
-Хочешь видеть все лиды в одном месте на metricstree.vercel.app/admin? 2 минуты:
+Хочешь видеть все лиды в одном месте на metrics.rodion.uz/admin? 2 минуты:
 
 ### 5a. Включи Vercel KV
 1. **Vercel dashboard** → Storage → **Create Database** → **KV** (Redis-compatible)
@@ -114,7 +114,7 @@ ADMIN_SECRET = <твой 24+ char случайный токен>
 Vercel → Deployments → ⋯ → Redeploy
 
 ### 5d. Открой
-**https://metricstree.vercel.app/admin?secret=&lt;твой_токен&gt;**
+**https://metrics.rodion.uz/admin?secret=&lt;твой_токен&gt;**
 
 Дашборд:
 - Все leads с фильтрами (по tier, source, search)
@@ -154,7 +154,7 @@ Vercel → Deployments → ⋯ → Redeploy
 | Не хочешь Resend | Не добавляй `RESEND_*` env vars — будет работать только Telegram. |
 | Не хочешь Telegram | Не добавляй `TELEGRAM_*` env vars — будет работать только Resend. |
 | Хочешь обе + backup в SQL | Добавь Vercel KV (Storage → KV → Create database → Connect to Project). Потребует +20 строк в `api/lead.js` — попроси, добавлю. |
-| Лимит Resend (3000/мес) подойдёт к концу | Верифицируй домен → переключи `RESEND_FROM_EMAIL` на `noreply@metricstree.vercel.app` → бесплатный лимит вырастет до 100/день навсегда + 3000/мес. |
+| Лимит Resend (3000/мес) подойдёт к концу | Верифицируй домен → переключи `RESEND_FROM_EMAIL` на `noreply@metrics.rodion.uz` → бесплатный лимит вырастет до 100/день навсегда + 3000/мес. |
 
 ---
 
@@ -167,7 +167,7 @@ Vercel → Deployments → ⋯ → Redeploy
 💎 Tier: pro
 👤 Role: Founder / CEO
 
-🌐 https://metricstree.vercel.app/?test=waitlist
+🌐 https://metrics.rodion.uz/?test=waitlist
 🕒 2026-05-17T19:42:01.123Z
 ```
 

@@ -10,7 +10,7 @@ import vm from 'node:vm';
 import { execFileSync } from 'node:child_process';
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]):/, '$1:'));
-const SITE = 'https://metricstree.vercel.app';
+const SITE = 'https://metrics.rodion.uz';
 const LANGS = ['ru', 'en', 'uz'];
 
 // ── Deterministic "last modified" dates ─────────────────────────────────────
@@ -987,7 +987,7 @@ ${rows}
     </tbody>
   </table>
   <footer>
-    Источник: <a href="${SITE}/">metricstree.vercel.app</a> — бесплатный калькулятор ${count} продуктовых метрик
+    Источник: <a href="${SITE}/">metrics.rodion.uz</a> — бесплатный калькулятор ${count} продуктовых метрик
     с формулами, порогами и интерпретацией. RU / EN / UZ. © Родион Латыпов.
   </footer>
 </body>
@@ -1019,7 +1019,7 @@ function assertExtractionWorks(dataSrc) {
 // robots.txt already opts every AI crawler in; this gives them a clean, citable index of
 // all metrics with formula + benchmark instead of scraping 69 JS-rendered pages.
 // Everything comes from META + metricsData, so it can't drift. Deterministic: no dates.
-const SITE_URL = 'https://metricstree.vercel.app';
+const SITE_URL = 'https://metrics.rodion.uz';
 const SECTION_ORDER = ['b2c', 'b2b', 'sales', 'finance', 'growth', 'qa', 'support'];
 function sectionOfMetric(dataSrc) {
   const start = dataSrc.indexOf('const metricsData = {');

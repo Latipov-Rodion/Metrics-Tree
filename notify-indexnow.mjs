@@ -18,9 +18,9 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]):/, '$1:'));
-const SITE = 'https://metricstree.vercel.app';
+const SITE = 'https://metrics.rodion.uz';
 const KEY = 'adc339db06f9cdc739be3ab61241c033';
-// The key file must be reachable at https://metricstree.vercel.app/<KEY>.txt — already created.
+// The key file must be reachable at https://metrics.rodion.uz/<KEY>.txt — already created.
 const KEY_LOCATION = `${SITE}/${KEY}.txt`;
 
 function loadSitemapUrls() {
@@ -52,7 +52,7 @@ function changedSince(rev) {
 
 async function submitToEngine(engineUrl, urls) {
   const body = {
-    host: 'metricstree.vercel.app',
+    host: 'metrics.rodion.uz',
     key: KEY,
     keyLocation: KEY_LOCATION,
     urlList: urls,

@@ -1,6 +1,6 @@
 # MetricsTree — Калькулятор продуктовых метрик
 
-[![Live](https://img.shields.io/badge/live-metricstree.vercel.app-2A6DF4)](https://metricstree.vercel.app/)
+[![Live](https://img.shields.io/badge/live-metrics.rodion.uz-2A6DF4)](https://metrics.rodion.uz/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![No build step](https://img.shields.io/badge/build-no%20framework-success)
 ![Metrics](https://img.shields.io/badge/metrics-69-2A6DF4)
@@ -8,7 +8,7 @@
 
 Бесплатный онлайн-калькулятор **69 продуктовых метрик** с формулами, отраслевыми порогами и интерпретацией. Для продакт-менеджеров, маркетологов, аналитиков и фаундеров.
 
-🔗 **Live:** https://metricstree.vercel.app/
+🔗 **Live:** https://metrics.rodion.uz/
 
 ## Что внутри
 
@@ -91,7 +91,7 @@ node build.mjs
 
 ## Деплой
 
-Уже настроен **Vercel** для домена [metricstree.vercel.app](https://metricstree.vercel.app/).
+Уже настроен **Vercel** для домена [metrics.rodion.uz](https://metrics.rodion.uz/).
 
 ```bash
 npm i -g vercel
@@ -119,14 +119,14 @@ vercel deploy --prod
 
 **Чистый формат:**
 ```
-https://metricstree.vercel.app/ltv?aov=2500&freq=4&life=3
-https://metricstree.vercel.app/en/burnMultiple?burn=500000&newArr=600000
-https://metricstree.vercel.app/uz/runway?cash=5000000&burn=300000
+https://metrics.rodion.uz/ltv?aov=2500&freq=4&life=3
+https://metrics.rodion.uz/en/burnMultiple?burn=500000&newArr=600000
+https://metrics.rodion.uz/uz/runway?cash=5000000&burn=300000
 ```
 
 **Обратно совместимый:**
 ```
-https://metricstree.vercel.app/?s=b2c&m=ltv&aov=2500&freq=4&life=3
+https://metrics.rodion.uz/?s=b2c&m=ltv&aov=2500&freq=4&life=3
 ```
 
 Параметры — значения полей по `inp.key` метрики. Кнопка «Поделиться» в шапке копирует чистый URL; X/LinkedIn кнопки в карточке открывают share-intent с готовым твитом.
@@ -135,7 +135,7 @@ https://metricstree.vercel.app/?s=b2c&m=ltv&aov=2500&freq=4&life=3
 
 Добавь `?embed=1` к URL — получишь чистый виджет без шапки/футера, идеально для iframe в Notion / Substack / блогах:
 ```html
-<iframe src="https://metricstree.vercel.app/ltv?embed=1" width="600" height="700" frameborder="0"></iframe>
+<iframe src="https://metrics.rodion.uz/ltv?embed=1" width="600" height="700" frameborder="0"></iframe>
 ```
 
 Меню → «Скопировать embed-код» делает это за тебя.

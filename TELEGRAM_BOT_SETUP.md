@@ -13,7 +13,7 @@ The bot is a quick-reference companion to the web calculator. Send it a metric c
 5. BotFather returns a token like `8123456789:AAEexxxxxxxxxxxxx`. Copy it.
 
 Optional polish via @BotFather:
-- `/setdescription` — "Quick calculator for 9 product metrics. Full version: metricstree.vercel.app"
+- `/setdescription` — "Quick calculator for 9 product metrics. Full version: metrics.rodion.uz"
 - `/setabouttext` — "Free SaaS / B2C metrics calculator. LTV, CAC, MRR, NRR, NPS, Runway, Burn Multiple, Rule of 40."
 - `/setcommands` — paste:
   ```

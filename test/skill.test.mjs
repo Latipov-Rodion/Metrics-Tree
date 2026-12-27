@@ -94,7 +94,7 @@ test('review() gives the example numbers from the page', () => {
   assert.equal(out.ok, true);
   assert.deepEqual(out.result, { margin: 35, life: 20, ltv: 700, cac: 250, ratio: 2.8, payback: 7.14 });
   assert.equal(out.max_cac_for_12m_payback, 420);
-  assert.equal(out.url, 'https://metricstree.vercel.app/unit?arpu=50&gm=70&churn=5&sm=10000&newc=40');
+  assert.equal(out.url, 'https://metrics.rodion.uz/unit?arpu=50&gm=70&churn=5&sm=10000&newc=40');
   assert.equal(out.scenarios.length, 5);
   assert.equal(scenarios({ ...CASES[0], gm: 96 }).length, 4);
 });
@@ -137,7 +137,7 @@ test('SKILL.md has valid frontmatter and states the same thresholds', () => {
     assert.ok(md.includes(s), `SKILL.md lost threshold "${s}"`);
   }
   for (const u of md.matchAll(/https?:\/\/[^\s)`…]+/g)) {
-    assert.ok(u[0].startsWith('https://metricstree.vercel.app'), `external link in SKILL.md: ${u[0]}`);
+    assert.ok(u[0].startsWith('https://metrics.rodion.uz'), `external link in SKILL.md: ${u[0]}`);
   }
 });
 

@@ -16,7 +16,7 @@
 
 Десятки калькуляторов знают по 5 формул. Никто не знает все 69. 🧵
 
-2/ Поэтому построил **MetricsTree** — бесплатный open-source калькулятор 69 продуктовых метрик: https://metricstree.vercel.app/
+2/ Поэтому построил **MetricsTree** — бесплатный open-source калькулятор 69 продуктовых метрик: https://metrics.rodion.uz/
 
 Killer features:
 🎯 Goal mode — обратный расчёт
@@ -94,9 +94,9 @@ Magic Number оптимизирует часть, Burn Multiple — целое.
 4. Churn reduction (onboarding, annual prepay)
 
 6/ Считай свой Burn Multiple за 30 сек:
-https://metricstree.vercel.app/burnMultiple
+https://metrics.rodion.uz/burnMultiple
 
-Deep post с примерами: https://metricstree.vercel.app/blog/burn-multiple-saas-2026
+Deep post с примерами: https://metrics.rodion.uz/blog/burn-multiple-saas-2026
 
 Открытый Sacks-frame для всех 🙏
 
@@ -140,10 +140,10 @@ VC сейчас смотрят CAC Payback ПЕРВЫМ.
 Если только одна — есть проблема, чинить её = priority.
 
 7/ Считай оба + Goal mode (reverse-calc):
-https://metricstree.vercel.app/ltv_cac
-https://metricstree.vercel.app/cacPayback
+https://metrics.rodion.uz/ltv_cac
+https://metrics.rodion.uz/cacPayback
 
-Deep post: https://metricstree.vercel.app/blog/ltv-cac-unit-economics
+Deep post: https://metrics.rodion.uz/blog/ltv-cac-unit-economics
 
 ---
 
@@ -186,9 +186,9 @@ Figma '17-18: $1M→$4M за 12 мес (~12% MoM)
 Это outliers. Healthy = 10-15% MoM post-PMF.
 
 6/ Считай свой:
-https://metricstree.vercel.app/mrrGrowthRate
+https://metrics.rodion.uz/mrrGrowthRate
 
-Deep: https://metricstree.vercel.app/blog/mrr-growth-rate-yc
+Deep: https://metrics.rodion.uz/blog/mrr-growth-rate-yc
 
 ---
 
@@ -228,9 +228,9 @@ SaaS fundraise = 3-6 мес процесс.
 Top-tier SaaS намеренно sizing раунды к 18-24 мес.
 
 6/ Считай runway сегодня:
-https://metricstree.vercel.app/runway
+https://metrics.rodion.uz/runway
 
-Deep guide: https://metricstree.vercel.app/blog/runway-when-fundraise
+Deep guide: https://metrics.rodion.uz/blog/runway-when-fundraise
 
 ---
 
@@ -246,7 +246,7 @@ Deep guide: https://metricstree.vercel.app/blog/runway-when-fundraise
 
 Десятки калькуляторов знают по 5 формул. Никто не знает все 69.
 
-Поэтому собрал **MetricsTree** — open-source калькулятор 69 продуктовых метрик: https://metricstree.vercel.app/
+Поэтому собрал **MetricsTree** — open-source калькулятор 69 продуктовых метрик: https://metrics.rodion.uz/
 
 🎯 Goal mode (обратный расчёт): «хочу LTV:CAC = 3, какой max CAC?»
 💡 What-if слайдеры — drag input → live-пересчёт
@@ -263,7 +263,7 @@ Deep guide: https://metricstree.vercel.app/blog/runway-when-fundraise
 
 Сделал для себя — делюсь чтобы помочь.
 
-Lemme know what's missing: https://metricstree.vercel.app/
+Lemme know what's missing: https://metrics.rodion.uz/
 
 ---
 
@@ -274,7 +274,7 @@ For 3 years I've been Googling the same product metric formulas every single wee
 - What's the Burn Multiple threshold (David Sacks)?
 - LTV:CAC for early-stage SaaS?
 
-Got tired of it. Built **MetricsTree** — free open-source calculator for 69 product metrics: https://metricstree.vercel.app/
+Got tired of it. Built **MetricsTree** — free open-source calculator for 69 product metrics: https://metrics.rodion.uz/
 
 What's different:
 ✓ 69 metrics in one place (vs Profitwell's 6 free)
@@ -292,7 +292,7 @@ Already shipped 14 deep blog posts on top metrics — Burn Multiple, Rule of 40,
 
 Would love feedback. What metric am I missing?
 
-🌐 https://metricstree.vercel.app/
+🌐 https://metrics.rodion.uz/
 
 ---
 
@@ -324,9 +324,9 @@ Top public SaaS — Snowflake, Datadog держат 0.5-1.2×.
 3. R&D эффективность — senior-heavy, AI tooling
 4. Churn reduction — annual prepay, customer success
 
-Считай свой за 30 сек: https://metricstree.vercel.app/burnMultiple
+Считай свой за 30 сек: https://metrics.rodion.uz/burnMultiple
 
-Deep post (1500 слов): https://metricstree.vercel.app/blog/burn-multiple-saas-2026
+Deep post (1500 слов): https://metrics.rodion.uz/blog/burn-multiple-saas-2026
 
 #SaaS #Founders #Метрики #UnitEconomics
 
@@ -360,9 +360,9 @@ This is the holy grail of SaaS. Achieve it → multiples × 2-3.
 2. Tiered features with natural upgrade path (HubSpot: Starter → Pro → Enterprise)
 3. Cross-sell additional products (Datadog: Infrastructure → APM → Logs → Security)
 
-Calculate yours: https://metricstree.vercel.app/nrr
+Calculate yours: https://metrics.rodion.uz/nrr
 
-Deep dive: https://metricstree.vercel.app/blog/nrr-vs-grr
+Deep dive: https://metrics.rodion.uz/blog/nrr-vs-grr
 
 #SaaS #ProductManagement #Metrics
 
@@ -372,7 +372,7 @@ Deep dive: https://metricstree.vercel.app/blog/nrr-vs-grr
 
 Заметил тренд: блогеры всё чаще используют интерактивные виджеты вместо статических таблиц с формулами в постах про unit-экономику.
 
-Поэтому добавил в MetricsTree **Embed Builder** (https://metricstree.vercel.app/embed):
+Поэтому добавил в MetricsTree **Embed Builder** (https://metrics.rodion.uz/embed):
 
 Выбираешь:
 - Метрику (любая из 69)
@@ -383,7 +383,7 @@ Deep dive: https://metricstree.vercel.app/blog/nrr-vs-grr
 
 → получаешь готовый iframe-код:
 
-`<iframe src="https://metricstree.vercel.app/burnMultiple?embed=1" width="100%" height="700"></iframe>`
+`<iframe src="https://metrics.rodion.uz/burnMultiple?embed=1" width="100%" height="700"></iframe>`
 
 Работает в Notion, Substack, Medium, WordPress, Ghost, Webflow, любом HTML.
 
@@ -393,7 +393,7 @@ Deep dive: https://metricstree.vercel.app/blog/nrr-vs-grr
 
 Если ведёшь блог про SaaS / unit-экономику / финансы — попробуй embed одного из калькуляторов в следующий пост. Linkback на metricstree приветствуется, но не требуется.
 
-Builder: https://metricstree.vercel.app/embed
+Builder: https://metrics.rodion.uz/embed
 
 ---
 
@@ -401,7 +401,7 @@ Builder: https://metricstree.vercel.app/embed
 
 **Title:** Show HN: MetricsTree – Open-source calculator for 69 product metrics
 
-**URL:** https://metricstree.vercel.app/
+**URL:** https://metrics.rodion.uz/
 
 **Text:**
 Hi HN,
@@ -437,7 +437,7 @@ Happy to answer questions.
 
 **Title:** I built a free open-source calculator for 69 SaaS metrics — would love your feedback
 
-After 3 years of Googling the same formulas every week (Burn Multiple, Quick Ratio, Rule of 40, etc.), I built MetricsTree: https://metricstree.vercel.app/
+After 3 years of Googling the same formulas every week (Burn Multiple, Quick Ratio, Rule of 40, etc.), I built MetricsTree: https://metrics.rodion.uz/
 
 What's there:
 - 69 metrics including all the SaaS classics (LTV, CAC, MRR, NRR, GRR, Churn, Burn Multiple, Magic Number, Quick Ratio, Rule of 40)
@@ -449,7 +449,7 @@ What's there:
 
 Not selling anything — just helpful. Tell me what's missing or wrong.
 
-Calc: https://metricstree.vercel.app/
+Calc: https://metrics.rodion.uz/
 GitHub: https://github.com/Latipov-Rodion/Metrics-Tree
 
 ---
@@ -458,7 +458,7 @@ GitHub: https://github.com/Latipov-Rodion/Metrics-Tree
 
 **Title:** [Tool] Free calculator for 69 product metrics — instant benchmark, no signup
 
-PMs spend too much time looking up formulas. Built this to fix it: https://metricstree.vercel.app/
+PMs spend too much time looking up formulas. Built this to fix it: https://metrics.rodion.uz/
 
 - 69 metrics in 7 sections (B2C, B2B SaaS, AARRR, Growth, Finance, QA, Support)
 - Each shows: formula + your result + industry benchmark + plain-English interpretation
@@ -477,7 +477,7 @@ What's missing for your workflow?
 
 For founders pre-revenue or who just want quick calculations without setting up dashboards:
 
-MetricsTree (https://metricstree.vercel.app/) — 69 product metrics, Goal mode, What-If sliders, Forecast charts, embed for blogs.
+MetricsTree (https://metrics.rodion.uz/) — 69 product metrics, Goal mode, What-If sliders, Forecast charts, embed for blogs.
 
 Cited benchmarks (OpenView, Bessemer, Sacks, Hamid).
 
@@ -508,13 +508,13 @@ Feedback welcome, especially on what metrics are missing for your stage.
 
 Open source MIT.
 
-→ metricstree.vercel.app
+→ metrics.rodion.uz
 
 ### Анонс в канал «SaaSный мир»:
 
 Запустилась бесплатная альтернатива Profitwell / Baremetrics / Causal — для тех, у кого ещё нет Stripe-данных для дашбордов, но нужны точные SaaS-расчёты:
 
-**MetricsTree** — 69 метрик, Goal mode, embed для блогов: metricstree.vercel.app
+**MetricsTree** — 69 метрик, Goal mode, embed для блогов: metrics.rodion.uz
 
 14 deep блог-постов по топ-метрикам уже там. Free, MIT.
 
@@ -524,7 +524,7 @@ Open source MIT.
 
 Open-source калькулятор 69 продуктовых метрик с поддержкой русского + узбекского. Уникальное позиционирование — первый CIS-локализованный SaaS-инструмент в категории.
 
-→ metricstree.vercel.app
+→ metrics.rodion.uz
 
 Поддержка upvote'ом в день запуска приветствуется 🙏
 

@@ -23,7 +23,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]):/, '$1:'));
-const SITE = 'https://metricstree.vercel.app';
+const SITE = 'https://metrics.rodion.uz';
 const SRC_DIR = path.join(ROOT, 'blog-src');
 const OUT_DIR = path.join(ROOT, 'blog');
 

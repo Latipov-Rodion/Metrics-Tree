@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Расчёт юнит-экономики по 6 цифрам за месяц. Те же формулы и пороги, что на
-// https://metricstree.vercel.app/unit (тест test/skill.test.mjs сверяет их со страницей).
+// https://metrics.rodion.uz/unit (тест test/skill.test.mjs сверяет их со страницей).
 //
 //   node unit.mjs --arpu 50 --gm 70 --churn 5 --sm 10000 --newc 40 --fixed 15000
 //
@@ -11,7 +11,7 @@
 
 export const FIELDS = ['arpu', 'gm', 'churn', 'sm', 'newc'];
 export const OPTIONAL = 'fixed';   // постоянные расходы в месяц
-export const SITE = 'https://metricstree.vercel.app';
+export const SITE = 'https://metrics.rodion.uz';
 
 export function num(v) {
   if (v === null || v === undefined) return NaN;
