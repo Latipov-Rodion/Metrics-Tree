@@ -154,7 +154,7 @@ const TERMS = [
   { term: 'AARRR', short: 'Pirate Metrics: Acquisition, Activation, Retention, Referral, Revenue (Dave McClure).', category: 'product' },
   { term: 'Aha Moment', short: 'Point when user realizes the product\'s value.', category: 'product' },
   { term: 'Behavioral Cohort', short: 'Users grouped by actions (vs demographic cohort).', category: 'product' },
-  { term: 'Bug Rate', short: 'Defects per KLOC or per sprint.', category: 'product', related_metric: 'bugRate' },
+  { term: 'Bug Rate', short: 'Defects per KLOC or per sprint.', category: 'product', related_metric: 'defectDensity' },
   { term: 'Defect Density', short: 'Bugs / KLOC.', category: 'product', related_metric: 'defectDensity' },
   { term: 'Feature Flag', short: 'Toggle to enable/disable features per user (gradual rollout, A/B test).', category: 'product' },
   { term: 'First Contact Resolution (FCR)', short: '% tickets resolved on first interaction.', category: 'product', related_metric: 'fcr' },

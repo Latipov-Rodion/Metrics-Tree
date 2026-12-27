@@ -2,6 +2,14 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": false,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/bugRate", "destination": "/defectDensity", "permanent": true },
+    { "source": "/bugRate.html", "destination": "/defectDensity", "permanent": true },
+    { "source": "/en/bugRate", "destination": "/en/defectDensity", "permanent": true },
+    { "source": "/en/bugRate.html", "destination": "/en/defectDensity", "permanent": true },
+    { "source": "/uz/bugRate", "destination": "/uz/defectDensity", "permanent": true },
+    { "source": "/uz/bugRate.html", "destination": "/uz/defectDensity", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/en", "destination": "/en/index.html" },
     { "source": "/uz", "destination": "/uz/index.html" },
@@ -165,7 +173,6 @@
     { "source": "/cpc", "destination": "/cpc.html" },
     { "source": "/ctr", "destination": "/ctr.html" },
     { "source": "/bounceRate", "destination": "/bounceRate.html" },
-    { "source": "/bugRate", "destination": "/bugRate.html" },
     { "source": "/testCoverage", "destination": "/testCoverage.html" },
     { "source": "/defectDensity", "destination": "/defectDensity.html" },
     { "source": "/csat", "destination": "/csat.html" },
@@ -255,7 +262,6 @@
     { "source": "/en/retention_aarrr", "destination": "/en/retention_aarrr.html" },
     { "source": "/en/referral", "destination": "/en/referral.html" },
     { "source": "/en/revenue", "destination": "/en/revenue.html" },
-    { "source": "/en/bugRate", "destination": "/en/bugRate.html" },
     { "source": "/en/testCoverage", "destination": "/en/testCoverage.html" },
     { "source": "/en/defectDensity", "destination": "/en/defectDensity.html" },
     { "source": "/en/tree", "destination": "/tree.html" },
@@ -326,7 +332,6 @@
     { "source": "/uz/retention_aarrr", "destination": "/uz/retention_aarrr.html" },
     { "source": "/uz/referral", "destination": "/uz/referral.html" },
     { "source": "/uz/revenue", "destination": "/uz/revenue.html" },
-    { "source": "/uz/bugRate", "destination": "/uz/bugRate.html" },
     { "source": "/uz/testCoverage", "destination": "/uz/testCoverage.html" },
     { "source": "/uz/defectDensity", "destination": "/uz/defectDensity.html" },
     { "source": "/uz/tree", "destination": "/tree.html" }

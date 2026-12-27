@@ -1,6 +1,6 @@
 # MetricsTree — полный справочник метрик
 
-> 70 продуктовых, SaaS и финансовых метрик: формула, определение, отраслевая норма и ответы на частые вопросы. Источник: https://metricstree.vercel.app (калькулятор на каждой странице). Краткий индекс: https://metricstree.vercel.app/llms.txt.
+> 69 продуктовых, SaaS и финансовых метрик: формула, определение, отраслевая норма и ответы на частые вопросы. Источник: https://metricstree.vercel.app (калькулятор на каждой странице). Краткий индекс: https://metricstree.vercel.app/llms.txt.
 
 ## Раздел: B2C
 
@@ -936,19 +936,6 @@ CTOR (Click-To-Open Rate) = (Уникальные клики / Уникальн�
 
 ## Раздел: QA
 
-### Bug Rate
-
-- Калькулятор: https://metricstree.vercel.app/bugRate (EN: https://metricstree.vercel.app/en/bugRate, UZ: https://metricstree.vercel.app/uz/bugRate)
-- Формула: Количество багов / Размер (KLOC или спринт)
-- Formula (EN): Bugs / Size (KLOC or sprint)
-- Определение: Частота обнаружения дефектов. Можно считать на 1000 строк кода или на спринт.
-- Definition (EN): Defect detection rate. Can be per 1000 lines of code or per sprint.
-- Норма: Плохо: >5, Средне: 1–5, Хорошо: <1
-- Связанные метрики: Test Coverage (Coverage снижает Bug Rate); Defect Density (Defect Density — схожая метрика)
-
-**Что такое Bug Rate?**
-Bug Rate — плотность дефектов на 1000 строк кода или на спринт. Норма <2/KLOC, хорошо <1/KLOC.
-
 ### Test Coverage
 
 - Калькулятор: https://metricstree.vercel.app/testCoverage (EN: https://metricstree.vercel.app/en/testCoverage, UZ: https://metricstree.vercel.app/uz/testCoverage)
@@ -957,7 +944,7 @@ Bug Rate — плотность дефектов на 1000 строк кода �
 - Определение: Доля требований или строк кода, покрытых автотестами.
 - Definition (EN): Share of requirements or code lines covered by automated tests.
 - Норма: Плохо: <50%, Средне: 50–80%, Хорошо: >80%
-- Связанные метрики: Bug Rate (Coverage снижает Bug Rate); Defect Density (Coverage снижает дефекты)
+- Связанные метрики: Defect Density (Coverage снижает дефекты)
 
 **Что такое Test Coverage?**
 Test Coverage — доля кода или требований, покрытых автотестами. SaaS норма >85%, mobile >75%.
@@ -970,7 +957,7 @@ Test Coverage — доля кода или требований, покрыты�
 - Определение: Плотность дефектов на тысячу строк кода.
 - Definition (EN): Density of defects per thousand lines of code.
 - Норма: Плохо: >5, Средне: 1–5, Хорошо: <1
-- Связанные метрики: Test Coverage (Coverage снижает дефекты); Bug Rate (Bug Rate — схожая метрика)
+- Связанные метрики: Test Coverage (Coverage снижает дефекты)
 
 **Что такое Defect Density?**
 Defect Density — плотность дефектов на 1000 строк кода. Норма <2, хорошо <1.
