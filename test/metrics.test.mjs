@@ -6,7 +6,7 @@
 // evaluate them in a vm sandbox together with the top-level i18n dictionaries
 // (I18N_INSIGHTS / I18N_THRESH / I18N_GOAL). No DOM is needed.
 //
-// What is guarded, for all 70 metrics:
+// What is guarded, for all 69 metrics:
 //   1. calculate(): empty / non-numeric input → null; valid input → a finite
 //      number (or numeric string); never NaN, never ±Infinity except where
 //      Infinity is a documented result (runway, quickRatio) handled by callers.
@@ -85,9 +85,9 @@ function randomValid(inp) {
 }
 
 // ----------------------------------------------------------- 0. inventory ----
-test('app.js exposes 70 metrics with unique ids and the full shape', () => {
-  assert.equal(METRICS.length, 70);
-  assert.equal(new Set(METRICS.map(m => m.id)).size, 70);
+test('app.js exposes 69 metrics with unique ids and the full shape', () => {
+  assert.equal(METRICS.length, 69);
+  assert.equal(new Set(METRICS.map(m => m.id)).size, 69);
   for (const m of METRICS) {
     for (const f of ['id', 'name', 'formula', 'description', 'threshold']) assert.equal(typeof m[f], 'string', `${m.id}.${f}`);
     assert.equal(typeof m.calculate, 'function', `${m.id}.calculate`);
@@ -187,7 +187,7 @@ const KNOWN = {
   mer: [{ totalRevenue: 300, totalSpend: 100 }, 3], cpa: [{ spend: 80, actions: 4 }, 20],
   cpl: [{ spend: 120, leads: 6 }, 20], cpi: [{ spend: 150, installs: 75 }, 2],
   openRate: [{ opens: 21, delivered: 100 }, 21], ctor: [{ clicks: 9, opens: 42 }, 21.4],
-  bugRate: [{ bugs: 27, size: 15 }, 1.8], testCoverage: [{ covered: 85, total: 100 }, 85],
+  testCoverage: [{ covered: 85, total: 100 }, 85],
   defectDensity: [{ defects: 42, kloc: 20 }, 2.1], csat: [{ pos: 320, total: 400 }, 80],
   nps: [{ promoters: 120, detractors: 30, total: 200 }, 45], fcr: [{ resolved: 156, total: 200 }, 78],
   sla: [{ met: 180, total: 200 }, 90], ces: [{ sumScores: 780, responses: 130 }, 6],

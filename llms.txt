@@ -1,6 +1,6 @@
 # MetricsTree
 
-> Бесплатный онлайн-калькулятор 70 продуктовых метрик (LTV, CAC, MRR, ARR, Churn, NRR, Runway, NPS и др.) с формулами, отраслевыми бенчмарками (SaaS, e-commerce, mobile, media) и интерпретацией результата. Интерфейс на русском (по умолчанию), английском (/en/) и узбекском (/uz/). Без регистрации.
+> Бесплатный онлайн-калькулятор 69 продуктовых метрик (LTV, CAC, MRR, ARR, Churn, NRR, Runway, NPS и др.) с формулами, отраслевыми бенчмарками (SaaS, e-commerce, mobile, media) и интерпретацией результата. Интерфейс на русском (по умолчанию), английском (/en/) и узбекском (/uz/). Без регистрации.
 
 Free calculator for product, SaaS and unit-economics metrics with formulas and industry benchmarks. Share links prefill inputs, e.g. https://metricstree.vercel.app/ltv?aov=2500&freq=4&life=3. A free JSON API needs no key: GET https://metricstree.vercel.app/api/calc?metric=ltv&aov=2500&freq=4&life=3.
 
@@ -82,7 +82,6 @@ Free calculator for product, SaaS and unit-economics metrics with formulas and i
 
 ## Качество (QA)
 
-- [Bug Rate](https://metricstree.vercel.app/bugRate): Количество багов / Размер (KLOC или спринт). Норма: Плохо: >5, Средне: 1–5, Хорошо: <1. EN: Bugs / Size (KLOC or sprint) — https://metricstree.vercel.app/en/bugRate
 - [Test Coverage](https://metricstree.vercel.app/testCoverage): (Покрытые требования / Всего требований) × 100%. Норма: Плохо: <50%, Средне: 50–80%, Хорошо: >80%. EN: (Covered requirements / Total) × 100% — https://metricstree.vercel.app/en/testCoverage
 - [Defect Density](https://metricstree.vercel.app/defectDensity): Количество дефектов / KLOC. Норма: Плохо: >5, Средне: 1–5, Хорошо: <1. EN: Defects / KLOC — https://metricstree.vercel.app/en/defectDensity
 

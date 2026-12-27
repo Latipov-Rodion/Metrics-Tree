@@ -33,7 +33,7 @@
   - email хранится в `localStorage.mt_pdf_report_v1` (общий для обоих входов), повторно не спрашивается. Отчёт открывается, даже если `/api/lead` не ответил. Привязка обработчиков модалки — в `bindLateModalLinks()` (разметка модалок стоит после `<script src="/app.js">`).
   - старый `/report` (через `/api/calc`, 22 метрики) оставлен как есть.
 
-- **70 продуктовых метрик** (8 разделов; 70-я — ROMI, 14.12.2026), трёхъязычный UI: RU (дефолт) / EN / UZ.
+- **69 продуктовых метрик** (8 разделов), трёхъязычный UI: RU (дефолт) / EN / UZ. История: 14.12.2026 добавлен ROMI (стало 70), 27.12.2026 по слову владельца убран Bug Rate (дубль Defect Density: та же формула и те же пороги) — снова 69. Новые метрики пока не добавлять. `/bugRate`, `/en/bugRate`, `/uz/bugRate` отдают 308 на `defectDensity` (`redirects` в `vercel.json`).
 - Флагманы: 🌳 **Дерево Метрик** (`/tree`, интерактивный driver-tree) и 🤖 **AI-диагностика** (`/api/insight` + кнопка в дашборде; Claude-режим при `ANTHROPIC_API_KEY`, иначе rule-based fallback).
 - Всё задеплоено в `main` через Vercel. CI зелёный.
 
@@ -51,10 +51,10 @@
 | `const metricsData` | ядро: секции `b2c, b2b, sales(=AARRR), finance, growth, qa, support`; метрика = `{id,name,formula,description,threshold,inputs:[{label,placeholder,key,min,help?}],calculate:v=>…,unit,insight:val=>({color,text})}`. Хелпер `sanitizeNumber(v.key)`. |
 | `window.I18N_M` | i18n метрики: `slug:{ en:{name,formula,description}, uz:{…} }` |
 | `window.I18N_INSIGHTS` | словарь переводов инсайтов: `'<RU текст>':{ en, uz }` |
-| `const INDUSTRY_THRESHOLDS` | бенчмарки по 5 индустриям (`universal/saas/ecom/mobile/media`). Сейчас **70** метрик (все). |
+| `const INDUSTRY_THRESHOLDS` | бенчмарки по 5 индустриям (`universal/saas/ecom/mobile/media`). Сейчас **69** метрик (все). |
 | `const RELATED` | граф связей: `slug:[{ s:'<секция>', id:'<метрика>', note }]` |
 | `const GOAL_QUESTIONS` | goal-mode (обратный расчёт). Сейчас **26** метрик. |
-| `DEEP_CONTENT` | лонгрид по метрике `{ ru, en, uz }` (рендерится клиентски). Сейчас **31** из 70. |
+| `DEEP_CONTENT` | лонгрид по метрике `{ ru, en, uz }` (рендерится клиентски). Сейчас **31** из 69. |
 | `BENCHMARK_SOURCES` | источники бенчмарков `slug:[{label,url}]` |
 | `SCENARIO_TEMPLATES` | 5 шаблонов (`startup_saas, mature_saas, ecom, mobile, media`), `values:{ slug:{key:value} }` |
 
@@ -99,8 +99,8 @@ node --check app.js && node --test test/*.test.mjs && node validate-site.mjs
 ## Что отложено / идеи на следующее
 
 - **Benchmark-режим «где ты на рынке»** — перцентиль-гейдж по стадии/вертикали (отложенный флагман, высокий приоритет).
-- **Goal-mode** — обратный расчёт у 26 из 70 метрик.
-- **DEEP_CONTENT** — лонгрид есть у 31 из 70 метрик.
+- **Goal-mode** — обратный расчёт у 26 из 69 метрик.
+- **DEEP_CONTENT** — лонгрид есть у 31 из 69 метрик.
 - **Уборка веток** — заблокирована средой (sandbox даёт 403 на `git push --delete`, MCP-инструмента нет). Удалять смерженные ветки через GitHub UI.
 - Возможный аудит: покрытие `SCENARIO_TEMPLATES`/контента у «средних» метрик.
 

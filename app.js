@@ -117,7 +117,7 @@ window.I18N_UI = {
     'help.feat_clean_urls': 'Each metric is its own page: /ltv, /cac, …',
     'help.feat_currency_label': '💱 Currency',
     'help.feat_currency': '$ / € / ₽ / £ switcher in the header',
-    'onboard.headline': '👋 70 metrics, formulas, industry benchmarks. Free, no signup.',
+    'onboard.headline': '👋 69 metrics, formulas, industry benchmarks. Free, no signup.',
     'onboard.step_pick': 'Pick a metric',
     'onboard.step_enter': 'Enter numbers',
     'onboard.step_insight': 'Get an insight',
@@ -149,7 +149,7 @@ window.I18N_UI = {
     'templates.metrics_count': 'Fills ',
     'templates.metrics_count_suffix': ' metrics',
     'about.title': 'About MetricsTree',
-    'about.intro': 'MetricsTree is a free online calculator of 70 product metrics for product managers, marketers, analysts, and founders. Compute LTV, CAC, MRR, ARR, Churn Rate, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity and more — with formulas, industry benchmarks, and result interpretation.',
+    'about.intro': 'MetricsTree is a free online calculator of 69 product metrics for product managers, marketers, analysts, and founders. Compute LTV, CAC, MRR, ARR, Churn Rate, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity and more — with formulas, industry benchmarks, and result interpretation.',
     'about.h_sections': 'Metrics by section',
     'about.h_features': 'Features',
     'about.h_faq': 'Frequently asked questions',
@@ -161,13 +161,13 @@ window.I18N_UI = {
     'about.s_growth': 'Growth:',
     'about.s_qa': 'QA:',
     'about.s_support': 'Support:',
-    'about.feat_thresholds': '<strong>Industry benchmarks</strong> for 70 metrics (SaaS / E-commerce / Mobile / Media / universal).',
+    'about.feat_thresholds': '<strong>Industry benchmarks</strong> for 69 metrics (SaaS / E-commerce / Mobile / Media / universal).',
     'about.feat_goal': '<strong>🎯 Goal mode</strong> — reverse calculations for 26 metrics (34 scenarios): "I want LTV:CAC=3 — what is the max CAC?"',
     'about.feat_whatif': '<strong>💡 What-if analysis</strong> — real-time sliders for every input.',
     'about.feat_templates': '<strong>📦 Templates</strong> — 5 preset scenarios (Startup SaaS, Mature SaaS, E-commerce, Mobile, Media).',
     'about.feat_dashboard': '<strong>📊 Dashboard</strong> with all computed metrics on one page.',
     'about.feat_snapshots': '<strong>💾 Snapshots</strong> — up to 8 versions per metric with renaming and comparison.',
-    'about.feat_urls': '<strong>🔗 Clean URLs</strong> — 70 pages with unique meta and JSON-LD.',
+    'about.feat_urls': '<strong>🔗 Clean URLs</strong> — 69 pages with unique meta and JSON-LD.',
     'about.feat_currency': '<strong>💱 Currencies</strong> — $ / € / ₽ / £.',
     'about.feat_embed': '<strong>🔗 Embed mode</strong> — embed any calculator via iframe with one line.',
     'about.feat_export': '<strong>📄 Export</strong> — CSV of all metrics, PNG of a single card.',
@@ -220,7 +220,7 @@ window.I18N_UI = {
     'pdfreport.cta_ok': '✓ Request received. We will reply within 1-2 days.',
     'pdfreport.cta_err': 'Could not send. Please try again in a minute.',
     'pdfreport.cta_print': 'Request a review: metricstree.vercel.app',
-    'pdfreport.foot': 'MetricsTree — free calculator for 70 product metrics · metricstree.vercel.app. Calculations are indicative and are not financial advice.',
+    'pdfreport.foot': 'MetricsTree — free calculator for 69 product metrics · metricstree.vercel.app. Calculations are indicative and are not financial advice.',
     'about.h_review': 'Free review of your numbers',
     'about.review_text': 'The calculator and the PDF report on your numbers are free. If you want an outside view, the author will look at your calculation and suggest 1-2 growth levers.',
     'about.review_cta': '🧮 Check unit economics and request a review (in Russian) →',
@@ -236,7 +236,7 @@ window.I18N_UI = {
     'footer.quiz': 'Quiz',
     'footer.subscribe': 'Subscribe',
     'footer.cheatsheet': 'PDF cheat sheet',
-    'cheatsheet.title': '📥 Free PDF cheat sheet: 70 metrics with formulas and benchmarks',
+    'cheatsheet.title': '📥 Free PDF cheat sheet: 69 metrics with formulas and benchmarks',
     'cheatsheet.placeholder': 'you@company.com',
     'cheatsheet.cta': 'Get the PDF →',
     'cheatsheet.success': '✓ Done!',
@@ -396,7 +396,7 @@ window.I18N_UI = {
     'help.feat_clean_urls': 'Har bir metrika alohida sahifa: /ltv, /cac, …',
     'help.feat_currency_label': '💱 Valyuta',
     'help.feat_currency': '$ / € / ₽ / £ — shapkadagi pereklyuchatel',
-    'onboard.headline': '👋 70 ta metrika, formulalar, soha bo‘yicha benchmarklar. Bepul, ro‘yxatdan o‘tishsiz.',
+    'onboard.headline': '👋 69 ta metrika, formulalar, soha bo‘yicha benchmarklar. Bepul, ro‘yxatdan o‘tishsiz.',
     'onboard.step_pick': 'Metrikani tanlang',
     'onboard.step_enter': 'Sonlarni kiriting',
     'onboard.step_insight': 'Insight oling',
@@ -428,7 +428,7 @@ window.I18N_UI = {
     'templates.metrics_count': 'To‘ldiradi: ',
     'templates.metrics_count_suffix': ' ta metrika',
     'about.title': 'MetricsTree haqida',
-    'about.intro': 'MetricsTree — bu mahsulot menejerlari, marketologlar, analitiklar va asoschilar uchun 70 ta mahsulot metrikasini hisoblovchi bepul onlayn kalkulyator. LTV, CAC, MRR, ARR, Churn, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity va boshqalarni formulalar, soha benchmarklari va natija talqini bilan hisoblang.',
+    'about.intro': 'MetricsTree — bu mahsulot menejerlari, marketologlar, analitiklar va asoschilar uchun 69 ta mahsulot metrikasini hisoblovchi bepul onlayn kalkulyator. LTV, CAC, MRR, ARR, Churn, DAU, MAU, Stickiness, ROAS, NPS, CSAT, Burn Multiple, Runway, Sales Velocity va boshqalarni formulalar, soha benchmarklari va natija talqini bilan hisoblang.',
     'about.h_sections': 'Bo‘limlar bo‘yicha metrikalar',
     'about.h_features': 'Imkoniyatlar',
     'about.h_faq': 'Tez-tez beriladigan savollar',
@@ -440,13 +440,13 @@ window.I18N_UI = {
     'about.s_growth': 'O‘sish:',
     'about.s_qa': 'QA:',
     'about.s_support': 'Qo‘llab-quvvatlash:',
-    'about.feat_thresholds': '<strong>Soha benchmarklari</strong> 70 ta metrika uchun (SaaS / E-tijorat / Mobil / Media / universal).',
+    'about.feat_thresholds': '<strong>Soha benchmarklari</strong> 69 ta metrika uchun (SaaS / E-tijorat / Mobil / Media / universal).',
     'about.feat_goal': '<strong>🎯 Maqsad rejimi</strong> — 26 ta metrika uchun teskari hisob (34 ta stsenariy): "LTV:CAC=3 kerak — maksimal CAC qancha?"',
     'about.feat_whatif': '<strong>💡 What-if tahlili</strong> — har bir kirish uchun sliderlar real vaqtda.',
     'about.feat_templates': '<strong>📦 Shablonlar</strong> — 5 ta tayyor stsenariy (Startap SaaS, Yetuk SaaS, E-tijorat, Mobil, Media).',
     'about.feat_dashboard': '<strong>📊 Dashboard</strong> — barcha hisoblangan metrikalar bir sahifada.',
     'about.feat_snapshots': '<strong>💾 Snapshotlar</strong> — bir metrikaga 8 ta versiya, qayta nomlash va taqqoslash.',
-    'about.feat_urls': '<strong>🔗 Toza URL’lar</strong> — noyob meta va JSON-LD bilan 70 ta sahifa.',
+    'about.feat_urls': '<strong>🔗 Toza URL’lar</strong> — noyob meta va JSON-LD bilan 69 ta sahifa.',
     'about.feat_currency': '<strong>💱 Valyutalar</strong> — $ / € / ₽ / £.',
     'about.feat_embed': '<strong>🔗 Embed rejimi</strong> — istalgan kalkulyatorni bir qator bilan iframe orqali joylashtirish.',
     'about.feat_export': '<strong>📄 Eksport</strong> — barcha metrikalar CSV, alohida karta PNG.',
@@ -499,7 +499,7 @@ window.I18N_UI = {
     'pdfreport.cta_ok': '✓ So‘rov qabul qilindi. 1-2 kun ichida javob beramiz.',
     'pdfreport.cta_err': 'Yuborib bo‘lmadi. Bir daqiqadan keyin qayta urinib ko‘ring.',
     'pdfreport.cta_print': 'Tahlil so‘rash: metricstree.vercel.app',
-    'pdfreport.foot': 'MetricsTree — 70 ta mahsulot metrikasi uchun bepul kalkulyator · metricstree.vercel.app. Hisob-kitoblar taxminiy va moliyaviy maslahat emas.',
+    'pdfreport.foot': 'MetricsTree — 69 ta mahsulot metrikasi uchun bepul kalkulyator · metricstree.vercel.app. Hisob-kitoblar taxminiy va moliyaviy maslahat emas.',
     'about.h_review': 'Raqamlaringizning bepul tahlili',
     'about.review_text': 'Kalkulyator va raqamlaringiz bo‘yicha PDF-hisobot bepul. Chetdan nazar kerak bo‘lsa, muallif hisobingizni ko‘rib, o‘sishning 1-2 dastagini taklif qiladi.',
     'about.review_cta': '🧮 Unit-iqtisodiyotni hisoblash va tahlil so‘rash (rus tilida) →',
@@ -515,7 +515,7 @@ window.I18N_UI = {
     'footer.quiz': 'Viktorina',
     'footer.subscribe': 'Obuna',
     'footer.cheatsheet': 'PDF-shpargalka',
-    'cheatsheet.title': '📥 Bepul PDF-shpargalka: formulalar va me’yorlar bilan 70 ta metrika',
+    'cheatsheet.title': '📥 Bepul PDF-shpargalka: formulalar va me’yorlar bilan 69 ta metrika',
     'cheatsheet.placeholder': 'siz@kompaniya.uz',
     'cheatsheet.cta': 'PDF ni olish →',
     'cheatsheet.success': '✓ Tayyor!',
@@ -700,8 +700,6 @@ window.I18N_M = {
   bounceRate: { en: { name: 'Bounce Rate', formula: '(Single-page sessions / All sessions) × 100%', description: 'Percentage of sessions where the user viewed only one page and left.' },
                 uz: { name: 'Bounce Rate', formula: '(Bir sahifali sessiyalar / Barcha sessiyalar) × 100%', description: 'Foydalanuvchi faqat bitta sahifani ko‘rib chiqib ketgan sessiyalar foizi.' } },
   // QA
-  bugRate:        { en: { name: 'Bug Rate', formula: 'Bugs / Size (KLOC or sprint)', description: 'Defect detection rate. Can be per 1000 lines of code or per sprint.' },
-                    uz: { name: 'Bug Rate', formula: 'Buglar / Hajm (KLOC yoki sprint)', description: 'Defektlar topilish chastotasi. 1000 qator kod yoki sprint boshiga.' } },
   testCoverage:   { en: { name: 'Test Coverage', formula: '(Covered requirements / Total) × 100%', description: 'Share of requirements or code lines covered by automated tests.' },
                     uz: { name: 'Test Coverage', formula: '(Qoplangan talablar / Jami) × 100%', description: 'Avtomat testlar bilan qoplangan talablar yoki kod qatorlari ulushi.' } },
   defectDensity:  { en: { name: 'Defect Density', formula: 'Defects / KLOC', description: 'Density of defects per thousand lines of code.' },
@@ -1054,10 +1052,6 @@ window.I18N_INPUTS = {
               help:  { en: 'Unique email opens — the CTOR denominator.', uz: 'Xatning noyob ochilishlari — CTOR maxraji.' } },
   },
   // ---- QA ----
-  bugRate: {
-    bugs: { label: { en: 'Number of bugs', uz: 'Baglar soni' } },
-    size: { label: { en: 'Size (KLOC / number of sprints)', uz: 'Hajm (ming qator kod / sprintlar soni)' } },
-  },
   testCoverage: {
     covered: { label: { en: 'Covered requirements / lines', uz: 'Qamrab olingan talablar/qatorlar' } },
     total:   { label: { en: 'Total requirements / lines', uz: 'Jami talablar/qatorlar' } },
@@ -1114,7 +1108,6 @@ window.I18N_UNITS = {
   'лет':           { en: 'yrs',          uz: 'yil' },
   '$/мес':         { en: '$/mo',         uz: '$/oy' },
   '$/день':        { en: '$/day',        uz: '$/kun' },
-  'багов/KLOC':    { en: 'bugs/KLOC',    uz: 'bag/KLOC' },
   'дефектов/KLOC': { en: 'defects/KLOC', uz: 'defekt/KLOC' },
   'заказов':       { en: 'orders',       uz: 'buyurtma' },
   'визитов':       { en: 'visits',       uz: 'tashrif' },
@@ -1336,9 +1329,6 @@ window.I18N_INSIGHTS = {
   'Низкий отказ — пользователи изучают сайт.': { en: 'Low bounce — users explore the site.', uz: 'Past bounce — foydalanuvchilar saytni o‘rganadi.' },
 
   // — QA —
-  'Высокая плотность багов. Нужно улучшить тестирование.': { en: 'High bug density. Improve testing.', uz: 'Buglar zichligi yuqori. Testlashni yaxshilang.' },
-  'Средняя плотность. Можно улучшить.': { en: 'Average density. Can be improved.', uz: 'O‘rtacha zichlik. Yaxshilash mumkin.' },
-  'Низкая плотность — качественный код.': { en: 'Low density — quality code.', uz: 'Past zichlik — sifatli kod.' },
   'Низкое покрытие. Риск багов.': { en: 'Low coverage. Bug risk.', uz: 'Past qoplam. Bug xavfi.' },
   'Среднее покрытие. Добавьте тестов.': { en: 'Average coverage. Add tests.', uz: 'O‘rtacha qoplam. Testlar qo‘shing.' },
   'Хорошее покрытие — уверенность в коде.': { en: 'Good coverage — confidence in the code.', uz: 'Yaxshi qoplam — kodga ishonch.' },
@@ -1581,11 +1571,6 @@ window.I18N_THRESH = {
   'Учитывайте оборотный капитал и закупку товара — это тоже отток кэша': { en: 'Include working capital and inventory purchases — they are cash outflow too', uz: 'Aylanma mablag‘ va tovar xaridini hisobga oling — bu ham pul chiqimi' },
   'Основной burn — UA-бюджет; контролируйте через окупаемость LTV/CPI': { en: 'The main burn is the UA budget; control it via LTV/CPI payback', uz: 'Asosiy burn — UA byudjeti; uni LTV/CPI qoplanishi orqali nazorat qiling' },
   'Контент-производство — главная статья; смотрите на выручку с контента': { en: 'Content production is the main line item; look at revenue per content', uz: 'Kontent ishlab chiqarish — asosiy modda; kontentdan tushumga qarang' },
-  'Плохо: >5 баг/1000 строк, Норма: 1–5, Хорошо: <1': { en: 'Bad: >5 bugs/1000 lines, Norm: 1–5, Good: <1', uz: 'Yomon: >5 bug/1000 qator, Norma: 1–5, Yaxshi: <1' },
-  'Зрелые команды держат <1 на 1000 строк при code review и CI': { en: 'Mature teams hold <1 per 1000 lines with code review and CI', uz: 'Yetuk jamoalar code review va CI bilan 1000 qatorga <1 ushlab turadi' },
-  'Критично для чекаута — баги там напрямую бьют по конверсии': { en: 'Critical for checkout — bugs there hit conversion directly', uz: 'Checkout uchun kritik — u yerdagi buglar konversiyaga to‘g‘ridan-to‘g‘ri uradi' },
-  'Учитывайте crash-free rate (цель >99.5%) как отдельный сигнал': { en: 'Track crash-free rate (target >99.5%) as a separate signal', uz: 'Crash-free rate’ni (maqsad >99.5%) alohida signal sifatida hisobga oling' },
-  'Ключевое — стабильность плеера и скорость отдачи контента': { en: 'What matters is player stability and content delivery speed', uz: 'Asosiysi — pleyer barqarorligi va kontent yetkazish tezligi' },
   'Плохо: >5 дефектов/KLOC, Норма: 1–5, Хорошо: <1 (уровень зрелых команд)': { en: 'Bad: >5 defects/KLOC, Norm: 1–5, Good: <1 (mature-team level)', uz: 'Yomon: >5 nuqson/KLOC, Norma: 1–5, Yaxshi: <1 (yetuk jamoalar darajasi)' },
   'Индустриальная норма ~1–3/KLOC; <0.5 — уровень high-maturity': { en: 'The industry norm is ~1–3/KLOC; <0.5 is high-maturity level', uz: 'Soha normasi ~1–3/KLOC; <0.5 — high-maturity darajasi' },
   'Считайте отдельно для платёжного и чекаут-контура — там цена дефекта выше': { en: 'Count separately for the payment and checkout paths — a defect costs more there', uz: 'To‘lov va checkout konturi uchun alohida sanang — u yerda nuqson narxi yuqoriroq' },
@@ -3649,28 +3634,6 @@ window._tGoal = function(ruText) {
             name: 'QA',
             metrics: [
                 {
-                    id: 'bugRate', name: 'Bug Rate',
-                    formula: 'Количество багов / Размер (KLOC или спринт)',
-                    description: 'Частота обнаружения дефектов. Можно считать на 1000 строк кода или на спринт.',
-                    threshold: 'Плохо: >5, Средне: 1–5, Хорошо: <1',
-                    inputs: [
-                        { label: 'Количество багов', placeholder: '27', key: 'bugs', min: 0 },
-                        { label: 'Размер (тыс. строк кода / кол-во спринтов)', placeholder: '15', key: 'size', min: 0.01 }
-                    ],
-                    calculate: v => {
-                        const b = sanitizeNumber(v.bugs);
-                        const s = sanitizeNumber(v.size);
-                        if (b === null || s === null || s <= 0) return null;
-                        return (b / s).toFixed(2);
-                    },
-                    unit: 'багов/KLOC',
-                    insight: val => {
-                        if (val > 5) return { color: '#F44336', text: 'Высокая плотность багов. Нужно улучшить тестирование.' };
-                        if (val >= 1) return { color: '#FFC107', text: 'Средняя плотность. Можно улучшить.' };
-                        return { color: '#4CAF50', text: 'Низкая плотность — качественный код.' };
-                    }
-                },
-                {
                     id: 'testCoverage', name: 'Test Coverage',
                     formula: '(Покрытые требования / Всего требований) × 100%',
                     description: 'Доля требований или строк кода, покрытых автотестами.',
@@ -3906,13 +3869,6 @@ window._tGoal = function(ruText) {
             ecom:      'Учитывайте оборотный капитал и закупку товара — это тоже отток кэша',
             mobile:    'Основной burn — UA-бюджет; контролируйте через окупаемость LTV/CPI',
             media:     'Контент-производство — главная статья; смотрите на выручку с контента',
-        },
-        bugRate: {
-            universal: 'Плохо: >5 баг/1000 строк, Норма: 1–5, Хорошо: <1',
-            saas:      'Зрелые команды держат <1 на 1000 строк при code review и CI',
-            ecom:      'Критично для чекаута — баги там напрямую бьют по конверсии',
-            mobile:    'Учитывайте crash-free rate (цель >99.5%) как отдельный сигнал',
-            media:     'Ключевое — стабильность плеера и скорость отдачи контента',
         },
         defectDensity: {
             universal: 'Плохо: >5 дефектов/KLOC, Норма: 1–5, Хорошо: <1 (уровень зрелых команд)',
@@ -5188,12 +5144,8 @@ window._tGoal = function(ruText) {
                        { s:'growth', id:'bounceRate', note:'CTR и Bounce — пара' }],
         bounceRate:   [{ s:'growth', id:'cr',  note:'Bounce влияет на CR' },
                        { s:'growth', id:'ctr', note:'CTR и Bounce — пара' }],
-        bugRate:      [{ s:'qa', id:'testCoverage',  note:'Coverage снижает Bug Rate' },
-                       { s:'qa', id:'defectDensity',  note:'Defect Density — схожая метрика' }],
-        testCoverage: [{ s:'qa', id:'bugRate',      note:'Coverage снижает Bug Rate' },
-                       { s:'qa', id:'defectDensity', note:'Coverage снижает дефекты' }],
-        defectDensity:[{ s:'qa', id:'testCoverage', note:'Coverage снижает дефекты' },
-                       { s:'qa', id:'bugRate',      note:'Bug Rate — схожая метрика' }],
+        testCoverage: [{ s:'qa', id:'defectDensity', note:'Coverage снижает дефекты' }],
+        defectDensity:[{ s:'qa', id:'testCoverage', note:'Coverage снижает дефекты' }],
         csat:         [{ s:'support', id:'nps', note:'NPS — долгосрочный CSAT' },
                        { s:'support', id:'fcr', note:'FCR напрямую влияет на CSAT' }],
         nps:          [{ s:'support', id:'csat', note:'CSAT — краткосрочный аналог' },
@@ -5512,7 +5464,7 @@ window._tGoal = function(ruText) {
     // Every metric the visitor has fully filled in (storedValues) goes into one report:
     // result, verdict, benchmark for the chosen industry, and what to fix first. The email
     // is asked once (source=pdf_report); the report is rendered in-page and saved through
-    // the browser's «Print → Save as PDF», so it works for all 70 metrics with no server.
+    // the browser's «Print → Save as PDF», so it works for all 69 metrics with no server.
     const LS_PDFREPORT = 'mt_pdf_report_v1';
     function pdfReportEmail() { try { return localStorage.getItem(LS_PDFREPORT) || ''; } catch (e) { return ''; } }
     function collectReportRows() {
@@ -5596,7 +5548,7 @@ window._tGoal = function(ruText) {
             <button type="button" class="pr-noprint" id="pdfReportReviewBtn">${e(t('pdfreport.cta_btn', 'Хочу разбор'))}</button>
             <span class="pr-cta-ok" id="pdfReportReviewMsg" role="status"></span>
             <a class="pr-printonly" href="https://metricstree.vercel.app${currentLang === 'ru' ? '/unit' : '/' + currentLang}">${e(t('pdfreport.cta_print', 'Оставить заявку: metricstree.vercel.app/unit'))}</a></div>
-            <div class="pr-foot">${e(t('pdfreport.foot', 'MetricsTree — бесплатный калькулятор 70 продуктовых метрик · metricstree.vercel.app. Расчёты ориентировочные и не являются финансовой рекомендацией.'))}</div>`;
+            <div class="pr-foot">${e(t('pdfreport.foot', 'MetricsTree — бесплатный калькулятор 69 продуктовых метрик · metricstree.vercel.app. Расчёты ориентировочные и не являются финансовой рекомендацией.'))}</div>`;
         return html;
     }
     function sendPdfReportLead(source, email, summary) {
@@ -6219,7 +6171,7 @@ window._tGoal = function(ruText) {
                 cr:{ conversions:40, visitors:2000 }, roas:{ revenue:16000, spend:9000 }, romi:{ revenue:16000, margin:75, spend:9000 },
                 cpc:{ spend:9000, clicks:1800 }, ctr:{ clicks:360, impressions:18000 },
                 bounceRate:{ bounced:4800, total:10000 },
-                bugRate:{ bugs:18, size:8 }, testCoverage:{ covered:65, total:100 },
+                testCoverage:{ covered:65, total:100 },
                 defectDensity:{ defects:25, kloc:8 },
                 csat:{ pos:160, total:200 }, nps:{ promoters:50, detractors:35, total:180 },
                 fcr:{ resolved:140, total:200 }, sla:{ met:155, total:200 },
@@ -6267,7 +6219,7 @@ window._tGoal = function(ruText) {
                 cr:{ conversions:300, visitors:5000 }, roas:{ revenue:1500000, spend:375000 }, romi:{ revenue:1500000, margin:80, spend:375000 },
                 cpc:{ spend:375000, clicks:60000 }, ctr:{ clicks:6000, impressions:150000 },
                 bounceRate:{ bounced:3200, total:10000 },
-                bugRate:{ bugs:8, size:40 }, testCoverage:{ covered:88, total:100 },
+                testCoverage:{ covered:88, total:100 },
                 defectDensity:{ defects:12, kloc:40 },
                 csat:{ pos:185, total:200 }, nps:{ promoters:90, detractors:15, total:200 },
                 fcr:{ resolved:185, total:200 }, sla:{ met:196, total:200 },
@@ -6311,7 +6263,7 @@ window._tGoal = function(ruText) {
                 cr:{ conversions:300, visitors:10000 }, roas:{ revenue:224000, spend:56000 }, romi:{ revenue:224000, margin:35, spend:56000 },
                 cpc:{ spend:56000, clicks:28000 }, ctr:{ clicks:7000, impressions:350000 },
                 bounceRate:{ bounced:3200, total:10000 },
-                bugRate:{ bugs:10, size:15 }, testCoverage:{ covered:72, total:100 },
+                testCoverage:{ covered:72, total:100 },
                 defectDensity:{ defects:15, kloc:15 },
                 csat:{ pos:170, total:200 }, nps:{ promoters:70, detractors:25, total:200 },
                 fcr:{ resolved:165, total:200 }, sla:{ met:180, total:200 },
@@ -6354,7 +6306,7 @@ window._tGoal = function(ruText) {
                 cr:{ conversions:1500, visitors:30000 }, roas:{ revenue:600000, spend:187500 }, romi:{ revenue:600000, margin:70, spend:187500 },
                 cpc:{ spend:187500, clicks:125000 }, ctr:{ clicks:12500, impressions:500000 },
                 bounceRate:{ bounced:4000, total:10000 },
-                bugRate:{ bugs:22, size:20 }, testCoverage:{ covered:78, total:100 },
+                testCoverage:{ covered:78, total:100 },
                 defectDensity:{ defects:30, kloc:20 },
                 csat:{ pos:155, total:200 }, nps:{ promoters:60, detractors:40, total:200 },
                 fcr:{ resolved:150, total:200 }, sla:{ met:170, total:200 },
@@ -6396,7 +6348,7 @@ window._tGoal = function(ruText) {
                 cr:{ conversions:2000, visitors:50000 }, roas:{ revenue:150000, spend:70000 }, romi:{ revenue:150000, margin:60, spend:70000 },
                 cpc:{ spend:70000, clicks:70000 }, ctr:{ clicks:20000, impressions:500000 },
                 bounceRate:{ bounced:6500, total:10000 },
-                bugRate:{ bugs:5, size:12 }, testCoverage:{ covered:55, total:100 },
+                testCoverage:{ covered:55, total:100 },
                 defectDensity:{ defects:8, kloc:12 },
                 csat:{ pos:145, total:200 }, nps:{ promoters:40, detractors:50, total:200 },
                 fcr:{ resolved:155, total:200 }, sla:{ met:175, total:200 },
@@ -7567,7 +7519,6 @@ window._tGoal = function(ruText) {
         ctr:           [{ label: 'WordStream Google Ads Benchmarks', url: 'https://www.wordstream.com/blog/ws/2022/04/19/google-ads-benchmarks' }, { label: 'Smart Insights — Ad CTR benchmarks', url: 'https://www.smartinsights.com/internet-advertising/internet-advertising-analytics/display-advertising-clickthrough-rates/' }],
         bounceRate:    [{ label: 'Contentsquare Digital Experience Benchmark', url: 'https://contentsquare.com/insights/digital-experience-benchmark/' }, { label: 'Semrush — Bounce rate benchmarks', url: 'https://www.semrush.com/blog/bounce-rate/' }],
         engagementRate:[{ label: 'Rival IQ Social Media Benchmark Report', url: 'https://www.rivaliq.com/blog/social-media-industry-benchmark-report/' }, { label: 'Hootsuite Social Trends', url: 'https://www.hootsuite.com/research/social-trends' }],
-        bugRate:       [{ label: 'Google Testing Blog — quality practices', url: 'https://testing.googleblog.com/' }, { label: 'DORA / State of DevOps', url: 'https://dora.dev/research/' }],
         testCoverage:  [{ label: 'Martin Fowler — Test Coverage', url: 'https://martinfowler.com/bliki/TestCoverage.html' }, { label: 'Google Testing Blog — code coverage', url: 'https://testing.googleblog.com/2020/08/code-coverage-best-practices.html' }],
         defectDensity: [{ label: 'DORA / State of DevOps', url: 'https://dora.dev/research/' }, { label: 'Google Testing Blog', url: 'https://testing.googleblog.com/' }],
         csat:          [{ label: 'Zendesk CX Trends', url: 'https://www.zendesk.com/blog/zendesk-benchmark-introduction/' }, { label: 'ACSI — American Customer Satisfaction Index', url: 'https://www.theacsi.org/' }],
