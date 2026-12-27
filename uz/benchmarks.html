@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light" data-theme-lock="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>69 ta mahsulot metrikasi: formulalar va benchmarklar — shpargalka | MetricsTree</title>
+<meta name="description" content="Bepul PDF-shpargalka: 69 ta mahsulot metrikasi (LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40 va boshqalar) uchun formulalar va soha chegaralari. MetricsTree’dan.">
+<link rel="canonical" href="https://metrics.rodion.uz/uz/benchmarks">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/benchmarks">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/benchmarks">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/benchmarks">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/benchmarks">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MetricsTree">
+<meta property="og:title" content="69 ta mahsulot metrikasi: formulalar va benchmarklar — shpargalka">
+<meta property="og:description" content="69 ta mahsulot metrikasi uchun formulalar va soha meʼyorlari bitta sahifada. PDF qilib saqlash mumkin.">
+<meta property="og:url" content="https://metrics.rodion.uz/uz/benchmarks">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --ink:#0A0C0E; --muted:#5b6068; --line:#e3e6ea; --accent:#2A6DF4; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink); max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4rem; line-height: 1.5; }
+  header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem;
+    border-bottom: 2px solid var(--accent); padding-bottom: 0.75rem; margin-bottom: 1.25rem; }
+  h1 { font-size: 1.5rem; margin: 0; }
+  .sub { color: var(--muted); font-size: 0.9rem; }
+  .toolbar { margin: 0 0 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; }
+  .print-btn { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 0.6rem 1.1rem;
+    font-size: 0.95rem; font-weight: 600; cursor: pointer; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.6rem; border-bottom: 1px solid var(--line); }
+  th { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+  .m-name { font-weight: 700; white-space: nowrap; }
+  .m-formula { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #1a2733; }
+  .m-bench { color: var(--muted); }
+  footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.82rem; }
+  footer a { color: var(--accent-text,var(--accent)); text-decoration: none; }
+  @media (max-width: 640px) {
+    table { table-layout: fixed; font-size: 0.76rem; }
+    th, td { padding: 0.4rem 0.3rem; overflow-wrap: anywhere; }
+    .m-name { white-space: normal; width: 22%; }
+  }
+  @media print {
+    .toolbar { display: none; }
+    body { padding: 0; max-width: none; font-size: 10.5px; }
+    th, td { padding: 4px 6px; }
+    tr { page-break-inside: avoid; }
+  }
+</style>
+
+<script src="/theme-sync.js?v=3e31c542" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
+</head>
+<body>
+  <header>
+    <h1>69 ta mahsulot metrikasi: formulalar va benchmarklar</h1>
+    <span class="sub">MetricsTree · yangilangan 2026-12-27</span>
+  </header>
+  <div class="toolbar">
+    <button class="print-btn" onclick="window.print()">🖨️ PDF qilib saqlash / chop etish</button>
+    <span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn" data-lang="ru" href="/benchmarks" hreflang="ru" title="Русский" aria-label="Русский"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn active" data-lang="uz" href="/uz/benchmarks" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn" data-lang="en" href="/en/benchmarks" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span>
+  </div>
+  <table>
+    <thead>
+      <tr><th>Metrika</th><th>Formula</th><th>Soha chegarasi</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="m-name">CPA</td>
+        <td class="m-formula">Xarajat / Maqsadli amallar (konversiyalar)</td>
+        <td class="m-bench">CR va LTV bilan baholang; “arzon” CPA ≠ sifatli trafik</td>
+      </tr>
+      <tr>
+        <td class="m-name">CPL</td>
+        <td class="m-formula">Xarajat / Lidlar soni</td>
+        <td class="m-bench">Liddan mijozga CR va CAC bilan baholang; arzon CPL ≠ arzon mijoz</td>
+      </tr>
+      <tr>
+        <td class="m-name">CPI</td>
+        <td class="m-formula">Jalb qilish xarajati / O‘rnatishlar</td>
+        <td class="m-bench">LTV/ARPPU va retention bilan baholang; arzon o‘rnatish ≠ to‘lovchi foydalanuvchi</td>
+      </tr>
+      <tr>
+        <td class="m-name">ARPPU</td>
+        <td class="m-formula">Tushum / To‘lovchi foydalanuvchilar</td>
+        <td class="m-bench">ARPU va LTV bilan taqqoslang; F2P uchun — asosiy monetizatsiya metrikasi</td>
+      </tr>
+      <tr>
+        <td class="m-name">Open Rate</td>
+        <td class="m-formula">(Ochilishlar / Yetkazilgan) × 100%</td>
+        <td class="m-bench">Yomon: &lt;15%, O‘rtacha: 15–25%, Yaxshi: &gt;25% (“toza” OR; Apple MPP bilan hisobot 35–45%)</td>
+      </tr>
+      <tr>
+        <td class="m-name">CTOR</td>
+        <td class="m-formula">(Noyob kliklar / Noyob ochilishlar) × 100%</td>
+        <td class="m-bench">Yomon: &lt;10%, O‘rtacha: 10–20%, Yaxshi: &gt;20%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Feature Adoption</td>
+        <td class="m-formula">(Funksiya foydalanuvchilari / Faol foydalanuvchilar) × 100%</td>
+        <td class="m-bench">Yomon: &lt;20%, O‘rtacha: 20–40%, Yaxshi: &gt;40%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Lead Velocity Rate</td>
+        <td class="m-formula">((Shu oy lidlari − O‘tgan oy lidlari) / O‘tgan oy lidlari) × 100%</td>
+        <td class="m-bench">Yomon: &lt;0%, O‘rtacha: 0–10%, Yaxshi: &gt;10%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Cash Conversion Score</td>
+        <td class="m-formula">Joriy ARR / Sof sarflangan kapital</td>
+        <td class="m-bench">Yomon: &lt;0.5, O‘rtacha: 0.5–1, Yaxshi: &gt;1 (elite)</td>
+      </tr>
+      <tr>
+        <td class="m-name">Avg Resolution Time</td>
+        <td class="m-formula">Umumiy yechish vaqti / Yechilgan tiketlar</td>
+        <td class="m-bench">Kamroq — yaxshiroq. Prioritetga bog‘liq: P1 tezroq, oddiy so‘rovlar uzoqroq</td>
+      </tr>
+      <tr>
+        <td class="m-name">WAU</td>
+        <td class="m-formula">Oxirgi 7 kundagi noyob foydalanuvchilar</td>
+        <td class="m-bench">Hisoblagich metrika. DAU/WAU va WAU/MAU orqali baholang</td>
+      </tr>
+      <tr>
+        <td class="m-name">Net New MRR</td>
+        <td class="m-formula">New + Expansion − Churned − Contraction MRR</td>
+        <td class="m-bench">Musbat bo‘lishi va MoM o‘sishi kerak. Salbiy = tushum qisqarmoqda</td>
+      </tr>
+      <tr>
+        <td class="m-name">Contribution Margin</td>
+        <td class="m-formula">(Tushum − O‘zgaruvchan xarajatlar) / Tushum × 100%</td>
+        <td class="m-bench">Yomon: &lt;20%, O‘rtacha: 20–40%, Yaxshi: 40–60%, Ajoyib: &gt;60%</td>
+      </tr>
+      <tr>
+        <td class="m-name">GMV</td>
+        <td class="m-formula">Buyurtmalar × O‘rtacha chek (AOV)</td>
+        <td class="m-bench">Masshtab hisoblagichi. MoM/YoY dinamikasi va Take Rate bilan bog‘liqlik muhim</td>
+      </tr>
+      <tr>
+        <td class="m-name">Take Rate</td>
+        <td class="m-formula">(Platforma tushumi / GMV) × 100%</td>
+        <td class="m-bench">Marketpleyslar: 10–20% normal, 20–30% kuchli; &gt;30% sotuvchilar ketishi xavfi</td>
+      </tr>
+      <tr>
+        <td class="m-name">Quota Attainment</td>
+        <td class="m-formula">(Haqiqiy sotuv / Kvota) × 100%</td>
+        <td class="m-bench">Rep bo‘yicha: &gt;100% ajoyib; jamoa: replarning 60–70% kvotani bajarishi — normal</td>
+      </tr>
+      <tr>
+        <td class="m-name">CPM</td>
+        <td class="m-formula">(Reklama xarajati / Ko‘rsatishlar) × 1000</td>
+        <td class="m-bench">Display $1–5, ijtimoiy tarmoqlar $5–15, video/OLV $10–30 (geo va targetga bog‘liq)</td>
+      </tr>
+      <tr>
+        <td class="m-name">Cart Abandonment</td>
+        <td class="m-formula">(1 − Xaridlar / Savatlar) × 100%</td>
+        <td class="m-bench">Soha o‘rtachasi ~70%. Yaxshi: &lt;60%, Xavotirli: &gt;75%</td>
+      </tr>
+      <tr>
+        <td class="m-name">MER</td>
+        <td class="m-formula">Umumiy tushum / Umumiy marketing xarajati</td>
+        <td class="m-bench">DTC mo‘ljali: &lt;2 zaif, 2–3 normal, 3–5 yaxshi, &gt;5 ajoyib</td>
+      </tr>
+      <tr>
+        <td class="m-name">CES</td>
+        <td class="m-formula">Harakat baholari yig‘indisi / Javoblar (1–7)</td>
+        <td class="m-bench">1–7 shkala: &lt;5 yuqori ishqalanish, 5–6 normal, &gt;6 ajoyib</td>
+      </tr>
+      <tr>
+        <td class="m-name">DAU</td>
+        <td class="m-formula">Kunlik noyob foydalanuvchilar</td>
+        <td class="m-bench">Hisoblagich metrika. MoM dinamikani va Stickiness orqali baholang</td>
+      </tr>
+      <tr>
+        <td class="m-name">MAU</td>
+        <td class="m-formula">Oylik noyob foydalanuvchilar</td>
+        <td class="m-bench">Hisoblagich metrika. MoM dinamikani va Stickiness orqali baholang</td>
+      </tr>
+      <tr>
+        <td class="m-name">Stickiness</td>
+        <td class="m-formula">(DAU / MAU) × 100%</td>
+        <td class="m-bench">Yomon: &lt;10%, O‘rtacha: 10–25%, Yaxshi: &gt;25%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Retention</td>
+        <td class="m-formula">(Davr oxirida foydalanuvchilar / Boshida foydalanuvchilar) × 100%</td>
+        <td class="m-bench">Yomon: &lt;30%, O‘rtacha: 30–60%, Yaxshi: &gt;60%</td>
+      </tr>
+      <tr>
+        <td class="m-name">LTV</td>
+        <td class="m-formula">AOV × yiliga xaridlar × umri (yil)</td>
+        <td class="m-bench">Asosiy narsa — CAC ga nisbat: LTV:CAC &gt; 3 norma, &gt; 5 ajoyib</td>
+      </tr>
+      <tr>
+        <td class="m-name">CAC</td>
+        <td class="m-formula">Marketing va sotuv xarajatlari / yangi mijozlar</td>
+        <td class="m-bench">Yomon: &gt;$800, O‘rtacha: $300–$800, Yaxshi: &lt;$300</td>
+      </tr>
+      <tr>
+        <td class="m-name">LTV:CAC</td>
+        <td class="m-formula">LTV / CAC</td>
+        <td class="m-bench">Yomon: &lt;1, O‘rtacha: 1–3, Yaxshi: &gt;3</td>
+      </tr>
+      <tr>
+        <td class="m-name">ARPU</td>
+        <td class="m-formula">Tushum / Faol foydalanuvchilar</td>
+        <td class="m-bench">Yomon: &lt;$10, O‘rtacha: $10–$50, Yaxshi: &gt;$50</td>
+      </tr>
+      <tr>
+        <td class="m-name">Churn Rate</td>
+        <td class="m-formula">(Ketganlar / Jami foydalanuvchilar) × 100%</td>
+        <td class="m-bench">Yomon: &gt;10%, O‘rtacha: 5–10%, Yaxshi: &lt;5%</td>
+      </tr>
+      <tr>
+        <td class="m-name">MRR</td>
+        <td class="m-formula">Oylik obuna tushumlari yig‘indisi</td>
+        <td class="m-bench">Asosiy narsa — MoM o‘sish: norma &gt;5%, yaxshi &gt;10%, ajoyib &gt;20%</td>
+      </tr>
+      <tr>
+        <td class="m-name">ARR</td>
+        <td class="m-formula">MRR × 12</td>
+        <td class="m-bench">Asosiy — YoY o‘sish va NRR. Yosh SaaS: T2D3 — 3x, 3x, keyin 2x, 2x, 2x</td>
+      </tr>
+      <tr>
+        <td class="m-name">ACV</td>
+        <td class="m-formula">Shartnoma summasi / muddat (yil)</td>
+        <td class="m-bench">Yomon: &lt;$5k, O‘rtacha: $5k–$20k, Yaxshi: &gt;$20k</td>
+      </tr>
+      <tr>
+        <td class="m-name">GRR</td>
+        <td class="m-formula">(Boshlang‘ich MRR − Churn) / Boshlang‘ich MRR × 100%</td>
+        <td class="m-bench">Yomon: &lt;80%, O‘rtacha: 80–95%, Yaxshi: &gt;95%</td>
+      </tr>
+      <tr>
+        <td class="m-name">NRR</td>
+        <td class="m-formula">(Boshlang‘ich MRR + Apsel − Churn) / Boshlang‘ich MRR × 100%</td>
+        <td class="m-bench">Yomon: &lt;100%, O‘rtacha: 100–120%, Yaxshi: &gt;120%</td>
+      </tr>
+      <tr>
+        <td class="m-name">CAC Payback</td>
+        <td class="m-formula">CAC / (mijoz boshiga MRR × Marja)</td>
+        <td class="m-bench">Yomon: &gt;24 oy, O‘rtacha: 12–24 oy, Yaxshi: &lt;12 oy</td>
+      </tr>
+      <tr>
+        <td class="m-name">Burn Multiple</td>
+        <td class="m-formula">Net Burn / Net New ARR</td>
+        <td class="m-bench">Ajoyib: &lt;1, Yaxshi: 1–1.5, Normal: 1.5–2, Yomon: 2–3, Juda yomon: &gt;3</td>
+      </tr>
+      <tr>
+        <td class="m-name">Magic Number</td>
+        <td class="m-formula">Choraklik Net New ARR / Choraklik S&amp;M</td>
+        <td class="m-bench">Yomon: &lt;0.5, Norma: 0.5–1, Yaxshi: 1–1.5, Ajoyib: &gt;1.5</td>
+      </tr>
+      <tr>
+        <td class="m-name">Rule of 40</td>
+        <td class="m-formula">YoY tushum o‘sishi (%) + EBITDA marja (%)</td>
+        <td class="m-bench">Yomon: &lt;20%, Norma: 20–40%, Yaxshi: ≥40%, Ajoyib: &gt;60%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Quick Ratio</td>
+        <td class="m-formula">(Yangi + Kengayish MRR) / (Ketgan + Qisqarish MRR)</td>
+        <td class="m-bench">Yomon: &lt;1, Norma: 1–2, Yaxshi: 2–4, Ajoyib: &gt;4</td>
+      </tr>
+      <tr>
+        <td class="m-name">Acquisition</td>
+        <td class="m-formula">Davr boshiga yangi foydalanuvchilar</td>
+        <td class="m-bench">Hisoblagich metrika. CAC, konversiya va MoM dinamika orqali baholang</td>
+      </tr>
+      <tr>
+        <td class="m-name">Activation</td>
+        <td class="m-formula">(Aha-ga yetganlar / Barcha yangilar) × 100%</td>
+        <td class="m-bench">Yomon: &lt;30%, O‘rtacha: 30–60%, Yaxshi: &gt;60%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Cohort Retention</td>
+        <td class="m-formula">(N kun keyin qaytganlar / Kogorta) × 100%</td>
+        <td class="m-bench">Yomon: &lt;30%, O‘rtacha: 30–60%, Yaxshi: &gt;60%</td>
+      </tr>
+      <tr>
+        <td class="m-name">K-factor</td>
+        <td class="m-formula">Taklif qilinganlar / Faol takliflovchilar</td>
+        <td class="m-bench">Yomon: &lt;0.5, O‘rtacha: 0.5–1, Yaxshi: &gt;1</td>
+      </tr>
+      <tr>
+        <td class="m-name">Revenue</td>
+        <td class="m-formula">Davr boshiga umumiy tushum</td>
+        <td class="m-bench">Hisoblagich metrika. Kontekst: MoM/YoY o‘sish, marja, Rule of 40</td>
+      </tr>
+      <tr>
+        <td class="m-name">Conversion Rate</td>
+        <td class="m-formula">(Konversiyalar / Tashrif buyuruvchilar) × 100%</td>
+        <td class="m-bench">Yomon: &lt;1%, O‘rtacha: 1–3%, Yaxshi: &gt;3%</td>
+      </tr>
+      <tr>
+        <td class="m-name">ROAS</td>
+        <td class="m-formula">Reklamadan tushum / Reklama xarajati</td>
+        <td class="m-bench">Yomon: &lt;2x, O‘rtacha: 2–4x, Yaxshi: &gt;4x</td>
+      </tr>
+      <tr>
+        <td class="m-name">ROMI</td>
+        <td class="m-formula">(Tushum × Marja − Marketing xarajati) / Marketing xarajati × 100%</td>
+        <td class="m-bench">Yomon: &lt;0%, O‘rtacha: 0–100%, Yaxshi: &gt;100%</td>
+      </tr>
+      <tr>
+        <td class="m-name">CPC</td>
+        <td class="m-formula">Reklama xarajati / Bosishlar</td>
+        <td class="m-bench">SaaS: &lt;$5 yaxshi, e-commerce: &lt;$1 yaxshi</td>
+      </tr>
+      <tr>
+        <td class="m-name">CTR</td>
+        <td class="m-formula">(Bosishlar / Ko‘rsatishlar) × 100%</td>
+        <td class="m-bench">Email: &gt;3% yaxshi (kliklar / yetkazilganlar). Bannerlar: &gt;0.1%. Qidiruv: &gt;2%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Bounce Rate</td>
+        <td class="m-formula">(Bir sahifali sessiyalar / Barcha sessiyalar) × 100%</td>
+        <td class="m-bench">Yomon: &gt;70%, O‘rtacha: 40–70%, Yaxshi: &lt;40%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Test Coverage</td>
+        <td class="m-formula">(Qoplangan talablar / Jami) × 100%</td>
+        <td class="m-bench">Yomon: &lt;50%, O‘rtacha: 50–80%, Yaxshi: &gt;80%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Defect Density</td>
+        <td class="m-formula">Defektlar / KLOC</td>
+        <td class="m-bench">Yomon: &gt;5, O‘rtacha: 1–5, Yaxshi: &lt;1</td>
+      </tr>
+      <tr>
+        <td class="m-name">CSAT</td>
+        <td class="m-formula">(4–5 baholar / Jami) × 100%</td>
+        <td class="m-bench">Yomon: &lt;70%, O‘rtacha: 70–85%, Yaxshi: &gt;85%</td>
+      </tr>
+      <tr>
+        <td class="m-name">NPS</td>
+        <td class="m-formula">% Promouterlar − % Detraktorlar</td>
+        <td class="m-bench">Yomon: &lt;0, O‘rtacha: 0–30, Yaxshi: &gt;30, Ajoyib: &gt;50</td>
+      </tr>
+      <tr>
+        <td class="m-name">FCR</td>
+        <td class="m-formula">(Birinchi murojaatda hal qilinganlar / Barcha ticketlar) × 100%</td>
+        <td class="m-bench">Yomon: &lt;60%, O‘rtacha: 60–80%, Yaxshi: &gt;80%</td>
+      </tr>
+      <tr>
+        <td class="m-name">SLA</td>
+        <td class="m-formula">(SLA ichidagi ticketlar / Barchasi) × 100%</td>
+        <td class="m-bench">Yomon: &lt;90%, O‘rtacha: 90–98%, Yaxshi: &gt;98%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Gross Margin</td>
+        <td class="m-formula">(Tushum − COGS) / Tushum × 100%</td>
+        <td class="m-bench">SaaS: &gt;75%, E-commerce: &gt;40%, Hardware: &gt;30%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Runway</td>
+        <td class="m-formula">Pul / O‘rtacha oylik sarf</td>
+        <td class="m-bench">&lt;6 oy kritik, 6–12 xavfli, 12–18 normal, &gt;18 sog‘lom</td>
+      </tr>
+      <tr>
+        <td class="m-name">Burn Rate</td>
+        <td class="m-formula">Oylik xarajatlar − Oylik tushum</td>
+        <td class="m-bench">Kontekst: Runway va Net New ARR ga nisbat (Burn Multiple ni qarang)</td>
+      </tr>
+      <tr>
+        <td class="m-name">Sales Velocity</td>
+        <td class="m-formula">(Opps × ACV × Win Rate) / Tsikl (kun)</td>
+        <td class="m-bench">Kontekst: davrdan davrga taqqoslang; o‘sish absolyutdan muhim</td>
+      </tr>
+      <tr>
+        <td class="m-name">Win Rate</td>
+        <td class="m-formula">Closed Won / Barcha yopilganlar × 100%</td>
+        <td class="m-bench">B2B SaaS: &lt;15% yomon, 15–25% normal, 25–35% yaxshi, &gt;35% ajoyib</td>
+      </tr>
+      <tr>
+        <td class="m-name">Pipeline Coverage</td>
+        <td class="m-formula">Pipeline qiymati / Davr maqsadi</td>
+        <td class="m-bench">Yomon: &lt;2x, Norma: 2–3x, Yaxshi: 3–4x, Ajoyib: &gt;4x</td>
+      </tr>
+      <tr>
+        <td class="m-name">Time to Value</td>
+        <td class="m-formula">Ro‘yxatdan o‘tishdan Aha-momentgacha o‘rtacha vaqt</td>
+        <td class="m-bench">Bir zumda: &lt;1 kun, tez: 1–7 kun, normal: 7–30 kun, sekin: &gt;30</td>
+      </tr>
+      <tr>
+        <td class="m-name">ARPDAU</td>
+        <td class="m-formula">Kunlik tushum / DAU</td>
+        <td class="m-bench">Free-to-play: $0.05–$5, Premium: $0.5–$20</td>
+      </tr>
+      <tr>
+        <td class="m-name">AOV</td>
+        <td class="m-formula">Davr tushumi / Buyurtmalar soni</td>
+        <td class="m-bench">E-commerce o‘rtacha: $50–$150, Premium: &gt;$200, Marketpleys: $20–$80</td>
+      </tr>
+      <tr>
+        <td class="m-name">Repeat Purchase Rate</td>
+        <td class="m-formula">2+ buyurtmali mijozlar / Barcha mijozlar × 100%</td>
+        <td class="m-bench">Yomon: &lt;10%, Norma: 20–30%, Yaxshi: 30–50%, Ajoyib: &gt;50%</td>
+      </tr>
+      <tr>
+        <td class="m-name">MRR Growth Rate</td>
+        <td class="m-formula">(Davr oxiri MRR − Davr boshi MRR) / Davr boshi MRR × 100%</td>
+        <td class="m-bench">MoM: normal &gt;5%, yaxshi &gt;10%, ajoyib &gt;20%; YoY: normal &gt;50%, T2D3 &gt;100%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Sales Cycle Length</td>
+        <td class="m-formula">Opportunity yaratilgandan closed-won gacha o‘rtacha kunlar</td>
+        <td class="m-bench">B2B SMB: &lt;30 kun, Mid-market: 30–90, Enterprise: 90–180+</td>
+      </tr>
+      <tr>
+        <td class="m-name">Engagement Rate</td>
+        <td class="m-formula">(Faol o‘zaro ta’sirlar / Qamrov) × 100%</td>
+        <td class="m-bench">Ijtimoiy tarmoqlar: &lt;1% yomon, 1–3% normal, 3–6% yaxshi, &gt;6% ajoyib</td>
+      </tr>
+    </tbody>
+  </table>
+  <footer>
+    Manba: <a href="https://metrics.rodion.uz/uz/">metrics.rodion.uz</a> — 69 ta mahsulot metrikasining bepul kalkulyatori:
+    formulalar, chegaralar va izohlar bilan. RU / EN / UZ. © Rodion Latipov.
+  </footer>
+</body>
+</html>

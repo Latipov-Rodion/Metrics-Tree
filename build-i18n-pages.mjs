@@ -35,6 +35,8 @@ const PAGES = [
   { file: 'vs-geckoboard.html', route: '/vs-geckoboard' },
   { file: 'vs-klipfolio.html', route: '/vs-klipfolio' },
   { file: 'vs-profitwell.html', route: '/vs-profitwell' },
+  // glossary.html is itself generated (build-glossary.mjs runs earlier in the chain).
+  { file: 'glossary.html', route: '/glossary' },
 ];
 
 const CYR = /[А-Яа-яЁё]/;

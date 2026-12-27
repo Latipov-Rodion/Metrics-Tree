@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-theme-lock="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>69 product metrics: formulas and benchmarks — cheat sheet | MetricsTree</title>
+<meta name="description" content="Free PDF cheat sheet: formulas and industry thresholds for 69 product metrics (LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40 and more). By MetricsTree.">
+<link rel="canonical" href="https://metrics.rodion.uz/en/benchmarks">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/benchmarks">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/benchmarks">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/benchmarks">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/benchmarks">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MetricsTree">
+<meta property="og:title" content="69 product metrics: formulas and benchmarks — cheat sheet">
+<meta property="og:description" content="Formulas and industry benchmarks for 69 product metrics on one page. Can be saved as a PDF.">
+<meta property="og:url" content="https://metrics.rodion.uz/en/benchmarks">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { --ink:#0A0C0E; --muted:#5b6068; --line:#e3e6ea; --accent:#2A6DF4; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink); max-width: 980px; margin: 0 auto; padding: 2rem 1.25rem 4rem; line-height: 1.5; }
+  header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem;
+    border-bottom: 2px solid var(--accent); padding-bottom: 0.75rem; margin-bottom: 1.25rem; }
+  h1 { font-size: 1.5rem; margin: 0; }
+  .sub { color: var(--muted); font-size: 0.9rem; }
+  .toolbar { margin: 0 0 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; }
+  .print-btn { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 0.6rem 1.1rem;
+    font-size: 0.95rem; font-weight: 600; cursor: pointer; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+  th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.6rem; border-bottom: 1px solid var(--line); }
+  th { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+  .m-name { font-weight: 700; white-space: nowrap; }
+  .m-formula { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #1a2733; }
+  .m-bench { color: var(--muted); }
+  footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.82rem; }
+  footer a { color: var(--accent-text,var(--accent)); text-decoration: none; }
+  @media (max-width: 640px) {
+    table { table-layout: fixed; font-size: 0.76rem; }
+    th, td { padding: 0.4rem 0.3rem; overflow-wrap: anywhere; }
+    .m-name { white-space: normal; width: 22%; }
+  }
+  @media print {
+    .toolbar { display: none; }
+    body { padding: 0; max-width: none; font-size: 10.5px; }
+    th, td { padding: 4px 6px; }
+    tr { page-break-inside: avoid; }
+  }
+</style>
+
+<script src="/theme-sync.js?v=3e31c542" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
+</head>
+<body>
+  <header>
+    <h1>69 product metrics: formulas and benchmarks</h1>
+    <span class="sub">MetricsTree · updated 2026-12-27</span>
+  </header>
+  <div class="toolbar">
+    <button class="print-btn" onclick="window.print()">🖨️ Save as PDF / print</button>
+    <span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn" data-lang="ru" href="/benchmarks" hreflang="ru" title="Русский" aria-label="Русский"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn" data-lang="uz" href="/uz/benchmarks" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn active" data-lang="en" href="/en/benchmarks" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span>
+  </div>
+  <table>
+    <thead>
+      <tr><th>Metric</th><th>Formula</th><th>Industry threshold</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="m-name">CPA</td>
+        <td class="m-formula">Spend / Target actions (conversions)</td>
+        <td class="m-bench">Judge it with CR and LTV; a "cheap" CPA is not quality traffic</td>
+      </tr>
+      <tr>
+        <td class="m-name">CPL</td>
+        <td class="m-formula">Spend / Number of leads</td>
+        <td class="m-bench">Judge it with lead-to-customer CR and CAC; a cheap CPL is not a cheap customer</td>
+      </tr>
+      <tr>
+        <td class="m-name">CPI</td>
+        <td class="m-formula">Acquisition spend / Installs</td>
+        <td class="m-bench">Judge it with LTV/ARPPU and retention; a cheap install is not a paying user</td>
+      </tr>
+      <tr>
+        <td class="m-name">ARPPU</td>
+        <td class="m-formula">Revenue / Paying users</td>
+        <td class="m-bench">Compare with ARPU and LTV; for F2P it is the key monetization metric</td>
+      </tr>
+      <tr>
+        <td class="m-name">Open Rate</td>
+        <td class="m-formula">(Opens / Delivered) × 100%</td>
+        <td class="m-bench">Bad: &lt;15%, Average: 15–25%, Good: &gt;25% (clean OR; with Apple MPP reported opens run 35–45%)</td>
+      </tr>
+      <tr>
+        <td class="m-name">CTOR</td>
+        <td class="m-formula">(Unique clicks / Unique opens) × 100%</td>
+        <td class="m-bench">Bad: &lt;10%, Average: 10–20%, Good: &gt;20%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Feature Adoption</td>
+        <td class="m-formula">(Feature users / Active users) × 100%</td>
+        <td class="m-bench">Bad: &lt;20%, Average: 20–40%, Good: &gt;40%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Lead Velocity Rate</td>
+        <td class="m-formula">((Leads this month − Leads last month) / Leads last month) × 100%</td>
+        <td class="m-bench">Bad: &lt;0%, Average: 0–10%, Good: &gt;10%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Cash Conversion Score</td>
+        <td class="m-formula">Current ARR / Net capital consumed</td>
+        <td class="m-bench">Bad: &lt;0.5, Average: 0.5–1, Good: &gt;1 (elite)</td>
+      </tr>
+      <tr>
+        <td class="m-name">Avg Resolution Time</td>
+        <td class="m-formula">Total resolution time / Resolved tickets</td>
+        <td class="m-bench">Lower is better. Depends on priority: P1 faster, routine requests longer</td>
+      </tr>
+      <tr>
+        <td class="m-name">WAU</td>
+        <td class="m-formula">Unique users in the last 7 days</td>
+        <td class="m-bench">A counter metric. Judge it via DAU/WAU and WAU/MAU</td>
+      </tr>
+      <tr>
+        <td class="m-name">Net New MRR</td>
+        <td class="m-formula">New + Expansion − Churned − Contraction MRR</td>
+        <td class="m-bench">Should be positive and growing MoM. Negative = revenue is contracting</td>
+      </tr>
+      <tr>
+        <td class="m-name">Contribution Margin</td>
+        <td class="m-formula">(Revenue − Variable costs) / Revenue × 100%</td>
+        <td class="m-bench">Bad: &lt;20%, Average: 20–40%, Good: 40–60%, Excellent: &gt;60%</td>
+      </tr>
+      <tr>
+        <td class="m-name">GMV</td>
+        <td class="m-formula">Orders × Average Order Value</td>
+        <td class="m-bench">A scale counter. What matters is MoM/YoY dynamics and the link to Take Rate</td>
+      </tr>
+      <tr>
+        <td class="m-name">Take Rate</td>
+        <td class="m-formula">(Platform revenue / GMV) × 100%</td>
+        <td class="m-bench">Marketplaces: 10–20% normal, 20–30% strong; &gt;30% risks seller churn</td>
+      </tr>
+      <tr>
+        <td class="m-name">Quota Attainment</td>
+        <td class="m-formula">(Actual sales / Quota) × 100%</td>
+        <td class="m-bench">Per rep: &gt;100% excellent; team: 60–70% of reps hitting quota is normal</td>
+      </tr>
+      <tr>
+        <td class="m-name">CPM</td>
+        <td class="m-formula">(Ad spend / Impressions) × 1000</td>
+        <td class="m-bench">Display $1–5, social $5–15, video/OLV $10–30 (depends on geo and targeting)</td>
+      </tr>
+      <tr>
+        <td class="m-name">Cart Abandonment</td>
+        <td class="m-formula">(1 − Purchases / Carts) × 100%</td>
+        <td class="m-bench">Industry average ~70%. Good: &lt;60%, Concerning: &gt;75%</td>
+      </tr>
+      <tr>
+        <td class="m-name">MER</td>
+        <td class="m-formula">Total revenue / Total marketing spend</td>
+        <td class="m-bench">DTC guideline: &lt;2 weak, 2–3 normal, 3–5 good, &gt;5 excellent</td>
+      </tr>
+      <tr>
+        <td class="m-name">CES</td>
+        <td class="m-formula">Sum of effort ratings / Responses (1–7)</td>
+        <td class="m-bench">Scale 1–7: &lt;5 high friction, 5–6 normal, &gt;6 excellent</td>
+      </tr>
+      <tr>
+        <td class="m-name">DAU</td>
+        <td class="m-formula">Unique users per day</td>
+        <td class="m-bench">Counter metric. Evaluate MoM dynamics and via Stickiness</td>
+      </tr>
+      <tr>
+        <td class="m-name">MAU</td>
+        <td class="m-formula">Unique users per month</td>
+        <td class="m-bench">Counter metric. Evaluate MoM dynamics and via Stickiness</td>
+      </tr>
+      <tr>
+        <td class="m-name">Stickiness</td>
+        <td class="m-formula">(DAU / MAU) × 100%</td>
+        <td class="m-bench">Bad: &lt;10%, Average: 10–25%, Good: &gt;25%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Retention</td>
+        <td class="m-formula">(Users at end / Users at start) × 100%</td>
+        <td class="m-bench">Bad: &lt;30%, Average: 30–60%, Good: &gt;60%</td>
+      </tr>
+      <tr>
+        <td class="m-name">LTV</td>
+        <td class="m-formula">AOV × purchases per year × lifetime (years)</td>
+        <td class="m-bench">Main thing — ratio to CAC: LTV:CAC &gt; 3 norm, &gt; 5 excellent</td>
+      </tr>
+      <tr>
+        <td class="m-name">CAC</td>
+        <td class="m-formula">Marketing &amp; sales spend / new customers</td>
+        <td class="m-bench">Bad: &gt;$800, Average: $300–$800, Good: &lt;$300</td>
+      </tr>
+      <tr>
+        <td class="m-name">LTV:CAC</td>
+        <td class="m-formula">LTV / CAC</td>
+        <td class="m-bench">Bad: &lt;1, Average: 1–3, Good: &gt;3</td>
+      </tr>
+      <tr>
+        <td class="m-name">ARPU</td>
+        <td class="m-formula">Revenue / Active users</td>
+        <td class="m-bench">Bad: &lt;$10, Average: $10–$50, Good: &gt;$50</td>
+      </tr>
+      <tr>
+        <td class="m-name">Churn Rate</td>
+        <td class="m-formula">(Lost / Total users) × 100%</td>
+        <td class="m-bench">Bad: &gt;10%, Average: 5–10%, Good: &lt;5%</td>
+      </tr>
+      <tr>
+        <td class="m-name">MRR</td>
+        <td class="m-formula">Sum of monthly subscription revenue</td>
+        <td class="m-bench">Main thing — MoM growth: norm &gt;5%, good &gt;10%, excellent &gt;20%</td>
+      </tr>
+      <tr>
+        <td class="m-name">ARR</td>
+        <td class="m-formula">MRR × 12</td>
+        <td class="m-bench">Main thing — YoY growth and NRR. Young SaaS: T2D3 — 3x, 3x, then 2x, 2x, 2x</td>
+      </tr>
+      <tr>
+        <td class="m-name">ACV</td>
+        <td class="m-formula">Contract value / duration (years)</td>
+        <td class="m-bench">Bad: &lt;$5k, Average: $5k–$20k, Good: &gt;$20k</td>
+      </tr>
+      <tr>
+        <td class="m-name">GRR</td>
+        <td class="m-formula">(Start MRR − Churn) / Start MRR × 100%</td>
+        <td class="m-bench">Bad: &lt;80%, Average: 80–95%, Good: &gt;95%</td>
+      </tr>
+      <tr>
+        <td class="m-name">NRR</td>
+        <td class="m-formula">(Start MRR + Upsell − Churn) / Start MRR × 100%</td>
+        <td class="m-bench">Bad: &lt;100%, Average: 100–120%, Good: &gt;120%</td>
+      </tr>
+      <tr>
+        <td class="m-name">CAC Payback</td>
+        <td class="m-formula">CAC / (MRR per customer × Margin)</td>
+        <td class="m-bench">Bad: &gt;24 mo, Average: 12–24 mo, Good: &lt;12 mo</td>
+      </tr>
+      <tr>
+        <td class="m-name">Burn Multiple</td>
+        <td class="m-formula">Net Burn / Net New ARR</td>
+        <td class="m-bench">Excellent: &lt;1, Good: 1–1.5, Normal: 1.5–2, Bad: 2–3, Terrible: &gt;3</td>
+      </tr>
+      <tr>
+        <td class="m-name">Magic Number</td>
+        <td class="m-formula">Quarterly Net New ARR / quarterly S&amp;M spend</td>
+        <td class="m-bench">Bad: &lt;0.5, Norm: 0.5–1, Good: 1–1.5, Excellent: &gt;1.5</td>
+      </tr>
+      <tr>
+        <td class="m-name">Rule of 40</td>
+        <td class="m-formula">YoY revenue growth (%) + EBITDA margin (%)</td>
+        <td class="m-bench">Bad: &lt;20%, Norm: 20–40%, Good: ≥40%, Excellent: &gt;60%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Quick Ratio</td>
+        <td class="m-formula">(New + Expansion MRR) / (Churned + Contraction MRR)</td>
+        <td class="m-bench">Bad: &lt;1, Norm: 1–2, Good: 2–4, Excellent: &gt;4</td>
+      </tr>
+      <tr>
+        <td class="m-name">Acquisition</td>
+        <td class="m-formula">New users per period</td>
+        <td class="m-bench">Counter metric. Evaluate via CAC, conversion, and MoM dynamics</td>
+      </tr>
+      <tr>
+        <td class="m-name">Activation</td>
+        <td class="m-formula">(Reached Aha / All new) × 100%</td>
+        <td class="m-bench">Bad: &lt;30%, Average: 30–60%, Good: &gt;60%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Cohort Retention</td>
+        <td class="m-formula">(Returned after N days / Cohort) × 100%</td>
+        <td class="m-bench">Bad: &lt;30%, Average: 30–60%, Good: &gt;60%</td>
+      </tr>
+      <tr>
+        <td class="m-name">K-factor</td>
+        <td class="m-formula">Invited / Active inviters</td>
+        <td class="m-bench">Bad: &lt;0.5, Average: 0.5–1, Good: &gt;1</td>
+      </tr>
+      <tr>
+        <td class="m-name">Revenue</td>
+        <td class="m-formula">Total revenue per period</td>
+        <td class="m-bench">Counter metric. Context: MoM/YoY growth, margin, Rule of 40</td>
+      </tr>
+      <tr>
+        <td class="m-name">Conversion Rate</td>
+        <td class="m-formula">(Conversions / Visitors) × 100%</td>
+        <td class="m-bench">Bad: &lt;1%, Average: 1–3%, Good: &gt;3%</td>
+      </tr>
+      <tr>
+        <td class="m-name">ROAS</td>
+        <td class="m-formula">Ad revenue / Ad spend</td>
+        <td class="m-bench">Bad: &lt;2x, Average: 2–4x, Good: &gt;4x</td>
+      </tr>
+      <tr>
+        <td class="m-name">ROMI</td>
+        <td class="m-formula">(Revenue × Margin − Marketing cost) / Marketing cost × 100%</td>
+        <td class="m-bench">Bad: &lt;0%, Average: 0–100%, Good: &gt;100%</td>
+      </tr>
+      <tr>
+        <td class="m-name">CPC</td>
+        <td class="m-formula">Ad spend / Clicks</td>
+        <td class="m-bench">SaaS: &lt;$5 good, e-commerce: &lt;$1 good</td>
+      </tr>
+      <tr>
+        <td class="m-name">CTR</td>
+        <td class="m-formula">(Clicks / Impressions) × 100%</td>
+        <td class="m-bench">Email: &gt;3% good (clicks / delivered). Banners: &gt;0.1%. Search: &gt;2%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Bounce Rate</td>
+        <td class="m-formula">(Single-page sessions / All sessions) × 100%</td>
+        <td class="m-bench">Bad: &gt;70%, Average: 40–70%, Good: &lt;40%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Test Coverage</td>
+        <td class="m-formula">(Covered requirements / Total) × 100%</td>
+        <td class="m-bench">Bad: &lt;50%, Average: 50–80%, Good: &gt;80%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Defect Density</td>
+        <td class="m-formula">Defects / KLOC</td>
+        <td class="m-bench">Bad: &gt;5, Average: 1–5, Good: &lt;1</td>
+      </tr>
+      <tr>
+        <td class="m-name">CSAT</td>
+        <td class="m-formula">(Ratings 4–5 / Total) × 100%</td>
+        <td class="m-bench">Bad: &lt;70%, Average: 70–85%, Good: &gt;85%</td>
+      </tr>
+      <tr>
+        <td class="m-name">NPS</td>
+        <td class="m-formula">% Promoters − % Detractors</td>
+        <td class="m-bench">Bad: &lt;0, Average: 0–30, Good: &gt;30, Excellent: &gt;50</td>
+      </tr>
+      <tr>
+        <td class="m-name">FCR</td>
+        <td class="m-formula">(Resolved on first contact / All tickets) × 100%</td>
+        <td class="m-bench">Bad: &lt;60%, Average: 60–80%, Good: &gt;80%</td>
+      </tr>
+      <tr>
+        <td class="m-name">SLA</td>
+        <td class="m-formula">(Tickets within SLA / All) × 100%</td>
+        <td class="m-bench">Bad: &lt;90%, Average: 90–98%, Good: &gt;98%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Gross Margin</td>
+        <td class="m-formula">(Revenue − COGS) / Revenue × 100%</td>
+        <td class="m-bench">SaaS: &gt;75%, E-commerce: &gt;40%, Hardware: &gt;30%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Runway</td>
+        <td class="m-formula">Cash / Average monthly burn</td>
+        <td class="m-bench">&lt;6 mo critical, 6–12 risky, 12–18 normal, &gt;18 healthy</td>
+      </tr>
+      <tr>
+        <td class="m-name">Burn Rate</td>
+        <td class="m-formula">Monthly expenses − Monthly revenue</td>
+        <td class="m-bench">Context: ratio to Runway and Net New ARR (see Burn Multiple)</td>
+      </tr>
+      <tr>
+        <td class="m-name">Sales Velocity</td>
+        <td class="m-formula">(Opps × ACV × Win Rate) / Cycle (days)</td>
+        <td class="m-bench">Context: compare period over period; growth matters more than absolute</td>
+      </tr>
+      <tr>
+        <td class="m-name">Win Rate</td>
+        <td class="m-formula">Closed Won / All closed × 100%</td>
+        <td class="m-bench">B2B SaaS: &lt;15% bad, 15–25% normal, 25–35% good, &gt;35% excellent</td>
+      </tr>
+      <tr>
+        <td class="m-name">Pipeline Coverage</td>
+        <td class="m-formula">Pipeline value / Period quota</td>
+        <td class="m-bench">Bad: &lt;2x, Norm: 2–3x, Good: 3–4x, Excellent: &gt;4x</td>
+      </tr>
+      <tr>
+        <td class="m-name">Time to Value</td>
+        <td class="m-formula">Average time from signup to Aha moment</td>
+        <td class="m-bench">Instant: &lt;1 day, fast: 1–7 days, normal: 7–30 days, slow: &gt;30</td>
+      </tr>
+      <tr>
+        <td class="m-name">ARPDAU</td>
+        <td class="m-formula">Daily revenue / DAU</td>
+        <td class="m-bench">Free-to-play: $0.05–$5, Premium: $0.5–$20</td>
+      </tr>
+      <tr>
+        <td class="m-name">AOV</td>
+        <td class="m-formula">Revenue in period / Number of orders</td>
+        <td class="m-bench">E-commerce average: $50–$150, Premium: &gt;$200, Marketplace: $20–$80</td>
+      </tr>
+      <tr>
+        <td class="m-name">Repeat Purchase Rate</td>
+        <td class="m-formula">Customers with ≥2 orders / All customers × 100%</td>
+        <td class="m-bench">Bad: &lt;10%, Norm: 20–30%, Good: 30–50%, Excellent: &gt;50%</td>
+      </tr>
+      <tr>
+        <td class="m-name">MRR Growth Rate</td>
+        <td class="m-formula">(End MRR − Start MRR) / Start MRR × 100%</td>
+        <td class="m-bench">MoM: normal &gt;5%, good &gt;10%, excellent &gt;20%; YoY: normal &gt;50%, T2D3 &gt;100%</td>
+      </tr>
+      <tr>
+        <td class="m-name">Sales Cycle Length</td>
+        <td class="m-formula">Average days from opportunity-created to closed-won</td>
+        <td class="m-bench">B2B SMB: &lt;30 days, Mid-market: 30–90, Enterprise: 90–180+</td>
+      </tr>
+      <tr>
+        <td class="m-name">Engagement Rate</td>
+        <td class="m-formula">(Active interactions / Reach) × 100%</td>
+        <td class="m-bench">Social: &lt;1% bad, 1–3% normal, 3–6% good, &gt;6% excellent</td>
+      </tr>
+    </tbody>
+  </table>
+  <footer>
+    Source: <a href="https://metrics.rodion.uz/en/">metrics.rodion.uz</a> — a free calculator of 69 product metrics
+    with formulas, thresholds and interpretation. RU / EN / UZ. © Rodion Latipov.
+  </footer>
+</body>
+</html>

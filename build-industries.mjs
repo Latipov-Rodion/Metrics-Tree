@@ -1,7 +1,7 @@
 // Programmatic SEO generator — creates industry-specific landing pages.
 //
 // Output:
-//   /industries/                     — hub page listing all 5 industries
+//   /industries/                     — hub page listing all 5 industries (RU; EN/UZ under /en, /uz)
 //   /industries/<industry>/          — industry overview with top 10 metrics
 //   /industries/<industry>/<metric>  — industry × metric deep page with benchmarks
 //
@@ -20,6 +20,9 @@ const INDUSTRIES = {
   saas: {
     name: 'SaaS',
     nameRu: 'SaaS',
+    nameUz: 'SaaS',
+    descriptionUz: 'Obunaga asoslangan dasturiy biznes: oylik takroriy daromad, NRR, churn, Burn Multiple. Venchur fondlari SaaS’ni har bir bosqichda baholaydigan metrikalar.',
+    whyUz: 'SaaS takroriy metrikalar bilan yashaydi — MRR, NRR, churn. Bir martalik savdodan farqli ravishda, har bir mijoz shartnomasi vaqt oʻtishi bilan jamlanib boradi.',
     emoji: '☁️',
     description: 'Subscription software businesses: monthly recurring revenue, NRR, churn, Burn Multiple. The metrics that VCs use to evaluate SaaS at every stage.',
     descriptionRu: 'Подписочный софтверный бизнес: ежемесячная рекуррентная выручка, NRR, churn, Burn Multiple. Метрики которыми VC оценивают SaaS на каждой стадии.',
@@ -30,6 +33,9 @@ const INDUSTRIES = {
   ecommerce: {
     name: 'E-commerce',
     nameRu: 'E-commerce',
+    nameUz: 'E-commerce',
+    descriptionUz: 'Onlayn doʻkonlar: AOV, repeat purchase rate, konversiya, ROAS. Oʻsishni «teshik chelak» biznesidan ajratib turadigan metrikalar.',
+    whyUz: 'E-commerce marjasi SaaS’nikidan yupqaroq — konversiya va AOV’ning har bir foizi muhim. Repeat purchase rate — LTV multiplikatori.',
     emoji: '🛒',
     description: 'Online stores: AOV, repeat purchase rate, conversion, ROAS. The metrics that separate growth from leaky-bucket bleeding.',
     descriptionRu: 'Онлайн-магазины: AOV, repeat purchase rate, конверсия, ROAS. Метрики которые отличают рост от leaky-bucket бизнеса.',
@@ -40,6 +46,9 @@ const INDUSTRIES = {
   mobile: {
     name: 'Mobile Apps',
     nameRu: 'Mobile приложения',
+    nameUz: 'Mobil ilovalar',
+    descriptionUz: 'Mobil oʻyinlar va isteʼmolchi ilovalari: DAU, MAU, ARPDAU, retention egri chiziqlari, Stickiness. Free-to-play monetizatsiyasi metrikalari.',
+    whyUz: 'Mobil retention egri chiziqlari shafqatsiz — Day-1 dan Day-30 gacha boʻlgan retention ilova pul topadimi yoki pul kuydiradimi, shuni belgilaydi.',
     emoji: '📱',
     description: 'Mobile games and consumer apps: DAU, MAU, ARPDAU, retention curves, Stickiness. The free-to-play monetization metrics.',
     descriptionRu: 'Mobile-игры и consumer apps: DAU, MAU, ARPDAU, retention curves, Stickiness. Метрики free-to-play монетизации.',
@@ -50,6 +59,9 @@ const INDUSTRIES = {
   marketplace: {
     name: 'Marketplace',
     nameRu: 'Marketplace',
+    nameUz: 'Marketplace',
+    descriptionUz: 'Ikki tomonlama platformalar (Uber, Airbnb modeli): GMV, take rate, liquidity, kogorta retention. «Tovuq va tuxum» metrikalari.',
+    whyUz: 'Marketplace taklif va talab oʻsishini muvozanatlashi kerak — ikkala tomonni alohida, soʻng ularning kesishmasidagi liquidity’ni kuzating.',
     emoji: '🏪',
     description: 'Two-sided platforms (Uber, Airbnb pattern): GMV, take rate, liquidity, cohort retention. The chicken-and-egg metrics.',
     descriptionRu: 'Двусторонние платформы (паттерн Uber, Airbnb): GMV, take rate, liquidity, cohort retention. Chicken-and-egg метрики.',
@@ -60,6 +72,9 @@ const INDUSTRIES = {
   b2b: {
     name: 'B2B Sales',
     nameRu: 'B2B Sales',
+    nameUz: 'B2B Sales',
+    descriptionUz: 'Enterprise sales-led tashkilotlar: Sales Velocity, pipeline coverage, win rate, ACV, sikl uzunligi. Prognozlash metrikalari.',
+    whyUz: 'B2B savdo sikllari uzun (3-12 oy). Pipeline coverage va Sales Velocity — keyingi chorakni chindan ham bashorat qiladigan yagona prognoz metrikalari.',
     emoji: '💼',
     description: 'Enterprise sales-led organizations: Sales Velocity, pipeline coverage, win rate, ACV, cycle length. The forecasting metrics.',
     descriptionRu: 'Enterprise sales-led organisations: Sales Velocity, pipeline coverage, win rate, ACV, cycle length. Forecasting-метрики.',
@@ -152,223 +167,354 @@ function faqSchema(faqs) {
   });
 }
 
-// === HUB PAGE: /industries/ ===
+// === I18N ===
+//
+// Pages are generated in three languages: RU at /industries/…, EN at /en/industries/…,
+// UZ at /uz/industries/…. Industry texts live in INDUSTRIES (name / nameRu / nameUz …),
+// page chrome lives in STR below. Benchmarks and metric names are English in every language.
 
-function buildHub() {
-  const crumbs = [
-    { name: 'MetricsTree', url: SITE },
-    { name: 'Industries', url: `${SITE}/industries/` }
-  ];
-  const cards = Object.entries(INDUSTRIES).map(([slug, ind]) => `
-    <a class="card" href="/industries/${slug}/">
-      <span class="emoji">${ind.emoji}</span>
-      <h3>${ind.nameRu}</h3>
-      <p>${ind.descriptionRu}</p>
-    </a>`).join('');
+const LANGS = ['ru', 'en', 'uz'];
+const SUFFIX = { ru: 'Ru', en: '', uz: 'Uz' };
+const loc = (ind, key, lang) => ind[key + SUFFIX[lang]];
+const prefix = lang => (lang === 'ru' ? '' : '/' + lang);
+const SOURCES = 'OpenView SaaS benchmarks, Bessemer State of the Cloud, a16z Marketplace 100, KeyBanc Capital SaaS survey, Sensor Tower (mobile)';
 
+const STR = {
+  ru: {
+    calc: 'Калькулятор →', home: 'Главная', author: 'Родион Латыпов', allInd: 'Все индустрии', openCalc: 'Открыть калькулятор →',
+    hubTitle: 'Метрики по индустриям — SaaS, E-commerce, Mobile, Marketplace, B2B',
+    hubDesc: 'Какие метрики трекать в зависимости от индустрии. 5 отраслей × топ-10 метрик каждой = 50+ industry-specific страниц с бенчмарками от OpenView, Bessemer, a16z.',
+    hubOgTitle: 'Метрики по индустриям — SaaS, E-com, Mobile, Marketplace, B2B',
+    hubOgDesc: 'Какие метрики важны для каждой индустрии. 5 отраслей × топ-10 метрик каждой = 50+ страниц.',
+    hubH1: 'Метрики по индустриям',
+    hubLede: 'Разные бизнесы — разные метрики. SaaS живёт MRR-ом, e-commerce — AOV-ом, mobile — ARPDAU. Выберите свою индустрию для метрик которые реально важны.',
+    hubWhyH2: 'Зачем эти страницы?',
+    hubWhyP: 'Общий калькулятор покрывает все 69 метрик. Эти страницы дают <strong>контекст</strong> — какие из них критичны именно для твоей индустрии, какие бенчмарки твоего сегмента, какие источники цитировать в pitch deck.',
+    hubEach: 'Каждая страница содержит:',
+    hubLi: ['Топ-10 метрик для индустрии (отсортированы по важности)', 'Industry-specific бенчмарки (от OpenView, Bessemer, a16z, Sensor Tower)', 'Прямые ссылки на калькуляторы каждой метрики', 'FAQ с типичными вопросами фаундеров индустрии'],
+    indTitle: n => `Метрики для ${n} — топ-10 с бенчмарками`,
+    indDescTail: 'Топ-10 метрик с industry бенчмарками от OpenView, Bessemer, a16z. Бесплатные калькуляторы.',
+    indOgTitle: (n, e) => `Метрики для ${n} — ${e} топ-10 с бенчмарками`,
+    indH1: n => `Метрики для ${n}`,
+    whyThese: 'Почему именно эти метрики?',
+    topH2: (k, n) => `Топ-${k} метрик для ${n}`,
+    sortP: 'Сортировка по важности. Каждая ссылается на интерактивный калькулятор с бенчмарками и Goal mode.',
+    countAll: 'Посчитать сразу все 10?',
+    faqFor: n => `FAQ для ${n}`,
+    indFaq: (n, k, list, why) => [
+      { q: `Какие метрики важнее всего для ${n}?`, a: `Топ-${k}: ${list}. ${why}` },
+      { q: `Где брать бенчмарки для ${n}-индустрии?`, a: `Основные источники: ${SOURCES}. Все цитируем в индивидуальных страницах метрик.` },
+      { q: `Что делать если все метрики ниже бенчмарка?`, a: `Фокус на одной метрике в quarter, не на всех сразу. Identify bottleneck — обычно retention или activation в early-stage. Используй Goal mode в калькуляторе чтобы понять что нужно достичь.` },
+    ],
+    allMetrics: n => `Все метрики ${n}`,
+    mTitle: (m, n, b) => `${m} для ${n} — бенчмарк ${b ? b.healthy : 'и формула'}`,
+    mDesc: (m, n, b) => `${m} в контексте ${n}. ${b ? `Норма: ${b.healthy}. Источник: ${b.source}.` : ''} Бесплатный калькулятор + Goal mode.`,
+    mOgTitle: (m, n) => `${m} для ${n} — бенчмарк и расчёт`,
+    mH1: (m, n) => `${m} в ${n}`,
+    mLede: (m, n) => `${m} — одна из топ-10 метрик которые должен трекать каждый ${n}-фаундер. Здесь — индустриальный контекст: норма для ${n}, источники бенчмарков, связанные метрики.`,
+    healthyFor: n => `Healthy для ${n}:`, source: 'Источник:',
+    whyH2: (m, n) => `Зачем именно ${m} в ${n}?`,
+    calcNow: m => `Считать ${m} прямо сейчас`,
+    embedH2: 'Embed калькулятор в свой блог',
+    embedP: (m, n) => `Если ты ведёшь блог про ${n}, встрой live-калькулятор ${m} вместо статической формулы:`,
+    builder: 'выбери метрику, размер, язык → получи готовый код.',
+    relatedH2: n => `Связанные метрики ${n}`,
+    alsoTop: n => `Тоже в топ-10 для ${n}`,
+    mFaq: (m, n, b, rel) => [
+      { q: `Что такое ${m} в ${n}?`, a: b ? `Норма для ${n}: ${b.healthy}. Источник: ${b.source}. См. калькулятор для подробной формулы.` : `${m} — одна из топ-10 метрик ${n}. См. калькулятор для формулы и бенчмарков.` },
+      { q: `Как улучшить ${m} в моём ${n}-бизнесе?`, a: `Открой калькулятор → введи свои данные → используй What-If слайдеры чтобы понять impact каждого input. Goal mode (если доступен) считает обратно: задай target → получи required input.` },
+      { q: `Какие связанные метрики важно трекать вместе?`, a: `Метрики не существуют изолированно. Для ${n} вместе с ${m} обычно смотрят: ${rel}.` },
+    ],
+  },
+  en: {
+    calc: 'Calculator →', home: 'Home', author: 'Rodion Latipov', allInd: 'All industries', openCalc: 'Open the calculator →',
+    hubTitle: 'Metrics by industry — SaaS, E-commerce, Mobile, Marketplace, B2B',
+    hubDesc: 'Which metrics to track depending on your industry. 5 industries × the top 10 metrics of each = 50+ industry-specific pages with benchmarks from OpenView, Bessemer and a16z.',
+    hubOgTitle: 'Metrics by industry — SaaS, E-com, Mobile, Marketplace, B2B',
+    hubOgDesc: 'Which metrics matter for each industry. 5 industries × the top 10 metrics of each = 50+ pages.',
+    hubH1: 'Metrics by industry',
+    hubLede: 'Different businesses run on different metrics. SaaS lives on MRR, e-commerce on AOV, mobile on ARPDAU. Pick your industry to see the metrics that really matter.',
+    hubWhyH2: 'Why these pages?',
+    hubWhyP: 'The main calculator covers all 69 metrics. These pages add <strong>context</strong>: which of them are critical for your industry, what the benchmarks of your segment are and which sources to cite in a pitch deck.',
+    hubEach: 'Every page includes:',
+    hubLi: ['The top 10 metrics for the industry (sorted by importance)', 'Industry-specific benchmarks (from OpenView, Bessemer, a16z, Sensor Tower)', 'Direct links to the calculator for each metric', 'An FAQ with the typical questions of founders in the industry'],
+    indTitle: n => `Metrics for ${n} — top 10 with benchmarks`,
+    indDescTail: 'Top 10 metrics with industry benchmarks from OpenView, Bessemer and a16z. Free calculators.',
+    indOgTitle: (n, e) => `Metrics for ${n} — ${e} top 10 with benchmarks`,
+    indH1: n => `Metrics for ${n}`,
+    whyThese: 'Why these metrics?',
+    topH2: (k, n) => `Top ${k} metrics for ${n}`,
+    sortP: 'Sorted by importance. Each one links to an interactive calculator with benchmarks and Goal mode.',
+    countAll: 'Want to calculate all 10 at once?',
+    faqFor: n => `FAQ for ${n}`,
+    indFaq: (n, k, list, why) => [
+      { q: `Which metrics matter most for ${n}?`, a: `Top ${k}: ${list}. ${why}` },
+      { q: `Where to get benchmarks for the ${n} industry?`, a: `The main sources: ${SOURCES}. We cite all of them on the individual metric pages.` },
+      { q: `What to do if every metric is below the benchmark?`, a: `Focus on one metric per quarter, not on all of them at once. Identify the bottleneck: at an early stage it is usually retention or activation. Use Goal mode in the calculator to see what you need to reach.` },
+    ],
+    allMetrics: n => `All ${n} metrics`,
+    mTitle: (m, n, b) => `${m} for ${n} — ${b ? 'benchmark ' + b.healthy : 'benchmark and formula'}`,
+    mDesc: (m, n, b) => `${m} in the context of ${n}. ${b ? `Norm: ${b.healthy}. Source: ${b.source}.` : ''} Free calculator + Goal mode.`,
+    mOgTitle: (m, n) => `${m} for ${n} — benchmark and calculation`,
+    mH1: (m, n) => `${m} in ${n}`,
+    mLede: (m, n) => `${m} is one of the top 10 metrics every ${n} founder should track. Here is the industry context: the norm for ${n}, benchmark sources and related metrics.`,
+    healthyFor: n => `Healthy for ${n}:`, source: 'Source:',
+    whyH2: (m, n) => `Why ${m} in ${n}?`,
+    calcNow: m => `Calculate ${m} right now`,
+    embedH2: 'Embed the calculator in your blog',
+    embedP: (m, n) => `If you run a blog about ${n}, embed a live ${m} calculator instead of a static formula:`,
+    builder: 'pick a metric, size and language → get ready-made code.',
+    relatedH2: n => `Related ${n} metrics`,
+    alsoTop: n => `Also in the top 10 for ${n}`,
+    mFaq: (m, n, b, rel) => [
+      { q: `What is ${m} in ${n}?`, a: b ? `The norm for ${n}: ${b.healthy}. Source: ${b.source}. See the calculator for the detailed formula.` : `${m} is one of the top 10 metrics for ${n}. See the calculator for the formula and benchmarks.` },
+      { q: `How to improve ${m} in my ${n} business?`, a: `Open the calculator → enter your data → use the What-If sliders to see the impact of each input. Goal mode (where available) works backwards: set a target → get the required input.` },
+      { q: `Which related metrics should be tracked together?`, a: `Metrics do not exist in isolation. For ${n}, ${m} is usually looked at together with: ${rel}.` },
+    ],
+  },
+  uz: {
+    calc: 'Kalkulyator →', home: 'Bosh sahifa', author: 'Rodion Latipov', allInd: 'Barcha sohalar', openCalc: 'Kalkulyatorni ochish →',
+    hubTitle: 'Sohalar boʻyicha metrikalar — SaaS, E-commerce, Mobile, Marketplace, B2B',
+    hubDesc: 'Sohaga qarab qaysi metrikalarni kuzatish kerak. 5 soha × har birining top-10 metrikasi = OpenView, Bessemer, a16z benchmarklari bilan 50+ sahifa.',
+    hubOgTitle: 'Sohalar boʻyicha metrikalar — SaaS, E-com, Mobile, Marketplace, B2B',
+    hubOgDesc: 'Har bir soha uchun qaysi metrikalar muhim. 5 soha × har birining top-10 metrikasi = 50+ sahifa.',
+    hubH1: 'Sohalar boʻyicha metrikalar',
+    hubLede: 'Turli bizneslar — turli metrikalar. SaaS MRR bilan, e-commerce AOV bilan, mobile ARPDAU bilan yashaydi. Chindan ham muhim metrikalarni koʻrish uchun oʻz sohangizni tanlang.',
+    hubWhyH2: 'Bu sahifalar nima uchun kerak?',
+    hubWhyP: 'Umumiy kalkulyator barcha 69 ta metrikani qamrab oladi. Bu sahifalar esa <strong>kontekst</strong> beradi: ulardan qaysilari aynan sizning sohangiz uchun hal qiluvchi, segmentingiz benchmarklari qanday va pitch deck’da qaysi manbalarga tayanish kerak.',
+    hubEach: 'Har bir sahifada:',
+    hubLi: ['Soha uchun top-10 metrika (muhimligi boʻyicha saralangan)', 'Sohaga xos benchmarklar (OpenView, Bessemer, a16z, Sensor Tower)', 'Har bir metrika kalkulyatoriga toʻgʻridan-toʻgʻri havolalar', 'Soha asoschilarining odatiy savollari bilan FAQ'],
+    indTitle: n => `${n} uchun metrikalar — benchmarklar bilan top-10`,
+    indDescTail: 'OpenView, Bessemer, a16z soha benchmarklari bilan top-10 metrika. Bepul kalkulyatorlar.',
+    indOgTitle: (n, e) => `${n} uchun metrikalar — ${e} benchmarklar bilan top-10`,
+    indH1: n => `${n} uchun metrikalar`,
+    whyThese: 'Nega aynan shu metrikalar?',
+    topH2: (k, n) => `${n} uchun top-${k} metrika`,
+    sortP: 'Muhimligi boʻyicha saralangan. Har biri benchmarklar va Goal mode’ga ega interaktiv kalkulyatorga olib boradi.',
+    countAll: 'Barcha 10 tasini birdan hisoblaysizmi?',
+    faqFor: n => `${n} uchun FAQ`,
+    indFaq: (n, k, list, why) => [
+      { q: `${n} uchun qaysi metrikalar eng muhim?`, a: `Top-${k}: ${list}. ${why}` },
+      { q: `${n} sohasi uchun benchmarklarni qayerdan olish mumkin?`, a: `Asosiy manbalar: ${SOURCES}. Ularning barchasini metrikalarning alohida sahifalarida keltiramiz.` },
+      { q: `Barcha metrikalar benchmarkdan past boʻlsa nima qilish kerak?`, a: `Bir chorakda hammasiga emas, bitta metrikaga eʼtibor qarating. Tor joyni aniqlang — erta bosqichda bu odatda retention yoki activation. Nimaga erishish kerakligini tushunish uchun kalkulyatordagi Goal mode’dan foydalaning.` },
+    ],
+    allMetrics: n => `${n}: barcha metrikalar`,
+    mTitle: (m, n, b) => `${n} uchun ${m} — ${b ? 'benchmark ' + b.healthy : 'benchmark va formula'}`,
+    mDesc: (m, n, b) => `${n} kontekstida ${m}. ${b ? `Meʼyor: ${b.healthy}. Manba: ${b.source}.` : ''} Bepul kalkulyator + Goal mode.`,
+    mOgTitle: (m, n) => `${n} uchun ${m} — benchmark va hisob`,
+    mH1: (m, n) => `${n}: ${m}`,
+    mLede: (m, n) => `${m} — har bir ${n} asoschisi kuzatishi kerak boʻlgan top-10 metrikadan biri. Bu yerda soha konteksti: ${n} uchun meʼyor, benchmark manbalari va bogʻliq metrikalar.`,
+    healthyFor: n => `${n} uchun healthy:`, source: 'Manba:',
+    whyH2: (m, n) => `Nega ${n} uchun aynan ${m}?`,
+    calcNow: m => `${m}’ni hoziroq hisoblash`,
+    embedH2: 'Kalkulyatorni blogingizga joylang',
+    embedP: (m, n) => `Agar ${n} haqida blog yuritsangiz, statik formula oʻrniga jonli ${m} kalkulyatorini joylang:`,
+    builder: 'metrika, oʻlcham va tilni tanlang → tayyor kodni oling.',
+    relatedH2: n => `${n}: bogʻliq metrikalar`,
+    alsoTop: n => `Bu ham ${n} uchun top-10 da`,
+    mFaq: (m, n, b, rel) => [
+      { q: `${n} uchun ${m} nima?`, a: b ? `${n} uchun meʼyor: ${b.healthy}. Manba: ${b.source}. Batafsil formula uchun kalkulyatorga qarang.` : `${m} — ${n} uchun top-10 metrikadan biri. Formula va benchmarklar uchun kalkulyatorga qarang.` },
+      { q: `${n} biznesimda ${m}’ni qanday yaxshilash mumkin?`, a: `Kalkulyatorni oching → maʼlumotlaringizni kiriting → har bir kirish qiymatining taʼsirini tushunish uchun What-If slayderlaridan foydalaning. Goal mode (mavjud boʻlsa) teskari hisoblaydi: maqsadni bering → kerakli kirish qiymatini oling.` },
+      { q: `Qaysi bogʻliq metrikalarni birga kuzatish muhim?`, a: `Metrikalar alohida mavjud emas. ${n} uchun ${m} bilan birga odatda quyidagilar koʻriladi: ${rel}.` },
+    ],
+  },
+};
+
+// Flag switcher shared with the app shell: the SVG flags are read from index.html.
+const SHELL = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+const flag = l => (SHELL.match(new RegExp(`data-lang="${l}"[^>]*>(<svg class="lang-flag"[\\s\\S]*?</svg>)`)) || [])[1] || l.toUpperCase();
+function langSwitcher(route, lang) {
+  const item = (l, title) => `<a class="lang-btn${l === lang ? ' active' : ''}" data-lang="${l}" href="${prefix(l)}${route}" hreflang="${l}" title="${title}" aria-label="${title}">${flag(l)}</a>`;
+  return `<span class="lang-toggle" role="group" aria-label="Language">${item('ru', 'Русский')}${item('uz', 'Oʻzbekcha')}${item('en', 'English')}</span>`;
+}
+
+// <head> part shared by all three page kinds. `route` is the Russian path, e.g. /industries/saas/.
+function head({ lang, route, title, desc, ogTitle, ogDesc, schemas }) {
+  const url = l => `${SITE}${prefix(l)}${route}`;
   return `<!doctype html>
-<html lang="ru">
+<html lang="${lang}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Метрики по индустриям — SaaS, E-commerce, Mobile, Marketplace, B2B | MetricsTree</title>
-<meta name="description" content="Какие метрики трекать в зависимости от индустрии. 5 отраслей × топ-10 метрик каждой = 50+ industry-specific страниц с бенчмарками от OpenView, Bessemer, a16z.">
-<link rel="canonical" href="${SITE}/industries/">
+<title>${title} | MetricsTree</title>
+<meta name="description" content="${desc}">
+<link rel="canonical" href="${url(lang)}">
+${LANGS.map(l => `<link rel="alternate" hreflang="${l}" href="${url(l)}">`).join('\n')}
+<link rel="alternate" hreflang="x-default" href="${url('ru')}">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta property="og:title" content="Метрики по индустриям — SaaS, E-com, Mobile, Marketplace, B2B">
-<meta property="og:description" content="Какие метрики важны для каждой индустрии. 5 отраслей × топ-10 метрик каждой = 50+ страниц.">
-<meta property="og:url" content="${SITE}/industries/">
+<meta property="og:title" content="${ogTitle}">
+<meta property="og:description" content="${ogDesc}">
+<meta property="og:url" content="${url(lang)}">
 <meta property="og:image" content="${SITE}/og-image.png">
-<script type="application/ld+json">${breadcrumbSchema(crumbs)}</script>
+${schemas.map(s => `<script type="application/ld+json">${s}</script>`).join('\n')}
 <style>${SHARED_CSS}</style>
 ${HEAD_EXTRA}
 </head>
 <body>
-<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a><div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div></nav>
-<div class="crumbs"><a href="/">Главная</a> › Industries</div>
+<nav class="nav"><a href="${prefix(lang)}/" class="brand"><span class="brand-mark"></span> MetricsTree</a><div>${langSwitcher(route, lang)} <a href="${prefix(lang)}/blog/">Blog</a> · <a href="${prefix(lang)}/">${STR[lang].calc}</a></div></nav>`;
+}
+
+const authorLink = lang => `<a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">${STR[lang].author}</a>`;
+const faqHtml = faqs => faqs.map(f => `<details><summary>${f.q}</summary><p>${f.a}</p></details>`).join('');
+
+// === HUB PAGE: /industries/ ===
+
+function buildHub(lang) {
+  const L = STR[lang], pre = prefix(lang);
+  const crumbs = [
+    { name: 'MetricsTree', url: SITE + pre },
+    { name: 'Industries', url: `${SITE}${pre}/industries/` }
+  ];
+  const cards = Object.entries(INDUSTRIES).map(([slug, ind]) => `
+    <a class="card" href="${pre}/industries/${slug}/">
+      <span class="emoji">${ind.emoji}</span>
+      <h3>${loc(ind, 'name', lang)}</h3>
+      <p>${loc(ind, 'description', lang)}</p>
+    </a>`).join('');
+
+  return `${head({ lang, route: '/industries/', title: L.hubTitle, desc: L.hubDesc, ogTitle: L.hubOgTitle, ogDesc: L.hubOgDesc, schemas: [breadcrumbSchema(crumbs)] })}
+<div class="crumbs"><a href="${pre}/">${L.home}</a> › Industries</div>
 <main class="wrap">
-<h1>Метрики по индустриям</h1>
-<p class="lede">Разные бизнесы — разные метрики. SaaS живёт MRR-ом, e-commerce — AOV-ом, mobile — ARPDAU. Выберите свою индустрию для метрик которые реально важны.</p>
+<h1>${L.hubH1}</h1>
+<p class="lede">${L.hubLede}</p>
 <div class="card-grid">${cards}</div>
-<h2>Зачем эти страницы?</h2>
-<p>Общий калькулятор покрывает все 69 метрик. Эти страницы дают <strong>контекст</strong> — какие из них критичны именно для твоей индустрии, какие бенчмарки твоего сегмента, какие источники цитировать в pitch deck.</p>
-<p>Каждая страница содержит:</p>
+<h2>${L.hubWhyH2}</h2>
+<p>${L.hubWhyP}</p>
+<p>${L.hubEach}</p>
 <ul>
-<li>Топ-10 метрик для индустрии (отсортированы по важности)</li>
-<li>Industry-specific бенчмарки (от OpenView, Bessemer, a16z, Sensor Tower)</li>
-<li>Прямые ссылки на калькуляторы каждой метрики</li>
-<li>FAQ с типичными вопросами фаундеров индустрии</li>
+${L.hubLi.map(li => `<li>${li}</li>`).join('\n')}
 </ul>
 </main>
-<div class="footer">© 2026 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Родион Латыпов</a> · <a href="/">Главная</a> · <a href="/blog/">Blog</a></div>
+<div class="footer">© 2026 ${authorLink(lang)} · <a href="${pre}/">${L.home}</a> · <a href="${pre}/blog/">Blog</a></div>
 </body></html>`;
 }
 
 // === INDUSTRY PAGE: /industries/saas/ ===
 
-function buildIndustry(slug, ind) {
+function buildIndustry(slug, ind, lang) {
+  const L = STR[lang], pre = prefix(lang);
+  const name = loc(ind, 'name', lang), description = loc(ind, 'description', lang), why = loc(ind, 'why', lang);
   const crumbs = [
-    { name: 'MetricsTree', url: SITE },
-    { name: 'Industries', url: `${SITE}/industries/` },
-    { name: ind.nameRu, url: `${SITE}/industries/${slug}/` }
+    { name: 'MetricsTree', url: SITE + pre },
+    { name: 'Industries', url: `${SITE}${pre}/industries/` },
+    { name, url: `${SITE}${pre}/industries/${slug}/` }
   ];
   const benchmarks = INDUSTRY_BENCHMARKS[slug] || {};
   const metricCards = ind.metrics.map((mid, i) => {
     const bench = benchmarks[mid];
     return `
-    <a class="card" href="/industries/${slug}/${mid}">
+    <a class="card" href="${pre}/industries/${slug}/${mid}">
       <h3>${i + 1}. ${METRIC_NAMES[mid] || mid}</h3>
       ${bench ? `<p><strong>Healthy:</strong> ${bench.healthy}</p>` : ''}
     </a>`;
   }).join('');
 
-  const faqs = [
-    { q: `Какие метрики важнее всего для ${ind.nameRu}?`, a: `Топ-${ind.metrics.length}: ${ind.metrics.map(m => METRIC_NAMES[m]).join(', ')}. ${ind.whyRu}` },
-    { q: `Где брать бенчмарки для ${ind.nameRu}-индустрии?`, a: `Основные источники: OpenView SaaS benchmarks, Bessemer State of the Cloud, a16z Marketplace 100, KeyBanc Capital SaaS survey, Sensor Tower (mobile). Все цитируем в индивидуальных страницах метрик.` },
-    { q: `Что делать если все метрики ниже бенчмарка?`, a: `Фокус на одной метрике в quarter, не на всех сразу. Identify bottleneck — обычно retention или activation в early-stage. Используй Goal mode в калькуляторе чтобы понять что нужно достичь.` }
-  ];
+  const faqs = L.indFaq(name, ind.metrics.length, ind.metrics.map(m => METRIC_NAMES[m]).join(', '), why);
 
-  return `<!doctype html>
-<html lang="ru">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>${ind.emoji} Метрики для ${ind.nameRu} — топ-10 с бенчмарками | MetricsTree</title>
-<meta name="description" content="${ind.descriptionRu} Топ-10 метрик с industry бенчмарками от OpenView, Bessemer, a16z. Бесплатные калькуляторы.">
-<link rel="canonical" href="${SITE}/industries/${slug}/">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta property="og:title" content="Метрики для ${ind.nameRu} — ${ind.emoji} топ-10 с бенчмарками">
-<meta property="og:description" content="${ind.descriptionRu}">
-<meta property="og:url" content="${SITE}/industries/${slug}/">
-<meta property="og:image" content="${SITE}/og-image.png">
-<script type="application/ld+json">${breadcrumbSchema(crumbs)}</script>
-<script type="application/ld+json">${faqSchema(faqs)}</script>
-<style>${SHARED_CSS}</style>
-${HEAD_EXTRA}
-</head>
-<body>
-<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a><div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div></nav>
-<div class="crumbs"><a href="/">Главная</a> › <a href="/industries/">Industries</a> › ${ind.nameRu}</div>
+  return `${head({ lang, route: `/industries/${slug}/`, title: `${ind.emoji} ${L.indTitle(name)}`, desc: `${description} ${L.indDescTail}`, ogTitle: L.indOgTitle(name, ind.emoji), ogDesc: description, schemas: [breadcrumbSchema(crumbs), faqSchema(faqs)] })}
+<div class="crumbs"><a href="${pre}/">${L.home}</a> › <a href="${pre}/industries/">Industries</a> › ${name}</div>
 <main class="wrap">
-<h1>${ind.emoji} Метрики для ${ind.nameRu}</h1>
-<p class="lede">${ind.descriptionRu}</p>
-<div class="bench-card"><strong>Почему именно эти метрики?</strong> ${ind.whyRu}</div>
-<h2>Топ-${ind.metrics.length} метрик для ${ind.nameRu}</h2>
-<p>Сортировка по важности. Каждая ссылается на интерактивный калькулятор с бенчмарками и Goal mode.</p>
+<h1>${ind.emoji} ${L.indH1(name)}</h1>
+<p class="lede">${description}</p>
+<div class="bench-card"><strong>${L.whyThese}</strong> ${why}</div>
+<h2>${L.topH2(ind.metrics.length, name)}</h2>
+<p>${L.sortP}</p>
 <div class="card-grid">${metricCards}</div>
 <div class="cta-box">
-<strong>Посчитать сразу все 10?</strong><br>
-<a class="btn" href="/">Открыть калькулятор →</a>
+<strong>${L.countAll}</strong><br>
+<a class="btn" href="${pre}/">${L.openCalc}</a>
 </div>
-<h2>FAQ для ${ind.nameRu}</h2>
+<h2>${L.faqFor(name)}</h2>
 <div class="faq">
-${faqs.map(f => `<details><summary>${f.q}</summary><p>${f.a}</p></details>`).join('')}
+${faqHtml(faqs)}
 </div>
 </main>
-<div class="footer">© 2026 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Родион Латыпов</a> · <a href="/industries/">Все индустрии</a> · <a href="/">Главная</a></div>
+<div class="footer">© 2026 ${authorLink(lang)} · <a href="${pre}/industries/">${L.allInd}</a> · <a href="${pre}/">${L.home}</a></div>
 </body></html>`;
 }
 
 // === INDUSTRY × METRIC PAGE: /industries/saas/burn-multiple ===
 
-function buildIndustryMetric(industrySlug, ind, metricId) {
+function buildIndustryMetric(industrySlug, ind, metricId, lang) {
+  const L = STR[lang], pre = prefix(lang);
+  const name = loc(ind, 'name', lang), description = loc(ind, 'description', lang), why = loc(ind, 'why', lang);
   const metricName = METRIC_NAMES[metricId] || metricId;
   const crumbs = [
-    { name: 'MetricsTree', url: SITE },
-    { name: 'Industries', url: `${SITE}/industries/` },
-    { name: ind.nameRu, url: `${SITE}/industries/${industrySlug}/` },
-    { name: metricName, url: `${SITE}/industries/${industrySlug}/${metricId}` }
+    { name: 'MetricsTree', url: SITE + pre },
+    { name: 'Industries', url: `${SITE}${pre}/industries/` },
+    { name, url: `${SITE}${pre}/industries/${industrySlug}/` },
+    { name: metricName, url: `${SITE}${pre}/industries/${industrySlug}/${metricId}` }
   ];
   const bench = (INDUSTRY_BENCHMARKS[industrySlug] || {})[metricId];
+  const others = ind.metrics.filter(m => m !== metricId);
+  const faqs = L.mFaq(metricName, name, bench, others.slice(0, 3).map(m => METRIC_NAMES[m]).join(', '));
 
-  const faqs = [
-    { q: `Что такое ${metricName} в ${ind.nameRu}?`, a: bench ? `Норма для ${ind.nameRu}: ${bench.healthy}. Источник: ${bench.source}. См. калькулятор для подробной формулы.` : `${metricName} — одна из топ-10 метрик ${ind.nameRu}. См. калькулятор для формулы и бенчмарков.` },
-    { q: `Как улучшить ${metricName} в моём ${ind.nameRu}-бизнесе?`, a: `Открой калькулятор → введи свои данные → используй What-If слайдеры чтобы понять impact каждого input. Goal mode (если доступен) считает обратно: задай target → получи required input.` },
-    { q: `Какие связанные метрики важно трекать вместе?`, a: `Метрики не существуют изолированно. Для ${ind.nameRu} вместе с ${metricName} обычно смотрят: ${ind.metrics.filter(m => m !== metricId).slice(0, 3).map(m => METRIC_NAMES[m]).join(', ')}.` }
-  ];
-
-  return `<!doctype html>
-<html lang="ru">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>${metricName} для ${ind.nameRu} — бенчмарк ${bench ? bench.healthy : 'и формула'} | MetricsTree</title>
-<meta name="description" content="${metricName} в контексте ${ind.nameRu}. ${bench ? `Норма: ${bench.healthy}. Источник: ${bench.source}.` : ''} Бесплатный калькулятор + Goal mode.">
-<link rel="canonical" href="${SITE}/industries/${industrySlug}/${metricId}">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta property="og:title" content="${metricName} для ${ind.nameRu} — бенчмарк и расчёт">
-<meta property="og:description" content="${ind.descriptionRu}">
-<meta property="og:url" content="${SITE}/industries/${industrySlug}/${metricId}">
-<meta property="og:image" content="${SITE}/og-image.png">
-<script type="application/ld+json">${breadcrumbSchema(crumbs)}</script>
-<script type="application/ld+json">${faqSchema(faqs)}</script>
-<style>${SHARED_CSS}</style>
-${HEAD_EXTRA}
-</head>
-<body>
-<nav class="nav"><a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a><div><a href="/blog/">Blog</a> · <a href="/">Калькулятор →</a></div></nav>
-<div class="crumbs"><a href="/">Главная</a> › <a href="/industries/">Industries</a> › <a href="/industries/${industrySlug}/">${ind.nameRu}</a> › ${metricName}</div>
+  return `${head({ lang, route: `/industries/${industrySlug}/${metricId}`, title: L.mTitle(metricName, name, bench), desc: L.mDesc(metricName, name, bench), ogTitle: L.mOgTitle(metricName, name), ogDesc: description, schemas: [breadcrumbSchema(crumbs), faqSchema(faqs)] })}
+<div class="crumbs"><a href="${pre}/">${L.home}</a> › <a href="${pre}/industries/">Industries</a> › <a href="${pre}/industries/${industrySlug}/">${name}</a> › ${metricName}</div>
 <main class="wrap">
-<h1>${ind.emoji} ${metricName} в ${ind.nameRu}</h1>
-<p class="lede">${metricName} — одна из топ-10 метрик которые должен трекать каждый ${ind.nameRu}-фаундер. Здесь — индустриальный контекст: норма для ${ind.nameRu}, источники бенчмарков, связанные метрики.</p>
+<h1>${ind.emoji} ${L.mH1(metricName, name)}</h1>
+<p class="lede">${L.mLede(metricName, name)}</p>
 
 ${bench ? `<div class="bench-card">
-<strong>Healthy для ${ind.nameRu}:</strong> ${bench.healthy}<br>
-<em style="font-size:.85rem;color:var(--text-3);">Источник: ${bench.source}</em>
+<strong>${L.healthyFor(name)}</strong> ${bench.healthy}<br>
+<em style="font-size:.85rem;color:var(--text-3);">${L.source} ${bench.source}</em>
 </div>` : ''}
 
-<h2>Зачем именно ${metricName} в ${ind.nameRu}?</h2>
-<p>${ind.whyRu}</p>
+<h2>${L.whyH2(metricName, name)}</h2>
+<p>${why}</p>
 
 <div class="cta-box">
-<strong>Считать ${metricName} прямо сейчас</strong><br>
-<a class="btn" href="/${metricId}">Открыть калькулятор →</a>
+<strong>${L.calcNow(metricName)}</strong><br>
+<a class="btn" href="${pre}/${metricId}">${L.openCalc}</a>
 </div>
 
-<h2>Embed калькулятор в свой блог</h2>
-<p>Если ты ведёшь блог про ${ind.nameRu}, встрой live-калькулятор ${metricName} вместо статической формулы:</p>
-<pre style="background:#0d1117;color:#e8eaed;padding:.85rem 1rem;border-radius:.5rem;overflow-x:auto;font-size:.82rem;">&lt;iframe src="${SITE}/${metricId}?embed=1" width="100%" height="700" loading="lazy"&gt;&lt;/iframe&gt;</pre>
-<p style="font-size:.85rem;color:var(--text-3);">Builder: <a href="/embed">/embed</a> — выбери метрику, размер, язык → получи готовый код.</p>
+<h2>${L.embedH2}</h2>
+<p>${L.embedP(metricName, name)}</p>
+<pre style="background:#0d1117;color:#e8eaed;padding:.85rem 1rem;border-radius:.5rem;overflow-x:auto;font-size:.82rem;">&lt;iframe src="${SITE}${pre}/${metricId}?embed=1" width="100%" height="700" loading="lazy"&gt;&lt;/iframe&gt;</pre>
+<p style="font-size:.85rem;color:var(--text-3);">Builder: <a href="${pre}/embed">/embed</a> — ${L.builder}</p>
 
-<h2>Связанные метрики ${ind.nameRu}</h2>
+<h2>${L.relatedH2(name)}</h2>
 <div class="card-grid">
-${ind.metrics.filter(m => m !== metricId).slice(0, 5).map(m => `<a class="card" href="/industries/${industrySlug}/${m}"><h3>${METRIC_NAMES[m]}</h3><p>Тоже в топ-10 для ${ind.nameRu}</p></a>`).join('')}
+${others.slice(0, 5).map(m => `<a class="card" href="${pre}/industries/${industrySlug}/${m}"><h3>${METRIC_NAMES[m]}</h3><p>${L.alsoTop(name)}</p></a>`).join('')}
 </div>
 
 <h2>FAQ</h2>
 <div class="faq">
-${faqs.map(f => `<details><summary>${f.q}</summary><p>${f.a}</p></details>`).join('')}
+${faqHtml(faqs)}
 </div>
 </main>
-<div class="footer">© 2026 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Родион Латыпов</a> · <a href="/industries/${industrySlug}/">Все метрики ${ind.nameRu}</a> · <a href="/industries/">Все индустрии</a></div>
+<div class="footer">© 2026 ${authorLink(lang)} · <a href="${pre}/industries/${industrySlug}/">${L.allMetrics(name)}</a> · <a href="${pre}/industries/">${L.allInd}</a></div>
 </body></html>`;
 }
 
 // === MAIN ===
 
 function main() {
-  if (!fs.existsSync(OUT_DIR)) fs.mkdirSync(OUT_DIR);
   let count = 0;
+  for (const lang of LANGS) {
+    const outDir = lang === 'ru' ? OUT_DIR : path.join(ROOT, lang, 'industries');
+    fs.mkdirSync(outDir, { recursive: true });
 
-  // Hub
-  fs.writeFileSync(path.join(OUT_DIR, 'index.html'), buildHub());
-  count++;
-
-  // Each industry
-  for (const [slug, ind] of Object.entries(INDUSTRIES)) {
-    const industryDir = path.join(OUT_DIR, slug);
-    if (!fs.existsSync(industryDir)) fs.mkdirSync(industryDir);
-    fs.writeFileSync(path.join(industryDir, 'index.html'), buildIndustry(slug, ind));
+    // Hub
+    fs.writeFileSync(path.join(outDir, 'index.html'), buildHub(lang));
     count++;
 
-    // Industry × metric pages
-    for (const metricId of ind.metrics) {
-      fs.writeFileSync(path.join(industryDir, `${metricId}.html`), buildIndustryMetric(slug, ind, metricId));
+    // Each industry
+    for (const [slug, ind] of Object.entries(INDUSTRIES)) {
+      const industryDir = path.join(outDir, slug);
+      fs.mkdirSync(industryDir, { recursive: true });
+      fs.writeFileSync(path.join(industryDir, 'index.html'), buildIndustry(slug, ind, lang));
       count++;
+
+      // Industry × metric pages
+      for (const metricId of ind.metrics) {
+        fs.writeFileSync(path.join(industryDir, `${metricId}.html`), buildIndustryMetric(slug, ind, metricId, lang));
+        count++;
+      }
     }
   }
 
-  console.log(`✓ Generated ${count} industry pages → /industries/`);
+  console.log(`✓ Generated ${count} industry pages → /industries/, /en/industries/, /uz/industries/`);
 }
 
 main();
