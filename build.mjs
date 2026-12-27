@@ -1085,6 +1085,7 @@ function generateLlmsTxt(dataSrc, i18n) {
     `- [Отраслевые нормы](${SITE_URL}/industries): бенчмарки по индустриям.`,
     `- [Глоссарий](${SITE_URL}/glossary): определения терминов.`,
     `- [API](${SITE_URL}/api-docs): бесплатный JSON API калькуляторов, CORS открыт, без ключа.`,
+    `- [Навык Claude «Разбор юнит-экономики»](${SITE_URL}/skill/unit-economics-review.zip): бесплатный Agent Skill — интервью по 5 цифрам, LTV, CAC, окупаемость, вердикт и 3 шага по методике /unit. Описание: ${SITE_URL}/skill/README.md. EN: free Claude skill for a unit-economics review.`,
     '',
     '## Optional',
     '',
