@@ -106,3 +106,13 @@ a[class*="btn"], button[class*="btn"], a.cta, button.cta,
 
 /* ---------- Код и формулы: фон по теме (раньше в светлой теме был тёмный фон с тёмным текстом) ---------- */
 pre { background: var(--code); color: var(--text-1); }
+
+/* Переключатель языка на отдельных страницах (в калькуляторе те же правила в app.css) */
+.lang-toggle { display: inline-flex; align-items: center; gap: 2px; background: var(--bg-card); border: 1px solid var(--border); padding: 2px; vertical-align: middle; }
+.lang-toggle .lang-btn { height: 28px; background: transparent; border: 0; text-decoration: none; cursor: pointer; }
+.lang-toggle .lang-btn.active { background: var(--accent-dim); }
+@media (max-width: 560px) {
+    /* С флагами шапка не помещается в одну строку: разрешаем перенос */
+    .nav { flex-wrap: wrap; row-gap: 0.5rem; }
+    .nav > div { flex-wrap: wrap; justify-content: flex-end; row-gap: 0.4rem; }
+}

@@ -272,6 +272,7 @@
     { "source": "/en/defectDensity", "destination": "/en/defectDensity.html" },
     { "source": "/en/tree", "destination": "/tree.html" },
     { "source": "/en/unit", "destination": "/en/unit.html" },
+    { "source": "/en/embed", "destination": "/en/embed.html" },
     { "source": "/uz/dau", "destination": "/uz/dau.html" },
     { "source": "/uz/mau", "destination": "/uz/mau.html" },
     { "source": "/uz/stickiness", "destination": "/uz/stickiness.html" },
@@ -342,6 +343,7 @@
     { "source": "/uz/testCoverage", "destination": "/uz/testCoverage.html" },
     { "source": "/uz/defectDensity", "destination": "/uz/defectDensity.html" },
     { "source": "/uz/tree", "destination": "/tree.html" },
+    { "source": "/uz/embed", "destination": "/uz/embed.html" },
     { "source": "/uz/unit", "destination": "/uz/unit.html" }
   ],
   "headers": [

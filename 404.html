@@ -33,7 +33,7 @@ a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
 
 <script src="/theme-sync.js?v=3e31c542" defer></script>
 <script src="/metrika.js?v=255a0070" defer></script>
-<link rel="stylesheet" href="/brand.css?v=cd8af46d">
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
 </head>
 <body>
 <nav class="nav"><a class="brand" href="/"><span class="brand-mark" aria-hidden="true"></span>MetricsTree</a></nav>
@@ -70,6 +70,34 @@ a:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
   var m = /^\/(en|uz)(\/|$)/.exec(location.pathname);
   if (!m) return;
   document.documentElement.lang = m[1];
+  // Translate the page text: the 404 page is one file for all three languages.
+  var T = {
+    'Ошибка 404 · Error 404': { en: 'Error 404', uz: 'Xato 404' },
+    'Такой страницы нет': { en: 'This page does not exist', uz: 'Bunday sahifa yoʻq' },
+    'Возможно, ссылка устарела или в адресе опечатка. Все калькуляторы доступны по коротким адресам вида': {
+      en: 'The link may be outdated or the address has a typo. All calculators live at short addresses like',
+      uz: 'Havola eskirgan yoki manzilda xato boʻlishi mumkin. Barcha kalkulyatorlar quyidagi kabi qisqa manzillarda:' },
+    'Все 69 метрик': { en: 'All 69 metrics', uz: 'Barcha 69 ta metrika' },
+    '🌳 Дерево метрик': { en: '🌳 Metric tree', uz: '🌳 Metrikalar daraxti' },
+    'Блог': { en: 'Blog', uz: 'Blog' },
+    'Глоссарий': { en: 'Glossary', uz: 'Glossariy' },
+    'Популярные калькуляторы': { en: 'Popular calculators', uz: 'Mashhur kalkulyatorlar' },
+    'Отток': { en: 'Customer churn', uz: 'Mijozlar ketishi' },
+    'Удержание': { en: 'Retention', uz: 'Ushlab qolish' },
+    'Эффективность burn': { en: 'Burn efficiency', uz: 'Burn samaradorligi' },
+    'Запас денег, мес.': { en: 'Cash runway, months', uz: 'Pul zaxirasi, oy' }
+  };
+  var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n;
+  while ((n = w.nextNode())) {
+    var k = n.nodeValue.trim();
+    if (T[k]) n.nodeValue = n.nodeValue.replace(k, T[k][m[1]]);
+  }
+  var en = document.querySelector('.lede span[lang="en"]');
+  if (en) en.hidden = true;
+  document.title = (m[1] === 'en' ? 'Page not found (404)' : 'Sahifa topilmadi (404)') + ' | MetricsTree';
+  var tree = document.querySelector('a[href="/tree"]'), blog = document.querySelector('a[href="/blog"]');
+  if (tree) tree.setAttribute('href', '/' + m[1] + '/tree');
+  if (blog) blog.setAttribute('href', '/' + m[1] + '/blog');
   var links = document.querySelectorAll('a[data-metric], a[data-home]');
   for (var i = 0; i < links.length; i++) {
     var a = links[i];
