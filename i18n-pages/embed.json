@@ -1,0 +1,86 @@
+{
+ "Embed Builder — встрой калькулятор в свой блог за 30 секунд | MetricsTree": {
+  "en": "Embed Builder: add a calculator to your blog in 30 seconds | MetricsTree",
+  "uz": "Embed Builder: kalkulyatorni blogingizga 30 soniyada joylang | MetricsTree"
+ },
+ "Конструктор iframe для встраивания 69 калькуляторов MetricsTree в Notion, Substack, Medium, WordPress. Выбери метрику, размер, тему — получи готовый код.": {
+  "en": "An iframe builder for embedding 69 MetricsTree calculators into Notion, Substack, Medium or WordPress. Pick a metric, size and theme and get ready-made code.",
+  "uz": "69 ta MetricsTree kalkulyatorini Notion, Substack, Medium yoki WordPress’ga joylash uchun iframe konstruktori. Metrika, oʻlcham va mavzuni tanlang — tayyor kodni oling."
+ },
+ "Калькулятор →": {
+  "en": "Calculator →",
+  "uz": "Kalkulyator →"
+ },
+ "Встрой любой из 69 калькуляторов в свой блог, Notion, Substack, Medium или WordPress за 30 секунд. Выбери метрику, размер, тему — скопируй готовый iframe-код. Бесплатно и без ограничений.": {
+  "en": "Embed any of the 69 calculators into your blog, Notion, Substack, Medium or WordPress in 30 seconds. Pick a metric, size and theme, then copy the ready-made iframe code. Free and unlimited.",
+  "uz": "69 ta kalkulyatordan istalganini blogingiz, Notion, Substack, Medium yoki WordPress’ga 30 soniyada joylang. Metrika, oʻlcham va mavzuni tanlang — tayyor iframe-kodni nusxalang. Bepul va cheklovsiz."
+ },
+ "⚙️ Настройки виджета": {
+  "en": "⚙️ Widget settings",
+  "uz": "⚙️ Vidjet sozlamalari"
+ },
+ "Метрика": {
+  "en": "Metric",
+  "uz": "Metrika"
+ },
+ "🔥 Топ-метрики (most popular)": {
+  "en": "🔥 Top metrics (most popular)",
+  "uz": "🔥 Eng mashhur metrikalar"
+ },
+ "Язык интерфейса": {
+  "en": "Interface language",
+  "uz": "Interfeys tili"
+ },
+ "Высота виджета": {
+  "en": "Widget height",
+  "uz": "Vidjet balandligi"
+ },
+ "Ширина": {
+  "en": "Width",
+  "uz": "Kengligi"
+ },
+ "Валюта по умолчанию": {
+  "en": "Default currency",
+  "uz": "Standart valyuta"
+ },
+ "👁 Превью": {
+  "en": "👁 Preview",
+  "uz": "👁 Koʻrib chiqish"
+ },
+ "📋 Код для встраивания": {
+  "en": "📋 Embed code",
+  "uz": "📋 Joylash kodi"
+ },
+ "📍 Где работает": {
+  "en": "📍 Where it works",
+  "uz": "📍 Qayerda ishlaydi"
+ },
+ "Любой HTML": {
+  "en": "Any HTML",
+  "uz": "Istalgan HTML"
+ },
+ "Сделано": {
+  "en": "Made by",
+  "uz": "Muallif:"
+ },
+ "Родионом Латыповым": {
+  "en": "Rodion Latipov",
+  "uz": "Rodion Latipov"
+ },
+ "Главная": {
+  "en": "Home",
+  "uz": "Bosh sahifa"
+ },
+ "Используя embed, ты помогаешь проекту развиваться. Ссылка на metrics.rodion.uz приветствуется, но не требуется.": {
+  "en": "By using the embed you help the project grow. A link to metrics.rodion.uz is welcome but not required.",
+  "uz": "Embed’dan foydalanib, loyiha rivojiga yordam berasiz. metrics.rodion.uz havolasi maʼqullanadi, lekin majburiy emas."
+ },
+ "Калькулятор ${name} — MetricsTree": {
+  "en": "${name} calculator — MetricsTree",
+  "uz": "${name} kalkulyatori — MetricsTree"
+ },
+ "Русский": {
+  "en": "Russian",
+  "uz": "Ruscha"
+ }
+}

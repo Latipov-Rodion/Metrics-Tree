@@ -23,6 +23,7 @@ const LANGS = { en: { locale: 'en_US' }, uz: { locale: 'uz_UZ' } };
 // route — public path of the Russian page; the translated ones live at /en<route>, /uz<route>.
 const PAGES = [
   { file: 'unit.html', route: '/unit' },
+  { file: 'embed.html', route: '/embed' },
 ];
 
 const CYR = /[А-Яа-яЁё]/;
@@ -35,7 +36,7 @@ const FORBIDDEN = /[<>"'`\\\n]/;
 function localizableRoutes() {
   const appJs = fs.readFileSync(path.join(ROOT, 'app.js'), 'utf8');
   const ids = [...appJs.matchAll(/^\s{20}id: '([A-Za-z_0-9]+)'/gm)].map(m => m[1]);
-  return new Set(['/', '/tree', ...ids.map(id => '/' + id), ...PAGES.map(p => p.route)]);
+  return new Set(['/', '/tree', '/blog', ...ids.map(id => '/' + id), ...PAGES.map(p => p.route)]);
 }
 
 // Comments are for the Russian source's maintainers; drop the Cyrillic ones instead
@@ -79,10 +80,11 @@ function build(page, lang, routes) {
     .replace(new RegExp(`(<link rel="canonical" href="|<meta property="og:url" content="|"url": "|"serviceUrl": "|"@id": ")${ruUrl}(?=["#])`, 'g'),
       `$1${SITE}${prefix}${page.route}`)
     // internal links: href="/ltv", kpi('/ltv', …)
-    .replace(/(href=")(\/[A-Za-z_0-9]*)(?=["#?])/g, (m, a, route) => (routes.has(route) ? a + (route === '/' ? prefix : prefix + route) : m))
+    .replace(/(href=")(\/[A-Za-z_0-9]*)\/?(?=["#?])/g, (m, a, route) => (routes.has(route) ? a + (route === '/' ? prefix : prefix + route) : m))
     .replace(/(kpi\(')(\/[A-Za-z_0-9]+)(?=')/g, (m, a, route) => (routes.has(route) ? a + prefix + route : m))
     // language switcher: mark this language as current
     .replace(/class="lang-btn active" data-lang="ru"/, 'class="lang-btn" data-lang="ru"')
+    .replace(/<html lang="ru"/, `<html lang="${lang}"`)
     .replace(`class="lang-btn" data-lang="${lang}"`, `class="lang-btn active" data-lang="${lang}"`);
   // the switcher itself must keep pointing at the three versions
   html = html.replace(new RegExp(`(data-lang="ru" href=")${prefix}${page.route}"`), `$1${page.route}"`);

@@ -893,6 +893,11 @@ function generateSitemap() {
       urls.push(urlNode(`${SITE}/${l}/unit`, { priority: '0.8', changefreq: 'weekly', src: ['unit.html', 'i18n-pages/unit.json'] }));
     }
   }
+  if (fs.existsSync(path.join(ROOT, 'i18n-pages', 'embed.json'))) {
+    for (const l of ['en', 'uz']) {
+      urls.push(urlNode(`${SITE}/${l}/embed`, { priority: '0.5', changefreq: 'monthly', src: ['embed.html', 'i18n-pages/embed.json'] }));
+    }
+  }
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
