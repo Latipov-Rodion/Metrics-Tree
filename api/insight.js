@@ -40,7 +40,7 @@ function jsonResponse(body, status = 200, extraHeaders = {}) {
   });
 }
 
-const MAX_METRICS = 80; // abuse cap — above the app's 70 metric ids
+const MAX_METRICS = 80; // abuse cap — above the app's 69 metric ids
 const LANGS = new Set(['ru', 'en', 'uz']);
 
 // Known metric ids the app exposes. Unknown ids are ignored (not sent to the model).
@@ -51,7 +51,7 @@ const KNOWN_METRICS = new Set([
   'cacPayback', 'mrrGrowthRate', 'nps', 'csat', 'roas', 'salesVelocity',
   'winRate', 'pipelineCoverage', 'aov', 'cpc', 'ctr', 'cr', 'revenue',
   'acv', 'referral', 'engagementRate', 'bounceRate', 'salesCycleLength',
-  'repeatPurchaseRate', 'timeToValue', 'fcr', 'sla', 'bugRate', 'testCoverage',
+  'repeatPurchaseRate', 'timeToValue', 'fcr', 'sla', 'testCoverage',
   'defectDensity',
   // Batch added to match app.js metricsData (was 46/69 — the 23 below were
   // silently dropped from the payload, so a dashboard filled only with them

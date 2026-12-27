@@ -83,7 +83,7 @@ const METRIC_SOURCES = ['app.js', 'build.mjs', 'index.html'];
 const L10N = {
   en: {
     htmlLang: 'en', ogLocale: 'en_US', ogAlt: ['ru_RU', 'uz_UZ'],
-    imageAlt: 'MetricsTree — calculator for 70 product metrics: LTV, CAC, MRR, NPS, Burn Multiple, Runway',
+    imageAlt: 'MetricsTree — calculator for 69 product metrics: LTV, CAC, MRR, NPS, Burn Multiple, Runway',
     h1: 'MetricsTree — Product Metrics Calculator',
     title: n => `${n} Calculator — formula, benchmarks & examples`,
     descTail: 'Free online calculator with industry benchmarks and interpretation.',
@@ -99,15 +99,15 @@ const L10N = {
       ['Compare with the benchmark', () => 'Check the result against the industry benchmark and the interpretation shown next to it.'],
     ],
     home: {
-      title: 'MetricsTree — Product Metrics Calculator: 70 metrics incl. LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
-      desc: 'Free online calculator for 70 product metrics: LTV, CAC, MRR, ARR, churn rate, DAU, ROAS, NPS, Burn Multiple, Magic Number, Rule of 40 — with formulas, industry benchmarks and plain-language interpretation.',
-      ogTitle: 'MetricsTree — Calculator for 70 product metrics: LTV, CAC, MRR, NRR, Burn Multiple',
+      title: 'MetricsTree — Product Metrics Calculator: 69 metrics incl. LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
+      desc: 'Free online calculator for 69 product metrics: LTV, CAC, MRR, ARR, churn rate, DAU, ROAS, NPS, Burn Multiple, Magic Number, Rule of 40 — with formulas, industry benchmarks and plain-language interpretation.',
+      ogTitle: 'MetricsTree — Calculator for 69 product metrics: LTV, CAC, MRR, NRR, Burn Multiple',
       twTitle: 'MetricsTree — Product Metrics Calculator',
     },
   },
   uz: {
     htmlLang: 'uz', ogLocale: 'uz_UZ', ogAlt: ['ru_RU', 'en_US'],
-    imageAlt: 'MetricsTree — 70 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Runway',
+    imageAlt: 'MetricsTree — 69 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Runway',
     h1: 'MetricsTree — Mahsulot metrikalari kalkulyatori',
     title: n => `${n} kalkulyatori — formula va soha benchmarklari`,
     descTail: 'Soha benchmarklari va natija talqini bilan bepul onlayn kalkulyator.',
@@ -123,9 +123,9 @@ const L10N = {
       ['Benchmark bilan solishtiring', () => 'Natijani soha benchmarki va yonidagi talqin bilan solishtiring.'],
     ],
     home: {
-      title: 'MetricsTree — 70 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
-      desc: 'Bepul onlayn kalkulyator: 70 ta mahsulot metrikasi — LTV, CAC, MRR, ARR, Churn, DAU, ROAS, NPS, Burn Multiple, Magic Number, Rule of 40. Formulalar, soha benchmarklari va natija talqini bilan.',
-      ogTitle: 'MetricsTree — 70 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NRR, Burn Multiple',
+      title: 'MetricsTree — 69 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
+      desc: 'Bepul onlayn kalkulyator: 69 ta mahsulot metrikasi — LTV, CAC, MRR, ARR, Churn, DAU, ROAS, NPS, Burn Multiple, Magic Number, Rule of 40. Formulalar, soha benchmarklari va natija talqini bilan.',
+      ogTitle: 'MetricsTree — 69 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NRR, Burn Multiple',
       twTitle: 'MetricsTree — Mahsulot metrikalari kalkulyatori',
     },
   },
@@ -333,7 +333,6 @@ const META = {
   ctr:            { title: 'CTR калькулятор — Click-Through Rate', desc: 'CTR = Клики / Показы × 100%. Норма поиск 2–5%, баннеры 0.5–1.5%.', q: 'Что такое CTR?', a: 'Click-Through Rate — кликабельность. Поиск: >2%, баннеры: >0.1%, email: >3% (клики / доставленные).' },
   bounceRate:     { title: 'Bounce Rate калькулятор — формула и нормы', desc: 'Bounce Rate = Однострочные сессии / Все × 100%. E-com норма <55%, SaaS <60%.', q: 'Что такое Bounce Rate?', a: 'Bounce Rate — процент сессий с одной страницей. E-com норма <55%, SaaS <60%, медиа <80%.' },
   // QA
-  bugRate:        { title: 'Bug Rate Calculator — плотность багов', desc: 'Bug Rate = Баги / KLOC или спринт. Норма <2 на KLOC.', q: 'Что такое Bug Rate?', a: 'Bug Rate — плотность дефектов на 1000 строк кода или на спринт. Норма <2/KLOC, хорошо <1/KLOC.' },
   testCoverage:   { title: 'Test Coverage Calculator — формула и нормы', desc: 'Test Coverage = Покрытые требования / Все × 100%. SaaS норма >85%.', q: 'Что такое Test Coverage?', a: 'Test Coverage — доля кода или требований, покрытых автотестами. SaaS норма >85%, mobile >75%.' },
   defectDensity:  { title: 'Defect Density Calculator — формула', desc: 'Defect Density = Дефекты / KLOC. Норма <2/KLOC.', q: 'Что такое Defect Density?', a: 'Defect Density — плотность дефектов на 1000 строк кода. Норма <2, хорошо <1.' },
   // Support
@@ -424,9 +423,8 @@ const RELATED = {
   cpc: [{ id: 'ctr', note: 'CTR определяет CPC' }, { id: 'roas', note: 'CPC влияет на ROAS' }],
   ctr: [{ id: 'cpc', note: 'CTR определяет CPC' }, { id: 'bounceRate', note: 'CTR и Bounce — пара' }],
   bounceRate: [{ id: 'cr', note: 'Bounce влияет на CR' }, { id: 'ctr', note: 'CTR и Bounce — пара' }],
-  bugRate: [{ id: 'testCoverage', note: 'Coverage снижает Bug Rate' }, { id: 'defectDensity', note: 'Defect Density — схожая метрика' }],
-  testCoverage: [{ id: 'bugRate', note: 'Coverage снижает Bug Rate' }, { id: 'defectDensity', note: 'Coverage снижает дефекты' }],
-  defectDensity: [{ id: 'testCoverage', note: 'Coverage снижает дефекты' }, { id: 'bugRate', note: 'Bug Rate — схожая метрика' }],
+  testCoverage: [{ id: 'defectDensity', note: 'Coverage снижает дефекты' }],
+  defectDensity: [{ id: 'testCoverage', note: 'Coverage снижает дефекты' }],
   csat: [{ id: 'nps', note: 'NPS — долгосрочный CSAT' }, { id: 'fcr', note: 'FCR напрямую влияет на CSAT' }],
   nps: [{ id: 'csat', note: 'CSAT — краткосрочный аналог' }, { id: 'churn', note: 'низкий NPS предсказывает Churn' }],
   fcr: [{ id: 'csat', note: 'FCR определяет CSAT' }, { id: 'sla', note: 'SLA и FCR — пара' }],
@@ -465,7 +463,7 @@ const SHORT_NAME = {
   quickRatio: 'Quick Ratio', acquisition: 'Acquisition', activation: 'Activation',
   retention_aarrr: 'Cohort Retention', referral: 'K-factor', revenue: 'Revenue',
   cr: 'Conversion Rate', roas: 'ROAS', cpc: 'CPC', romi: 'ROMI', ctr: 'CTR', bounceRate: 'Bounce Rate',
-  bugRate: 'Bug Rate', testCoverage: 'Test Coverage', defectDensity: 'Defect Density',
+  testCoverage: 'Test Coverage', defectDensity: 'Defect Density',
   csat: 'CSAT', nps: 'NPS', fcr: 'FCR', sla: 'SLA', grossMargin: 'Gross Margin',
   runway: 'Runway', burnRate: 'Burn Rate', salesVelocity: 'Sales Velocity',
   winRate: 'Win Rate', pipelineCoverage: 'Pipeline Coverage', timeToValue: 'Time to Value',
@@ -538,7 +536,7 @@ ${(() => { const p = sectionPeers(dataSrc, id); return p.sec ? renderPeers(`Др
 
 // Crawlable links to the rest of the metric's section (beyond the 3 RELATED ones).
 // The in-app metric list is JS-rendered <div role=button>, so without this a crawler
-// saw only ~10 links per page and many of the 70 pages were reachable only via sitemap.
+// saw only ~10 links per page and many of the 69 pages were reachable only via sitemap.
 // Also gives a human who landed on one metric an obvious next click (lower bounce).
 let _secOf = null;
 function sectionPeers(dataSrc, id) {
@@ -920,7 +918,7 @@ function generateBenchmarksPage(dataSrc) {
   }).filter(Boolean).join('\n');
 
   // Count the rows we actually rendered — not META.length. A mismatch used to be
-  // invisible: the page advertised "70 metrics" above an empty table.
+  // invisible: the page advertised "69 metrics" above an empty table.
   const count = extracted;
   // Deterministic: last change of the data (app.js) or of this generator.
   const updated = sourceDate(['app.js', 'build.mjs'])
@@ -1001,7 +999,7 @@ ${rows}
 
 // Fail loudly if the metric data can no longer be read. Without this the build still
 // "succeeds": every per-metric page just loses its unique SEO section and
-// benchmarks.html renders an empty table under a "70 metrics" heading — which is
+// benchmarks.html renders an empty table under a "69 metrics" heading — which is
 // exactly what happened silently after metricsData moved from index.html to app.js.
 function assertExtractionWorks(dataSrc) {
   const ids = Object.keys(META);
@@ -1019,7 +1017,7 @@ function assertExtractionWorks(dataSrc) {
 // llms.txt (https://llmstxt.org) — a plain-Markdown map of the site for AI assistants
 // and agents (ChatGPT, Claude, Perplexity). AI answers are a growing traffic source, and
 // robots.txt already opts every AI crawler in; this gives them a clean, citable index of
-// all metrics with formula + benchmark instead of scraping 70 JS-rendered pages.
+// all metrics with formula + benchmark instead of scraping 69 JS-rendered pages.
 // Everything comes from META + metricsData, so it can't drift. Deterministic: no dates.
 const SITE_URL = 'https://metricstree.vercel.app';
 const SECTION_ORDER = ['b2c', 'b2b', 'sales', 'finance', 'growth', 'qa', 'support'];
