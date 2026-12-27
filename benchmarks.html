@@ -6,6 +6,10 @@
 <title>69 продуктовых метрик: формулы и бенчмарки — шпаргалка | MetricsTree</title>
 <meta name="description" content="Бесплатная PDF-шпаргалка: формулы и отраслевые пороги для 69 продуктовых метрик (LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40 и др.). От MetricsTree.">
 <link rel="canonical" href="https://metrics.rodion.uz/benchmarks">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/benchmarks">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/benchmarks">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/benchmarks">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/benchmarks">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MetricsTree">
 <meta property="og:title" content="69 продуктовых метрик: формулы и бенчмарки — шпаргалка">
@@ -22,7 +26,7 @@
     border-bottom: 2px solid var(--accent); padding-bottom: 0.75rem; margin-bottom: 1.25rem; }
   h1 { font-size: 1.5rem; margin: 0; }
   .sub { color: var(--muted); font-size: 0.9rem; }
-  .toolbar { margin: 0 0 1.5rem; }
+  .toolbar { margin: 0 0 1.5rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; }
   .print-btn { background: var(--accent); color: #fff; border: 0; border-radius: 8px; padding: 0.6rem 1.1rem;
     font-size: 0.95rem; font-weight: 600; cursor: pointer; }
   table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
@@ -33,6 +37,11 @@
   .m-bench { color: var(--muted); }
   footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.82rem; }
   footer a { color: var(--accent-text,var(--accent)); text-decoration: none; }
+  @media (max-width: 640px) {
+    table { table-layout: fixed; font-size: 0.76rem; }
+    th, td { padding: 0.4rem 0.3rem; overflow-wrap: anywhere; }
+    .m-name { white-space: normal; width: 22%; }
+  }
   @media print {
     .toolbar { display: none; }
     body { padding: 0; max-width: none; font-size: 10.5px; }
@@ -52,6 +61,7 @@
   </header>
   <div class="toolbar">
     <button class="print-btn" onclick="window.print()">🖨️ Сохранить в PDF / распечатать</button>
+    <span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn active" data-lang="ru" href="/benchmarks" hreflang="ru" title="Русский" aria-label="Русский"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn" data-lang="uz" href="/uz/benchmarks" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn" data-lang="en" href="/en/benchmarks" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span>
   </div>
   <table>
     <thead>
