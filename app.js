@@ -2163,10 +2163,14 @@ window._tGoal = function(ruText) {
     function initLang() {
         document.querySelectorAll('.lang-btn').forEach(btn => {
             btn.classList.toggle('active', btn.dataset.lang === currentLang);
+            btn.setAttribute('aria-pressed', String(btn.dataset.lang === currentLang));
             btn.addEventListener('click', () => {
                 currentLang = btn.dataset.lang;
                 try { localStorage.setItem(LS_LANG, currentLang); } catch(e) {}
-                document.querySelectorAll('.lang-btn').forEach(b => b.classList.toggle('active', b === btn));
+                document.querySelectorAll('.lang-btn').forEach(b => {
+                    b.classList.toggle('active', b === btn);
+                    b.setAttribute('aria-pressed', String(b === btn));
+                });
                 applyStaticTranslations();
                 renderMetricsList();
                 renderMetricCard();
@@ -7959,7 +7963,7 @@ window._tGoal = function(ruText) {
                 formEl.style.display = 'none';
                 if (successEl) {
                     successEl.style.display = 'block';
-                    successEl.innerHTML = `📧 Открыли почту — отправьте письмо, чтобы заявка дошла. <br>Или напишите вручную: <a href="mailto:${FALLBACK_EMAIL}" style="color:var(--accent);">${FALLBACK_EMAIL}</a>`;
+                    successEl.innerHTML = `📧 Открыли почту — отправьте письмо, чтобы заявка дошла. <br>Или напишите вручную: <a href="mailto:${FALLBACK_EMAIL}" style="color:var(--accent-text,var(--accent));">${FALLBACK_EMAIL}</a>`;
                 }
                 showToast(t('toast.mail_opened', '📧 Открыли почту — отправьте письмо'), 'success');
             }

@@ -359,13 +359,13 @@ body{margin:0;background:var(--bg);color:var(--text-1);font-family:-apple-system
 .wrap{max-width:980px;margin:0 auto;padding:1.5rem 1.25rem 4rem}
 h1{font-size:2.2rem;line-height:1.2;margin:.5rem 0 .5rem;letter-spacing:-.02em}
 .lede{font-size:1.05rem;color:var(--text-2);margin:0 0 1.2rem;max-width:680px}
-.stats{display:inline-flex;gap:.5rem;align-items:center;padding:.3rem .75rem;background:rgba(42,109,244,.12);color:var(--accent);border-radius:999px;font-size:.78rem;font-weight:700;margin-bottom:1.5rem}
+.stats{display:inline-flex;gap:.5rem;align-items:center;padding:.3rem .75rem;background:rgba(42,109,244,.12);color:var(--accent-text,var(--accent));border-radius:999px;font-size:.78rem;font-weight:700;margin-bottom:1.5rem}
 .controls{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem;align-items:center}
 .controls input[type=search]{flex:1;min-width:240px;padding:.65rem .9rem;background:var(--bg-card);border:1px solid var(--border);border-radius:.5rem;color:var(--text-1);font-size:.95rem;font-family:inherit}
 .controls input:focus{outline:none;border-color:var(--accent)}
 .cat-nav{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:1.5rem}
 .cat-nav a{padding:.4rem .8rem;background:var(--bg-card);border:1px solid var(--border);border-radius:.45rem;color:var(--text-2);text-decoration:none;font-size:.82rem;font-weight:500}
-.cat-nav a:hover{border-color:var(--accent);color:var(--accent)}
+.cat-nav a:hover{border-color:var(--accent);color:var(--accent-text,var(--accent))}
 .cat-section{margin-bottom:2.5rem}
 .cat-section h2{font-size:1.4rem;margin:0 0 1rem;padding-bottom:.4rem;border-bottom:2px solid var(--accent);display:flex;align-items:center;gap:.6rem}
 .cat-count{background:var(--accent);color:#fff;padding:.1rem .55rem;border-radius:999px;font-size:.72rem;font-weight:700}
@@ -381,7 +381,7 @@ h1{font-size:2.2rem;line-height:1.2;margin:.5rem 0 .5rem;letter-spacing:-.02em}
 .no-results{text-align:center;padding:3rem 1rem;color:var(--text-3);display:none}
 .no-results.show{display:block}
 .footer{text-align:center;color:var(--text-3);margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.85rem}
-.footer a{color:var(--accent);text-decoration:none}
+.footer a{color:var(--accent-text,var(--accent));text-decoration:none}
 </style>
 </head>
 <body>

@@ -7,8 +7,8 @@
     <meta name="description" content="Бесплатная проверка юнит-экономики за 6 минут: 6 цифр — и вы видите LTV, CAC, LTV:CAC, срок окупаемости клиента, точку безубыточности, вердикт и 3 шага, что улучшить. Без регистрации.">
     <meta name="keywords" content="юнит-экономика калькулятор, расчёт юнит-экономики онлайн, LTV CAC калькулятор, окупаемость клиента, CAC payback, юнит-экономика стартапа">
     <meta name="author" content="Родион Латыпов">
-    <meta name="theme-color" content="#0A0C0E" media="(prefers-color-scheme: dark)">
-    <meta name="theme-color" content="#F0F2F5" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#08070f" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#eef0ff" media="(prefers-color-scheme: light)">
     <link rel="canonical" href="https://metrics.rodion.uz/unit">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="alternate icon" href="/favicon.ico">
@@ -140,7 +140,7 @@
             -webkit-font-smoothing: antialiased;
             line-height: 1.5;
         }
-        a { color: var(--accent); }
+        a { color: var(--accent-text,var(--accent)); }
         .skip-link {
             position: absolute; left: -999px; top: 0; z-index: 100;
             background: var(--accent); color: #fff; padding: 0.6rem 1rem; border-radius: var(--radius-sm);
@@ -165,7 +165,7 @@
             padding: 0.45rem 0.7rem; border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 600;
             cursor: pointer; text-decoration: none; transition: var(--transition);
         }
-        .ghost-btn:hover { border-color: var(--accent); color: var(--accent); }
+        .ghost-btn:hover { border-color: var(--accent); color: var(--accent-text,var(--accent)); }
 
         main { max-width: 1180px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
         .hero h1 { font-size: clamp(1.5rem, 4vw, 2.1rem); margin: 0.5rem 0 0.4rem; letter-spacing: -0.02em; }
@@ -179,7 +179,7 @@
         .card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 1.25rem; }
         .card h2 { font-size: 1rem; margin: 0 0 0.9rem; letter-spacing: -0.01em; }
         .step { display: grid; grid-template-columns: 1.9rem minmax(0, 1fr); gap: 0.2rem 0.7rem; margin-bottom: 0.95rem; }
-        .step-n { grid-row: span 3; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--accent-dim); color: var(--accent); font-weight: 700; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; margin-top: 0.1rem; }
+        .step-n { grid-row: span 3; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--accent-dim); color: var(--accent-text,var(--accent)); font-weight: 700; font-size: 0.85rem; display: flex; align-items: center; justify-content: center; margin-top: 0.1rem; }
         .step label { font-weight: 600; font-size: 0.92rem; }
         .step .hint { font-size: 0.78rem; color: var(--text-3); }
         .field { display: flex; align-items: center; background: var(--bg-input); border: 1px solid var(--border-input); border-radius: var(--radius-sm); }
@@ -188,7 +188,7 @@
         .field .unit { padding: 0 0.75rem; color: var(--text-3); font-size: 0.85rem; white-space: nowrap; }
         .row-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-top: 0.25rem; }
         .btn { display: inline-flex; align-items: center; gap: 0.4rem; border-radius: var(--radius-sm); font: inherit; font-size: 0.88rem; font-weight: 600; padding: 0.55rem 0.95rem; cursor: pointer; border: 1px solid var(--border); background: var(--bg-card); color: var(--text-1); text-decoration: none; }
-        .btn:hover { border-color: var(--accent); color: var(--accent); }
+        .btn:hover { border-color: var(--accent); color: var(--accent-text,var(--accent)); }
         .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
         .btn.primary:hover { filter: brightness(1.1); color: #fff; }
         .verdict { border-radius: var(--radius-md); padding: 0.9rem 1rem; margin-bottom: 1rem; border: 1px solid var(--border); }
@@ -283,8 +283,9 @@
         footer a { color: var(--text-2); }
     </style>
 
-<script src="/theme-sync.js?v=61b0a1d0" defer></script>
+<script src="/theme-sync.js?v=c4bac511" defer></script>
 <script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=cd8af46d">
 </head>
 <body>
     <a class="skip-link" href="#main">К содержанию</a>

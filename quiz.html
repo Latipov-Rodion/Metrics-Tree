@@ -77,7 +77,7 @@ body{margin:0;background:var(--bg);color:var(--text-1);font-family:-apple-system
 .recommendations h2{margin:0 0 .8rem;font-size:1rem;text-transform:uppercase;letter-spacing:.05em;color:var(--text-3);font-weight:700}
 .recommendations ol{margin:0;padding-left:1.4rem;line-height:1.65}
 .recommendations li{margin-bottom:.6rem}
-.recommendations a{color:var(--accent);font-weight:600;text-decoration:none}
+.recommendations a{color:var(--accent-text,var(--accent));font-weight:600;text-decoration:none}
 .recommendations a:hover{text-decoration:underline}
 
 /* Email capture */
@@ -94,25 +94,26 @@ body{margin:0;background:var(--bg);color:var(--text-1);font-family:-apple-system
 
 .share-result{margin:1.5rem 0;display:flex;gap:.5rem;flex-wrap:wrap}
 .share-result a{padding:.55rem 1rem;border:1px solid var(--border);border-radius:.5rem;color:var(--text-2);text-decoration:none;font-size:.85rem;background:var(--bg-card)}
-.share-result a:hover{border-color:var(--accent);color:var(--accent)}
+.share-result a:hover{border-color:var(--accent);color:var(--accent-text,var(--accent))}
 
 .next-steps{margin-top:1.5rem}
 .next-steps h2{font-size:1.05rem;margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--text-3);font-weight:700}
 .next-steps .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.7rem}
 .next-steps a.card{background:var(--bg-card);border:1px solid var(--border);border-radius:.6rem;padding:.85rem 1rem;text-decoration:none;color:var(--text-1);font-size:.88rem;transition:border-color .15s}
 .next-steps a.card:hover{border-color:var(--accent)}
-.next-steps a.card strong{display:block;color:var(--accent);font-size:.95rem;margin-bottom:.2rem}
+.next-steps a.card strong{display:block;color:var(--accent-text,var(--accent));font-size:.95rem;margin-bottom:.2rem}
 
 .footer{text-align:center;color:var(--text-3);margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.82rem}
-.footer a{color:var(--accent);text-decoration:none}
+.footer a{color:var(--accent-text,var(--accent));text-decoration:none}
 
 .retake-btn{background:transparent;border:1px solid var(--border);color:var(--text-2);padding:.5rem 1rem;border-radius:.4rem;cursor:pointer;font-size:.85rem;font-family:inherit;margin-top:1rem}
-.retake-btn:hover{border-color:var(--accent);color:var(--accent)}
+.retake-btn:hover{border-color:var(--accent);color:var(--accent-text,var(--accent))}
 </style>
 
-<script src="/theme-sync.js?v=61b0a1d0" defer></script>
+<script src="/theme-sync.js?v=c4bac511" defer></script>
 <script src="/ab-test.js?v=f286f6bf" defer></script>
 <script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=cd8af46d">
 </head>
 <body>
 <nav class="nav">

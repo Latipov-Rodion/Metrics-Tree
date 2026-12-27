@@ -926,7 +926,7 @@ function generateBenchmarksPage(dataSrc) {
     || TODAY;
 
   const html = `<!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" data-theme="light" data-theme-lock="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -959,7 +959,7 @@ function generateBenchmarksPage(dataSrc) {
   .m-formula { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #1a2733; }
   .m-bench { color: var(--muted); }
   footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.82rem; }
-  footer a { color: var(--accent); text-decoration: none; }
+  footer a { color: var(--accent-text,var(--accent)); text-decoration: none; }
   @media print {
     .toolbar { display: none; }
     body { padding: 0; max-width: none; font-size: 10.5px; }

@@ -29,10 +29,10 @@ h3 { font-size: 1.05rem; margin: 1.5rem 0 0.4rem; }
 .facts-grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.8rem; margin: 1rem 0; }
 .fact { background: var(--bg-card); border:1px solid var(--border); border-radius:0.6rem; padding:0.9rem; }
 .fact .label { color: var(--text-3); font-size: 0.75rem; text-transform: uppercase; letter-spacing:0.05em; font-weight: 700; }
-.fact .value { font-size: 1.4rem; font-weight: 700; color: var(--accent); margin-top: 0.25rem; }
+.fact .value { font-size: 1.4rem; font-weight: 700; color: var(--accent-text,var(--accent)); margin-top: 0.25rem; }
 ul { padding-left: 1.2rem; }
 li { margin-bottom: 0.35rem; }
-a { color: var(--accent); text-decoration: none; }
+a { color: var(--accent-text,var(--accent)); text-decoration: none; }
 a:hover { text-decoration: underline; }
 .quote { border-left: 3px solid var(--accent); padding: 0.4rem 0.9rem; margin: 0.8rem 0; color: var(--text-2); font-style: italic; }
 .quote cite { display:block; color: var(--text-3); font-size: 0.85rem; font-style: normal; margin-top: 0.3rem; }
@@ -45,8 +45,9 @@ table td { padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--border); }
 table td:first-child { color: var(--text-3); width: 30%; }
 </style>
 
-<script src="/theme-sync.js?v=61b0a1d0" defer></script>
+<script src="/theme-sync.js?v=c4bac511" defer></script>
 <script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=cd8af46d">
 </head>
 <body>
 <nav class="nav">

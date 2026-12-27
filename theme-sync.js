@@ -41,11 +41,16 @@
   }
 
   // Apply theme as early as possible to prevent flash of wrong theme
-  var initialTheme = readPreference();
+  // Print-oriented pages (benchmarks sheet, PDF report) are designed light-only:
+  // <html data-theme-lock="light"> pins the theme and hides the toggle. Without the
+  // lock a visitor with a dark preference got a dark canvas under dark text.
+  var LOCK = document.documentElement.getAttribute('data-theme-lock');
+  var initialTheme = (LOCK === 'light' || LOCK === 'dark') ? LOCK : readPreference();
   applyTheme(initialTheme);
 
   // Add a toggle button to the nav, if a nav exists.
   function setupToggle() {
+    if (LOCK) return;
     if (document.querySelector('.theme-toggle-shared, #themeToggle')) return;
 
     var nav = document.querySelector('.nav, nav.nav');
@@ -65,7 +70,7 @@
     btn.style.cssText = [
       'background:transparent',
       'border:1px solid var(--border, rgba(128,128,128,0.3))',
-      'border-radius:6px',
+      'border-radius:99px',
       'padding:.32rem .55rem',
       'cursor:pointer',
       'font-size:1rem',

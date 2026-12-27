@@ -26,11 +26,11 @@ h1 { font-size: 1.6rem; margin: 0.5rem 0 1.5rem; }
 .stats { display:grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.8rem; margin-bottom: 1.5rem; }
 .stat { background: var(--bg-card); border:1px solid var(--border); border-radius: 0.6rem; padding: 0.9rem 1rem; }
 .stat .label { color: var(--text-3); font-size: 0.7rem; text-transform: uppercase; letter-spacing:0.05em; font-weight: 700; }
-.stat .value { font-size: 1.6rem; font-weight: 700; color: var(--accent); margin-top: 0.2rem; }
+.stat .value { font-size: 1.6rem; font-weight: 700; color: var(--accent-text,var(--accent)); margin-top: 0.2rem; }
 .controls { display:flex; gap: 0.5rem; align-items:center; margin-bottom: 1rem; flex-wrap: wrap; }
 .controls input[type=search] { padding: 0.5rem 0.85rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: 0.5rem; color: var(--text-1); font-size: 0.9rem; min-width: 220px; }
 .controls select, .controls .btn { padding: 0.5rem 0.85rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: 0.5rem; color: var(--text-1); font-size: 0.85rem; cursor: pointer; }
-.controls .btn { color: var(--accent); text-decoration: none; }
+.controls .btn { color: var(--accent-text,var(--accent)); text-decoration: none; }
 .controls .btn:hover { border-color: var(--accent); }
 table { width:100%; border-collapse: collapse; background: var(--bg-card); border: 1px solid var(--border); border-radius: 0.75rem; overflow:hidden; font-size: 0.85rem; }
 th, td { padding: 0.55rem 0.8rem; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
@@ -39,7 +39,7 @@ tr:last-child td { border-bottom: 0; }
 tr:hover td { background: rgba(42,109,244,0.04); }
 td.email { font-family: 'Menlo', monospace; font-size: 0.82rem; }
 td .tier-pill { display:inline-block; padding: 0.1rem 0.5rem; border-radius: 999px; font-size: 0.7rem; font-weight: 700; text-transform: uppercase; }
-.tier-pill.pro { background: rgba(42,109,244,0.15); color: var(--accent); }
+.tier-pill.pro { background: rgba(42,109,244,0.15); color: var(--accent-text,var(--accent)); }
 .tier-pill.team { background: rgba(76,175,80,0.15); color: var(--green); }
 .tier-pill.newsletter { background: rgba(255,193,7,0.15); color: var(--yellow); }
 td.details { font-size: 0.78rem; color: var(--text-2); max-width: 420px; white-space: pre-wrap; overflow-wrap: anywhere; }
@@ -51,7 +51,8 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
 .footer { text-align:center; color:var(--text-3); margin-top:3rem; padding-top:1.5rem; border-top:1px solid var(--border); font-size:0.8rem; }
 </style>
 
-<script src="/theme-sync.js?v=61b0a1d0" defer></script>
+<script src="/theme-sync.js?v=c4bac511" defer></script>
+<link rel="stylesheet" href="/brand.css?v=cd8af46d">
 </head>
 <body>
 <nav class="nav">

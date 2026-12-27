@@ -53,14 +53,18 @@ const INJECTION = '\n<script src="/theme-sync.js" defer></script>';
 const METRIKA_TAG = '<script src="/metrika.js" defer></script>';
 const NO_METRIKA = /^(?:admin|experiments)\.html$/;
 
-const VERSIONED_ASSETS = ['app.js', 'app.css', 'theme-sync.js', 'ab-test.js', 'metrika.js'];
+// Shared brand layer (rodion.uz style tokens + fonts). Goes LAST in <head> of every
+// page, app shell included, so it overrides app.css and each page's inline <style>.
+const BRAND_TAG = '<link rel="stylesheet" href="/brand.css">';
+
+const VERSIONED_ASSETS = ['app.js', 'app.css', 'theme-sync.js', 'ab-test.js', 'metrika.js', 'brand.css'];
 const ASSET_HASH = Object.fromEntries(VERSIONED_ASSETS.map(name => [
   name,
   crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, name))).digest('hex').slice(0, 8),
 ]));
 // Only quoted, root-absolute references in attributes/strings: "/app.js" or
 // "/app.js?v=deadbeef" (an existing stamp is replaced).
-const ASSET_REF = /(["'])\/(app\.js|app\.css|theme-sync\.js|ab-test\.js|metrika\.js)(?:\?v=[0-9a-f]{8})?\1/g;
+const ASSET_REF = /(["'])\/(app\.js|app\.css|theme-sync\.js|ab-test\.js|metrika\.js|brand\.css)(?:\?v=[0-9a-f]{8})?\1/g;
 
 function walk(dir, list = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -91,6 +95,9 @@ function processFile(file) {
   }
   if (!NO_METRIKA.test(rel) && !html.includes('/metrika.js') && html.includes('</head>')) {
     html = html.replace('</head>', METRIKA_TAG + '\n</head>');
+  }
+  if (!html.includes('/brand.css') && html.includes('</head>')) {
+    html = html.replace('</head>', BRAND_TAG + '\n</head>');
   }
   html = html.replace(ASSET_REF, (_, q, name) => `${q}/${name}?v=${ASSET_HASH[name]}${q}`);
   if (html !== original) fs.writeFileSync(file, html);
