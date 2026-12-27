@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Zaif metrikangizni 90 soniyada toping — Quiz | MetricsTree</title>
+<meta name="description" content="7 ta savol — startapingizning qaysi metrikasi benchmarkdan jiddiy past ekanini aniqlaymiz. Shaxsiy tavsiyalar va email orqali bepul PDF-hisobot.">
+<link rel="canonical" href="https://metrics.rodion.uz/uz/quiz">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/quiz">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/quiz">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/quiz">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/quiz">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:title" content="Zaif metrikangizni 90 soniyada toping">
+<meta property="og:description" content="7 ta savol: startapingizning eng zaif metrikasini topamiz va shaxsiy tavsiyalar beramiz. Bepul, roʻyxatdan oʻtmasdan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://metrics.rodion.uz/uz/quiz">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "name": "Find your weakest metric",
+  "description": "7-question diagnostic that identifies your startup's weakest metric category and provides personalized recommendations",
+  "url": "https://metrics.rodion.uz/uz/quiz"
+}
+</script>
+<style>
+:root{color-scheme:light dark;--bg:#0A0C0E;--bg-card:#1A1C1F;--border:#2C2F33;--text-1:#E8EAED;--text-2:#B0B3B8;--text-3:#85898f;--accent:#2A6DF4;--green:#4CAF50;--red:#F44336;--yellow:#FFC107}
+html[data-theme="light"]{--bg:#F0F2F5;--bg-card:#fff;--border:#E1E4E8;--text-1:#1A1C1F;--text-2:#4A4E55;--text-3:#6e6e6e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text-1);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.6;min-height:100vh}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem;max-width:780px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:.5rem;font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--text-1)}
+.brand-mark{width:24px;height:24px;background:var(--accent);border-radius:6px}
+.nav a{color:var(--text-2);text-decoration:none}
+.wrap{max-width:780px;margin:0 auto;padding:1.5rem 1.25rem 4rem;min-height:calc(100vh - 120px)}
+
+/* Intro screen */
+.intro{text-align:center;padding:2.5rem 1rem 1rem}
+.intro h1{font-size:2.4rem;line-height:1.15;letter-spacing:-.02em;margin:.4rem 0 .8rem}
+.intro .lede{font-size:1.1rem;color:var(--text-2);margin:0 auto 1.5rem;max-width:560px}
+.intro .start-btn{display:inline-block;background:var(--accent);color:#fff;padding:.85rem 2rem;border-radius:.6rem;font-weight:700;font-size:1rem;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.intro .start-btn:hover{transform:translateY(-1px)}
+.intro .meta{margin-top:1.2rem;color:var(--text-3);font-size:.85rem}
+
+/* Progress bar */
+.progress-wrap{margin:1.5rem 0 2rem}
+.progress-bar{height:6px;background:var(--bg-card);border-radius:999px;overflow:hidden;border:1px solid var(--border)}
+.progress-fill{height:100%;background:var(--accent);transition:width .4s ease-out;border-radius:999px}
+.progress-text{text-align:center;font-size:.78rem;color:var(--text-3);margin-top:.5rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+
+/* Question */
+.q-block{background:var(--bg-card);border:1px solid var(--border);border-radius:1rem;padding:1.8rem 1.8rem 1.5rem;animation:slideIn .35s ease-out}
+@keyframes slideIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.q-block h2{font-size:1.35rem;margin:0 0 .35rem;line-height:1.3}
+.q-block .subtitle{color:var(--text-3);font-size:.88rem;margin:0 0 1.5rem}
+.options{display:flex;flex-direction:column;gap:.55rem}
+.opt{background:var(--bg);border:1px solid var(--border);border-radius:.6rem;padding:.9rem 1rem;cursor:pointer;text-align:left;color:var(--text-1);font-size:.95rem;font-family:inherit;transition:all .15s;display:flex;align-items:center;gap:.7rem}
+.opt:hover{border-color:var(--accent);background:rgba(42,109,244,.06)}
+.opt .opt-letter{display:inline-flex;width:24px;height:24px;background:var(--border);color:var(--text-2);border-radius:50%;align-items:center;justify-content:center;font-weight:700;font-size:.78rem;flex-shrink:0}
+.opt:hover .opt-letter{background:var(--accent);color:#fff}
+
+.back-btn{background:transparent;border:0;color:var(--text-3);font-size:.85rem;cursor:pointer;margin-top:1rem;padding:.4rem .8rem;font-family:inherit}
+.back-btn:hover{color:var(--text-1)}
+
+/* Result screen */
+.result{padding:1rem 0}
+.result h1{font-size:1.6rem;margin:.3rem 0 .3rem;line-height:1.25}
+.result .verdict{background:var(--bg-card);border:1px solid var(--border);border-radius:.85rem;padding:1.2rem 1.4rem;margin:1.2rem 0;border-left:4px solid var(--red)}
+.result .verdict h2{margin:0 0 .3rem;font-size:1.05rem;text-transform:uppercase;letter-spacing:.05em;color:var(--red);font-weight:700}
+.result .verdict h2.warning{color:var(--yellow)}
+.result .verdict h2.healthy{color:var(--green)}
+.result .verdict.healthy{border-left-color:var(--green)}
+.result .verdict.warning{border-left-color:var(--yellow)}
+.result .verdict .metric-name{font-size:1.5rem;font-weight:700;color:var(--text-1);margin:.3rem 0}
+.result .verdict p{margin:.5rem 0;font-size:.94rem;color:var(--text-2)}
+
+.recommendations{background:var(--bg-card);border:1px solid var(--border);border-radius:.85rem;padding:1.2rem 1.4rem;margin:1.2rem 0}
+.recommendations h2{margin:0 0 .8rem;font-size:1rem;text-transform:uppercase;letter-spacing:.05em;color:var(--text-3);font-weight:700}
+.recommendations ol{margin:0;padding-left:1.4rem;line-height:1.65}
+.recommendations li{margin-bottom:.6rem}
+.recommendations a{color:var(--accent-text,var(--accent));font-weight:600;text-decoration:none}
+.recommendations a:hover{text-decoration:underline}
+
+/* Email capture */
+.email-capture{background:linear-gradient(135deg, rgba(42,109,244,.12), rgba(76,175,80,.08));border:1px solid var(--border);border-radius:.85rem;padding:1.4rem 1.5rem;margin:1.5rem 0}
+.email-capture h2{margin:0 0 .5rem;font-size:1.15rem}
+.email-capture p{margin:0 0 .9rem;color:var(--text-2);font-size:.9rem}
+.email-capture form{display:flex;gap:.55rem;flex-wrap:wrap}
+.email-capture input{flex:1;min-width:220px;padding:.65rem .85rem;background:var(--bg);border:1px solid var(--border);border-radius:.5rem;color:var(--text-1);font-size:.95rem;font-family:inherit}
+.email-capture input:focus{outline:none;border-color:var(--accent)}
+.email-capture button{background:var(--accent);color:#fff;border:0;padding:.65rem 1.4rem;border-radius:.5rem;font-weight:700;cursor:pointer;font-size:.92rem;font-family:inherit}
+.email-capture button:hover{opacity:.92}
+.email-capture .success{display:none;background:rgba(76,175,80,.12);color:var(--green);padding:.7rem 1rem;border-radius:.5rem;font-weight:600;margin-top:.5rem}
+.email-capture .hint{color:var(--text-3);font-size:.78rem;margin-top:.5rem}
+
+.share-result{margin:1.5rem 0;display:flex;gap:.5rem;flex-wrap:wrap}
+.share-result a{padding:.55rem 1rem;border:1px solid var(--border);border-radius:.5rem;color:var(--text-2);text-decoration:none;font-size:.85rem;background:var(--bg-card)}
+.share-result a:hover{border-color:var(--accent);color:var(--accent-text,var(--accent))}
+
+.next-steps{margin-top:1.5rem}
+.next-steps h2{font-size:1.05rem;margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--text-3);font-weight:700}
+.next-steps .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.7rem}
+.next-steps a.card{background:var(--bg-card);border:1px solid var(--border);border-radius:.6rem;padding:.85rem 1rem;text-decoration:none;color:var(--text-1);font-size:.88rem;transition:border-color .15s}
+.next-steps a.card:hover{border-color:var(--accent)}
+.next-steps a.card strong{display:block;color:var(--accent-text,var(--accent));font-size:.95rem;margin-bottom:.2rem}
+
+.footer{text-align:center;color:var(--text-3);margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.82rem}
+.footer a{color:var(--accent-text,var(--accent));text-decoration:none}
+
+.retake-btn{background:transparent;border:1px solid var(--border);color:var(--text-2);padding:.5rem 1rem;border-radius:.4rem;cursor:pointer;font-size:.85rem;font-family:inherit;margin-top:1rem}
+.retake-btn:hover{border-color:var(--accent);color:var(--accent-text,var(--accent))}
+</style>
+
+<script src="/theme-sync.js?v=3e31c542" defer></script>
+<script src="/ab-test.js?v=f286f6bf" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
+</head>
+<body>
+<nav class="nav">
+  <a href="/uz" class="brand"><span class="brand-mark"></span> MetricsTree</a>
+  <div><span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn" data-lang="ru" href="/quiz" hreflang="ru" title="Ruscha" aria-label="Ruscha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn active" data-lang="uz" href="/uz/quiz" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn" data-lang="en" href="/en/quiz" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span> <a href="/uz/blog">Blog</a> · <a href="/uz">Kalkulyator →</a></div>
+</nav>
+
+<main class="wrap" id="app">
+  <!-- Dynamic content injected by JS -->
+</main>
+
+<div class="footer" id="page-footer">
+  Made by <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a> · Open source <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">MIT</a> · <a href="/uz">Kalkulyator</a>
+</div>
+
+<script>
+// 7 questions designed to surface metric category weakness via behavior signals
+// (not direct "what's your X?" — users don't know their numbers off the top).
+const QUESTIONS = [
+  {
+    title: 'Biznesingiz qaysi bosqichda?',
+    subtitle: 'Bu qaysi benchmarklar mos kelishini belgilaydi.',
+    options: [
+      { label: 'Pre-revenue / pre-PMF', weight: { activation: 2, retention: 1 } },
+      { label: 'Post-PMF, $0-10k MRR', weight: { acquisition: 2, retention: 1 } },
+      { label: '$10k-100k MRR (seed)', weight: { unit: 2, capital: 1 } },
+      { label: '$100k-1M MRR (Series A+)', weight: { capital: 2, sales: 1 } },
+      { label: '$1M+ MRR (growth stage)', weight: { sales: 2, capital: 1 } }
+    ]
+  },
+  {
+    title: 'Sizda nima eng tez oʻsmoqda?',
+    subtitle: 'MoM (oyma-oy) solishtiring.',
+    options: [
+      { label: 'Yangi foydalanuvchilar / lidlar', weight: { retention: 2, revenue: 1 } },
+      { label: 'Tushum (MRR / GMV)', weight: { capital: 1, sales: 1 } },
+      { label: 'Existing-customer expansion (NRR)', weight: { acquisition: 2 } },
+      { label: 'Hech narsa oʻsmayapti / turgʻunlik', weight: { acquisition: 2, retention: 2 } },
+      { label: 'Burn rate tushumdan tezroq oʻsmoqda 😬', weight: { capital: 3 } }
+    ]
+  },
+  {
+    title: 'Yangi foydalanuvchilarning necha foizi birinchi qiymatga yetadi?',
+    subtitle: 'Activation rate — ular shu nuqtaga yetadimi: "aha moment".',
+    options: [
+      { label: '<10% (koʻpchilik darhol ketadi)', weight: { activation: 3 } },
+      { label: '10-30% (oʻsish uchun joy bor)', weight: { activation: 2 } },
+      { label: '30-50% (meʼyor)', weight: { retention: 1 } },
+      { label: '>50% (aʼlo)', weight: { acquisition: 1 } },
+      { label: 'Kuzatmaymiz 😅', weight: { activation: 2 } }
+    ]
+  },
+  {
+    title: 'Churn Rate’ingiz nima deydi?',
+    subtitle: 'Mijozlarning oylik ketishi.',
+    options: [
+      { label: '<2%/oy (eng yaxshi 10%)', weight: { acquisition: 1 } },
+      { label: '2-5%/oy (SaaS meʼyori)', weight: { unit: 1 } },
+      { label: '5-10%/oy (yuqori — tuzatish kerak)', weight: { retention: 3 } },
+      { label: '>10%/oy (kritik)', weight: { retention: 4 } },
+      { label: 'Hisoblamaymiz', weight: { retention: 2, activation: 1 } }
+    ]
+  },
+  {
+    title: 'LTV : CAC nisbatingiz qanday?',
+    subtitle: 'Umrbod qiymatning jalb qilish narxiga nisbati.',
+    options: [
+      { label: '<1 (har bir mijozda pul yoʻqotamiz)', weight: { unit: 4 } },
+      { label: '1-3 (zaif yunit-iqtisodiyot)', weight: { unit: 3 } },
+      { label: '3-5 (healthy SaaS)', weight: { capital: 1 } },
+      { label: '>5 (aʼlo yoki oʻsishga kam sarmoya kiritamiz)', weight: { acquisition: 2 } },
+      { label: 'Hisoblamaganman', weight: { unit: 2 } }
+    ]
+  },
+  {
+    title: 'Runway necha oy?',
+    subtitle: 'Balansdagi pul / oylik burn.',
+    options: [
+      { label: '<6 oy (kritik)', weight: { capital: 4 } },
+      { label: '6-12 oy (sarmoya jalb qilish kerak)', weight: { capital: 2 } },
+      { label: '12-18 oy (sogʻlom)', weight: { sales: 1 } },
+      { label: '>18 oy (kuchli)', weight: { sales: 2 } },
+      { label: 'Cash positive ✓', weight: { acquisition: 1 } }
+    ]
+  },
+  {
+    title: 'Sizni tunda eng koʻp nima bezovta qiladi?',
+    subtitle: 'Bu sizning haqiqiy ogʻriqingiz.',
+    options: [
+      { label: 'Marketing lid keltirmayapti', weight: { acquisition: 3 } },
+      { label: 'Foydalanuvchilar 1 marta ishlatib ketadi', weight: { activation: 3 } },
+      { label: 'Mijozlar bir-ikki oydan keyin ketadi', weight: { retention: 3 } },
+      { label: 'Nimadan pul ishlashni tushunmayapman', weight: { revenue: 3, unit: 1 } },
+      { label: 'Sotuv sikli juda uzun / close rate past', weight: { sales: 3 } },
+      { label: 'Pul yonmoqda, ulgurmayapmiz', weight: { capital: 3 } }
+    ]
+  }
+];
+
+// Weakness category → recommended primary metric + actions
+const RESULTS = {
+  acquisition: {
+    title: 'ACQUISITION',
+    metric: 'CAC',
+    metric_url: '/cac',
+    summary: 'Tor joyingiz — mijozlarni jalb qilish. Marketing samarasiz (CAC juda yuqori) YOKI kanal-bozor mosligi topilmagan.',
+    severity_words: ['kritik', 'yuqori', 'meʼyordan yuqori'],
+    recommendations: [
+      'Hisoblang: <a href="/uz/cac">CAC</a> + <a href="/uz/ltv_cac">LTV:CAC</a> nisbati. Agar LTV:CAC <3 boʻlsa — kengaytirish zararni tezlashtiradi.',
+      'Kanallar auditi. Qaysi biri eng past koʻrsatkich beradi: <a href="/uz/cac">CAC</a>? Uni ikki baravar oshiring, qolganlarini toʻxtating.',
+      'Organika pullik kanallardan 3-10× arzon. Pullik byudjetni oshirishdan oldin SEO, kontent va referallarni ishga tushiring.',
+      'Konversiyani optimallashtirish. Voronka CR’iga har +10% = CAC -10%.',
+      'Soha benchmarklarini koʻring: <a href="/industries/saas/">SaaS</a> · <a href="/industries/ecommerce/">E-com</a> · <a href="/industries/mobile/">Mobile</a>'
+    ]
+  },
+  activation: {
+    title: 'ACTIVATION',
+    metric: 'Activation Rate + Time to Value',
+    metric_url: '/activation',
+    summary: 'Foydalanuvchilar roʻyxatdan oʻtadi, lekin aha-lahzaga yetmaydi. Kelajakdagi ketishning 80% birinchi haftada hal boʻladi.',
+    severity_words: ['kritik', 'past', 'meʼyordan past'],
+    recommendations: [
+      'Qisqartiring: <a href="/uz/timeToValue">Time to Value</a>. PLG mahsulotlar qiymatni shu muddatda berishi kerak: <1 kun, SMB SaaS — bir hafta.',
+      'Onbording oqimi auditi. Foydalanuvchilar qayerda tushib qoladi? Heatmap va sessiya yozuvlari (FullStory, Hotjar) 1 haftada javob beradi.',
+      'Namuna maʼlumotlarni oldindan yuklang — foydalanuvchi boʻsh holatdan boshlamasligi kerak. Misol: <a href="/uz">bizning avto-toʻldirish</a> kalkulyatorda.',
+      'Birinchi 7 kun davomida har kuni bitta CTA bilan email-ketma-ketlik («Try X in 30 seconds»).',
+      'Hisoblang: <a href="/uz/activation">Activation rate</a> + <a href="/uz/retention">D1/D7 retention</a> kogortalar boʻyicha — kogortadan kogortaga yaxshilanyaptimi.'
+    ]
+  },
+  retention: {
+    title: 'RETENTION',
+    metric: 'Churn / NRR',
+    metric_url: '/churn',
+    summary: 'Teshik chelak. Har qanday oʻsishni yuqori ketish yuvib ketadi. Mahsulot yetarlicha yopishqoq emas yoki haqiqiy muammoni hal qilmaydi.',
+    severity_words: ['kritik', 'meʼyordan yuqori', 'ogʻriqli'],
+    recommendations: [
+      'Shoshilinch: <a href="/uz/churn">Customer Churn</a> va <a href="/uz/nrr">NRR</a>. Agar NRR <100% boʻlsa — kompaniya yangi mijozlarsiz ham tushum yoʻqotadi.',
+      'Kogorta retention egri chiziqlari. Kogortalar boʻyicha D1, D7, D30 retention — har birida yaxshilanyaptimi?',
+      'Customer Success funksiyasi. Har $500k-1M ARR ga 1 ta CSM yollang. Ularning KPI’i — shu akkauntlarning NRR’i.',
+      'Yillik oldindan toʻlov shartnomalari. Oylik ketishni matematik jihatdan 12× kamaytiradi va pulni oldinga suradi.',
+      'Health scoring va proaktiv aloqa. 5-10 ta foydalanish signali → qizil zona → ketishdan 30 kun oldin CSM aralashuvi.',
+      'Batafsil: <a href="/blog/nrr-vs-grr">NRR vs GRR — $10B SaaS’ni nima ajratib turadi</a>'
+    ]
+  },
+  revenue: {
+    title: 'REVENUE / MONETIZATION',
+    metric: 'ARPU / AOV / MRR',
+    metric_url: '/mrr',
+    summary: 'Foydalanuvchilar bor, lekin monetizatsiya ishlamayapti. ARPU/AOV past YOKI narx modeli segmentga mos emas.',
+    severity_words: ['zaif', 'yetarlicha monetizatsiya qilinmagan'],
+    recommendations: [
+      'Narxlarni qayta koʻrib chiqish (har 12 oyda). 18+ oy narx oshirmagan boʻlsangiz — ertaga +15% oshiring.',
+      'Paketlash va premium tariflar. Mustaqil upgrade yoʻllari.',
+      'Hisoblang: <a href="/uz/arpu">ARPU</a> / <a href="/uz/aov">AOV</a> + <a href="/uz/repeatPurchaseRate">Repeat Purchase Rate</a>.',
+      '15% chegirma bilan yillik oldindan toʻlov — darhol +5-15% MRR.',
+      'Expansion revenue. NRR >115% +10% oʻsish beradi "bepul" yangi mijozlarsiz.'
+    ]
+  },
+  unit: {
+    title: 'UNIT ECONOMICS',
+    metric: 'LTV:CAC + CAC Payback',
+    metric_url: '/ltv_cac',
+    summary: 'Yakuniy natija muammosi. Hozir oʻsish = zararning oshishi, chunki yunit-iqtisodiyot manfiy yoki zaif.',
+    severity_words: ['buzilgan', 'kritik darajada zaif'],
+    recommendations: [
+      'Kengaytirishni toʻxtating. Buzilgan yunit-iqtisodiyot bilan har qanday oʻsish bankrotlikni tezlashtiradi.',
+      'Maqsad: <a href="/uz/ltv_cac">LTV:CAC ≥ 3</a> + <a href="/uz/cacPayback">CAC Payback <18 oy</a>. Agar faqat bitta metrika joyida boʻlsa — muammo bor.',
+      'Narxni +20% oshirish koʻpincha Net New ARR ga +18-20% beradi, CAC mutanosib oshmaydi.',
+      'Yalpi marja auditi. Yalpi marja +10pp → CAC oʻzini oqlash muddati -12%.',
+      'Batafsil: <a href="/blog/ltv-cac-unit-economics">LTV vs CAC — bosqichma-bosqich hisob</a>'
+    ]
+  },
+  capital: {
+    title: 'CAPITAL EFFICIENCY',
+    metric: 'Burn Multiple + Runway',
+    metric_url: '/burnMultiple',
+    summary: 'Kapitalni oʻsish yaratganingizdan tezroq yoqyapsiz. 2026-yilda (post-ZIRP) bu VC hisoblaydigan birinchi metrika.',
+    severity_words: ['samarasiz', 'critical', 'requires action'],
+    recommendations: [
+      'Hisoblang: <a href="/uz/burnMultiple">Burn Multiple</a> bugunoq. <1.5× Series A/B uchun sogʻlom. >3× — yomon.',
+      'Hisoblang: <a href="/uz/runway">Runway</a>. Agar <9 oy boʻlsa — darhol sarmoya jalb qilishni boshlang (jarayon 3-6 oy).',
+      'Yillik oldindan toʻlov (-15% chegirma) → darhol +20-30% pul → runway +6-12 oy.',
+      'Xarajatlarni qisqartirish: yollashni toʻxtatish va tanlab qisqartirish (burn -30% real). SaaS byudjetining 70% — ish haqi.',
+      'Narx +10-15% yangi mijozlarsiz tushum beradi.',
+      'Batafsil: <a href="/blog/burn-multiple-saas-2026">Burn Multiple — 2026-yil SaaS’ning asosiy metrikasi</a> + <a href="/blog/runway-when-fundraise">Runway: qachon sarmoya jalb qilish kerak</a>'
+    ]
+  },
+  sales: {
+    title: 'SALES VELOCITY',
+    metric: 'Sales Velocity + Pipeline Coverage',
+    metric_url: '/salesVelocity',
+    summary: 'B2B sotuv mexanizmi ishlamayapti: uzun sikl / past win-rate / yupqa pipeline. Prognoz ishonchsiz.',
+    severity_words: ['sekinlashgan', 'tezlashtirish kerak'],
+    recommendations: [
+      'Hisoblang: <a href="/uz/salesVelocity">Sales Velocity</a> = (Opps × ACV × WinRate) / Cycle. Barcha 4 omilga taʼsir qilish mumkin.',
+      '<a href="/uz/pipelineCoverage">Pipeline Coverage</a> kvotadan 3-4× boʻlishi kerak. <2× = quarter at risk.',
+      '<a href="/uz/winRate">Win Rate</a> benchmarki: B2B SaaS uchun 25%, 35%+ — aʼlo. Agar <20% — review ICP fit.',
+      'Qisqartiring: <a href="/uz/salesCycleLength">cycle length</a>. -20% cycle = +25% velocity.',
+      'Har 12 oyda narxlarni qayta koʻrib chiqish. ACV +20% = velocity +20%.',
+      'Batafsil: <a href="/blog/sales-velocity-b2b">Sales Velocity — formula va 4 ta richag</a>'
+    ]
+  }
+};
+
+const PRIMARY_ORDER = ['capital', 'unit', 'retention', 'sales', 'activation', 'acquisition', 'revenue'];
+
+// === STATE ===
+let state = { step: 'intro', answers: [], current: 0, scores: {} };
+
+function render() {
+  const app = document.getElementById('app');
+  if (state.step === 'intro') app.innerHTML = renderIntro();
+  else if (state.step === 'quiz') app.innerHTML = renderQuestion();
+  else if (state.step === 'result') app.innerHTML = renderResult();
+  attachHandlers();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function renderIntro() {
+  return `<div class="intro">
+    <h1>🎯 Zaif metrikangizni toping</h1>
+    <p class="lede">Startapingiz haqida 7 ta savol → eng zaif joyingizni aniqlaymiz va nimani tuzatish boʻyicha aniq tavsiyalar beramiz.</p>
+    <button class="start-btn" id="start-btn">Boshlash (90 soniya)</button>
+    <div class="meta">Roʻyxatdan oʻtmasdan. Kengaytirilgan PDF-hisobot uchun oxirida email qoldirishingiz mumkin.</div>
+  </div>`;
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const pct = Math.round(((state.current) / QUESTIONS.length) * 100);
+  return `<div class="progress-wrap">
+    <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
+    <div class="progress-text">${state.current + 1}-savol / ${QUESTIONS.length}</div>
+  </div>
+  <div class="q-block">
+    <h2>${q.title}</h2>
+    <p class="subtitle">${q.subtitle}</p>
+    <div class="options">
+      ${q.options.map((opt, i) => `<button class="opt" data-idx="${i}"><span class="opt-letter">${String.fromCharCode(65 + i)}</span><span>${opt.label}</span></button>`).join('')}
+    </div>
+    ${state.current > 0 ? '<button class="back-btn" id="back-btn">← Orqaga</button>' : ''}
+  </div>`;
+}
+
+function renderResult() {
+  const winner = pickWinner();
+  const r = RESULTS[winner.category] || RESULTS.acquisition;
+  const severityWord = r.severity_words[Math.min(2, Math.floor(winner.score / 2))];
+
+  const shareText = encodeURIComponent(`MetricsTree quiz’idan oʻtdim: zaif metrikam — ${r.metric}. Kalkulyatorni ochyapman: ${r.metric_url}`);
+
+  return `<div class="result">
+    <h1>📊 Zaif zonangiz aniqlandi</h1>
+
+    <div class="verdict">
+      <h2>${r.title}</h2>
+      <div class="metric-name">${r.metric}</div>
+      <p>${r.summary}</p>
+      <p style="font-size:.85rem;color:var(--text-3);">Severity: <strong style="color:var(--red);">${severityWord}</strong> (javoblaringiz asosida)</p>
+    </div>
+
+    <div class="recommendations">
+      <h2>🛠 Nima qilish kerak (tartib muhim)</h2>
+      <ol>${r.recommendations.map(rec => '<li>' + rec + '</li>').join('')}</ol>
+    </div>
+
+    <div class="email-capture" id="email-capture">
+      <h2>📧 Kengaytirilgan hisobot va haftalik maslahatlarni olish</h2>
+      <p>Zaif zonangizning batafsil tahlili, board-meeting shablonlari va haftalik mahsulot metrikalari boʻyicha maslahatlar bilan bitta email-hisobot (haftasiga 1 ta, obunani bekor qilish mumkin).</p>
+      <form id="email-form">
+        <input type="email" id="email-input" placeholder="your@email.com" required autocomplete="email">
+        <button type="submit">Olish</button>
+      </form>
+      <div class="success" id="email-success">✓ Rahmat! Xat bir soat ichida keladi.</div>
+      <div class="hint">Spam yoʻq. Bir bosishda obunani bekor qilishingiz mumkin.</div>
+    </div>
+
+    <div class="share-result">
+      <a href="https://twitter.com/intent/tweet?text=${shareText}" target="_blank" rel="noopener">𝕏 Ulashish</a>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(location.href)}" target="_blank" rel="noopener">in LinkedIn</a>
+      <a href="https://t.me/share/url?url=${encodeURIComponent(location.href)}&text=${shareText}" target="_blank" rel="noopener">Telegram</a>
+    </div>
+
+    <div class="next-steps">
+      <h2>Keyingi qadamlar</h2>
+      <div class="card-grid">
+        <a class="card" href="${r.metric_url}"><strong>Kalkulyatorni ochish</strong>${r.metric} ni hisoblash</a>
+        <a class="card" href="/uz"><strong>69 ta metrika</strong>Asosiy kalkulyator</a>
+        <a class="card" href="/industries/"><strong>Soha benchmarklari</strong>Oʻzingizni segment bilan solishtiring</a>
+        <a class="card" href="/uz/blog"><strong>Blog</strong>Chuqur maqolalar</a>
+      </div>
+    </div>
+
+    <button class="retake-btn" id="retake-btn">↻ Qayta oʻtish</button>
+  </div>`;
+}
+
+function pickWinner() {
+  const sorted = Object.entries(state.scores).sort((a, b) => b[1] - a[1]);
+  if (!sorted.length) return { category: 'acquisition', score: 0 };
+  // tie-breaker: use PRIMARY_ORDER preference
+  const topScore = sorted[0][1];
+  const tied = sorted.filter(([, s]) => s === topScore);
+  if (tied.length === 1) return { category: tied[0][0], score: topScore };
+  for (const cat of PRIMARY_ORDER) {
+    if (tied.find(([c]) => c === cat)) return { category: cat, score: topScore };
+  }
+  return { category: tied[0][0], score: topScore };
+}
+
+function attachHandlers() {
+  const startBtn = document.getElementById('start-btn');
+  if (startBtn) {
+    startBtn.addEventListener('click', () => {
+      // A/B conversion: user actually started the quiz
+      if (window.ABTest) window.ABTest.convert('quiz_intro_cta', 'start_quiz');
+      state.step = 'quiz'; render();
+    });
+    // A/B test the CTA text on the intro screen — first running experiment for proof-of-concept.
+    if (window.ABTest) {
+      window.ABTest.experiment('quiz_intro_cta', {
+        variants: [
+          'Boshlash (90 soniya)',
+          'Zaif joyimni topish →',
+          'Bepul oʻtish'
+        ],
+        apply: function (variant) { startBtn.textContent = variant; }
+      });
+    }
+  }
+
+  const backBtn = document.getElementById('back-btn');
+  if (backBtn) backBtn.addEventListener('click', () => {
+    if (state.current > 0) {
+      state.current--;
+      // Reverse the last answer's weights
+      const lastAns = state.answers.pop();
+      if (lastAns) {
+        Object.entries(lastAns.weight || {}).forEach(([k, v]) => { state.scores[k] = (state.scores[k] || 0) - v; });
+      }
+      render();
+    }
+  });
+
+  const retakeBtn = document.getElementById('retake-btn');
+  if (retakeBtn) retakeBtn.addEventListener('click', () => {
+    state = { step: 'intro', answers: [], current: 0, scores: {} };
+    render();
+  });
+
+  document.querySelectorAll('.opt').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const idx = parseInt(btn.dataset.idx, 10);
+      const q = QUESTIONS[state.current];
+      const opt = q.options[idx];
+      state.answers.push(opt);
+      Object.entries(opt.weight || {}).forEach(([k, v]) => { state.scores[k] = (state.scores[k] || 0) + v; });
+      state.current++;
+      if (state.current >= QUESTIONS.length) state.step = 'result';
+      render();
+    });
+  });
+
+  const form = document.getElementById('email-form');
+  if (form) form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const email = document.getElementById('email-input').value.trim();
+    if (!email) return;
+    const winner = pickWinner();
+    try {
+      await fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email,
+          source: 'quiz',
+          tier: 'quiz',
+          weakest_metric: winner.category,
+          weakest_score: winner.score,
+          answers: state.answers.map((a, i) => `${QUESTIONS[i].title}: ${a.label}`).join(' | ')
+        })
+      });
+    } catch (e) {}
+    // A/B: quiz completion + email submitted = deep funnel conversion
+    if (window.ABTest) window.ABTest.convert('quiz_intro_cta', 'email_submitted');
+    // Show success regardless (graceful: maybe Resend not configured, but lead saved in KV / sent to Telegram)
+    form.style.display = 'none';
+    document.getElementById('email-success').style.display = 'block';
+  });
+}
+
+render();
+</script>
+</body>
+</html>
