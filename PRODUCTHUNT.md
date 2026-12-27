@@ -37,7 +37,7 @@
 > - **🔗 Embed mode** — drop any calculator into your blog/Notion via iframe (one-click code copy)
 > - **💱 4 currencies** — $ / € / ₽ / £
 > - **🌐 3 languages** — English, Русский, Oʻzbekcha (with per-language URLs for SEO)
-> - **🔗 Clean per-metric URLs** — `metricstree.vercel.app/ltv`, `/burnMultiple`, `/runway`...
+> - **🔗 Clean per-metric URLs** — `metrics.rodion.uz/ltv`, `/burnMultiple`, `/runway`...
 > - **🤖 Telegram bot** companion — `/ltv 2500 4 3` from your phone
 > - **♿ A11y, dark/light theme, keyboard shortcuts (press `?` for the cheat sheet)**
 >
@@ -148,7 +148,7 @@ DM template:
 >
 > So I built it: LTV, CAC, MRR, NRR, NPS, Burn Multiple, Runway, Rule of 40, Sales Velocity, Pipeline Coverage, Magic Number, AOV, RPR, Engagement Rate — every metric a PM/founder/CFO uses, with industry benchmarks (cited from OpenView, Bessemer, David Sacks, Mamoon Hamid) and Goal mode (reverse calculations: «what's max CAC for LTV:CAC=3?»).
 >
-> Free, open-source, no tracking. EN / RU / UZ. Embed mode for blogs. CSV import. Telegram bot. Per-metric URLs (metricstree.vercel.app/ltv).
+> Free, open-source, no tracking. EN / RU / UZ. Embed mode for blogs. CSV import. Telegram bot. Per-metric URLs (metrics.rodion.uz/ltv).
 >
 > 🚀 Just shipped to ProductHunt: [link]
 >
@@ -204,7 +204,7 @@ Click the 🎯 icon, type 3, get $5000. 14 metrics × 21 reverse scenarios.
 
 Made it for myself. Sharing in case it helps you.
 
-🌐 metricstree.vercel.app
+🌐 metrics.rodion.uz
 🚀 Live on PH today: [link]
 
 Feedback in replies 🙏

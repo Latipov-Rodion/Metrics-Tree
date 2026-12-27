@@ -283,7 +283,7 @@ export default async function handler(req) {
         body_post: { metric: 'ltv', inputs: { aov: 2500, freq: 4, life: 3 } },
       },
       supported_metrics: Object.keys(CALCULATORS),
-      docs: 'https://metricstree.vercel.app/api-docs',
+      docs: 'https://metrics.rodion.uz/api-docs',
     }, 400);
   }
 
@@ -292,7 +292,7 @@ export default async function handler(req) {
     return jsonResponse({
       error: `Unknown metric: ${metric}`,
       supported_metrics: Object.keys(CALCULATORS),
-      hint: 'See full metric list at https://metricstree.vercel.app/',
+      hint: 'See full metric list at https://metrics.rodion.uz/',
     }, 404);
   }
 
@@ -331,7 +331,7 @@ export default async function handler(req) {
     unit: calc.unit,
     insight,
     rating,
-    calculator_url: `https://metricstree.vercel.app/${metric}`,
-    docs_url: 'https://metricstree.vercel.app/api-docs',
+    calculator_url: `https://metrics.rodion.uz/${metric}`,
+    docs_url: 'https://metrics.rodion.uz/api-docs',
   });
 }

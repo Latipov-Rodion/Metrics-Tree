@@ -9,7 +9,7 @@
     <meta name="author" content="Родион Латыпов">
     <meta name="theme-color" content="#0A0C0E" media="(prefers-color-scheme: dark)">
     <meta name="theme-color" content="#F0F2F5" media="(prefers-color-scheme: light)">
-    <link rel="canonical" href="https://metricstree.vercel.app/unit">
+    <link rel="canonical" href="https://metrics.rodion.uz/unit">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="alternate icon" href="/favicon.ico">
     <link rel="manifest" href="/manifest.webmanifest">
@@ -17,22 +17,22 @@
     <meta property="og:title" content="Юнит-экономика за 6 минут | MetricsTree">
     <meta property="og:description" content="6 цифр — и вы видите LTV, CAC, окупаемость клиента, точку безубыточности, вердикт и 3 шага, что улучшить. Бесплатно, без регистрации.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://metricstree.vercel.app/unit">
+    <meta property="og:url" content="https://metrics.rodion.uz/unit">
     <meta property="og:site_name" content="MetricsTree">
-    <meta property="og:image" content="https://metricstree.vercel.app/og-image.png">
+    <meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:locale" content="ru_RU">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Юнит-экономика за 6 минут | MetricsTree">
     <meta name="twitter:description" content="6 цифр — LTV, CAC, окупаемость, точка безубыточности, вердикт и 3 шага, что улучшить.">
-    <meta name="twitter:image" content="https://metricstree.vercel.app/og-image.png">
+    <meta name="twitter:image" content="https://metrics.rodion.uz/og-image.png">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebApplication",
       "name": "Юнит-экономика за 6 минут — MetricsTree",
-      "url": "https://metricstree.vercel.app/unit",
+      "url": "https://metrics.rodion.uz/unit",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
       "inLanguage": "ru",
@@ -46,12 +46,12 @@
       "@type": "Service",
       "name": "Бесплатный разбор юнит-экономики",
       "serviceType": "Разбор юнит-экономики",
-      "url": "https://metricstree.vercel.app/unit#razbor",
+      "url": "https://metrics.rodion.uz/unit#razbor",
       "inLanguage": "ru",
       "description": "20-минутный разбор ваших цифр с автором MetricsTree Родионом Латыповым: смотрим расчёт (LTV, CAC, LTV:CAC, срок окупаемости клиента) и находим 1-2 рычага, которые дадут больше всего денег. Бесплатно. Ответ на заявку в течение 1-2 дней.",
       "provider": { "@type": "Person", "name": "Родион Латыпов", "url": "https://www.linkedin.com/in/rodion-latipov" },
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://metricstree.vercel.app/unit#razbor", "description": "Бесплатно: без оплаты, без карты, без регистрации." },
-      "availableChannel": { "@type": "ServiceChannel", "serviceUrl": "https://metricstree.vercel.app/unit", "processingTime": "P2D" }
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "url": "https://metrics.rodion.uz/unit#razbor", "description": "Бесплатно: без оплаты, без карты, без регистрации." },
+      "availableChannel": { "@type": "ServiceChannel", "serviceUrl": "https://metrics.rodion.uz/unit", "processingTime": "P2D" }
     }
     </script>
     <script type="application/ld+json">
@@ -610,7 +610,7 @@
             var norm = function (name, val, ok, cls) { return '<tr><td>' + name + '</td><td class="n ' + tone[cls] + '">' + val + '</td><td>' + ok + '</td></tr>'; };
             return (be ? '<div class="p-six">' : '<div>') + '<div class="p-head"><span class="p-brand">🌳 MetricsTree</span><span class="p-meta">' + new Date().toLocaleDateString('ru-RU') + '</span></div>' +
                 '<h1>Юнит-экономика: отчёт по вашим цифрам</h1>' +
-                '<p class="p-sub">Расчёт за месяц на metricstree.vercel.app/unit</p>' +
+                '<p class="p-sub">Расчёт за месяц на metrics.rodion.uz/unit</p>' +
                 '<div class="p-verdict p-' + last.cls.replace('v-', '') + '"><b>' + esc(last.title) + '</b>' + esc(last.text) + '</div>' +
                 '<div class="p-kpis">' +
                 '<div class="p-kpi"><span>LTV : CAC</span><b class="' + tone[g.ratio] + '">' + fmt(r.ratio) + ' : 1</b><small>' + NOTE.ratio[g.ratio] + '</small></div>' +
@@ -638,7 +638,7 @@
                 (v.gm < 95 ? row('Маржа выше на 5 п.п. (' + fmt(v.gm + 5) + '%)', mod('gm', v.gm + 5)) : '') +
                 '</tbody></table>' +
                 '<div class="p-cta"><b>Бесплатный 20-минутный разбор этих цифр</b>Автор MetricsTree Родион Латыпов посмотрит расчёт и подскажет, какой рычаг даст больше всего. Заявка и ваш расчёт: <a href="' + esc(shareUrl(v)) + '">' + esc(shareUrl(v)) + '</a></div>' +
-                '<div class="p-foot">Формулы: срок жизни = 1 / отток; LTV = платёж × маржа × срок жизни; CAC = расходы / новые клиенты; окупаемость = CAC / (платёж × маржа)' + (be ? '; безубыточность = (постоянные расходы + маркетинг и продажи) / (платёж × маржа); база = новые клиенты / отток' : '') + '. Расчёты ориентировочные и не являются финансовой рекомендацией. MetricsTree · metricstree.vercel.app</div></div>';
+                '<div class="p-foot">Формулы: срок жизни = 1 / отток; LTV = платёж × маржа × срок жизни; CAC = расходы / новые клиенты; окупаемость = CAC / (платёж × маржа)' + (be ? '; безубыточность = (постоянные расходы + маркетинг и продажи) / (платёж × маржа); база = новые клиенты / отток' : '') + '. Расчёты ориентировочные и не являются финансовой рекомендацией. MetricsTree · metrics.rodion.uz</div></div>';
         }
         function printReport() {
             if (!last) return;

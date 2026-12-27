@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Public API — MetricsTree | Free metric calculations as JSON</title>
 <meta name="description" content="Free public API for product metrics: LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40 + 17 more. No signup, no API key, CORS open. Just GET /api/calc?metric=ltv&aov=2500.">
-<link rel="canonical" href="https://metricstree.vercel.app/api-docs">
+<link rel="canonical" href="https://metrics.rodion.uz/api-docs">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:title" content="MetricsTree Public API — free product metric calculations">
 <meta property="og:description" content="22 metrics as JSON. No signup, no API key, CORS open. Built for developers.">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://metricstree.vercel.app/api-docs">
-<meta property="og:image" content="https://metricstree.vercel.app/og-image.png">
+<meta property="og:url" content="https://metrics.rodion.uz/api-docs">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 :root{color-scheme:light dark;--bg:#0A0C0E;--bg-card:#1A1C1F;--border:#2C2F33;--text-1:#E8EAED;--text-2:#B0B3B8;--text-3:#85898f;--accent:#2A6DF4;--green:#4CAF50;--code:#0d1117}
@@ -68,7 +68,7 @@ td code{font-size:.82em}
 
 <h2>Quickstart</h2>
 <p>Calculate LTV via GET:</p>
-<pre><code>curl "https://metricstree.vercel.app/api/calc?metric=ltv&aov=2500&freq=4&life=3"</code></pre>
+<pre><code>curl "https://metrics.rodion.uz/api/calc?metric=ltv&aov=2500&freq=4&life=3"</code></pre>
 <p>Response:</p>
 <pre><code>{
   "metric": "ltv",
@@ -78,20 +78,20 @@ td code{font-size:.82em}
   "unit": "$",
   "insight": "LTV target ≥ 3× CAC for healthy unit economics",
   "rating": "high",
-  "calculator_url": "https://metricstree.vercel.app/ltv",
-  "docs_url": "https://metricstree.vercel.app/api-docs"
+  "calculator_url": "https://metrics.rodion.uz/ltv",
+  "docs_url": "https://metrics.rodion.uz/api-docs"
 }</code></pre>
 
 <h2>Try it now</h2>
 <div class="try-box">
   <p style="margin-top:0;font-size:.85rem;color:var(--text-3);">Edit URL and hit Calculate:</p>
-  <input id="try-url" value="https://metricstree.vercel.app/api/calc?metric=burnMultiple&burn=500000&newArr=600000">
+  <input id="try-url" value="https://metrics.rodion.uz/api/calc?metric=burnMultiple&burn=500000&newArr=600000">
   <button id="try-btn">Calculate →</button>
   <div class="result" id="try-result"></div>
 </div>
 
 <h2>POST with JSON body</h2>
-<pre><code>curl -X POST "https://metricstree.vercel.app/api/calc" \
+<pre><code>curl -X POST "https://metrics.rodion.uz/api/calc" \
   -H "Content-Type: application/json" \
   -d '{"metric":"nrr","inputs":{"start":1000000,"expansion":200000,"churn":50000,"contraction":10000}}'</code></pre>
 
@@ -135,7 +135,7 @@ td code{font-size:.82em}
 
 <h2>JavaScript example</h2>
 <pre><code>// Calculate LTV:CAC from browser
-const r = await fetch('https://metricstree.vercel.app/api/calc?metric=ltv_cac&ltv=15000&cac=3000');
+const r = await fetch('https://metrics.rodion.uz/api/calc?metric=ltv_cac&ltv=15000&cac=3000');
 const data = await r.json();
 console.log(data.result);   // 5
 console.log(data.insight);  // "Excellent (or under-investing in growth)"
@@ -144,7 +144,7 @@ console.log(data.rating);   // "excellent"</code></pre>
 <h2>Python example</h2>
 <pre><code>import requests
 
-r = requests.get('https://metricstree.vercel.app/api/calc', params={
+r = requests.get('https://metrics.rodion.uz/api/calc', params={
     'metric': 'runway', 'cash': 5000000, 'burn': 300000
 })
 print(r.json())

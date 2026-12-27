@@ -1,7 +1,9 @@
 # PROJECT_STATE — состояние проекта MetricsTree
 
 > Заметка-хендофф для продолжения работы в новом чате (Claude Code / люди).
-> Обновлено: 2026-11-03. Продукт: **metricstree.vercel.app**, репо: `Latipov-Rodion/Metrics-Tree`.
+> Обновлено: 2026-11-03. Продукт: **metrics.rodion.uz**, репо: `Latipov-Rodion/Metrics-Tree`.
+
+> **Адрес (27.12.2026):** прод — `https://metrics.rodion.uz` (тот же Vercel-проект `metrics_tree`, CNAME `metrics` в зоне rodion.uz у aHOST). Старый `metricstree.vercel.app` отдаёт 308 на новый адрес с сохранением пути и query (первое правило `redirects` в `vercel.json`, по `has: host`); файлы подтверждения Google/Яндекса из редиректа исключены — не убирать, пока не оформлен переезд в GSC и Вебмастере.
 
 ## 🔴 Актуально на 2026-11-03 (читать первым)
 

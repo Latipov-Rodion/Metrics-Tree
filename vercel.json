@@ -3,6 +3,12 @@
   "cleanUrls": false,
   "trailingSlash": false,
   "redirects": [
+    {
+      "source": "/:path((?!google7a548c843d5cf67a\\.html$|yandex_[0-9a-f]+\\.html$).*)",
+      "has": [{ "type": "host", "value": "metricstree.vercel.app" }],
+      "destination": "https://metrics.rodion.uz/:path",
+      "permanent": true
+    },
     { "source": "/bugRate", "destination": "/defectDensity", "permanent": true },
     { "source": "/bugRate.html", "destination": "/defectDensity", "permanent": true },
     { "source": "/en/bugRate", "destination": "/en/defectDensity", "permanent": true },
@@ -343,7 +349,7 @@
         { "key": "X-Content-Type-Options", "value": "nosniff" },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
         { "key": "Permissions-Policy", "value": "geolocation=(), microphone=(), camera=(), payment=(), usb=()" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.vercel-insights.com https://*.vercel-insights.com https://va.vercel-scripts.com https://mc.yandex.ru https://yastatic.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://metricstree.vercel.app https://mc.yandex.ru https://mc.yandex.com; font-src 'self' data:; connect-src 'self' https://vitals.vercel-insights.com https://*.vercel-insights.com https://mc.yandex.ru https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.com; frame-src https://mc.yandex.ru https://mc.yandex.com; base-uri 'self'; form-action 'self'" }
+        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.vercel-insights.com https://*.vercel-insights.com https://va.vercel-scripts.com https://mc.yandex.ru https://yastatic.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://metrics.rodion.uz https://mc.yandex.ru https://mc.yandex.com; font-src 'self' data:; connect-src 'self' https://vitals.vercel-insights.com https://*.vercel-insights.com https://mc.yandex.ru https://mc.yandex.com wss://mc.yandex.ru wss://mc.yandex.com; frame-src https://mc.yandex.ru https://mc.yandex.com; base-uri 'self'; form-action 'self'" }
       ]
     },
     {

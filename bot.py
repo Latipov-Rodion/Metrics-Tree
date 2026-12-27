@@ -38,7 +38,7 @@ except ImportError:
     print('ERROR: pip install python-telegram-bot==21.6')
     raise
 
-WEB = 'https://metricstree.vercel.app'
+WEB = 'https://metrics.rodion.uz'
 TOKEN = os.environ.get('BOT_TOKEN')
 
 logging.basicConfig(level=logging.INFO, format='%(asctime)s %(levelname)s %(name)s: %(message)s')

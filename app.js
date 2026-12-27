@@ -201,7 +201,7 @@ window.I18N_UI = {
     'pdfreport.print': 'Save as PDF',
     'pdfreport.close': 'Close',
     'pdfreport.doc_title': 'Metrics report',
-    'pdfreport.doc_sub': 'Built from your numbers at metricstree.vercel.app. Benchmarks: {ind}.',
+    'pdfreport.doc_sub': 'Built from your numbers at metrics.rodion.uz. Benchmarks: {ind}.',
     'pdfreport.ind_universal': 'universal',
     'pdfreport.tile_total': 'metrics calculated',
     'pdfreport.tile_good': 'on track',
@@ -219,8 +219,8 @@ window.I18N_UI = {
     'pdfreport.cta_btn': 'Request a review',
     'pdfreport.cta_ok': '✓ Request received. We will reply within 1-2 days.',
     'pdfreport.cta_err': 'Could not send. Please try again in a minute.',
-    'pdfreport.cta_print': 'Request a review: metricstree.vercel.app',
-    'pdfreport.foot': 'MetricsTree — free calculator for 69 product metrics · metricstree.vercel.app. Calculations are indicative and are not financial advice.',
+    'pdfreport.cta_print': 'Request a review: metrics.rodion.uz',
+    'pdfreport.foot': 'MetricsTree — free calculator for 69 product metrics · metrics.rodion.uz. Calculations are indicative and are not financial advice.',
     'about.h_review': 'Free review of your numbers',
     'about.review_text': 'The calculator and the PDF report on your numbers are free. If you want an outside view, the author will look at your calculation and suggest 1-2 growth levers.',
     'about.review_cta': '🧮 Check unit economics and request a review (in Russian) →',
@@ -480,7 +480,7 @@ window.I18N_UI = {
     'pdfreport.print': 'PDF sifatida saqlash',
     'pdfreport.close': 'Yopish',
     'pdfreport.doc_title': 'Metrikalar bo‘yicha hisobot',
-    'pdfreport.doc_sub': 'metricstree.vercel.app da sizning raqamlaringiz asosida tuzildi. Me’yorlar: {ind}.',
+    'pdfreport.doc_sub': 'metrics.rodion.uz da sizning raqamlaringiz asosida tuzildi. Me’yorlar: {ind}.',
     'pdfreport.ind_universal': 'universal',
     'pdfreport.tile_total': 'metrika hisoblandi',
     'pdfreport.tile_good': 'me’yorda',
@@ -498,8 +498,8 @@ window.I18N_UI = {
     'pdfreport.cta_btn': 'Tahlil so‘rash',
     'pdfreport.cta_ok': '✓ So‘rov qabul qilindi. 1-2 kun ichida javob beramiz.',
     'pdfreport.cta_err': 'Yuborib bo‘lmadi. Bir daqiqadan keyin qayta urinib ko‘ring.',
-    'pdfreport.cta_print': 'Tahlil so‘rash: metricstree.vercel.app',
-    'pdfreport.foot': 'MetricsTree — 69 ta mahsulot metrikasi uchun bepul kalkulyator · metricstree.vercel.app. Hisob-kitoblar taxminiy va moliyaviy maslahat emas.',
+    'pdfreport.cta_print': 'Tahlil so‘rash: metrics.rodion.uz',
+    'pdfreport.foot': 'MetricsTree — 69 ta mahsulot metrikasi uchun bepul kalkulyator · metrics.rodion.uz. Hisob-kitoblar taxminiy va moliyaviy maslahat emas.',
     'about.h_review': 'Raqamlaringizning bepul tahlili',
     'about.review_text': 'Kalkulyator va raqamlaringiz bo‘yicha PDF-hisobot bepul. Chetdan nazar kerak bo‘lsa, muallif hisobingizni ko‘rib, o‘sishning 1-2 dastagini taklif qiladi.',
     'about.review_cta': '🧮 Unit-iqtisodiyotni hisoblash va tahlil so‘rash (rus tilida) →',
@@ -4888,14 +4888,14 @@ window._tGoal = function(ruText) {
         const embedMenu = document.getElementById('embedMenuBtn');
         if (embedMenu) embedMenu.addEventListener('click', () => {
             const m = currentMetricId || 'ltv';
-            const embedUrl = `https://metricstree.vercel.app/${m}?embed=1`;
+            const embedUrl = `https://metrics.rodion.uz/${m}?embed=1`;
             // Visible link under the iframe: turns every embed into a real backlink
             // to the metric page (an iframe alone gives the host page no link to us).
             const lang = currentLang === 'en' || currentLang === 'uz' ? currentLang : '';
             const cm = getCurrentMetric();
             const i18n = lang && window.I18N_M && window.I18N_M[m] && window.I18N_M[m][lang];
             const name = (i18n && i18n.name) || (cm && cm.id === m ? cm.name : m);
-            const pageUrl = `https://metricstree.vercel.app${lang ? '/' + lang : ''}/${m}`;
+            const pageUrl = `https://metrics.rodion.uz${lang ? '/' + lang : ''}/${m}`;
             const anchor = lang === 'en' ? `${name} calculator by MetricsTree`
                 : lang === 'uz' ? `${name} kalkulyatori — MetricsTree`
                 : `Калькулятор ${name} — MetricsTree`;
@@ -5521,7 +5521,7 @@ window._tGoal = function(ruText) {
         const cls = v => v ? 'pr-' + v : 'pr-info';
         let html = `<div class="pr-head"><span class="pr-brand">🌳 MetricsTree</span><span class="pr-meta">${e(date)}</span></div>
             <h1>${e(t('pdfreport.doc_title', 'Отчёт по метрикам'))}</h1>
-            <p class="pr-sub">${e(t('pdfreport.doc_sub', 'Собран по вашим цифрам на metricstree.vercel.app. Ориентиры: {ind}.').replace('{ind}', indName))}</p>
+            <p class="pr-sub">${e(t('pdfreport.doc_sub', 'Собран по вашим цифрам на metrics.rodion.uz. Ориентиры: {ind}.').replace('{ind}', indName))}</p>
             <div class="pr-tiles">
                 <div class="pr-tile"><b>${rows.length}</b><span>${e(t('pdfreport.tile_total', 'метрик рассчитано'))}</span></div>
                 <div class="pr-tile"><b class="pr-good">${cnt('good')}</b><span>${e(t('pdfreport.tile_good', 'в норме'))}</span></div>
@@ -5547,8 +5547,8 @@ window._tGoal = function(ruText) {
             <p>${e(t('pdfreport.cta_text', 'Автор MetricsTree посмотрит ваш отчёт и подскажет 1-2 рычага роста. Ответ в течение 1-2 дней.'))}</p>
             <button type="button" class="pr-noprint" id="pdfReportReviewBtn">${e(t('pdfreport.cta_btn', 'Хочу разбор'))}</button>
             <span class="pr-cta-ok" id="pdfReportReviewMsg" role="status"></span>
-            <a class="pr-printonly" href="https://metricstree.vercel.app${currentLang === 'ru' ? '/unit' : '/' + currentLang}">${e(t('pdfreport.cta_print', 'Оставить заявку: metricstree.vercel.app/unit'))}</a></div>
-            <div class="pr-foot">${e(t('pdfreport.foot', 'MetricsTree — бесплатный калькулятор 69 продуктовых метрик · metricstree.vercel.app. Расчёты ориентировочные и не являются финансовой рекомендацией.'))}</div>`;
+            <a class="pr-printonly" href="https://metrics.rodion.uz${currentLang === 'ru' ? '/unit' : '/' + currentLang}">${e(t('pdfreport.cta_print', 'Оставить заявку: metrics.rodion.uz/unit'))}</a></div>
+            <div class="pr-foot">${e(t('pdfreport.foot', 'MetricsTree — бесплатный калькулятор 69 продуктовых метрик · metrics.rodion.uz. Расчёты ориентировочные и не являются финансовой рекомендацией.'))}</div>`;
         return html;
     }
     function sendPdfReportLead(source, email, summary) {

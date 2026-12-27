@@ -70,7 +70,7 @@ def render(title, lang):
         d.text((pad, y), ln, fill=TEXT, font=fnt)
         y += line_h
 
-    d.text((pad, H - 80), 'metricstree.vercel.app', fill=ACCENT, font=font(30, True))
+    d.text((pad, H - 80), 'metrics.rodion.uz', fill=ACCENT, font=font(30, True))
     label = 'Product metrics guide' if lang == 'en' else 'Гайд по продуктовым метрикам'
     d.text((pad, H - 42), label, fill=MUTED, font=font(24, False))
     return img

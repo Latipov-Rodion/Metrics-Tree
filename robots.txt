@@ -49,4 +49,4 @@ Allow: /
 Disallow: /api/
 
 # Sitemap
-Sitemap: https://metricstree.vercel.app/sitemap.xml
+Sitemap: https://metrics.rodion.uz/sitemap.xml

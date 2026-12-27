@@ -73,7 +73,7 @@ test('edge-case guards: division by zero', () => {
 });
 
 // ---- HTTP handler ----
-const call = (path) => handler(new Request(`https://metricstree.vercel.app${path}`));
+const call = (path) => handler(new Request(`https://metrics.rodion.uz${path}`));
 
 test('GET valid metric returns 200 with rounded result', async () => {
   const res = await call('/api/calc?metric=ltv&aov=2500&freq=4&life=3');

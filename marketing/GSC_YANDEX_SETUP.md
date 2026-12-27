@@ -5,7 +5,7 @@
 ### Setup
 1. https://search.google.com/search-console → войди под Google-аккаунтом
 2. **Add property** → выбери **URL prefix** (НЕ Domain — требует DNS access)
-3. Вставь: `https://metricstree.vercel.app/`
+3. Вставь: `https://metrics.rodion.uz/`
 4. Verify ownership → выбери **HTML tag**
 5. Скопируй ТОЛЬКО `content="ABC123..."` часть
 6. **Пришли мне эту строку** — я подменю в `index.html` строка 14:
@@ -30,21 +30,21 @@
 ### TOP-15 priority URLs для manual indexing (в этом порядке)
 
 ```
-1.  https://metricstree.vercel.app/                          ← homepage
-2.  https://metricstree.vercel.app/ltv                       ← high volume keyword
-3.  https://metricstree.vercel.app/cac                       ← high volume
-4.  https://metricstree.vercel.app/mrr                       ← high volume
-5.  https://metricstree.vercel.app/burnMultiple              ← unique angle (Sacks)
-6.  https://metricstree.vercel.app/ruleOf40                  ← high volume
-7.  https://metricstree.vercel.app/nrr                       ← high volume
-8.  https://metricstree.vercel.app/churn                     ← high volume
-9.  https://metricstree.vercel.app/runway                    ← high volume
-10. https://metricstree.vercel.app/blog/                     ← blog index
-11. https://metricstree.vercel.app/blog/burn-multiple-saas-2026
-12. https://metricstree.vercel.app/blog/ltv-cac-unit-economics
-13. https://metricstree.vercel.app/blog/rule-of-40-saas
-14. https://metricstree.vercel.app/vs-profitwell             ← buying intent
-15. https://metricstree.vercel.app/api-docs                  ← devs love
+1.  https://metrics.rodion.uz/                          ← homepage
+2.  https://metrics.rodion.uz/ltv                       ← high volume keyword
+3.  https://metrics.rodion.uz/cac                       ← high volume
+4.  https://metrics.rodion.uz/mrr                       ← high volume
+5.  https://metrics.rodion.uz/burnMultiple              ← unique angle (Sacks)
+6.  https://metrics.rodion.uz/ruleOf40                  ← high volume
+7.  https://metrics.rodion.uz/nrr                       ← high volume
+8.  https://metrics.rodion.uz/churn                     ← high volume
+9.  https://metrics.rodion.uz/runway                    ← high volume
+10. https://metrics.rodion.uz/blog/                     ← blog index
+11. https://metrics.rodion.uz/blog/burn-multiple-saas-2026
+12. https://metrics.rodion.uz/blog/ltv-cac-unit-economics
+13. https://metrics.rodion.uz/blog/rule-of-40-saas
+14. https://metrics.rodion.uz/vs-profitwell             ← buying intent
+15. https://metrics.rodion.uz/api-docs                  ← devs love
 ```
 
 ### Что мониторить через 7-14 дней
@@ -60,7 +60,7 @@
 
 ### Setup
 1. https://webmaster.yandex.ru → войди / создай Яндекс-аккаунт
-2. **Добавить сайт** → введи `https://metricstree.vercel.app/`
+2. **Добавить сайт** → введи `https://metrics.rodion.uz/`
 3. **Подтвердить права** → **Мета-тег**
 4. Скопируй `content="abc123..."`
 5. **Пришли мне** — подменю в `index.html` строка 16:
@@ -73,7 +73,7 @@
 
 **Файлы Sitemap**:
 - Меню «Индексирование» → «Файлы Sitemap»
-- Добавить файл Sitemap → `https://metricstree.vercel.app/sitemap.xml`
+- Добавить файл Sitemap → `https://metrics.rodion.uz/sitemap.xml`
 
 **Региональность** (КРИТИЧНО для CIS):
 - Меню «Информация о сайте» → «Региональность»

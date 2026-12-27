@@ -1,11 +1,11 @@
 # Навык Claude «Разбор юнит-экономики»
 
-Бесплатный навык (Agent Skill) для Claude от [MetricsTree](https://metricstree.vercel.app).
+Бесплатный навык (Agent Skill) для Claude от [MetricsTree](https://metrics.rodion.uz).
 Claude берёт короткое интервью, считает юнит-экономику по 6 цифрам за месяц и выдаёт разбор:
 вердикт, LTV, CAC, LTV : CAC, окупаемость клиента, точку безубыточности, сценарии «что изменится, если» и 3 шага.
 У каждого вывода метка: ваши данные, расчёт, ориентир или допущение.
 
-Формулы и пороги те же, что в калькуляторе [«Юнит-экономика за 6 минут»](https://metricstree.vercel.app/unit).
+Формулы и пороги те же, что в калькуляторе [«Юнит-экономика за 6 минут»](https://metrics.rodion.uz/unit).
 Данные никуда не отправляются: расчёт идёт внутри вашего чата с Claude.
 
 ## Что внутри
@@ -17,7 +17,7 @@ Claude берёт короткое интервью, считает юнит-э�
 ## Установка
 
 **Claude (claude.ai, приложения).** Скачайте
-[unit-economics-review.zip](https://metricstree.vercel.app/skill/unit-economics-review.zip) и загрузите
+[unit-economics-review.zip](https://metrics.rodion.uz/skill/unit-economics-review.zip) и загрузите
 архив в настройках Claude в разделе навыков (Skills). Для навыков должно быть включено выполнение кода.
 
 **Claude Code.** Скопируйте папку `unit-economics-review` в `~/.claude/skills/` (для всех проектов)
@@ -38,7 +38,7 @@ node unit-economics-review/scripts/unit.mjs --arpu 50 --gm 70 --churn 5 --sm 100
 ## Разбор с человеком
 
 Автор MetricsTree Родион Латыпов бесплатно разбирает цифры за 20 минут:
-[заявка на странице расчёта](https://metricstree.vercel.app/unit#razbor), ответ в течение 1-2 дней.
+[заявка на странице расчёта](https://metrics.rodion.uz/unit#razbor), ответ в течение 1-2 дней.
 
 ## Для разработчиков
 

@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Embed Builder — встрой калькулятор в свой блог за 30 секунд | MetricsTree</title>
 <meta name="description" content="Конструктор iframe для встраивания 69 калькуляторов MetricsTree в Notion, Substack, Medium, WordPress. Выбери метрику, размер, тему — получи готовый код.">
-<link rel="canonical" href="https://metricstree.vercel.app/embed">
+<link rel="canonical" href="https://metrics.rodion.uz/embed">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:title" content="MetricsTree Embed Builder — calculator widget for your blog">
 <meta property="og:description" content="Drop any of 69 metric calculators into your Notion / Substack / Medium / WordPress as a working iframe widget. Free, no signup.">
 <meta property="og:type" content="article">
-<meta property="og:url" content="https://metricstree.vercel.app/embed">
-<meta property="og:image" content="https://metricstree.vercel.app/og-image.png">
+<meta property="og:url" content="https://metrics.rodion.uz/embed">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
 <style>
 :root{color-scheme:light dark;--bg:#0A0C0E;--bg-card:#1A1C1F;--border:#2C2F33;--text-1:#E8EAED;--text-2:#B0B3B8;--text-3:#85898f;--accent:#2A6DF4;--green:#4CAF50}
 html[data-theme="light"]{--bg:#F0F2F5;--bg-card:#fff;--border:#E1E4E8;--text-1:#1A1C1F;--text-2:#4A4E55;--text-3:#6e6e6e}
@@ -217,7 +217,7 @@ a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
 
 <div class="footer">
   Сделано <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Родионом Латыповым</a> · <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">Open source MIT</a> · <a href="/">Главная</a><br>
-  <span style="font-size:.78rem;">Используя embed, ты помогаешь проекту развиваться. Ссылка на metricstree.vercel.app приветствуется, но не требуется.</span>
+  <span style="font-size:.78rem;">Используя embed, ты помогаешь проекту развиваться. Ссылка на metrics.rodion.uz приветствуется, но не требуется.</span>
 </div>
 
 </main>
@@ -230,7 +230,7 @@ function buildSrc() {
   const path = state.lang ? `/${state.lang}/${state.metric}` : `/${state.metric}`;
   const params = new URLSearchParams({ embed: '1' });
   if (state.currency) params.set('currency', state.currency);
-  return `https://metricstree.vercel.app${path}?${params.toString()}`;
+  return `https://metrics.rodion.uz${path}?${params.toString()}`;
 }
 
 // Visible attribution link under the iframe. An iframe alone gives the host page
@@ -238,7 +238,7 @@ function buildSrc() {
 // metric name as anchor text. Points at the clean (non-embed) metric page.
 function attribution() {
   const path = state.lang ? `/${state.lang}/${state.metric}` : `/${state.metric}`;
-  const href = `https://metricstree.vercel.app${path}`;
+  const href = `https://metrics.rodion.uz${path}`;
   const opt = $('metric').selectedOptions[0];
   const name = (opt ? opt.textContent : state.metric).split(' — ')[0].split(' (')[0].trim();
   const text = state.lang === 'en' ? `${name} calculator by MetricsTree`

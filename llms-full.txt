@@ -1,12 +1,12 @@
 # MetricsTree — полный справочник метрик
 
-> 69 продуктовых, SaaS и финансовых метрик: формула, определение, отраслевая норма и ответы на частые вопросы. Источник: https://metricstree.vercel.app (калькулятор на каждой странице). Краткий индекс: https://metricstree.vercel.app/llms.txt.
+> 69 продуктовых, SaaS и финансовых метрик: формула, определение, отраслевая норма и ответы на частые вопросы. Источник: https://metrics.rodion.uz (калькулятор на каждой странице). Краткий индекс: https://metrics.rodion.uz/llms.txt.
 
 ## Раздел: B2C
 
 ### DAU
 
-- Калькулятор: https://metricstree.vercel.app/dau (EN: https://metricstree.vercel.app/en/dau, UZ: https://metricstree.vercel.app/uz/dau)
+- Калькулятор: https://metrics.rodion.uz/dau (EN: https://metrics.rodion.uz/en/dau, UZ: https://metrics.rodion.uz/uz/dau)
 - Формула: Уникальные пользователи за день
 - Formula (EN): Unique users per day
 - Определение: Daily Active Users — количество уникальных пользователей, взаимодействовавших с продуктом за сутки.
@@ -19,7 +19,7 @@ Daily Active Users — уникальные пользователи проду�
 
 ### MAU
 
-- Калькулятор: https://metricstree.vercel.app/mau (EN: https://metricstree.vercel.app/en/mau, UZ: https://metricstree.vercel.app/uz/mau)
+- Калькулятор: https://metrics.rodion.uz/mau (EN: https://metrics.rodion.uz/en/mau, UZ: https://metrics.rodion.uz/uz/mau)
 - Формула: Уникальные пользователи за месяц
 - Formula (EN): Unique users per month
 - Определение: Monthly Active Users — количество уникальных пользователей за последние 30 дней.
@@ -32,7 +32,7 @@ Monthly Active Users — уникальные пользователи за 30 �
 
 ### Stickiness
 
-- Калькулятор: https://metricstree.vercel.app/stickiness (EN: https://metricstree.vercel.app/en/stickiness, UZ: https://metricstree.vercel.app/uz/stickiness)
+- Калькулятор: https://metrics.rodion.uz/stickiness (EN: https://metrics.rodion.uz/en/stickiness, UZ: https://metrics.rodion.uz/uz/stickiness)
 - Формула: (DAU / MAU) × 100%
 - Formula (EN): (DAU / MAU) × 100%
 - Определение: Показывает, какая доля месячной аудитории возвращается ежедневно. Чем выше — тем более «липкий» продукт.
@@ -45,7 +45,7 @@ Stickiness = DAU / MAU × 100% — доля месячной базы, возв�
 
 ### Retention
 
-- Калькулятор: https://metricstree.vercel.app/retention (EN: https://metricstree.vercel.app/en/retention, UZ: https://metricstree.vercel.app/uz/retention)
+- Калькулятор: https://metrics.rodion.uz/retention (EN: https://metrics.rodion.uz/en/retention, UZ: https://metrics.rodion.uz/uz/retention)
 - Формула: (Пользователи на конец периода / Пользователи на начало) × 100%
 - Formula (EN): (Users at end / Users at start) × 100%
 - Определение: Доля пользователей, оставшихся активными через заданный промежуток времени (когортный анализ).
@@ -58,7 +58,7 @@ Retention = Активные на конец / Активные на начал�
 
 ### LTV
 
-- Калькулятор: https://metricstree.vercel.app/ltv (EN: https://metricstree.vercel.app/en/ltv, UZ: https://metricstree.vercel.app/uz/ltv)
+- Калькулятор: https://metrics.rodion.uz/ltv (EN: https://metrics.rodion.uz/en/ltv, UZ: https://metrics.rodion.uz/uz/ltv)
 - Формула: AOV × Частота покупок в год × Время жизни (лет)
 - Formula (EN): AOV × purchases per year × lifetime (years)
 - Определение: Lifetime Value — сколько денег приносит клиент за всё время.
@@ -80,7 +80,7 @@ LTV (Lifetime Value) и CLV (Customer Lifetime Value) — синонимы. Ин
 
 ### CAC
 
-- Калькулятор: https://metricstree.vercel.app/cac (EN: https://metricstree.vercel.app/en/cac, UZ: https://metricstree.vercel.app/uz/cac)
+- Калькулятор: https://metrics.rodion.uz/cac (EN: https://metrics.rodion.uz/en/cac, UZ: https://metrics.rodion.uz/uz/cac)
 - Формула: Затраты на маркетинг / Количество новых клиентов
 - Formula (EN): Marketing & sales spend / new customers
 - Определение: Customer Acquisition Cost — стоимость привлечения одного платящего клиента.
@@ -102,7 +102,7 @@ Blended CAC = все затраты / все новые клиенты (вклю
 
 ### LTV:CAC
 
-- Калькулятор: https://metricstree.vercel.app/ltv_cac (EN: https://metricstree.vercel.app/en/ltv_cac, UZ: https://metricstree.vercel.app/uz/ltv_cac)
+- Калькулятор: https://metrics.rodion.uz/ltv_cac (EN: https://metrics.rodion.uz/en/ltv_cac, UZ: https://metrics.rodion.uz/uz/ltv_cac)
 - Формула: LTV / CAC
 - Formula (EN): LTV / CAC
 - Определение: Соотношение ценности клиента к стоимости его привлечения. Норма >3:1. При <1:1 бизнес убыточен.
@@ -124,7 +124,7 @@ Blended CAC = все затраты / все новые клиенты (вклю
 
 ### ARPU
 
-- Калькулятор: https://metricstree.vercel.app/arpu (EN: https://metricstree.vercel.app/en/arpu, UZ: https://metricstree.vercel.app/uz/arpu)
+- Калькулятор: https://metrics.rodion.uz/arpu (EN: https://metrics.rodion.uz/en/arpu, UZ: https://metrics.rodion.uz/uz/arpu)
 - Формула: Выручка / Активные пользователи
 - Formula (EN): Revenue / Active users
 - Определение: Average Revenue Per User — средняя выручка на одного пользователя.
@@ -137,7 +137,7 @@ Average Revenue Per User — средняя выручка с пользоват
 
 ### ARPDAU
 
-- Калькулятор: https://metricstree.vercel.app/arpdau (EN: https://metricstree.vercel.app/en/arpdau, UZ: https://metricstree.vercel.app/uz/arpdau)
+- Калькулятор: https://metrics.rodion.uz/arpdau (EN: https://metrics.rodion.uz/en/arpdau, UZ: https://metrics.rodion.uz/uz/arpdau)
 - Формула: Дневная выручка / DAU
 - Formula (EN): Daily revenue / DAU
 - Определение: Average Revenue Per Daily Active User — выручка с одного дневного активного. Ключевая метрика mobile F2P-игр и медиа.
@@ -150,7 +150,7 @@ Average Revenue Per Daily Active User = Дневная выручка / DAU. К�
 
 ### AOV
 
-- Калькулятор: https://metricstree.vercel.app/aov (EN: https://metricstree.vercel.app/en/aov, UZ: https://metricstree.vercel.app/uz/aov)
+- Калькулятор: https://metrics.rodion.uz/aov (EN: https://metrics.rodion.uz/en/aov, UZ: https://metrics.rodion.uz/uz/aov)
 - Формула: Выручка за период / Количество заказов
 - Formula (EN): Revenue in period / Number of orders
 - Определение: Average Order Value — средний чек. Базовая метрика e-commerce и розницы.
@@ -163,7 +163,7 @@ AOV = Total Revenue / Number of Orders. Средний чек — базовая
 
 ### Repeat Purchase Rate
 
-- Калькулятор: https://metricstree.vercel.app/repeatPurchaseRate (EN: https://metricstree.vercel.app/en/repeatPurchaseRate, UZ: https://metricstree.vercel.app/uz/repeatPurchaseRate)
+- Калькулятор: https://metrics.rodion.uz/repeatPurchaseRate (EN: https://metrics.rodion.uz/en/repeatPurchaseRate, UZ: https://metrics.rodion.uz/uz/repeatPurchaseRate)
 - Формула: Клиенты с ≥2 заказами / Все клиенты × 100%
 - Formula (EN): Customers with ≥2 orders / All customers × 100%
 - Определение: Repeat Purchase Rate (RPR) — доля клиентов, сделавших хотя бы 2 покупки. Главный индикатор лояльности e-com.
@@ -176,7 +176,7 @@ RPR = Customers with 2+ orders / Total customers × 100%. Лояльность e
 
 ### Churn Rate
 
-- Калькулятор: https://metricstree.vercel.app/churn (EN: https://metricstree.vercel.app/en/churn, UZ: https://metricstree.vercel.app/uz/churn)
+- Калькулятор: https://metrics.rodion.uz/churn (EN: https://metrics.rodion.uz/en/churn, UZ: https://metrics.rodion.uz/uz/churn)
 - Формула: (Ушедшие / Всего пользователей) × 100%
 - Formula (EN): (Lost / Total users) × 100%
 - Определение: Процент пользователей, переставших пользоваться продуктом за период.
@@ -198,7 +198,7 @@ B2B SaaS: <1% monthly = отлично, 1–2% — норма, >3% — крит�
 
 ### WAU
 
-- Калькулятор: https://metricstree.vercel.app/wau (EN: https://metricstree.vercel.app/en/wau, UZ: https://metricstree.vercel.app/uz/wau)
+- Калькулятор: https://metrics.rodion.uz/wau (EN: https://metrics.rodion.uz/en/wau, UZ: https://metrics.rodion.uz/uz/wau)
 - Формула: Уникальные пользователи за неделю
 - Formula (EN): Unique users in the last 7 days
 - Определение: Weekly Active Users — уникальные пользователи, взаимодействовавшие с продуктом за последние 7 дней. Промежуточное звено между DAU и MAU.
@@ -211,7 +211,7 @@ Weekly Active Users — уникальные пользователи за по�
 
 ### ARPPU
 
-- Калькулятор: https://metricstree.vercel.app/arppu (EN: https://metricstree.vercel.app/en/arppu, UZ: https://metricstree.vercel.app/uz/arppu)
+- Калькулятор: https://metrics.rodion.uz/arppu (EN: https://metrics.rodion.uz/en/arppu, UZ: https://metrics.rodion.uz/uz/arppu)
 - Формула: Выручка / Платящие пользователи
 - Formula (EN): Revenue / Paying users
 - Определение: Average Revenue Per Paying User — средняя выручка с одного платящего пользователя. В отличие от ARPU считается только по платящим и не размывается бесплатной аудиторией. Ключевая метрика для free-to-play и freemium.
@@ -236,7 +236,7 @@ ARPU делит выручку на всех активных пользоват
 
 ### Feature Adoption
 
-- Калькулятор: https://metricstree.vercel.app/featureAdoption (EN: https://metricstree.vercel.app/en/featureAdoption, UZ: https://metricstree.vercel.app/uz/featureAdoption)
+- Калькулятор: https://metrics.rodion.uz/featureAdoption (EN: https://metrics.rodion.uz/en/featureAdoption, UZ: https://metrics.rodion.uz/uz/featureAdoption)
 - Формула: (Пользователи фичи / Активные пользователи) × 100%
 - Formula (EN): (Feature users / Active users) × 100%
 - Определение: Доля активных пользователей, начавших использовать конкретную фичу. Показывает, насколько новая функциональность находит спрос и оправдывает вложенную разработку.
@@ -251,7 +251,7 @@ Feature Adoption Rate = (Пользователи фичи / Активные п
 
 ### MRR
 
-- Калькулятор: https://metricstree.vercel.app/mrr (EN: https://metricstree.vercel.app/en/mrr, UZ: https://metricstree.vercel.app/uz/mrr)
+- Калькулятор: https://metrics.rodion.uz/mrr (EN: https://metrics.rodion.uz/en/mrr, UZ: https://metrics.rodion.uz/uz/mrr)
 - Формула: Сумма месячной выручки с подписок
 - Formula (EN): Sum of monthly subscription revenue
 - Определение: Monthly Recurring Revenue — регулярная месячная выручка.
@@ -273,7 +273,7 @@ Seed/early: 15–20% MoM. Series A: 10–15%. Growth: 5–10%. T2D3 (3× за 2 
 
 ### ARR
 
-- Калькулятор: https://metricstree.vercel.app/arr (EN: https://metricstree.vercel.app/en/arr, UZ: https://metricstree.vercel.app/uz/arr)
+- Калькулятор: https://metrics.rodion.uz/arr (EN: https://metrics.rodion.uz/en/arr, UZ: https://metrics.rodion.uz/uz/arr)
 - Формула: MRR × 12
 - Formula (EN): MRR × 12
 - Определение: Annual Recurring Revenue — годовая регулярная выручка.
@@ -286,7 +286,7 @@ ARR = MRR × 12. Здоровье определяется YoY-ростом и R
 
 ### ACV
 
-- Калькулятор: https://metricstree.vercel.app/acv (EN: https://metricstree.vercel.app/en/acv, UZ: https://metricstree.vercel.app/uz/acv)
+- Калькулятор: https://metrics.rodion.uz/acv (EN: https://metrics.rodion.uz/en/acv, UZ: https://metrics.rodion.uz/uz/acv)
 - Формула: Сумма контракта / Длительность (лет)
 - Formula (EN): Contract value / duration (years)
 - Определение: Annual Contract Value — средняя годовая стоимость контракта.
@@ -299,7 +299,7 @@ Annual Contract Value — средняя годовая стоимость ко�
 
 ### GRR
 
-- Калькулятор: https://metricstree.vercel.app/grr (EN: https://metricstree.vercel.app/en/grr, UZ: https://metricstree.vercel.app/uz/grr)
+- Калькулятор: https://metrics.rodion.uz/grr (EN: https://metrics.rodion.uz/en/grr, UZ: https://metrics.rodion.uz/uz/grr)
 - Формула: (Начальный MRR − Отток) / Начальный MRR × 100%
 - Formula (EN): (Start MRR − Churn) / Start MRR × 100%
 - Определение: Gross Revenue Retention — удержание выручки без учёта апселов.
@@ -312,7 +312,7 @@ Gross Revenue Retention — удержание выручки без учёта 
 
 ### NRR
 
-- Калькулятор: https://metricstree.vercel.app/nrr (EN: https://metricstree.vercel.app/en/nrr, UZ: https://metricstree.vercel.app/uz/nrr)
+- Калькулятор: https://metrics.rodion.uz/nrr (EN: https://metrics.rodion.uz/en/nrr, UZ: https://metrics.rodion.uz/uz/nrr)
 - Формула: (Начальный MRR + Апселы − Отток) / Начальный MRR × 100%
 - Formula (EN): (Start MRR + Upsell − Churn) / Start MRR × 100%
 - Определение: Net Revenue Retention — удержание с учётом расширения.
@@ -334,7 +334,7 @@ PLG B2B: 110–130%. Mid-market: 100–115%. Enterprise: 110–140%. Top decile 
 
 ### Burn Multiple
 
-- Калькулятор: https://metricstree.vercel.app/burnMultiple (EN: https://metricstree.vercel.app/en/burnMultiple, UZ: https://metricstree.vercel.app/uz/burnMultiple)
+- Калькулятор: https://metrics.rodion.uz/burnMultiple (EN: https://metrics.rodion.uz/en/burnMultiple, UZ: https://metrics.rodion.uz/uz/burnMultiple)
 - Формула: Net Burn / Net New ARR
 - Formula (EN): Net Burn / Net New ARR
 - Определение: Сколько $ сжигаем, чтобы сгенерировать $1 новой годовой выручки. Метрика капитальной эффективности SaaS (David Sacks). Отрицательный burn = компания cash-flow positive.
@@ -356,7 +356,7 @@ Magic Number мерит только эффективность S&M. Burn Multip
 
 ### Magic Number
 
-- Калькулятор: https://metricstree.vercel.app/magicNumber (EN: https://metricstree.vercel.app/en/magicNumber, UZ: https://metricstree.vercel.app/uz/magicNumber)
+- Калькулятор: https://metrics.rodion.uz/magicNumber (EN: https://metrics.rodion.uz/en/magicNumber, UZ: https://metrics.rodion.uz/uz/magicNumber)
 - Формула: Net New ARR за квартал / S&M расходы за квартал
 - Formula (EN): Quarterly Net New ARR / quarterly S&M spend
 - Определение: Эффективность Sales & Marketing: сколько $ нового ARR в год даёт каждый $, потраченный на S&M (Scale Venture Partners).
@@ -369,7 +369,7 @@ Magic Number = (Net New ARR за квартал × 4) / S&M расходы (Scal
 
 ### Rule of 40
 
-- Калькулятор: https://metricstree.vercel.app/ruleOf40 (EN: https://metricstree.vercel.app/en/ruleOf40, UZ: https://metricstree.vercel.app/uz/ruleOf40)
+- Калькулятор: https://metrics.rodion.uz/ruleOf40 (EN: https://metrics.rodion.uz/en/ruleOf40, UZ: https://metrics.rodion.uz/uz/ruleOf40)
 - Формула: Темп роста выручки YoY (%) + Маржа EBITDA (%)
 - Formula (EN): YoY revenue growth (%) + EBITDA margin (%)
 - Определение: Здоровье SaaS: сумма роста и прибыльности. ≥ 40% — компания привлекательна для инвесторов независимо от соотношения growth vs profit.
@@ -391,7 +391,7 @@ Top decile public SaaS: >60% (Adobe, ServiceNow, CrowdStrike). Median: 25–35% 
 
 ### Quick Ratio
 
-- Калькулятор: https://metricstree.vercel.app/quickRatio (EN: https://metricstree.vercel.app/en/quickRatio, UZ: https://metricstree.vercel.app/uz/quickRatio)
+- Калькулятор: https://metrics.rodion.uz/quickRatio (EN: https://metrics.rodion.uz/en/quickRatio, UZ: https://metrics.rodion.uz/uz/quickRatio)
 - Формула: (New MRR + Expansion MRR) / (Churned MRR + Contraction MRR)
 - Formula (EN): (New + Expansion MRR) / (Churned + Contraction MRR)
 - Определение: SaaS Quick Ratio (Mamoon Hamid): сколько новой выручки приходится на каждый $ потерянной. Показатель устойчивости роста.
@@ -404,7 +404,7 @@ Quick Ratio (Mamoon Hamid) = (New MRR + Expansion MRR) / (Churned MRR + Contract
 
 ### CAC Payback
 
-- Калькулятор: https://metricstree.vercel.app/cacPayback (EN: https://metricstree.vercel.app/en/cacPayback, UZ: https://metricstree.vercel.app/uz/cacPayback)
+- Калькулятор: https://metrics.rodion.uz/cacPayback (EN: https://metrics.rodion.uz/en/cacPayback, UZ: https://metrics.rodion.uz/uz/cacPayback)
 - Формула: CAC / (MRR на клиента × Маржинальность)
 - Formula (EN): CAC / (MRR per customer × Margin)
 - Определение: Время (месяцев) для возврата затрат на привлечение клиента.
@@ -417,7 +417,7 @@ CAC Payback Period — месяцы до возврата затрат на пр
 
 ### Net New MRR
 
-- Калькулятор: https://metricstree.vercel.app/netNewMrr (EN: https://metricstree.vercel.app/en/netNewMrr, UZ: https://metricstree.vercel.app/uz/netNewMrr)
+- Калькулятор: https://metrics.rodion.uz/netNewMrr (EN: https://metrics.rodion.uz/en/netNewMrr, UZ: https://metrics.rodion.uz/uz/netNewMrr)
 - Формула: New + Expansion − Churned − Contraction MRR
 - Formula (EN): New + Expansion − Churned − Contraction MRR
 - Определение: Чистый прирост MRR за месяц: новые + расширение минус отток и даунгрейды. Главный пульс роста подписочной выручки.
@@ -430,7 +430,7 @@ Net New MRR = New + Expansion − Churned − Contraction MRR — чистое �
 
 ### Lead Velocity Rate
 
-- Калькулятор: https://metricstree.vercel.app/leadVelocityRate (EN: https://metricstree.vercel.app/en/leadVelocityRate, UZ: https://metricstree.vercel.app/uz/leadVelocityRate)
+- Калькулятор: https://metrics.rodion.uz/leadVelocityRate (EN: https://metrics.rodion.uz/en/leadVelocityRate, UZ: https://metrics.rodion.uz/uz/leadVelocityRate)
 - Формула: ((Лиды тек. месяца − Лиды пред. месяца) / Лиды пред. месяца) × 100%
 - Formula (EN): ((Leads this month − Leads last month) / Leads last month) × 100%
 - Определение: LVR — темп роста числа квалифицированных лидов месяц к месяцу. Опережающий индикатор будущей выручки: лиды сегодня превращаются в сделки и ARR через цикл продажи.
@@ -443,7 +443,7 @@ LVR = ((Лиды текущего − Лиды прошлого месяца) / 
 
 ### Cash Conversion Score
 
-- Калькулятор: https://metricstree.vercel.app/cashConversionScore (EN: https://metricstree.vercel.app/en/cashConversionScore, UZ: https://metricstree.vercel.app/uz/cashConversionScore)
+- Калькулятор: https://metrics.rodion.uz/cashConversionScore (EN: https://metrics.rodion.uz/en/cashConversionScore, UZ: https://metrics.rodion.uz/uz/cashConversionScore)
 - Формула: Текущий ARR / Чистый сожжённый капитал
 - Formula (EN): Current ARR / Net capital consumed
 - Определение: CCS (Bessemer) — сколько ARR компания построила на каждый сожжённый доллар. Измеряет капиталоэффективность: чем выше, тем меньше денег нужно для построения выручки.
@@ -458,7 +458,7 @@ CCS (Bessemer) = Текущий ARR / Чистый сожжённый капит
 
 ### Acquisition
 
-- Калькулятор: https://metricstree.vercel.app/acquisition (EN: https://metricstree.vercel.app/en/acquisition, UZ: https://metricstree.vercel.app/uz/acquisition)
+- Калькулятор: https://metrics.rodion.uz/acquisition (EN: https://metrics.rodion.uz/en/acquisition, UZ: https://metrics.rodion.uz/uz/acquisition)
 - Формула: Количество новых пользователей за период
 - Formula (EN): New users per period
 - Определение: Сколько новых посетителей/клиентов привлечено.
@@ -471,7 +471,7 @@ Acquisition — число привлечённых новых пользова�
 
 ### Activation
 
-- Калькулятор: https://metricstree.vercel.app/activation (EN: https://metricstree.vercel.app/en/activation, UZ: https://metricstree.vercel.app/uz/activation)
+- Калькулятор: https://metrics.rodion.uz/activation (EN: https://metrics.rodion.uz/en/activation, UZ: https://metrics.rodion.uz/uz/activation)
 - Формула: (Достигшие Aha-момента / Все новые) × 100%
 - Formula (EN): (Reached Aha / All new) × 100%
 - Определение: Доля новых пользователей, дошедших до ключевого события (Aha!-момента).
@@ -484,7 +484,7 @@ Activation Rate — доля новых пользователей, дошедш
 
 ### Cohort Retention
 
-- Калькулятор: https://metricstree.vercel.app/retention_aarrr (EN: https://metricstree.vercel.app/en/retention_aarrr, UZ: https://metricstree.vercel.app/uz/retention_aarrr)
+- Калькулятор: https://metrics.rodion.uz/retention_aarrr (EN: https://metrics.rodion.uz/en/retention_aarrr, UZ: https://metrics.rodion.uz/uz/retention_aarrr)
 - Формула: (Вернувшиеся через N дней / Новые в когорте) × 100%
 - Formula (EN): (Returned after N days / Cohort) × 100%
 - Определение: Процент пользователей когорты, которые возвращаются через заданный период.
@@ -497,7 +497,7 @@ Cohort Retention — процент пользователей когорты, �
 
 ### K-factor
 
-- Калькулятор: https://metricstree.vercel.app/referral (EN: https://metricstree.vercel.app/en/referral, UZ: https://metricstree.vercel.app/uz/referral)
+- Калькулятор: https://metrics.rodion.uz/referral (EN: https://metrics.rodion.uz/en/referral, UZ: https://metrics.rodion.uz/uz/referral)
 - Формула: Приглашённые пользователи / Активные (отправившие приглашения)
 - Formula (EN): Invited / Active inviters
 - Определение: Коэффициент виральности — сколько новых пользователей приводит один существующий. >1 = вирусный рост.
@@ -510,7 +510,7 @@ K-factor (referral viral coefficient) = Приглашённые пользов�
 
 ### Revenue
 
-- Калькулятор: https://metricstree.vercel.app/revenue (EN: https://metricstree.vercel.app/en/revenue, UZ: https://metricstree.vercel.app/uz/revenue)
+- Калькулятор: https://metrics.rodion.uz/revenue (EN: https://metrics.rodion.uz/en/revenue, UZ: https://metrics.rodion.uz/uz/revenue)
 - Формула: Общая выручка за период
 - Formula (EN): Total revenue per period
 - Определение: Денежный поток от всех источников за период.
@@ -523,7 +523,7 @@ Revenue — общая выручка от всех источников. Сам
 
 ### Time to Value
 
-- Калькулятор: https://metricstree.vercel.app/timeToValue (EN: https://metricstree.vercel.app/en/timeToValue, UZ: https://metricstree.vercel.app/uz/timeToValue)
+- Калькулятор: https://metrics.rodion.uz/timeToValue (EN: https://metrics.rodion.uz/en/timeToValue, UZ: https://metrics.rodion.uz/uz/timeToValue)
 - Формула: Среднее время от регистрации до Aha-моменту
 - Formula (EN): Average time from signup to Aha moment
 - Определение: Сколько времени нужно новому пользователю, чтобы получить первую ценность от продукта. Один из главных driver-ов Activation.
@@ -538,7 +538,7 @@ TtV — медианное время от регистрации до Aha-мо�
 
 ### Gross Margin
 
-- Калькулятор: https://metricstree.vercel.app/grossMargin (EN: https://metricstree.vercel.app/en/grossMargin, UZ: https://metricstree.vercel.app/uz/grossMargin)
+- Калькулятор: https://metrics.rodion.uz/grossMargin (EN: https://metrics.rodion.uz/en/grossMargin, UZ: https://metrics.rodion.uz/uz/grossMargin)
 - Формула: (Выручка − COGS) / Выручка × 100%
 - Formula (EN): (Revenue − COGS) / Revenue × 100%
 - Определение: Валовая маржа — доля выручки, оставшаяся после прямых затрат на доставку продукта (cost of goods sold).
@@ -551,7 +551,7 @@ TtV — медианное время от регистрации до Aha-мо�
 
 ### Runway
 
-- Калькулятор: https://metricstree.vercel.app/runway (EN: https://metricstree.vercel.app/en/runway, UZ: https://metricstree.vercel.app/uz/runway)
+- Калькулятор: https://metrics.rodion.uz/runway (EN: https://metrics.rodion.uz/en/runway, UZ: https://metrics.rodion.uz/uz/runway)
 - Формула: Кэш / Среднемесячное сжигание
 - Formula (EN): Cash / Average monthly burn
 - Определение: Сколько месяцев компания проживёт на текущем уровне сжигания. Ключевая метрика для стартапов и pre-IPO.
@@ -573,7 +573,7 @@ Standard: ставьте на стол ≥ 6 мес runway. SaaS fundraise об�
 
 ### Burn Rate
 
-- Калькулятор: https://metricstree.vercel.app/burnRate (EN: https://metricstree.vercel.app/en/burnRate, UZ: https://metricstree.vercel.app/uz/burnRate)
+- Калькулятор: https://metrics.rodion.uz/burnRate (EN: https://metrics.rodion.uz/en/burnRate, UZ: https://metrics.rodion.uz/uz/burnRate)
 - Формула: Расходы за месяц − Доходы за месяц
 - Formula (EN): Monthly expenses − Monthly revenue
 - Определение: Чистое денежное сжигание за месяц. Положительное число — компания тратит больше, чем зарабатывает.
@@ -586,7 +586,7 @@ Burn Rate — чистое денежное сжигание за месяц. П
 
 ### Sales Velocity
 
-- Калькулятор: https://metricstree.vercel.app/salesVelocity (EN: https://metricstree.vercel.app/en/salesVelocity, UZ: https://metricstree.vercel.app/uz/salesVelocity)
+- Калькулятор: https://metrics.rodion.uz/salesVelocity (EN: https://metrics.rodion.uz/en/salesVelocity, UZ: https://metrics.rodion.uz/uz/salesVelocity)
 - Формула: (Opps × ACV × Win Rate) / Длина цикла (дней)
 - Formula (EN): (Opps × ACV × Win Rate) / Cycle (days)
 - Определение: Скорость генерации выручки B2B-воронки в день. Ключевая метрика sales performance.
@@ -599,7 +599,7 @@ Sales Velocity = (Активные opportunities × ACV × Win Rate) / Длин�
 
 ### Win Rate
 
-- Калькулятор: https://metricstree.vercel.app/winRate (EN: https://metricstree.vercel.app/en/winRate, UZ: https://metricstree.vercel.app/uz/winRate)
+- Калькулятор: https://metrics.rodion.uz/winRate (EN: https://metrics.rodion.uz/en/winRate, UZ: https://metrics.rodion.uz/uz/winRate)
 - Формула: Closed Won / Всего закрытых opps × 100%
 - Formula (EN): Closed Won / All closed × 100%
 - Определение: Доля сделок, закрытых в выигрыш. Базовая метрика квалификации B2B-воронки.
@@ -612,7 +612,7 @@ Win Rate = Closed Won / (Won + Lost) × 100%. B2B SaaS норма 20–25%, SMB 
 
 ### Pipeline Coverage
 
-- Калькулятор: https://metricstree.vercel.app/pipelineCoverage (EN: https://metricstree.vercel.app/en/pipelineCoverage, UZ: https://metricstree.vercel.app/uz/pipelineCoverage)
+- Калькулятор: https://metrics.rodion.uz/pipelineCoverage (EN: https://metrics.rodion.uz/en/pipelineCoverage, UZ: https://metrics.rodion.uz/uz/pipelineCoverage)
 - Формула: Pipeline Value / Целевая выручка периода
 - Formula (EN): Pipeline value / Period quota
 - Определение: Сколько раз воронка покрывает план продаж. Стандарт >3x для B2B SaaS.
@@ -625,7 +625,7 @@ Pipeline Coverage = Pipeline Value / Quota. B2B SaaS стандарт — 3–4�
 
 ### Sales Cycle Length
 
-- Калькулятор: https://metricstree.vercel.app/salesCycleLength (EN: https://metricstree.vercel.app/en/salesCycleLength, UZ: https://metricstree.vercel.app/uz/salesCycleLength)
+- Калькулятор: https://metrics.rodion.uz/salesCycleLength (EN: https://metrics.rodion.uz/en/salesCycleLength, UZ: https://metrics.rodion.uz/uz/salesCycleLength)
 - Формула: Среднее число дней от opportunity-created до closed-won
 - Formula (EN): Average days from opportunity-created to closed-won
 - Определение: Среднее время закрытия B2B-сделки. Короче — выше Sales Velocity, ниже CAC Payback.
@@ -638,7 +638,7 @@ Sales Cycle Length = Total days from opportunity-created to closed-won / Number 
 
 ### MRR Growth Rate
 
-- Калькулятор: https://metricstree.vercel.app/mrrGrowthRate (EN: https://metricstree.vercel.app/en/mrrGrowthRate, UZ: https://metricstree.vercel.app/uz/mrrGrowthRate)
+- Калькулятор: https://metrics.rodion.uz/mrrGrowthRate (EN: https://metrics.rodion.uz/en/mrrGrowthRate, UZ: https://metrics.rodion.uz/uz/mrrGrowthRate)
 - Формула: (MRR конец − MRR начало) / MRR начало × 100%
 - Formula (EN): (End MRR − Start MRR) / Start MRR × 100%
 - Определение: Темп роста MRR за период. Главная метрика здоровья SaaS — важнее абсолютного MRR.
@@ -660,7 +660,7 @@ YC рекомендует 5–7% WoW для pre-seed (excellent) или 5–7% M
 
 ### Contribution Margin
 
-- Калькулятор: https://metricstree.vercel.app/contributionMargin (EN: https://metricstree.vercel.app/en/contributionMargin, UZ: https://metricstree.vercel.app/uz/contributionMargin)
+- Калькулятор: https://metrics.rodion.uz/contributionMargin (EN: https://metrics.rodion.uz/en/contributionMargin, UZ: https://metrics.rodion.uz/uz/contributionMargin)
 - Формула: (Выручка − Переменные затраты) / Выручка × 100%
 - Formula (EN): (Revenue − Variable costs) / Revenue × 100%
 - Определение: Маржинальная прибыль — доля выручки, остающаяся после переменных затрат. Показывает, сколько каждый доллар продаж даёт на покрытие постоянных расходов и прибыль.
@@ -673,7 +673,7 @@ YC рекомендует 5–7% WoW для pre-seed (excellent) или 5–7% M
 
 ### GMV
 
-- Калькулятор: https://metricstree.vercel.app/gmv (EN: https://metricstree.vercel.app/en/gmv, UZ: https://metricstree.vercel.app/uz/gmv)
+- Калькулятор: https://metrics.rodion.uz/gmv (EN: https://metrics.rodion.uz/en/gmv, UZ: https://metrics.rodion.uz/uz/gmv)
 - Формула: Кол-во заказов × Средний чек (AOV)
 - Formula (EN): Orders × Average Order Value
 - Определение: Gross Merchandise Value — суммарная стоимость всех проданных товаров/услуг за период до вычета комиссий и возвратов. Метрика масштаба для маркетплейсов и e-commerce.
@@ -686,7 +686,7 @@ Gross Merchandise Value — оборот всех продаж до комисс
 
 ### Take Rate
 
-- Калькулятор: https://metricstree.vercel.app/takeRate (EN: https://metricstree.vercel.app/en/takeRate, UZ: https://metricstree.vercel.app/uz/takeRate)
+- Калькулятор: https://metrics.rodion.uz/takeRate (EN: https://metrics.rodion.uz/en/takeRate, UZ: https://metrics.rodion.uz/uz/takeRate)
 - Формула: (Выручка платформы / GMV) × 100%
 - Formula (EN): (Platform revenue / GMV) × 100%
 - Определение: Доля оборота (GMV), которую маркетплейс оставляет себе как выручку: комиссии, реклама, подписки, платёжные сборы. Главный рычаг монетизации платформы.
@@ -699,7 +699,7 @@ Take Rate = (Выручка платформы / GMV) × 100% — доля об�
 
 ### Quota Attainment
 
-- Калькулятор: https://metricstree.vercel.app/quotaAttainment (EN: https://metricstree.vercel.app/en/quotaAttainment, UZ: https://metricstree.vercel.app/uz/quotaAttainment)
+- Калькулятор: https://metrics.rodion.uz/quotaAttainment (EN: https://metrics.rodion.uz/en/quotaAttainment, UZ: https://metrics.rodion.uz/uz/quotaAttainment)
 - Формула: (Факт продаж / Квота) × 100%
 - Formula (EN): (Actual sales / Quota) × 100%
 - Определение: Процент выполнения плана продаж репом или командой. Базовый показатель здоровья sales-организации и реалистичности квот.
@@ -714,7 +714,7 @@ Quota Attainment = (Факт продаж / Квота) × 100%. Если 60–7
 
 ### Conversion Rate
 
-- Калькулятор: https://metricstree.vercel.app/cr (EN: https://metricstree.vercel.app/en/cr, UZ: https://metricstree.vercel.app/uz/cr)
+- Калькулятор: https://metrics.rodion.uz/cr (EN: https://metrics.rodion.uz/en/cr, UZ: https://metrics.rodion.uz/uz/cr)
 - Формула: (Конверсии / Посетители) × 100%
 - Formula (EN): (Conversions / Visitors) × 100%
 - Определение: Коэффициент конверсии — доля посетителей, совершивших целевое действие.
@@ -727,7 +727,7 @@ Conversion Rate = Целевые действия / Всего посетите�
 
 ### ROAS
 
-- Калькулятор: https://metricstree.vercel.app/roas (EN: https://metricstree.vercel.app/en/roas, UZ: https://metricstree.vercel.app/uz/roas)
+- Калькулятор: https://metrics.rodion.uz/roas (EN: https://metrics.rodion.uz/en/roas, UZ: https://metrics.rodion.uz/uz/roas)
 - Формула: Выручка от рекламы / Затраты на рекламу
 - Formula (EN): Ad revenue / Ad spend
 - Определение: Return on Ad Spend — возврат с рекламных расходов. Сколько выручки приносит каждый вложенный рубль/доллар.
@@ -752,7 +752,7 @@ ROMI = (Валовая прибыль от маркетинга − Маркет
 
 ### ROMI
 
-- Калькулятор: https://metricstree.vercel.app/romi (EN: https://metricstree.vercel.app/en/romi, UZ: https://metricstree.vercel.app/uz/romi)
+- Калькулятор: https://metrics.rodion.uz/romi (EN: https://metrics.rodion.uz/en/romi, UZ: https://metrics.rodion.uz/uz/romi)
 - Формула: (Выручка × Маржа − Затраты на маркетинг) / Затраты на маркетинг × 100%
 - Formula (EN): (Revenue × Margin − Marketing cost) / Marketing cost × 100%
 - Определение: Return on Marketing Investment — окупаемость маркетинга: сколько прибыли приносит каждый вложенный в маркетинг доллар. В отличие от ROAS считает валовую прибыль, а не выручку, поэтому показывает, зарабатывает ли маркетинг на самом деле.
@@ -780,7 +780,7 @@ ROI оценивает окупаемость любых инвестиций и
 
 ### CPC
 
-- Калькулятор: https://metricstree.vercel.app/cpc (EN: https://metricstree.vercel.app/en/cpc, UZ: https://metricstree.vercel.app/uz/cpc)
+- Калькулятор: https://metrics.rodion.uz/cpc (EN: https://metrics.rodion.uz/en/cpc, UZ: https://metrics.rodion.uz/uz/cpc)
 - Формула: Затраты на рекламу / Количество кликов
 - Formula (EN): Ad spend / Clicks
 - Определение: Cost Per Click — стоимость одного клика по рекламному объявлению.
@@ -793,7 +793,7 @@ Cost Per Click — средняя стоимость клика. SaaS: $2–8 н
 
 ### CTR
 
-- Калькулятор: https://metricstree.vercel.app/ctr (EN: https://metricstree.vercel.app/en/ctr, UZ: https://metricstree.vercel.app/uz/ctr)
+- Калькулятор: https://metrics.rodion.uz/ctr (EN: https://metrics.rodion.uz/en/ctr, UZ: https://metrics.rodion.uz/uz/ctr)
 - Формула: (Клики / Показы) × 100%
 - Formula (EN): (Clicks / Impressions) × 100%
 - Определение: Click-Through Rate — кликабельность объявления или контента.
@@ -806,7 +806,7 @@ Click-Through Rate — кликабельность. Поиск: >2%, банне
 
 ### Bounce Rate
 
-- Калькулятор: https://metricstree.vercel.app/bounceRate (EN: https://metricstree.vercel.app/en/bounceRate, UZ: https://metricstree.vercel.app/uz/bounceRate)
+- Калькулятор: https://metrics.rodion.uz/bounceRate (EN: https://metrics.rodion.uz/en/bounceRate, UZ: https://metrics.rodion.uz/uz/bounceRate)
 - Формула: (Сессии с 1 страницей / Все сессии) × 100%
 - Formula (EN): (Single-page sessions / All sessions) × 100%
 - Определение: Процент сессий, когда пользователь просмотрел только одну страницу и ушёл.
@@ -819,7 +819,7 @@ Bounce Rate — процент сессий с одной страницей. E-
 
 ### Engagement Rate
 
-- Калькулятор: https://metricstree.vercel.app/engagementRate (EN: https://metricstree.vercel.app/en/engagementRate, UZ: https://metricstree.vercel.app/uz/engagementRate)
+- Калькулятор: https://metrics.rodion.uz/engagementRate (EN: https://metrics.rodion.uz/en/engagementRate, UZ: https://metrics.rodion.uz/uz/engagementRate)
 - Формула: (Активные взаимодействия / Достигшие охвата) × 100%
 - Formula (EN): (Active interactions / Reach) × 100%
 - Определение: Engagement Rate — доля аудитории, которая активно взаимодействовала (лайк / коммент / шер / клик). Главная метрика SMM и контент-маркетинга.
@@ -832,7 +832,7 @@ ER = (Likes + Comments + Shares + Clicks) / Reach × 100%. Главная мет
 
 ### CPM
 
-- Калькулятор: https://metricstree.vercel.app/cpm (EN: https://metricstree.vercel.app/en/cpm, UZ: https://metricstree.vercel.app/uz/cpm)
+- Калькулятор: https://metrics.rodion.uz/cpm (EN: https://metrics.rodion.uz/en/cpm, UZ: https://metrics.rodion.uz/uz/cpm)
 - Формула: (Затраты на рекламу / Показы) × 1000
 - Formula (EN): (Ad spend / Impressions) × 1000
 - Определение: Cost Per Mille — стоимость 1000 показов рекламы. Базовая метрика стоимости охвата в медийной и соцсетевой рекламе.
@@ -845,7 +845,7 @@ CPM (Cost Per Mille) = (Затраты на рекламу / Показы) × 10
 
 ### Cart Abandonment
 
-- Калькулятор: https://metricstree.vercel.app/cartAbandonment (EN: https://metricstree.vercel.app/en/cartAbandonment, UZ: https://metricstree.vercel.app/uz/cartAbandonment)
+- Калькулятор: https://metrics.rodion.uz/cartAbandonment (EN: https://metrics.rodion.uz/en/cartAbandonment, UZ: https://metrics.rodion.uz/uz/cartAbandonment)
 - Формула: (1 − Покупки / Корзины) × 100%
 - Formula (EN): (1 − Purchases / Carts) × 100%
 - Определение: Доля созданных корзин, не завершившихся покупкой. Один из главных индикаторов трения на чекауте в e-commerce.
@@ -858,7 +858,7 @@ CPM (Cost Per Mille) = (Затраты на рекламу / Показы) × 10
 
 ### MER
 
-- Калькулятор: https://metricstree.vercel.app/mer (EN: https://metricstree.vercel.app/en/mer, UZ: https://metricstree.vercel.app/uz/mer)
+- Калькулятор: https://metrics.rodion.uz/mer (EN: https://metrics.rodion.uz/en/mer, UZ: https://metrics.rodion.uz/uz/mer)
 - Формула: Общая выручка / Общие маркетинговые затраты
 - Formula (EN): Total revenue / Total marketing spend
 - Определение: Blended-эффективность маркетинга: сколько выручки приносит каждый доллар суммарных рекламных затрат. В отличие от ROAS считается по всему бизнесу, а не по кампании.
@@ -871,7 +871,7 @@ MER (Marketing Efficiency Ratio) = Общая выручка / Общие мар
 
 ### CPA
 
-- Калькулятор: https://metricstree.vercel.app/cpa (EN: https://metricstree.vercel.app/en/cpa, UZ: https://metricstree.vercel.app/uz/cpa)
+- Калькулятор: https://metrics.rodion.uz/cpa (EN: https://metrics.rodion.uz/en/cpa, UZ: https://metrics.rodion.uz/uz/cpa)
 - Формула: Затраты / Целевые действия (конверсии)
 - Formula (EN): Spend / Target actions (conversions)
 - Определение: Cost Per Action — стоимость одного целевого действия (покупка, регистрация, заявка). В отличие от CPC учитывает только результаты, а не клики.
@@ -884,7 +884,7 @@ CPA (Cost Per Action) = Затраты / Число целевых действ�
 
 ### CPL
 
-- Калькулятор: https://metricstree.vercel.app/cpl (EN: https://metricstree.vercel.app/en/cpl, UZ: https://metricstree.vercel.app/uz/cpl)
+- Калькулятор: https://metrics.rodion.uz/cpl (EN: https://metrics.rodion.uz/en/cpl, UZ: https://metrics.rodion.uz/uz/cpl)
 - Формула: Затраты / Количество лидов
 - Formula (EN): Spend / Number of leads
 - Определение: Cost Per Lead — стоимость привлечения одного лида. Базовая метрика эффективности лидогенерации; имеет смысл только вместе с качеством лидов и конверсией в сделку.
@@ -897,7 +897,7 @@ CPL (Cost Per Lead) = Затраты / Количество лидов. Оцен
 
 ### CPI
 
-- Калькулятор: https://metricstree.vercel.app/cpi (EN: https://metricstree.vercel.app/en/cpi, UZ: https://metricstree.vercel.app/uz/cpi)
+- Калькулятор: https://metrics.rodion.uz/cpi (EN: https://metrics.rodion.uz/en/cpi, UZ: https://metrics.rodion.uz/uz/cpi)
 - Формула: Затраты на привлечение / Установки
 - Formula (EN): Acquisition spend / Installs
 - Определение: Cost Per Install — стоимость одной установки приложения. Базовая метрика mobile UA; сравнивается с LTV и ARPPU, чтобы установки окупались.
@@ -910,7 +910,7 @@ CPI (Cost Per Install) = Затраты / Установки приложени�
 
 ### Open Rate
 
-- Калькулятор: https://metricstree.vercel.app/openRate (EN: https://metricstree.vercel.app/en/openRate, UZ: https://metricstree.vercel.app/uz/openRate)
+- Калькулятор: https://metrics.rodion.uz/openRate (EN: https://metrics.rodion.uz/en/openRate, UZ: https://metrics.rodion.uz/uz/openRate)
 - Формула: (Открытия / Доставлено) × 100%
 - Formula (EN): (Opens / Delivered) × 100%
 - Определение: Доля доставленных писем, которые были открыты. Базовая метрика email-маркетинга; зависит от темы письма, отправителя и репутации домена.
@@ -923,7 +923,7 @@ Email Open Rate = (Открытия / Доставлено) × 100% — доля
 
 ### CTOR
 
-- Калькулятор: https://metricstree.vercel.app/ctor (EN: https://metricstree.vercel.app/en/ctor, UZ: https://metricstree.vercel.app/uz/ctor)
+- Калькулятор: https://metrics.rodion.uz/ctor (EN: https://metrics.rodion.uz/en/ctor, UZ: https://metrics.rodion.uz/uz/ctor)
 - Формула: (Уникальные клики / Уникальные открытия) × 100%
 - Formula (EN): (Unique clicks / Unique opens) × 100%
 - Определение: Click-To-Open Rate — доля открывших письмо, которые кликнули по ссылке. В отличие от обычного CTR не зависит от Open Rate и точнее измеряет качество контента письма.
@@ -938,7 +938,7 @@ CTOR (Click-To-Open Rate) = (Уникальные клики / Уникальн�
 
 ### Test Coverage
 
-- Калькулятор: https://metricstree.vercel.app/testCoverage (EN: https://metricstree.vercel.app/en/testCoverage, UZ: https://metricstree.vercel.app/uz/testCoverage)
+- Калькулятор: https://metrics.rodion.uz/testCoverage (EN: https://metrics.rodion.uz/en/testCoverage, UZ: https://metrics.rodion.uz/uz/testCoverage)
 - Формула: (Покрытые требования / Всего требований) × 100%
 - Formula (EN): (Covered requirements / Total) × 100%
 - Определение: Доля требований или строк кода, покрытых автотестами.
@@ -951,7 +951,7 @@ Test Coverage — доля кода или требований, покрыты�
 
 ### Defect Density
 
-- Калькулятор: https://metricstree.vercel.app/defectDensity (EN: https://metricstree.vercel.app/en/defectDensity, UZ: https://metricstree.vercel.app/uz/defectDensity)
+- Калькулятор: https://metrics.rodion.uz/defectDensity (EN: https://metrics.rodion.uz/en/defectDensity, UZ: https://metrics.rodion.uz/uz/defectDensity)
 - Формула: Количество дефектов / KLOC
 - Formula (EN): Defects / KLOC
 - Определение: Плотность дефектов на тысячу строк кода.
@@ -966,7 +966,7 @@ Defect Density — плотность дефектов на 1000 строк ко
 
 ### CSAT
 
-- Калькулятор: https://metricstree.vercel.app/csat (EN: https://metricstree.vercel.app/en/csat, UZ: https://metricstree.vercel.app/uz/csat)
+- Калькулятор: https://metrics.rodion.uz/csat (EN: https://metrics.rodion.uz/en/csat, UZ: https://metrics.rodion.uz/uz/csat)
 - Формула: (Оценки 4–5 / Всего оценок) × 100%
 - Formula (EN): (Ratings 4–5 / Total) × 100%
 - Определение: Customer Satisfaction Score — доля довольных клиентов (оценки 4–5 из 5).
@@ -979,7 +979,7 @@ CSAT = Положительные оценки (4–5 из 5) / Всего оц�
 
 ### NPS
 
-- Калькулятор: https://metricstree.vercel.app/nps (EN: https://metricstree.vercel.app/en/nps, UZ: https://metricstree.vercel.app/uz/nps)
+- Калькулятор: https://metrics.rodion.uz/nps (EN: https://metrics.rodion.uz/en/nps, UZ: https://metrics.rodion.uz/uz/nps)
 - Формула: (% Промоутеров − % Детракторов) = (Пром. − Детр.) / Всего × 100
 - Formula (EN): % Promoters − % Detractors
 - Определение: Net Promoter Score — готовность рекомендовать продукт. Диапазон: −100 до +100.
@@ -1001,7 +1001,7 @@ B2C SaaS: ежеквартально + после ключевых событи�
 
 ### FCR
 
-- Калькулятор: https://metricstree.vercel.app/fcr (EN: https://metricstree.vercel.app/en/fcr, UZ: https://metricstree.vercel.app/uz/fcr)
+- Калькулятор: https://metrics.rodion.uz/fcr (EN: https://metrics.rodion.uz/en/fcr, UZ: https://metrics.rodion.uz/uz/fcr)
 - Формула: (Решённые с первого обращения / Всего тикетов) × 100%
 - Formula (EN): (Resolved on first contact / All tickets) × 100%
 - Определение: First Contact Resolution — процент обращений, решённых с первого контакта.
@@ -1014,7 +1014,7 @@ First Contact Resolution — процент тикетов, решённых с 
 
 ### SLA
 
-- Калькулятор: https://metricstree.vercel.app/sla (EN: https://metricstree.vercel.app/en/sla, UZ: https://metricstree.vercel.app/uz/sla)
+- Калькулятор: https://metrics.rodion.uz/sla (EN: https://metrics.rodion.uz/en/sla, UZ: https://metrics.rodion.uz/uz/sla)
 - Формула: (Тикеты обработаны в срок / Всего тикетов) × 100%
 - Formula (EN): (Tickets within SLA / All) × 100%
 - Определение: Service Level Agreement — доля обращений, обработанных в оговорённые сроки.
@@ -1027,7 +1027,7 @@ Service Level Agreement — доля тикетов, обработанных в
 
 ### CES
 
-- Калькулятор: https://metricstree.vercel.app/ces (EN: https://metricstree.vercel.app/en/ces, UZ: https://metricstree.vercel.app/uz/ces)
+- Калькулятор: https://metrics.rodion.uz/ces (EN: https://metrics.rodion.uz/en/ces, UZ: https://metrics.rodion.uz/uz/ces)
 - Формула: Сумма оценок лёгкости / Кол-во ответов (шкала 1–7, где 7 — «было легко»)
 - Formula (EN): Sum of effort ratings / Responses (1–7)
 - Определение: Customer Effort Score — насколько легко клиенту было решить свой вопрос. Респонденты оценивают утверждение «компания упростила решение» по шкале 1–7. Сильный предиктор лояльности.
@@ -1040,7 +1040,7 @@ Customer Effort Score — средняя оценка усилия клиент�
 
 ### Avg Resolution Time
 
-- Калькулятор: https://metricstree.vercel.app/avgResolutionTime (EN: https://metricstree.vercel.app/en/avgResolutionTime, UZ: https://metricstree.vercel.app/uz/avgResolutionTime)
+- Калькулятор: https://metrics.rodion.uz/avgResolutionTime (EN: https://metrics.rodion.uz/en/avgResolutionTime, UZ: https://metrics.rodion.uz/uz/avgResolutionTime)
 - Формула: Суммарное время решения / Решённые тикеты
 - Formula (EN): Total resolution time / Resolved tickets
 - Определение: Среднее время полного решения тикета (от создания до закрытия). Чем меньше — тем лучше. Норма сильно зависит от приоритета: P1/critical решают быстрее, чем общие запросы.

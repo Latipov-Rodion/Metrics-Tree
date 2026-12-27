@@ -7,7 +7,7 @@ import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const txt = fs.readFileSync(path.join(ROOT, 'llms.txt'), 'utf8');
-const SITE = 'https://metricstree.vercel.app';
+const SITE = 'https://metrics.rodion.uz';
 
 test('llms.txt starts with an H1 and a summary blockquote', () => {
   const lines = txt.split('\n');
@@ -16,7 +16,7 @@ test('llms.txt starts with an H1 and a summary blockquote', () => {
 });
 
 test('llms.txt lists every metric page exactly once', () => {
-  const ids = [...txt.matchAll(/^- \[[^\]]+\]\(https:\/\/metricstree\.vercel\.app\/([A-Za-z_0-9]+)\):/gm)].map(m => m[1]);
+  const ids = [...txt.matchAll(/^- \[[^\]]+\]\(https:\/\/metrics\.rodion\.uz\/([A-Za-z_0-9]+)\):/gm)].map(m => m[1]);
   const metricIds = ids.filter(id => !['tree', 'unit', 'benchmarks', 'industries', 'glossary', 'api-docs', 'blog'].includes(id));
   assert.equal(new Set(metricIds).size, metricIds.length, 'duplicate metric in llms.txt');
   const m = txt.match(/калькулятор (\d+) продуктовых метрик/);
@@ -38,7 +38,7 @@ test('llms-full.txt covers every metric listed in llms.txt with formula and calc
   const full = fs.readFileSync(path.join(ROOT, 'llms-full.txt'), 'utf8');
   assert.ok(full.startsWith('# MetricsTree'));
   assert.ok(txt.includes(`${SITE}/llms-full.txt`), 'llms.txt must link llms-full.txt');
-  const ids = [...txt.matchAll(/^- \[[^\]]+\]\(https:\/\/metricstree\.vercel\.app\/([A-Za-z_0-9]+)\):/gm)].map(m => m[1])
+  const ids = [...txt.matchAll(/^- \[[^\]]+\]\(https:\/\/metrics\.rodion\.uz\/([A-Za-z_0-9]+)\):/gm)].map(m => m[1])
     .filter(id => !['tree', 'unit', 'benchmarks', 'industries', 'glossary', 'api-docs', 'blog'].includes(id));
   for (const id of ids) assert.ok(full.includes(`- Калькулятор: ${SITE}/${id} `), `${id} missing in llms-full.txt`);
   assert.equal((full.match(/^- Формула: /gm) || []).length, ids.length);

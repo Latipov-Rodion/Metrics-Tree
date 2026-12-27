@@ -101,7 +101,7 @@ def main():
         bx += bw + 12
 
     # Footer
-    d.text((pad_x, H - 50), 'metricstree.vercel.app', fill=MUTED, font=load_font(22, bold=True))
+    d.text((pad_x, H - 50), 'metrics.rodion.uz', fill=MUTED, font=load_font(22, bold=True))
     f_tag = load_font(20)
     tag = 'LTV · CAC · MRR · Goal mode · RU · EN · UZ'
     tb = d.textbbox((0, 0), tag, font=f_tag)
