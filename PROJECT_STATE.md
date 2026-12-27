@@ -7,6 +7,8 @@
 
 > **Стиль (27.12.2026):** сайт приведён к общему стилю rodion.uz (вариант 9, https://rodion.uz/design/9). Все цвета и шрифты задаёт **`/brand.css`** — его ставит последним в `<head>` каждой страницы `inject-theme-sync.mjs` (и версионирует хэшем), поэтому он перекрывает токены `app.css` и встроенных `<style>`. Менять цвета и шрифты — только там. Шрифты Sofia Sans / Sofia Sans Extra Condensed лежат в `/fonts` (CSP: `font-src 'self'`). `h1` везде узкий заглавными, кнопки — пилюли. Ссылки в тексте красить `var(--accent-text,var(--accent))`: `--accent` — фон кнопок, на тёмном как цвет текста нечитаем. Печатные страницы (`benchmarks.html`, `report.html`) закреплены в светлой теме через `<html data-theme-lock="light">` (читает `theme-sync.js`). Переключатель языка — флаги SVG (как на rodion.uz), порядок RU, UZ, EN.
 
+> **Перевод отдельных страниц (27.12.2026):** `build-i18n-pages.mjs` делает `en/<страница>.html` и `uz/<страница>.html` из русской страницы и словаря `i18n-pages/<страница>.json` (`{"русский текст": {"en": …, "uz": …}}`). Сейчас так собирается `/unit`. Сборка падает, если у русской строки нет перевода: поменяли текст в `unit.html` — добавьте строку в словарь. В переводах нельзя `< > " ' \`` (они попадают в атрибуты и строки JS). Новая страница: запись в `PAGES`, словарь, два rewrite в `vercel.json`, адреса в sitemap (`build.mjs`), флаги в шапке (как в `unit.html`). Скрипт стоит в цепочке перед `inject-theme-sync.mjs`. `/tree` переводится на клиенте (свой словарь в `tree.html`), флаги там тоже есть. Клик по флагу на отдельных страницах запоминает язык в `metricsTree_lang` (`theme-sync.js`).
+
 ## 🔴 Актуально на 2026-11-03 (читать первым)
 
 `main` = `3702578` (PR #29), выкачено в прод. PR #25–#29 смержены. Аудит-свип закрыт: уникальный SEO-контент на 69 страницах (build.mjs читает `metricsData` из `app.js`), Magic Number исправлен (был завышен вчетверо), закрыты две DOM-XSS через share-ссылки, устранены противоречия «вердикт против подписи» у 8 метрик, 386 строк бенчмарков переведены на EN/UZ, доступность WCAG AA, property-тесты на все 69 калькуляторов.
@@ -85,7 +87,7 @@
 
 Перед коммитом ОБЯЗАТЕЛЬНО прогнать всю цепочку (CI её повторяет и падает при расхождении):
 ```bash
-node build-industries.mjs && node build-glossary.mjs && node build.mjs && node build-blog.mjs && node inject-theme-sync.mjs
+node build-industries.mjs && node build-glossary.mjs && node build.mjs && node build-blog.mjs && node build-i18n-pages.mjs && node inject-theme-sync.mjs
 ```
 Джобы CI: **artifacts-in-sync** (запускает цепочку, падает если `git diff` непустой → коммить ВСЕ артефакты + проверь **детерминизм**: повторный прогон не должен давать дрейфа), **validate-site** (`node validate-site.mjs`), **unit-tests** (`node --test test/*.test.mjs`). Прогон локально:
 ```bash

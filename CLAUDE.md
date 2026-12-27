@@ -50,7 +50,7 @@ the 12-step "add a metric" checklist and the CI gates. Short version:
 Full build chain (CI fails if artifacts drift):
 
 ```bash
-node build-industries.mjs && node build-glossary.mjs && node build.mjs && node build-blog.mjs && node inject-theme-sync.mjs
+node build-industries.mjs && node build-glossary.mjs && node build.mjs && node build-blog.mjs && node build-i18n-pages.mjs && node inject-theme-sync.mjs
 node --check app.js && node --test test/*.test.mjs && node validate-site.mjs
 ```
 

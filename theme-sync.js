@@ -48,6 +48,14 @@
   var initialTheme = (LOCK === 'light' || LOCK === 'dark') ? LOCK : readPreference();
   applyTheme(initialTheme);
 
+  // Flag language switchers on standalone pages are plain links (/unit, /uz/unit, /en/unit).
+  // Remember the choice under the main app's key so the calculators and /tree follow it.
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a.lang-btn[data-lang]') : null;
+    if (!a) return;
+    try { localStorage.setItem('metricsTree_lang', a.getAttribute('data-lang')); } catch (err) {}
+  });
+
   // Add a toggle button to the nav, if a nav exists.
   function setupToggle() {
     if (LOCK) return;

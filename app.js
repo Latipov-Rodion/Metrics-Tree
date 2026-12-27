@@ -2152,7 +2152,7 @@ window._tGoal = function(ruText) {
             searchInp.setAttribute('aria-label', t('search.aria', searchInp.getAttribute('data-t-aria-original')));
         }
         // Language-prefixed links to standalone pages (/tree → /en/tree, /uz/tree)
-        document.querySelectorAll('a[href="/tree"], a[data-lang-link]').forEach(a => {
+        document.querySelectorAll('a[href="/tree"], a[href="/unit"], a[data-lang-link]').forEach(a => {
             const base = a.getAttribute('data-lang-link') || a.getAttribute('href');
             a.setAttribute('data-lang-link', base);
             a.setAttribute('href', (currentLang === 'ru' ? '' : '/' + currentLang) + base);

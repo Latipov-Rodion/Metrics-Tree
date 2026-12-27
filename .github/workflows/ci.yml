@@ -28,6 +28,7 @@ jobs:
           node build-glossary.mjs
           node build.mjs
           node build-blog.mjs
+          node build-i18n-pages.mjs
           node inject-theme-sync.mjs
       - name: Fail if generated artifacts are stale
         # Dates are now derived from git history (deterministic), but a build

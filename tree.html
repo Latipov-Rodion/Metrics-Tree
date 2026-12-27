@@ -126,6 +126,14 @@
         .brand { display: flex; align-items: center; gap: 0.55rem; text-decoration: none; color: var(--text-1); font-weight: 800; font-size: 1.05rem; letter-spacing: -0.01em; }
         .brand .logo { font-size: 1.25rem; }
         .header-actions { display: flex; align-items: center; gap: 0.5rem; }
+        .lang-toggle { display: inline-flex; gap: 2px; background: var(--bg-card); border: 1px solid var(--border); padding: 2px; }
+        .lang-btn { height: 28px; text-decoration: none; }
+        .lang-btn.active { background: var(--accent-dim); }
+        @media (max-width: 520px) {
+            header.site-header { flex-wrap: wrap; row-gap: 0.5rem; }
+            .header-actions { flex-wrap: wrap; justify-content: flex-end; }
+            .header-actions .ghost-btn { padding: 0.4rem 0.6rem; font-size: 0.8rem; }
+        }
         .ghost-btn {
             display: inline-flex; align-items: center; gap: 0.4rem;
             background: var(--bg-card); border: 1px solid var(--border); color: var(--text-1);
@@ -209,7 +217,7 @@
         }
     </style>
 
-<script src="/theme-sync.js?v=c4bac511" defer></script>
+<script src="/theme-sync.js?v=3e31c542" defer></script>
 <script src="/metrika.js?v=255a0070" defer></script>
 <link rel="stylesheet" href="/brand.css?v=cd8af46d">
 </head>
@@ -220,6 +228,11 @@
             <span class="logo" aria-hidden="true">🌳</span> MetricsTree
         </a>
         <div class="header-actions">
+            <div class="lang-toggle" role="group" aria-label="Language">
+                <a class="lang-btn" data-lang="ru" href="/tree" hreflang="ru" title="Русский" aria-label="Русский"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a>
+                <a class="lang-btn" data-lang="uz" href="/uz/tree" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a>
+                <a class="lang-btn" data-lang="en" href="/en/tree" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a>
+            </div>
             <a class="ghost-btn" href="/" data-home title="На главную — калькуляторы метрик" data-i18n-title="calcs_title" data-i18n="calcs">← Калькуляторы</a>
             <button class="ghost-btn" id="themeToggle" type="button" aria-label="Переключить тему" title="Переключить тему" data-i18n-aria-label="theme_tt" data-i18n-title="theme_tt" data-i18n="theme">🌓 Тема</button>
         </div>
@@ -275,6 +288,9 @@
                 if (l === 'en' || l === 'uz') LANG = l;
             }
         } catch (e) {}
+        [].forEach.call(document.querySelectorAll('.lang-btn[data-lang]'), function (b) {
+            b.classList.toggle('active', b.getAttribute('data-lang') === LANG);
+        });
         var LOCALE = LANG === 'en' ? 'en-US' : 'ru-RU'; // uz uses the same space-grouped format as ru
         var UI = {
             en: {
