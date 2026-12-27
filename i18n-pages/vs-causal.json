@@ -1,0 +1,242 @@
+{
+ "Калькулятор →": {
+  "en": "Calculator →",
+  "uz": "Kalkulyator →"
+ },
+ "Открыть MetricsTree →": {
+  "en": "Open MetricsTree →",
+  "uz": "MetricsTree’ni ochish →"
+ },
+ "Сравнение по фичам": {
+  "en": "Feature comparison",
+  "uz": "Imkoniyatlar boʻyicha taqqoslash"
+ },
+ "Фича": {
+  "en": "Feature",
+  "uz": "Imkoniyat"
+ },
+ "Цена": {
+  "en": "Price",
+  "uz": "Narx"
+ },
+ "$0 навсегда": {
+  "en": "$0 forever",
+  "uz": "$0, har doim"
+ },
+ "Без signup": {
+  "en": "No signup",
+  "uz": "Roʻyxatdan oʻtishsiz"
+ },
+ "Когда выбирать MetricsTree": {
+  "en": "When to choose MetricsTree",
+  "uz": "Qachon MetricsTree tanlanadi"
+ },
+ "Нужен": {
+  "en": "You need",
+  "uz": "Sizga kerak —"
+ },
+ "Делаешь": {
+  "en": "You are working on",
+  "uz": "Ishingiz —"
+ },
+ "Попробовать MetricsTree →": {
+  "en": "Try MetricsTree →",
+  "uz": "MetricsTree’ni sinab koʻrish →"
+ },
+ "Родион Латыпов": {
+  "en": "Rodion Latipov",
+  "uz": "Rodion Latipov"
+ },
+ "Главная": {
+  "en": "Home",
+  "uz": "Bosh sahifa"
+ },
+ "MetricsTree vs Causal: лёгкая бесплатная альтернатива для расчёта метрик | MetricsTree": {
+  "en": "MetricsTree vs Causal: a lightweight free alternative for calculating metrics | MetricsTree",
+  "uz": "MetricsTree vs Causal: metrikalarni hisoblash uchun yengil bepul muqobil | MetricsTree"
+ },
+ "Causal — мощная фин-модель платформа, но требует обучения и кривая входа. MetricsTree — мгновенный калькулятор 69 метрик без signup, для разовых расчётов и обучения формулам.": {
+  "en": "Causal is a powerful financial modelling platform, but it takes training and has a learning curve. MetricsTree is an instant calculator of 69 metrics with no signup, for one-off calculations and learning the formulas.",
+  "uz": "Causal — kuchli moliyaviy modellashtirish platformasi, lekin oʻrganishni talab qiladi. MetricsTree — roʻyxatdan oʻtishsiz 69 ta metrikaning tezkor kalkulyatori: bir martalik hisoblar va formulalarni oʻrganish uchun."
+ },
+ "Чем MetricsTree отличается от Causal?": {
+  "en": "How is MetricsTree different from Causal?",
+  "uz": "MetricsTree Causal’dan nimasi bilan farq qiladi?"
+ },
+ "Causal — полноценная платформа для финансового моделирования с гибким DSL, scenario analysis и presentation mode (от $0 free до $250+/мес enterprise). MetricsTree — instant калькулятор 69 продуктовых метрик без signup и без learning curve. Causal требует обучения и моделирования; MetricsTree — открыл и посчитал.": {
+  "en": "Causal is a full financial modelling platform with a flexible DSL, scenario analysis and presentation mode (from a $0 free plan to $250+/mo enterprise). MetricsTree is an instant calculator of 69 product metrics with no signup and no learning curve. Causal takes training and modelling; with MetricsTree you open it and calculate.",
+  "uz": "Causal — moslashuvchan DSL, scenario analysis va presentation mode’ga ega toʻlaqonli moliyaviy modellashtirish platformasi ($0 bepul tarifdan oyiga $250+ enterprise’gacha). MetricsTree — roʻyxatdan oʻtishsiz va oʻrganishni talab qilmaydigan 69 ta mahsulot metrikasining tezkor kalkulyatori. Causal oʻrganish va modellashtirishni talab qiladi; MetricsTree’ni esa ochasiz va hisoblaysiz."
+ },
+ "Когда выбирать MetricsTree вместо Causal?": {
+  "en": "When to choose MetricsTree over Causal?",
+  "uz": "Qachon Causal oʻrniga MetricsTree tanlanadi?"
+ },
+ "MetricsTree выбирают когда нужен быстрый расчёт стандартной продуктовой метрики (LTV, CAC, MRR, NRR, Burn Multiple), сравнение с отраслевыми бенчмарками или встраивание калькулятора в блог. Causal лучше для полной финансовой модели стартапа с custom-формулами и scenarios.": {
+  "en": "Choose MetricsTree when you need a quick calculation of a standard product metric (LTV, CAC, MRR, NRR, Burn Multiple), a comparison with industry benchmarks or a calculator embedded in a blog. Causal is better for a full startup financial model with custom formulas and scenarios.",
+  "uz": "MetricsTree standart mahsulot metrikasini (LTV, CAC, MRR, NRR, Burn Multiple) tez hisoblash, soha benchmarklari bilan solishtirish yoki kalkulyatorni blogga joylash kerak boʻlganda tanlanadi. Maxsus formulalar va ssenariylarga ega startapning toʻliq moliyaviy modeli uchun Causal yaxshiroq."
+ },
+ "Causal — мощная платформа фин-моделирования с DSL и scenarios. MetricsTree — мгновенный калькулятор 69 продуктовых метрик без signup и learning curve.": {
+  "en": "Causal is a powerful financial modelling platform with a DSL and scenarios. MetricsTree is an instant calculator of 69 product metrics with no signup and no learning curve.",
+  "uz": "Causal — DSL va ssenariylarga ega kuchli moliyaviy modellashtirish platformasi. MetricsTree — roʻyxatdan oʻtishsiz va oʻrganishni talab qilmaydigan 69 ta mahsulot metrikasining tezkor kalkulyatori."
+ },
+ "Causal — это": {
+  "en": "Causal is",
+  "uz": "Causal —"
+ },
+ "для финансовых моделей. MetricsTree — это": {
+  "en": "for financial models. MetricsTree is a",
+  "uz": "moliyaviy modellar uchun. MetricsTree esa —"
+ },
+ "научный калькулятор": {
+  "en": "scientific calculator",
+  "uz": "ilmiy kalkulyator"
+ },
+ "для продуктовых метрик. Если нужно построить P&L прогноз на 5 лет — Causal. Если нужно посчитать LTV/CAC для board-meeting через 10 минут — MetricsTree.": {
+  "en": "for product metrics. If you need to build a 5-year P&L forecast, use Causal. If you need to work out LTV/CAC for a board meeting in 10 minutes, use MetricsTree.",
+  "uz": "mahsulot metrikalari uchun. 5 yillik P&L prognozini qurish kerak boʻlsa — Causal. 10 daqiqadan keyingi board-meeting uchun LTV/CAC’ni hisoblash kerak boʻlsa — MetricsTree."
+ },
+ "Free → $250+/мес enterprise": {
+  "en": "Free → $250+/mo enterprise",
+  "uz": "Free → oyiga $250+ enterprise"
+ },
+ "часы–дни": {
+  "en": "hours to days",
+  "uz": "soatlar–kunlar"
+ },
+ "секунды": {
+  "en": "seconds",
+  "uz": "soniyalar"
+ },
+ "Готовые формулы продуктовых метрик": {
+  "en": "Ready-made product metric formulas",
+  "uz": "Mahsulot metrikalarining tayyor formulalari"
+ },
+ "шаблоны, нужно настраивать": {
+  "en": "templates that need setting up",
+  "uz": "shablonlar, sozlash kerak"
+ },
+ "69 встроены": {
+  "en": "69 built in",
+  "uz": "69 tasi tayyor"
+ },
+ "Custom DSL для моделей": {
+  "en": "Custom DSL for models",
+  "uz": "Modellar uchun maxsus DSL"
+ },
+ "Multi-sheet модели": {
+  "en": "Multi-sheet models",
+  "uz": "Koʻp varaqli modellar"
+ },
+ "✓ полноценный widget": {
+  "en": "✓ a full widget",
+  "uz": "✓ toʻlaqonli vidjet"
+ },
+ "30+ мин (setup модели)": {
+  "en": "30+ min (model setup)",
+  "uz": "30+ daq (modelni sozlash)"
+ },
+ "&lt; 1 сек (auto-prefill)": {
+  "en": "&lt; 1 sec (auto-prefill)",
+  "uz": "&lt; 1 soniya (auto-prefill)"
+ },
+ "конкретный расчёт": {
+  "en": "a specific calculation",
+  "uz": "aniq hisob"
+ },
+ ": LTV, CAC, MRR, Burn Multiple — здесь и сейчас": {
+  "en": ": LTV, CAC, MRR, Burn Multiple, here and now",
+  "uz": ": LTV, CAC, MRR, Burn Multiple — shu yerda va hozir"
+ },
+ "Не готов вкладываться в обучение Causal-моделям": {
+  "en": "You are not ready to invest in learning Causal models",
+  "uz": "Causal modellarini oʻrganishga vaqt sarflashga tayyor emassiz"
+ },
+ "правильный бенчмарк": {
+  "en": "the right benchmark",
+  "uz": "toʻgʻri benchmark"
+ },
+ "(а не своя формула)": {
+  "en": "(not your own formula)",
+  "uz": "(oʻzingizning formulangiz emas)"
+ },
+ "пост в блоге про метрику": {
+  "en": "a blog post about a metric",
+  "uz": "metrika haqida blog-post"
+ },
+ "— нужен интерактивный embed": {
+  "en": "— you need an interactive embed",
+  "uz": "— interaktiv embed kerak"
+ },
+ "Команда RU/UZ-speaking": {
+  "en": "Your team speaks Russian or Uzbek",
+  "uz": "Jamoa rus yoki oʻzbek tilida ishlaydi"
+ },
+ "Open-source self-host на свой домен": {
+  "en": "Open-source self-hosting on your own domain",
+  "uz": "Oʻz domeningizda open-source self-host"
+ },
+ "Когда выбирать Causal": {
+  "en": "When to choose Causal",
+  "uz": "Qachon Causal tanlanadi"
+ },
+ "Строишь": {
+  "en": "You are building",
+  "uz": "Qurayotganingiz —"
+ },
+ "5-летний P&L прогноз": {
+  "en": "a 5-year P&L forecast",
+  "uz": "5 yillik P&L prognozi"
+ },
+ "с custom-формулами": {
+  "en": "with custom formulas",
+  "uz": "maxsus formulalar bilan"
+ },
+ "с 10+ ветками": {
+  "en": "with 10+ branches",
+  "uz": "10+ tarmoq bilan"
+ },
+ "Финансовая команда привыкла к Excel-like моделям и хочет «лучше Excel»": {
+  "en": "Your finance team is used to Excel-like models and wants “better than Excel”",
+  "uz": "Moliya jamoasi Excel’ga oʻxshash modellarga oʻrgangan va «Excel’dan yaxshirogʻini» xohlaydi"
+ },
+ "Нужно интегрировать": {
+  "en": "You need to integrate",
+  "uz": "Integratsiya qilish kerak:"
+ },
+ "живые данные из QuickBooks / Stripe / Pipedrive": {
+  "en": "live data from QuickBooks / Stripe / Pipedrive",
+  "uz": "QuickBooks / Stripe / Pipedrive’dan jonli maʼlumotlar"
+ },
+ "Готов вложить 5-10 часов в setup модели": {
+  "en": "You are ready to put 5-10 hours into model setup",
+  "uz": "Modelni sozlashga 5-10 soat sarflashga tayyorsiz"
+ },
+ "Они дополняют друг друга:": {
+  "en": "They complement each other:",
+  "uz": "Ular bir-birini toʻldiradi:"
+ },
+ "Causal для long-term модели компании, MetricsTree для quick checks и tactical decisions. Большинство фаундеров используют оба.": {
+  "en": "Causal for the long-term company model, MetricsTree for quick checks and tactical decisions. Most founders use both.",
+  "uz": "Causal — kompaniyaning uzoq muddatli modeli uchun, MetricsTree — tezkor tekshiruvlar va taktik qarorlar uchun. Koʻpchilik asoschilar ikkalasidan ham foydalanadi."
+ },
+ "Causal — платформа фин-моделирования с DSL, scenarios, multi-sheet моделями. MetricsTree — instant калькулятор 69 продуктовых метрик с готовыми формулами и бенчмарками. Causal требует обучения, MetricsTree — открыл и посчитал.": {
+  "en": "Causal is a financial modelling platform with a DSL, scenarios and multi-sheet models. MetricsTree is an instant calculator of 69 product metrics with ready-made formulas and benchmarks. Causal takes training; with MetricsTree you open it and calculate.",
+  "uz": "Causal — DSL, ssenariylar va koʻp varaqli modellarga ega moliyaviy modellashtirish platformasi. MetricsTree — tayyor formulalar va benchmarklarga ega 69 ta mahsulot metrikasining tezkor kalkulyatori. Causal oʻrganishni talab qiladi, MetricsTree’ni esa ochasiz va hisoblaysiz."
+ },
+ "Когда нужен быстрый расчёт стандартной метрики (LTV, CAC, MRR, NRR, Burn Multiple), сравнение с бенчмарками или встраивание в блог. Causal — для полной фин-модели стартапа с custom-формулами.": {
+  "en": "When you need a quick calculation of a standard metric (LTV, CAC, MRR, NRR, Burn Multiple), a comparison with benchmarks or an embed in a blog. Causal is for a full startup financial model with custom formulas.",
+  "uz": "Standart metrikani (LTV, CAC, MRR, NRR, Burn Multiple) tez hisoblash, benchmarklar bilan solishtirish yoki blogga joylash kerak boʻlganda. Causal — maxsus formulalarga ega startapning toʻliq moliyaviy modeli uchun."
+ },
+ "Можно ли использовать обе?": {
+  "en": "Can I use both?",
+  "uz": "Ikkalasidan ham foydalansa boʻladimi?"
+ },
+ "Да, это разные слои: Causal для long-term P&L и cap-table моделей, MetricsTree для tactical product metric decisions. Они дополняют друг друга.": {
+  "en": "Yes, they are different layers: Causal for long-term P&L and cap-table models, MetricsTree for tactical product metric decisions. They complement each other.",
+  "uz": "Ha, bular turli qatlamlar: Causal — uzoq muddatli P&L va cap-table modellari uchun, MetricsTree — mahsulot metrikalari boʻyicha taktik qarorlar uchun. Ular bir-birini toʻldiradi."
+ },
+ "Русский": {
+  "en": "Russian",
+  "uz": "Ruscha"
+ }
+}

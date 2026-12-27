@@ -1,0 +1,218 @@
+{
+ "Калькулятор →": {
+  "en": "Calculator →",
+  "uz": "Kalkulyator →"
+ },
+ "Открыть MetricsTree →": {
+  "en": "Open MetricsTree →",
+  "uz": "MetricsTree’ni ochish →"
+ },
+ "Сравнение по фичам": {
+  "en": "Feature comparison",
+  "uz": "Imkoniyatlar boʻyicha taqqoslash"
+ },
+ "Фича": {
+  "en": "Feature",
+  "uz": "Imkoniyat"
+ },
+ "Цена": {
+  "en": "Price",
+  "uz": "Narx"
+ },
+ "$0 навсегда": {
+  "en": "$0 forever",
+  "uz": "$0, har doim"
+ },
+ "Cohort retention графики": {
+  "en": "Cohort retention charts",
+  "uz": "Kogorta retention grafiklari"
+ },
+ "✓ 6–24 мес": {
+  "en": "✓ 6–24 mo",
+  "uz": "✓ 6–24 oy"
+ },
+ "Количество метрик": {
+  "en": "Number of metrics",
+  "uz": "Metrikalar soni"
+ },
+ "Goal mode (обратный расчёт)": {
+  "en": "Goal mode (reverse calculation)",
+  "uz": "Goal mode (teskari hisob)"
+ },
+ "Без signup": {
+  "en": "No signup",
+  "uz": "Roʻyxatdan oʻtishsiz"
+ },
+ "Когда выбирать MetricsTree": {
+  "en": "When to choose MetricsTree",
+  "uz": "Qachon MetricsTree tanlanadi"
+ },
+ "Нужен": {
+  "en": "You need",
+  "uz": "Sizga kerak —"
+ },
+ "обратный расчёт": {
+  "en": "a reverse calculation",
+  "uz": "teskari hisob"
+ },
+ "Делаешь": {
+  "en": "You are working on",
+  "uz": "Ishingiz —"
+ },
+ "сценарное моделирование": {
+  "en": "scenario modelling",
+  "uz": "ssenariy modellashtirish"
+ },
+ "с alerts (Slack notifications)": {
+  "en": "with alerts (Slack notifications)",
+  "uz": "alertlar bilan (Slack bildirishnomalari)"
+ },
+ "Попробовать MetricsTree →": {
+  "en": "Try MetricsTree →",
+  "uz": "MetricsTree’ni sinab koʻrish →"
+ },
+ "Сколько стоит MetricsTree?": {
+  "en": "How much does MetricsTree cost?",
+  "uz": "MetricsTree qancha turadi?"
+ },
+ "$0 навсегда, open-source MIT. PDF-отчёт по вашим цифрам тоже бесплатный, за email.": {
+  "en": "$0 forever, open-source MIT. The PDF report on your numbers is free too, in exchange for an email.",
+  "uz": "$0, har doim, open-source MIT. Raqamlaringiz boʻyicha PDF-hisobot ham bepul, email evaziga."
+ },
+ "Родион Латыпов": {
+  "en": "Rodion Latipov",
+  "uz": "Rodion Latipov"
+ },
+ "Главная": {
+  "en": "Home",
+  "uz": "Bosh sahifa"
+ },
+ "Команда RU/UZ-speaking": {
+  "en": "Your team speaks Russian or Uzbek",
+  "uz": "Jamoa rus yoki oʻzbek tilida ishlaydi"
+ },
+ "Можно ли использовать обе?": {
+  "en": "Can I use both?",
+  "uz": "Ikkalasidan ham foydalansa boʻladimi?"
+ },
+ "MetricsTree vs ChartMogul: free alternative для SaaS-метрик | MetricsTree": {
+  "en": "MetricsTree vs ChartMogul: a free alternative for SaaS metrics | MetricsTree",
+  "uz": "MetricsTree vs ChartMogul: SaaS metrikalari uchun bepul muqobil | MetricsTree"
+ },
+ "ChartMogul — платный SaaS-дашборд ($100+/мес) с auto-import из Stripe. MetricsTree — бесплатный калькулятор 69 метрик без signup. Когда что выбирать.": {
+  "en": "ChartMogul is a paid SaaS dashboard ($100+/mo) with auto-import from Stripe. MetricsTree is a free calculator of 69 metrics with no signup. When to choose which.",
+  "uz": "ChartMogul — Stripe’dan avto-import qiladigan pulli SaaS-dashbord (oyiga $100+). MetricsTree — roʻyxatdan oʻtishsiz 69 ta metrikaning bepul kalkulyatori. Qachon qaysi birini tanlash kerak."
+ },
+ "ChartMogul $100+/мес. MetricsTree $0 с 69 метриками, embed, Goal mode.": {
+  "en": "ChartMogul: $100+/mo. MetricsTree: $0 with 69 metrics, embed and Goal mode.",
+  "uz": "ChartMogul — oyiga $100+. MetricsTree — $0, 69 ta metrika, embed, Goal mode."
+ },
+ "Чем MetricsTree отличается от ChartMogul?": {
+  "en": "How is MetricsTree different from ChartMogul?",
+  "uz": "MetricsTree ChartMogul’dan nimasi bilan farq qiladi?"
+ },
+ "ChartMogul — платный SaaS-дашборд (от $100/мес) с авто-импортом из Stripe/Braintree/PayPal и cohort-анализом. MetricsTree — бесплатный калькулятор 69 метрик без signup и без подключения биллинга. MetricsTree для разовых расчётов и моделирования, ChartMogul для daily-monitoring на реальных данных.": {
+  "en": "ChartMogul is a paid SaaS dashboard (from $100/mo) with auto-import from Stripe/Braintree/PayPal and cohort analysis. MetricsTree is a free calculator of 69 metrics with no signup and no billing connection. MetricsTree is for one-off calculations and modelling, ChartMogul for daily monitoring on real data.",
+  "uz": "ChartMogul — Stripe/Braintree/PayPal’dan avto-import va kogorta tahliliga ega pulli SaaS-dashbord (oyiga $100 dan). MetricsTree — roʻyxatdan oʻtishsiz va billingni ulamasdan ishlaydigan 69 ta metrikaning bepul kalkulyatori. MetricsTree — bir martalik hisoblar va modellashtirish uchun, ChartMogul — real maʼlumotlar boʻyicha kundalik monitoring uchun."
+ },
+ "MetricsTree полностью бесплатный навсегда, open-source MIT-лицензия. ChartMogul: Launch $100/мес (до $10k MRR), Grow $200+/мес (до $50k MRR), Scale $500+/мес enterprise.": {
+  "en": "MetricsTree is completely free forever, under the open-source MIT licence. ChartMogul: Launch $100/mo (up to $10k MRR), Grow $200+/mo (up to $50k MRR), Scale $500+/mo enterprise.",
+  "uz": "MetricsTree butunlay bepul, har doim, open-source MIT litsenziyasi. ChartMogul: Launch oyiga $100 ($10k MRR’gacha), Grow oyiga $200+ ($50k MRR’gacha), Scale oyiga $500+ enterprise."
+ },
+ "MetricsTree vs ChartMogul — free alternative для SaaS-метрик": {
+  "en": "MetricsTree vs ChartMogul — a free alternative for SaaS metrics",
+  "uz": "MetricsTree vs ChartMogul — SaaS metrikalari uchun bepul muqobil"
+ },
+ "ChartMogul — платный SaaS-дашборд ($100+/мес) с auto-import из Stripe. MetricsTree — бесплатный калькулятор 69 метрик без signup и без подключения биллинга.": {
+  "en": "ChartMogul is a paid SaaS dashboard ($100+/mo) with auto-import from Stripe. MetricsTree is a free calculator of 69 metrics with no signup and no billing connection.",
+  "uz": "ChartMogul — Stripe’dan avto-import qiladigan pulli SaaS-dashbord (oyiga $100+). MetricsTree — roʻyxatdan oʻtishsiz va billingni ulamasdan ishlaydigan 69 ta metrikaning bepul kalkulyatori."
+ },
+ "Разные инструменты. ChartMogul — для daily-monitoring SaaS на реальных Stripe-данных. MetricsTree — для расчётов unit-экономики, presentation-decks, what-if моделирования. 70% юзеров ChartMogul могли бы обойтись MetricsTree.": {
+  "en": "Different tools. ChartMogul is for daily monitoring of a SaaS on real Stripe data. MetricsTree is for unit economics calculations, presentation decks and what-if modelling. 70% of ChartMogul users could get by with MetricsTree.",
+  "uz": "Turli vositalar. ChartMogul — real Stripe maʼlumotlari boʻyicha SaaS’ni kundalik monitoring qilish uchun. MetricsTree — unit-iqtisodiyot hisoblari, taqdimotlar va what-if modellashtirish uchun. ChartMogul foydalanuvchilarining 70 foiziga MetricsTree yetarli boʻlardi."
+ },
+ "$100–$500+/мес": {
+  "en": "$100–$500+/mo",
+  "uz": "oyiga $100–$500+"
+ },
+ "Auto-import из Stripe/Braintree": {
+  "en": "Auto-import from Stripe/Braintree",
+  "uz": "Stripe/Braintree’dan avto-import"
+ },
+ "базовые": {
+  "en": "basic",
+  "uz": "bazaviy"
+ },
+ "(все категории)": {
+  "en": "(all categories)",
+  "uz": "(barcha toifalar)"
+ },
+ "10+ мин (setup + Stripe sync)": {
+  "en": "10+ min (setup + Stripe sync)",
+  "uz": "10+ daq (sozlash + Stripe sync)"
+ },
+ "&lt;1 сек (auto-prefill)": {
+  "en": "&lt;1 sec (auto-prefill)",
+  "uz": "&lt;1 soniya (auto-prefill)"
+ },
+ "Pre-revenue / pre-PMF — нет данных в Stripe для импорта": {
+  "en": "Pre-revenue / pre-PMF: there is no Stripe data to import",
+  "uz": "Pre-revenue / pre-PMF — Stripe’da import uchun maʼlumot yoʻq"
+ },
+ "Считаешь для investor-pitch или board memo — нужны formulas + benchmarks, а не daily monitoring": {
+  "en": "You are calculating for an investor pitch or a board memo: you need formulas + benchmarks, not daily monitoring",
+  "uz": "Investor-pitch yoki board memo uchun hisoblayapsiz — kundalik monitoring emas, formulalar + benchmarklar kerak"
+ },
+ "Не готов платить $100+/мес ради 5 формул": {
+  "en": "You are not ready to pay $100+/mo for 5 formulas",
+  "uz": "5 ta formula uchun oyiga $100+ toʻlashga tayyor emassiz"
+ },
+ ": «при target NRR 115%, какой нужен expansion rate?»": {
+  "en": ": “at a target NRR of 115%, what expansion rate is needed?”",
+  "uz": ": «maqsadli NRR 115% boʻlsa, qanday expansion rate kerak?»"
+ },
+ "Хочешь встроить калькулятор в свой блог про SaaS": {
+  "en": "You want to embed a calculator in your blog about SaaS",
+  "uz": "Kalkulyatorni SaaS haqidagi blogingizga joylamoqchisiz"
+ },
+ "Когда нужен ChartMogul": {
+  "en": "When you need ChartMogul",
+  "uz": "Qachon ChartMogul kerak"
+ },
+ "Established SaaS с реальной MRR в Stripe/Braintree/PayPal": {
+  "en": "An established SaaS with real MRR in Stripe/Braintree/PayPal",
+  "uz": "Stripe/Braintree/PayPal’da real MRR’ga ega yetuk SaaS"
+ },
+ "Деталированный cohort-анализ на реальных юзерах": {
+  "en": "Detailed cohort analysis on real users",
+  "uz": "Real foydalanuvchilar boʻyicha batafsil kogorta tahlili"
+ },
+ "SaaS Revenue Recognition по ASC 606": {
+  "en": "SaaS revenue recognition under ASC 606",
+  "uz": "ASC 606 boʻyicha SaaS daromadini tan olish"
+ },
+ "Customer-segmentation на основе usage-data": {
+  "en": "Customer segmentation based on usage data",
+  "uz": "Foydalanish maʼlumotlari asosida mijozlarni segmentlash"
+ },
+ "Hybrid подход:": {
+  "en": "Hybrid approach:",
+  "uz": "Gibrid yondashuv:"
+ },
+ "MetricsTree для quarterly board-memo и сценарного планирования, ChartMogul — для daily-ops monitoring.": {
+  "en": "MetricsTree for quarterly board memos and scenario planning, ChartMogul for daily ops monitoring.",
+  "uz": "MetricsTree — choraklik board-memo va ssenariy rejalashtirish uchun, ChartMogul — kundalik operatsion monitoring uchun."
+ },
+ "ChartMogul auto-tracks реальные SaaS-метрики из биллинга. MetricsTree считает по введённым числам. ChartMogul для daily-monitoring, MetricsTree для расчётов и моделирования.": {
+  "en": "ChartMogul auto-tracks real SaaS metrics from billing. MetricsTree calculates from the numbers you enter. ChartMogul is for daily monitoring, MetricsTree for calculations and modelling.",
+  "uz": "ChartMogul real SaaS metrikalarini billingdan avtomatik kuzatadi. MetricsTree siz kiritgan raqamlar boʻyicha hisoblaydi. ChartMogul — kundalik monitoring uchun, MetricsTree — hisoblar va modellashtirish uchun."
+ },
+ "Да, дополняют друг друга. ChartMogul — для реальных данных. MetricsTree — для what-if scenarios + benchmarks.": {
+  "en": "Yes, they complement each other. ChartMogul is for real data. MetricsTree is for what-if scenarios + benchmarks.",
+  "uz": "Ha, ular bir-birini toʻldiradi. ChartMogul — real maʼlumotlar uchun. MetricsTree — what-if ssenariylari + benchmarklar uchun."
+ },
+ "Русский": {
+  "en": "Russian",
+  "uz": "Ruscha"
+ }
+}

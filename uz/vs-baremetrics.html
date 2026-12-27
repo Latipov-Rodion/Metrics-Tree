@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>MetricsTree vs Baremetrics: SaaS metrikalarini hisoblash uchun bepul muqobil | MetricsTree</title>
+<meta name="description" content="Baremetrics — oyiga $129 dan boshlanadigan, auto-tracking bilan ishlaydigan pulli SaaS-dashbord. MetricsTree — roʻyxatdan oʻtishsiz, 3 tilda, Goal mode va embed bilan 69 ta metrikaning bepul kalkulyatori. Qachon qaysi birini tanlash kerak.">
+<link rel="canonical" href="https://metrics.rodion.uz/uz/vs-baremetrics">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/vs-baremetrics">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/vs-baremetrics">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/vs-baremetrics">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/vs-baremetrics">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:title" content="MetricsTree vs Baremetrics — free alternative">
+<meta property="og:description" content="Baremetrics — oyiga $129+. MetricsTree — $0, 69 ta metrika, embed, Goal mode, 3 til.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://metrics.rodion.uz/uz/vs-baremetrics">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "MetricsTree Baremetrics’dan nimasi bilan farq qiladi?", "acceptedAnswer": { "@type": "Answer", "text": "Baremetrics — Stripe/Braintree’dan auto-tracking qiladigan pulli SaaS-dashbord (oyiga $129 dan). MetricsTree — roʻyxatdan oʻtishsiz va billingni ulamasdan ishlaydigan 69 ta metrikaning bepul kalkulyatori. Bir martalik hisob kerak boʻlsa yoki Stripe’ni ulashni istamasangiz, MetricsTree’dan foydalaning; real maʼlumotlar boʻyicha doimiy monitoring uchun Baremetrics mos." } },
+    { "@type": "Question", "name": "Baremetrics’ni MetricsTree bilan almashtirsa boʻladimi?", "acceptedAnswer": { "@type": "Answer", "text": "Toʻliq emas — bular turli vositalar. Baremetrics real SaaS metrikalarini billingdan avtomatik koʻrsatadi. MetricsTree siz kiritgan raqamlar boʻyicha hisoblaydi. Ammo faqat formulalar + benchmarklar + ssenariy modellashtirish kerak boʻlsa (kundalik tracking emas), MetricsTree $0 ga holatlarning 80 foizini qoplaydi." } },
+    { "@type": "Question", "name": "MetricsTree Baremetrics kabi forecasting’ni qoʻllab-quvvatlaydimi?", "acceptedAnswer": { "@type": "Answer", "text": "Ha, MetricsTree’da MRR, ARR, Runway, Churn va boshqa vaqt qatori metrikalari uchun 6, 12, 18, 24 oylik SVG-proyeksiyali Forecast grafiklari bor. Baremetrics prognozi tarixiy maʼlumotlarga, MetricsTree esa sizning oʻsish/churn farazlaringizga tayanadi." } }
+  ]
+}
+</script>
+<style>
+:root { color-scheme: light dark; --bg:#0A0C0E; --bg-card:#1A1C1F; --border:#2C2F33; --text-1:#E8EAED; --text-2:#B0B3B8; --text-3:#85898f; --accent:#2A6DF4; --green:#4CAF50; --red:#F44336; }
+html[data-theme="light"] { --bg:#F0F2F5; --bg-card:#fff; --border:#E1E4E8; --text-1:#1A1C1F; --text-2:#4A4E55; --text-3:#6e6e6e; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--text-1); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+.nav { display:flex; justify-content:space-between; align-items:center; padding:1rem 1.25rem; max-width:880px; margin:0 auto; }
+.brand { display:flex; align-items:center; gap:0.5rem; font-weight:700; font-size:1.05rem; text-decoration:none; color:var(--text-1); }
+.brand-mark { width:24px; height:24px; background:var(--accent); border-radius:6px; }
+.nav a { color:var(--text-2); text-decoration:none; font-weight:500; }
+.nav a:hover { color:var(--text-1); }
+h1 { font-size: 2.2rem; line-height:1.2; margin: 0.5rem 0 0.85rem; letter-spacing:-0.02em; }
+h2 { font-size: 1.4rem; margin: 2rem 0 0.75rem; }
+.lede { font-size: 1.1rem; color: var(--text-2); margin: 0 0 2rem; }
+.cta-box { background: var(--bg-card); border: 1px solid var(--border); border-radius: 1rem; padding: 1.4rem 1.5rem; margin: 1.5rem 0; }
+.cta-box a.btn { display:inline-block; background: var(--accent); color:#fff; padding:0.6rem 1.2rem; border-radius:0.5rem; text-decoration:none; font-weight:600; margin-top:0.5rem; }
+table { width:100%; border-collapse: collapse; margin: 1rem 0 1.5rem; font-size: 0.92rem; background: var(--bg-card); border: 1px solid var(--border); border-radius: 0.75rem; overflow:hidden; }
+th, td { padding: 0.6rem 0.85rem; text-align: left; border-bottom: 1px solid var(--border); }
+th { background: rgba(42,109,244,0.06); font-weight: 700; font-size:0.82rem; text-transform:uppercase; letter-spacing:0.04em; }
+td:not(:first-child) { text-align: center; }
+tr:last-child td { border-bottom: 0; }
+.yes { color: var(--green); font-weight: 700; }
+.no { color: var(--red); font-weight: 700; }
+.partial { color: #FFC107; font-weight: 700; }
+.cell-strong { background: rgba(76,175,80,0.06); }
+ul { padding-left: 1.25rem; } li { margin-bottom: 0.4rem; }
+a { color: var(--accent-text,var(--accent)); text-decoration: none; } a:hover { text-decoration: underline; }
+.faq details { background: var(--bg-card); border:1px solid var(--border); border-radius: 0.6rem; padding: 0.85rem 1rem; margin-bottom: 0.5rem; }
+.faq summary { cursor: pointer; font-weight: 600; }
+.faq details[open] summary { margin-bottom: 0.6rem; }
+.footer { text-align: center; color: var(--text-3); margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); font-size: 0.85rem; }
+</style>
+
+<script src="/theme-sync.js?v=3e31c542" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
+</head>
+<body>
+<nav class="nav">
+  <a href="/uz" class="brand"><span class="brand-mark"></span> MetricsTree</a>
+  <div><span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn" data-lang="ru" href="/vs-baremetrics" hreflang="ru" title="Ruscha" aria-label="Ruscha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn active" data-lang="uz" href="/uz/vs-baremetrics" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn" data-lang="en" href="/en/vs-baremetrics" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span> <a href="/uz">Kalkulyator →</a></div>
+</nav>
+
+<main class="wrap">
+<h1>MetricsTree vs Baremetrics — SaaS metrikalari uchun bepul muqobil</h1>
+<p class="lede">Baremetrics — Stripe’dan avtotreking qiladigan, oyiga $129 dan boshlanadigan pulli dashbord. MetricsTree — roʻyxatdan oʻtishsiz va billingni ulamasdan ishlaydigan 69 ta metrikaning bepul kalkulyatori.</p>
+
+<div class="cta-box">
+  <strong>TL;DR:</strong> Bular turli vositalar. <strong>Baremetrics</strong> — Stripe’dagi real maʼlumotlar boʻyicha doimiy monitoring uchun. <strong>MetricsTree</strong> — bir martalik hisoblar, modellashtirish, taqdimotlar va oʻrganish uchun. Baremetrics foydalanuvchilarining 80 foiziga MetricsTree yetarli boʻlardi.
+  <br><a class="btn" href="/uz">MetricsTree’ni ochish →</a>
+</div>
+
+<h2>Imkoniyatlar boʻyicha taqqoslash</h2>
+<table>
+<thead><tr><th>Imkoniyat</th><th>Baremetrics</th><th>MetricsTree</th></tr></thead>
+<tbody>
+<tr><td>Narx</td><td><span class="no">oyiga $129–$229</span></td><td class="cell-strong"><span class="yes">$0, har doim</span></td></tr>
+<tr><td>Stripe’dan auto-tracking</td><td class="cell-strong"><span class="yes">✓</span></td><td><span class="no">✗</span> (qoʻlda kiritish)</td></tr>
+<tr><td>Kogorta retention grafiklari</td><td class="cell-strong"><span class="yes">✓</span></td><td><span class="no">✗</span></td></tr>
+<tr><td>Forecast charts</td><td class="cell-strong"><span class="yes">✓</span></td><td class="cell-strong"><span class="yes">✓ 6–24 oy</span></td></tr>
+<tr><td>Metrikalar soni</td><td>~15 SaaS-only</td><td class="cell-strong"><strong>70</strong> (SaaS + B2C + AARRR + Growth + QA + Support)</td></tr>
+<tr><td>Goal mode (teskari hisob)</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓</span></td></tr>
+<tr><td>What-If scenarios</td><td><span class="partial">limited</span></td><td class="cell-strong"><span class="yes">✓ live sliders</span></td></tr>
+<tr><td>Compare 2 metrics</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓</span></td></tr>
+<tr><td>CSV import</td><td><span class="yes">✓</span></td><td class="cell-strong"><span class="yes">✓</span></td></tr>
+<tr><td>Industry templates</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓ 5</span></td></tr>
+<tr><td>Blogga embed iframe</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓</span></td></tr>
+<tr><td>Multi-language</td><td><span class="no">EN only</span></td><td class="cell-strong"><span class="yes">✓ RU / EN / UZ</span></td></tr>
+<tr><td>Open source</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓ MIT</span></td></tr>
+<tr><td>Roʻyxatdan oʻtishsiz</td><td><span class="no">✗</span></td><td class="cell-strong"><span class="yes">✓</span></td></tr>
+<tr><td>Open Startups (metrikalarni eʼlon qilish)</td><td class="cell-strong"><span class="yes">✓</span></td><td><span class="no">✗</span></td></tr>
+</tbody>
+</table>
+
+<h2>Qachon MetricsTree tanlanadi</h2>
+<ul>
+<li>Pre-revenue / pre-PMF — Stripe’da kuzatish uchun hali maʼlumot yoʻq</li>
+<li>Metrikalarni hisoblayapsiz: <strong>investor-pitch yoki board memo uchun</strong> — kundalik monitoring emas, benchmarklar va formulalar kerak</li>
+<li>3-5 ta formula uchun oyiga $129 toʻlashni istamaysiz</li>
+<li>Jamoa rus yoki oʻzbek tilida ishlaydi — Baremetrics esa faqat ingliz tilida</li>
+<li>Sizga kerak — <strong>teskari hisob</strong>: «maqsadli Burn Multiple = 1.5 boʻlsa, $2M ARR uchun maksimal burn qancha?»</li>
+<li>Ishingiz — <strong>ssenariy modellashtirish</strong>: «NRR 105% dan 115% ga oʻssa nima boʻladi?» (What-If slayderlari)</li>
+<li>Maqsadingiz — <strong>kalkulyatorni joylash</strong> SaaS haqidagi blogingizga</li>
+</ul>
+
+<h2>Qachon Baremetrics kerak</h2>
+<ul>
+<li>Stripe/Braintree/Chargebee’da real MRR’ga ega yetuk SaaS</li>
+<li>Sizga kerak — <strong>daily/weekly monitoring</strong> alertlar bilan (Slack bildirishnomalari)</li>
+<li>Real foydalanuvchilar boʻyicha kogorta tahlili</li>
+<li>Oʻtmagan toʻlovlar uchun Recover (dunning) — Baremetrics’ning alohida mahsuloti</li>
+<li>PR uchun Open Startups (metrikalarni ochiq eʼlon qilish)</li>
+</ul>
+
+<div class="cta-box">
+  <strong>Gibrid strategiya:</strong> quyidagicha foydalaning: <strong>MetricsTree</strong> — choraklik board-memo va ssenariy rejalashtirish uchun, <strong>Baremetrics</strong> — kundalik operatsion monitoring uchun. Bir-birini takrorlamaydi.
+  <br><a class="btn" href="/uz">MetricsTree’ni sinab koʻrish →</a>
+</div>
+
+<h2>FAQ</h2>
+<div class="faq">
+  <details><summary>Baremetrics’ni MetricsTree bilan almashtirsa boʻladimi?</summary><p>Toʻliq emas. Baremetrics real maʼlumotlarni avtomatik kuzatadi. MetricsTree siz kiritgan raqamlar boʻyicha hisoblaydi. Ammo formulalar + benchmarklar + modellashtirish kerak boʻlsa (kundalik tracking emas), MetricsTree $0 ga holatlarning 80 foizini qoplaydi.</p></details>
+  <details><summary>MetricsTree’da Baremetrics’dagi kabi forecasting bormi?</summary><p>Ha, MRR, ARR, Runway, Churn uchun 6/12/18/24 oylik SVG-proyeksiyali Forecast grafiklari bor. Baremetrics prognozi tarixiy maʼlumotlarga, MetricsTree esa sizning oʻsish/churn farazlaringizga tayanadi (ssenariylar uchun moslashuvchanroq).</p></details>
+  <details><summary>MetricsTree qancha turadi?</summary><p>$0, har doim, open-source MIT. Raqamlaringiz boʻyicha PDF-hisobot ham bepul, email evaziga.</p></details>
+  <details><summary>MetricsTree’ni self-host qilsa boʻladimi?</summary><p>Ha, MIT litsenziyasi. Mana <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">repo</a> — fork qiling va 1 klikda Vercel’ga deploy qiling.</p></details>
+</div>
+
+<div class="footer">
+  © 2026 <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a> · <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">GitHub</a> · <a href="/uz">Bosh sahifa</a>
+</div>
+</main>
+</body>
+</html>

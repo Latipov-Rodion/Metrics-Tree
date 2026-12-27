@@ -27,6 +27,14 @@ const PAGES = [
   { file: 'press.html', route: '/press' },
   { file: 'changelog.html', route: '/changelog' },
   { file: 'quiz.html', route: '/quiz' },
+  { file: 'vs-baremetrics.html', route: '/vs-baremetrics' },
+  { file: 'vs-causal.html', route: '/vs-causal' },
+  { file: 'vs-chartmogul.html', route: '/vs-chartmogul' },
+  { file: 'vs-databox.html', route: '/vs-databox' },
+  { file: 'vs-finmodelslab.html', route: '/vs-finmodelslab' },
+  { file: 'vs-geckoboard.html', route: '/vs-geckoboard' },
+  { file: 'vs-klipfolio.html', route: '/vs-klipfolio' },
+  { file: 'vs-profitwell.html', route: '/vs-profitwell' },
 ];
 
 const CYR = /[А-Яа-яЁё]/;
