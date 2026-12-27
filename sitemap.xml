@@ -365,6 +365,12 @@
 <url><loc>https://metrics.rodion.uz/unit</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>https://metrics.rodion.uz/en/unit</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
 <url><loc>https://metrics.rodion.uz/uz/unit</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://metrics.rodion.uz/en/changelog</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://metrics.rodion.uz/uz/changelog</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://metrics.rodion.uz/en/embed</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://metrics.rodion.uz/uz/embed</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://metrics.rodion.uz/en/press</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://metrics.rodion.uz/uz/press</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://metrics.rodion.uz/en/quiz</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://metrics.rodion.uz/uz/quiz</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 </urlset>

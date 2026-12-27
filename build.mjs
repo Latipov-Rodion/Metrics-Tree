@@ -893,9 +893,12 @@ function generateSitemap() {
       urls.push(urlNode(`${SITE}/${l}/unit`, { priority: '0.8', changefreq: 'weekly', src: ['unit.html', 'i18n-pages/unit.json'] }));
     }
   }
-  if (fs.existsSync(path.join(ROOT, 'i18n-pages', 'embed.json'))) {
+  // Other pages translated by build-i18n-pages.mjs: one dictionary per page in i18n-pages/.
+  for (const f of fs.readdirSync(path.join(ROOT, 'i18n-pages')).sort()) {
+    const name = f.replace(/\.json$/, '');
+    if (name === 'unit' || !f.endsWith('.json')) continue;
     for (const l of ['en', 'uz']) {
-      urls.push(urlNode(`${SITE}/${l}/embed`, { priority: '0.5', changefreq: 'monthly', src: ['embed.html', 'i18n-pages/embed.json'] }));
+      urls.push(urlNode(`${SITE}/${l}/${name}`, { priority: '0.5', changefreq: 'monthly', src: [`${name}.html`, `i18n-pages/${f}`] }));
     }
   }
 

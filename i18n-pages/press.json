@@ -1,0 +1,274 @@
+{
+ "Press kit для MetricsTree: founder bio, скриншоты, logos, цитаты, технические факты. Для журналистов, блогеров, ProductHunt hunters, инвесторов.": {
+  "en": "MetricsTree press kit: founder bio, screenshots, logos, quotes and technical facts. For journalists, bloggers, Product Hunt hunters and investors.",
+  "uz": "MetricsTree press-kiti: asoschi haqida, skrinshotlar, logotiplar, iqtiboslar va texnik faktlar. Jurnalistlar, blogerlar, Product Hunt ishtirokchilari va investorlar uchun."
+ },
+ "Калькулятор →": {
+  "en": "Calculator →",
+  "uz": "Kalkulyator →"
+ },
+ "Всё что нужно журналистам, блогерам, ProductHunt-hunters, инвесторам и подкастерам чтобы написать или рассказать про MetricsTree. Используйте всё свободно, ссылка на metrics.rodion.uz приветствуется.": {
+  "en": "Everything journalists, bloggers, Product Hunt hunters, investors and podcasters need to write or talk about MetricsTree. Use it all freely; a link to metrics.rodion.uz is welcome.",
+  "uz": "Jurnalistlar, blogerlar, Product Hunt ishtirokchilari, investorlar va podkastchilarga MetricsTree haqida yozish yoki gapirish uchun kerak boʻlgan hamma narsa. Barchasidan erkin foydalaning, metrics.rodion.uz havolasi maʼqullanadi."
+ },
+ "Расширенное описание (для статей)": {
+  "en": "Extended description (for articles)",
+  "uz": "Kengaytirilgan tavsif (maqolalar uchun)"
+ },
+ "MetricsTree — бесплатный калькулятор 69 продуктовых метрик: LTV, CAC, MRR, NRR, NPS, Burn Multiple, Runway, Rule of 40, Sales Velocity, Quick Ratio и других, которые product-менеджеры, маркетологи, фаундеры и CFO используют еженедельно.": {
+  "en": "MetricsTree is a free calculator of 69 product metrics: LTV, CAC, MRR, NRR, NPS, Burn Multiple, Runway, Rule of 40, Sales Velocity, Quick Ratio and others that product managers, marketers, founders and CFOs use every week.",
+  "uz": "MetricsTree — 69 ta mahsulot metrikasining bepul kalkulyatori: LTV, CAC, MRR, NRR, NPS, Burn Multiple, Runway, Rule of 40, Sales Velocity, Quick Ratio va mahsulot menejerlari, marketologlar, asoschilar hamda CFO’lar har hafta ishlatadigan boshqa metrikalar."
+ },
+ "В отличие от Profitwell (6 калькуляторов за signup) и Baremetrics ($129/мес дашборд), MetricsTree открывается без регистрации и предоставляет уникальные функции:": {
+  "en": "Unlike Profitwell (6 calculators behind a signup) and Baremetrics (a $129/month dashboard), MetricsTree opens without registration and offers unique features:",
+  "uz": "Profitwell (roʻyxatdan oʻtgandan keyin 6 ta kalkulyator) va Baremetrics’dan (oyiga $129 lik dashbord) farqli ravishda, MetricsTree roʻyxatdan oʻtmasdan ochiladi va noyob imkoniyatlar beradi:"
+ },
+ "(обратный расчёт — «при target LTV:CAC = 3, какой max CAC?»),": {
+  "en": "(reverse calculation: “with a target LTV:CAC of 3, what is the maximum CAC?”),",
+  "uz": "(teskari hisob — «LTV:CAC maqsadi 3 boʻlsa, maksimal CAC qancha?»),"
+ },
+ "What-If слайдеры": {
+  "en": "What-If sliders",
+  "uz": "What-If slayderlari"
+ },
+ "(живое моделирование),": {
+  "en": "(live modelling),",
+  "uz": "(jonli modellashtirish),"
+ },
+ "(SVG-проекция 6–24 мес),": {
+  "en": "(SVG projection for 6–24 months),",
+  "uz": "(6–24 oylik SVG-prognoz),"
+ },
+ "(side-by-side анализ),": {
+  "en": "(side-by-side analysis),",
+  "uz": "(yonma-yon tahlil),"
+ },
+ "(batch fill 50+ полей) и": {
+  "en": "(batch fill of 50+ fields) and",
+  "uz": "(50+ maydonni birdaniga toʻldirish) va"
+ },
+ "embed-режим": {
+  "en": "embed mode",
+  "uz": "embed rejimi"
+ },
+ "(iframe для блогов/Notion).": {
+  "en": "(an iframe for blogs and Notion).",
+  "uz": "(bloglar va Notion uchun iframe)."
+ },
+ "Поддерживает 3 языка (русский, английский, узбекский), 4 валюты ($, €, ₽, £), темный/светлый режим, и предоставляет industry-бенчмарки с цитированием источников (David Sacks для Burn Multiple, Mamoon Hamid для Quick Ratio, OpenView и Bessemer для SaaS-метрик).": {
+  "en": "It supports 3 languages (Russian, English, Uzbek), 4 currencies ($, €, ₽, £), dark and light themes, and provides industry benchmarks with cited sources (David Sacks for Burn Multiple, Mamoon Hamid for Quick Ratio, OpenView and Bessemer for SaaS metrics).",
+  "uz": "3 ta til (rus, ingliz, oʻzbek), 4 ta valyuta ($, €, ₽, £), qorongʻi va yorugʻ rejimni qoʻllab-quvvatlaydi hamda manbalari koʻrsatilgan soha benchmarklarini beradi (Burn Multiple uchun David Sacks, Quick Ratio uchun Mamoon Hamid, SaaS metrikalari uchun OpenView va Bessemer)."
+ },
+ "Open-source MIT-лицензия. Разработан и поддерживается Родионом Латыповым (LinkedIn) — CEO Boxette Uzbekistan, ведущим подкаста «PRO Финансы».": {
+  "en": "Open source under the MIT license. Built and maintained by Rodion Latipov (LinkedIn), CEO of Boxette Uzbekistan and host of the PRO Finansy podcast.",
+  "uz": "Ochiq kodli, MIT litsenziyasi. Rodion Latipov (LinkedIn) — Boxette Uzbekistan CEO’si va «PRO Finansy» podkasti boshlovchisi tomonidan ishlab chiqilgan va yuritiladi."
+ },
+ "Ключевые факты": {
+  "en": "Key facts",
+  "uz": "Asosiy faktlar"
+ },
+ "Метрик": {
+  "en": "Metrics",
+  "uz": "Metrikalar"
+ },
+ "Языков": {
+  "en": "Languages",
+  "uz": "Tillar"
+ },
+ "Валют": {
+  "en": "Currencies",
+  "uz": "Valyutalar"
+ },
+ "Цена": {
+  "en": "Price",
+  "uz": "Narxi"
+ },
+ "Размер": {
+  "en": "Size",
+  "uz": "Hajmi"
+ },
+ "Имя": {
+  "en": "Name",
+  "uz": "Ismi"
+ },
+ "Родион Латыпов": {
+  "en": "Rodion Latipov",
+  "uz": "Rodion Latipov"
+ },
+ "Роль": {
+  "en": "Role",
+  "uz": "Roli"
+ },
+ "Boxette Cargo Tracker, подкаст «PRO Финансы»": {
+  "en": "Boxette Cargo Tracker, the PRO Finansy podcast",
+  "uz": "Boxette Cargo Tracker, «PRO Finansy» podkasti"
+ },
+ "Локация": {
+  "en": "Location",
+  "uz": "Joylashuvi"
+ },
+ "Ташкент, Узбекистан": {
+  "en": "Tashkent, Uzbekistan",
+  "uz": "Toshkent, Oʻzbekiston"
+ },
+ "Цитаты для статей": {
+  "en": "Quotes for articles",
+  "uz": "Maqolalar uchun iqtiboslar"
+ },
+ "Каждую неделю я гуглил одно и то же: какой Burn Multiple норма, какое LTV:CAC threshold для seed-стадии SaaS. Десятки калькуляторов в Google — каждый знает 5 формул, и никто не знает всё. Поэтому я собрал 69 метрик в одном месте, бесплатно, без регистрации.": {
+  "en": "Every week I googled the same things: what Burn Multiple is normal, what LTV:CAC threshold fits a seed-stage SaaS. There are dozens of calculators on Google; each knows 5 formulas and none knows them all. So I put 69 metrics in one place, free, with no signup.",
+  "uz": "Har hafta bir xil narsani qidirardim: Burn Multiple meʼyori qancha, seed bosqichidagi SaaS uchun LTV:CAC chegarasi qanday. Google’da oʻnlab kalkulyatorlar bor — har biri 5 ta formulani biladi, hech biri hammasini bilmaydi. Shuning uchun 69 ta metrikani bir joyga, bepul va roʻyxatdan oʻtmasdan yigʻdim."
+ },
+ "— Родион Латыпов, creator of MetricsTree": {
+  "en": "— Rodion Latipov, creator of MetricsTree",
+  "uz": "— Rodion Latipov, MetricsTree muallifi"
+ },
+ "Goal mode появился потому, что инвесторы в pitch-meeting спрашивают не «какой у тебя LTV», а «при текущем CAC, какой LTV тебе нужен чтобы LTV:CAC = 3 — это реалистично?». Обратный расчёт меняет диалог.": {
+  "en": "Goal mode exists because investors in a pitch meeting do not ask “what is your LTV”; they ask “at your current CAC, what LTV do you need for LTV:CAC of 3, and is that realistic?”. Reverse calculation changes the conversation.",
+  "uz": "Goal mode shuning uchun paydo boʻldiki, investorlar pitch-uchrashuvda «LTV’ing qancha» deb emas, «joriy CAC bilan LTV:CAC = 3 boʻlishi uchun qanday LTV kerak va bu realmi?» deb soʻraydi. Teskari hisob suhbatni oʻzgartiradi."
+ },
+ "— Родион Латыпов": {
+  "en": "— Rodion Latipov",
+  "uz": "— Rodion Latipov"
+ },
+ "3 языка появились случайно. Я работаю в Узбекистане, у нас команда говорит на русском и узбекском. Локализация заняла 2 вечера — but the CIS-сегмент таких инструментов вообще не имел. Это конкурентное преимущество мирового калькулятора, который понимает локальный рынок.": {
+  "en": "The 3 languages happened by accident. I work in Uzbekistan and our team speaks Russian and Uzbek. Localisation took 2 evenings, yet the CIS segment had no such tools at all. That is the competitive edge of a global calculator that understands the local market.",
+  "uz": "3 ta til tasodifan paydo boʻldi. Men Oʻzbekistonda ishlayman, jamoamiz rus va oʻzbek tillarida gaplashadi. Lokalizatsiya 2 oqshom vaqt oldi, biroq MDH segmentida bunday vositalar umuman yoʻq edi. Bu mahalliy bozorni tushunadigan jahon darajasidagi kalkulyatorning raqobat ustunligi."
+ },
+ "Скриншоты + assets": {
+  "en": "Screenshots and assets",
+  "uz": "Skrinshotlar va materiallar"
+ },
+ "Все ниже — free to use в статьях, презентациях, видео. Атрибуция «metrics.rodion.uz» желательна, но не требуется.": {
+  "en": "Everything below is free to use in articles, presentations and videos. Attribution to metrics.rodion.uz is appreciated but not required.",
+  "uz": "Quyidagilarning barchasidan maqola, taqdimot va videolarda bepul foydalanish mumkin. «metrics.rodion.uz» manbasini koʻrsatish maʼqul, lekin majburiy emas."
+ },
+ "Главная (для скриншотов)": {
+  "en": "Home page (for screenshots)",
+  "uz": "Bosh sahifa (skrinshotlar uchun)"
+ },
+ "Нужен hi-res screenshot или GIF конкретной фичи? Напиши на email — пришлю в течение 24 часов.": {
+  "en": "Need a hi-res screenshot or a GIF of a specific feature? Send an email and you will get it within 24 hours.",
+  "uz": "Muayyan funksiyaning yuqori sifatli skrinshoti yoki GIF’i kerakmi? Email yozing — 24 soat ichida yuboraman."
+ },
+ "Технические детали (для технических журналистов)": {
+  "en": "Technical details (for tech journalists)",
+  "uz": "Texnik tafsilotlar (texnik jurnalistlar uchun)"
+ },
+ "Статические страницы с одним app.js + генератор на Node.js (build.mjs) для SEO-страниц по каждой метрике": {
+  "en": "Static pages with a single app.js + a Node.js generator (build.mjs) for per-metric SEO pages",
+  "uz": "Yagona app.js bilan statik sahifalar + har bir metrika SEO-sahifalari uchun Node.js generatori (build.mjs)"
+ },
+ "Хостинг": {
+  "en": "Hosting",
+  "uz": "Xosting"
+ },
+ "Vercel (auto-deploy на push в main)": {
+  "en": "Vercel (auto-deploy on push to main)",
+  "uz": "Vercel (main’ga push qilinganda avtomatik joylash)"
+ },
+ "69 страниц метрик × 3 языка = 207 URL, FAQ JSON-LD, hreflang, Schema.org WebApp+Organization+WebSite": {
+  "en": "69 per-metric pages × 3 languages = 207 URLs, FAQ JSON-LD, hreflang, Schema.org WebApp+Organization+WebSite",
+  "uz": "69 ta metrika sahifasi × 3 til = 207 URL, FAQ JSON-LD, hreflang, Schema.org WebApp+Organization+WebSite"
+ },
+ "Без регистрации. Vercel Analytics и Яндекс.Метрика для общих счётчиков": {
+  "en": "No signup. Vercel Analytics and Yandex Metrica for aggregate counts",
+  "uz": "Roʻyxatdan oʻtish yoʻq. Umumiy hisoblar uchun Vercel Analytics va Yandex Metrika"
+ },
+ "Готовые блоки для статей": {
+  "en": "Ready-made blocks for articles",
+  "uz": "Maqolalar uchun tayyor bloklar"
+ },
+ "MetricsTree — open-source калькулятор 69 продуктовых метрик: LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40.": {
+  "en": "MetricsTree is an open-source calculator of 69 product metrics: LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40.",
+  "uz": "MetricsTree — 69 ta mahsulot metrikasining ochiq kodli kalkulyatori: LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40."
+ },
+ "🎯 Goal mode (обратный расчёт)": {
+  "en": "🎯 Goal mode (reverse calculation)",
+  "uz": "🎯 Goal mode (teskari hisob)"
+ },
+ "📊 Forecast 6–24 мес": {
+  "en": "📊 Forecast for 6–24 months",
+  "uz": "📊 6–24 oylik prognoz"
+ },
+ "🔗 Embed для блогов": {
+  "en": "🔗 Embed for blogs",
+  "uz": "🔗 Bloglar uchun embed"
+ },
+ "Каждую неделю я гуглил одни и те же формулы: какой Burn Multiple норма? Какой LTV:CAC threshold для seed-стадии? Десятки калькуляторов знают по 5 формул, никто не знает всё.": {
+  "en": "Every week I googled the same formulas: what Burn Multiple is normal? What LTV:CAC threshold fits the seed stage? Dozens of calculators know 5 formulas each, and none knows them all.",
+  "uz": "Har hafta bir xil formulalarni qidirardim: Burn Multiple meʼyori qancha? Seed bosqichi uchun LTV:CAC chegarasi qanday? Oʻnlab kalkulyatorlar 5 tadan formula biladi, hech biri hammasini bilmaydi."
+ },
+ "Поэтому собрал 69 метрик в одном open-source калькуляторе: LTV, CAC, MRR, NRR, NPS, Burn Multiple (David Sacks), Rule of 40, Sales Velocity, Quick Ratio (Mamoon Hamid), и далее.": {
+  "en": "So I put 69 metrics into one open-source calculator: LTV, CAC, MRR, NRR, NPS, Burn Multiple (David Sacks), Rule of 40, Sales Velocity, Quick Ratio (Mamoon Hamid) and more.",
+  "uz": "Shuning uchun 69 ta metrikani bitta ochiq kodli kalkulyatorga yigʻdim: LTV, CAC, MRR, NRR, NPS, Burn Multiple (David Sacks), Rule of 40, Sales Velocity, Quick Ratio (Mamoon Hamid) va boshqalar."
+ },
+ "🎯 Goal mode — реверсный расчёт": {
+  "en": "🎯 Goal mode: reverse calculation",
+  "uz": "🎯 Goal mode — teskari hisob"
+ },
+ "💡 What-If слайдеры": {
+  "en": "💡 What-If sliders",
+  "uz": "💡 What-If slayderlari"
+ },
+ "📈 Forecast charts (6–24 мес)": {
+  "en": "📈 Forecast charts (6–24 months)",
+  "uz": "📈 Prognoz grafiklari (6–24 oy)"
+ },
+ "🌐 3 языка (RU/EN/UZ), 4 валюты": {
+  "en": "🌐 3 languages (RU/EN/UZ), 4 currencies",
+  "uz": "🌐 3 ta til (RU/EN/UZ), 4 ta valyuta"
+ },
+ "🔗 Embed iframe для блогов и Notion": {
+  "en": "🔗 Embed iframe for blogs and Notion",
+  "uz": "🔗 Bloglar va Notion uchun embed iframe"
+ },
+ "🔒 Без signup, бесплатно навсегда, MIT-лицензия": {
+  "en": "🔒 No signup, free forever, MIT license",
+  "uz": "🔒 Roʻyxatdan oʻtmasdan, doimo bepul, MIT litsenziyasi"
+ },
+ "Embed для статьи": {
+  "en": "Embed for an article",
+  "uz": "Maqola uchun embed"
+ },
+ "Скопируйте этот iframe чтобы встроить рабочий калькулятор в статью / блог / Notion:": {
+  "en": "Copy this iframe to embed a working calculator into an article, blog or Notion:",
+  "uz": "Ishlaydigan kalkulyatorni maqola, blog yoki Notion’ga joylash uchun ushbu iframe’dan nusxa oling:"
+ },
+ "Поменяй": {
+  "en": "Replace",
+  "uz": "Almashtiring:"
+ },
+ "на любую метрику (": {
+  "en": "with any metric (",
+  "uz": "— istalgan metrikaga ("
+ },
+ "и т.д.).": {
+  "en": "and so on).",
+  "uz": "va hokazo)."
+ },
+ "Контакт для журналистов": {
+  "en": "Press contact",
+  "uz": "Jurnalistlar uchun aloqa"
+ },
+ "24 часа": {
+  "en": "24 hours",
+  "uz": "24 soat"
+ },
+ "🎙 Доступен для подкаст-интервью на тему продуктовых метрик, unit-экономики SaaS, B2B-сейлз": {
+  "en": "🎙 Available for podcast interviews on product metrics, SaaS unit economics and B2B sales",
+  "uz": "🎙 Mahsulot metrikalari, SaaS yunit-iqtisodiyoti va B2B sotuv mavzusida podkast-intervyularga tayyor"
+ },
+ "© 2026 Родион Латыпов ·": {
+  "en": "© 2026 Rodion Latipov ·",
+  "uz": "© 2026 Rodion Latipov ·"
+ },
+ "Главная": {
+  "en": "Home",
+  "uz": "Bosh sahifa"
+ },
+ "Русский": {
+  "en": "Russian",
+  "uz": "Ruscha"
+ }
+}

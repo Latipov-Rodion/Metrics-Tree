@@ -1,0 +1,186 @@
+{
+ "Changelog — MetricsTree | Что нового": {
+  "en": "Changelog — MetricsTree | What is new",
+  "uz": "Changelog — MetricsTree | Yangiliklar"
+ },
+ "История релизов MetricsTree: новые метрики, фичи, улучшения. Build-in-public changelog.": {
+  "en": "MetricsTree release history: new metrics, features and improvements. A build-in-public changelog.",
+  "uz": "MetricsTree relizlari tarixi: yangi metrikalar, funksiyalar, yaxshilanishlar. Build-in-public changelog."
+ },
+ "MetricsTree Changelog — что нового": {
+  "en": "MetricsTree Changelog: what is new",
+  "uz": "MetricsTree Changelog — yangiliklar"
+ },
+ "История релизов и улучшений MetricsTree — open-source калькулятора 69 продуктовых метрик.": {
+  "en": "Release and improvement history of MetricsTree, an open-source calculator of 69 product metrics.",
+  "uz": "69 ta mahsulot metrikasining ochiq kodli kalkulyatori MetricsTree relizlari va yaxshilanishlari tarixi."
+ },
+ "Калькулятор →": {
+  "en": "Calculator →",
+  "uz": "Kalkulyator →"
+ },
+ "История релизов MetricsTree. Открытый build-in-public процесс — все коммиты на": {
+  "en": "MetricsTree release history. An open build-in-public process: all commits are on",
+  "uz": "MetricsTree relizlari tarixi. Ochiq build-in-public jarayoni — barcha kommitlar bu yerda:"
+ },
+ "с secret-URL auth, фильтрами, CSV-export": {
+  "en": "with secret-URL auth, filters and CSV export",
+  "uz": "secret-URL auth, filtrlar va CSV eksport bilan"
+ },
+ "Поддержка legacy KV_REST_API_* и new UPSTASH_REDIS_REST_* env names": {
+  "en": "Support for legacy KV_REST_API_* and new UPSTASH_REDIS_REST_* env names",
+  "uz": "Eski KV_REST_API_* va yangi UPSTASH_REDIS_REST_* env nomlarini qoʻllab-quvvatlash"
+ },
+ "4 уровня lead-защиты: Telegram + Email + KV + mailto fallback": {
+  "en": "4 levels of lead protection: Telegram + Email + KV + mailto fallback",
+  "uz": "Lidlarni himoyalashning 4 darajasi: Telegram + Email + KV + mailto fallback"
+ },
+ "Toast z-index fix (был под модалкой)": {
+  "en": "Toast z-index fix (it was under the modal)",
+  "uz": "Toast z-index tuzatildi (modal ostida qolardi)"
+ },
+ "14 блог-постов": {
+  "en": "14 blog posts",
+  "uz": "14 ta blog-post"
+ },
+ "по top SaaS-метрикам (Burn Multiple, Rule of 40, LTV:CAC, Quick Ratio, Magic Number, NRR, Sales Velocity, Runway, MRR Growth, CAC Payback, ARPDAU, AOV, Pipeline Coverage, 10 PM metrics)": {
+  "en": "on top SaaS metrics (Burn Multiple, Rule of 40, LTV:CAC, Quick Ratio, Magic Number, NRR, Sales Velocity, Runway, MRR Growth, CAC Payback, ARPDAU, AOV, Pipeline Coverage, 10 PM metrics)",
+  "uz": "eng muhim SaaS metrikalari boʻyicha (Burn Multiple, Rule of 40, LTV:CAC, Quick Ratio, Magic Number, NRR, Sales Velocity, Runway, MRR Growth, CAC Payback, ARPDAU, AOV, Pipeline Coverage, 10 PM metrics)"
+ },
+ "3 vs-comparison landing-страницы (vs-profitwell, vs-baremetrics, vs-causal)": {
+  "en": "3 vs-comparison landing pages (vs-profitwell, vs-baremetrics, vs-causal)",
+  "uz": "3 ta taqqoslash sahifasi (vs-profitwell, vs-baremetrics, vs-causal)"
+ },
+ "/press kit для журналистов": {
+  "en": "/press kit for journalists",
+  "uz": "jurnalistlar uchun /press kit"
+ },
+ "iOS safe-area-inset для notch + dynamic island": {
+  "en": "iOS safe-area-inset for the notch and dynamic island",
+  "uz": "notch va dynamic island uchun iOS safe-area-inset"
+ },
+ "Touch targets ≥ 36px для всех action buttons": {
+  "en": "Touch targets ≥ 36px for all action buttons",
+  "uz": "Barcha amal tugmalari uchun touch target ≥ 36px"
+ },
+ "Result-right flex-wrap для 9 action buttons": {
+  "en": "Result-right flex-wrap for 9 action buttons",
+  "uz": "9 ta amal tugmasi uchun result-right flex-wrap"
+ },
+ "См. также": {
+  "en": "See also",
+  "uz": "Shuningdek qarang"
+ },
+ "с pre-filled tweet (metric name + result + insight + URL)": {
+  "en": "with a pre-filled tweet (metric name + result + insight + URL)",
+  "uz": "oldindan toʻldirilgan tvit bilan (metrika nomi + natija + insayt + URL)"
+ },
+ "FAQ JSON-LD schema расширена до 4 Q&A на top-12 метрик": {
+  "en": "FAQ JSON-LD schema extended to 4 Q&A for the top 12 metrics",
+  "uz": "FAQ JSON-LD sxemasi eng muhim 12 ta metrika uchun 4 ta savol-javobgacha kengaytirildi"
+ },
+ "Auto-prefill example values на первой загрузке (instant aha &lt;1с)": {
+  "en": "Auto-prefill of example values on first load (instant aha in under 1s)",
+  "uz": "Birinchi yuklanishda namuna qiymatlarini avtomatik toʻldirish (1 soniyadan tez aha)"
+ },
+ "Organization + WebSite + SearchAction Schema.org на homepage": {
+  "en": "Organization + WebSite + SearchAction Schema.org on the homepage",
+  "uz": "Bosh sahifada Organization + WebSite + SearchAction Schema.org"
+ },
+ "og:locale:alternate для en_US, uz_UZ": {
+  "en": "og:locale:alternate for en_US, uz_UZ",
+  "uz": "en_US, uz_UZ uchun og:locale:alternate"
+ },
+ "robots.txt: opt-in для GPTBot, ClaudeBot, PerplexityBot (LLM citations = new SEO)": {
+  "en": "robots.txt: opt-in for GPTBot, ClaudeBot, PerplexityBot (LLM citations = new SEO)",
+  "uz": "robots.txt: GPTBot, ClaudeBot, PerplexityBot uchun opt-in (LLM iqtiboslari = yangi SEO)"
+ },
+ "IndexNow integration для мгновенной индексации Bing/Yandex": {
+  "en": "IndexNow integration for instant Bing and Yandex indexing",
+  "uz": "Bing va Yandex’da tezkor indekslash uchun IndexNow integratsiyasi"
+ },
+ ": /en/ltv, /uz/ltv с hreflang tags": {
+  "en": ": /en/ltv, /uz/ltv with hreflang tags",
+  "uz": ": /en/ltv, /uz/ltv hreflang teglari bilan"
+ },
+ "Telegram bot (bot.py) — 9 команд (/ltv, /cac, /mrr, /nrr, /nps, /burn, /runway, /ltvcac, /rule40)": {
+  "en": "Telegram bot (bot.py): 9 commands (/ltv, /cac, /mrr, /nrr, /nps, /burn, /runway, /ltvcac, /rule40)",
+  "uz": "Telegram bot (bot.py) — 9 ta buyruq (/ltv, /cac, /mrr, /nrr, /nps, /burn, /runway, /ltvcac, /rule40)"
+ },
+ "Deep content для top-10 метрик с цитированием источников": {
+  "en": "Deep content for the top 10 metrics with cited sources",
+  "uz": "Eng muhim 10 ta metrika uchun manbalari koʻrsatilgan chuqur kontent"
+ },
+ "CSV import — paste numbers, autofill 50+ полей": {
+  "en": "CSV import: paste numbers, autofill 50+ fields",
+  "uz": "CSV import — raqamlarni qoʻying, 50+ maydon avtomatik toʻladi"
+ },
+ "Forecast SVG графики на 6/12/18/24 мес": {
+  "en": "Forecast SVG charts for 6/12/18/24 months",
+  "uz": "6/12/18/24 oylik prognoz SVG grafiklari"
+ },
+ "+5 метрик: AOV, Repeat Purchase Rate, MRR Growth Rate, Sales Cycle Length, Engagement Rate (48 всего)": {
+  "en": "+5 metrics: AOV, Repeat Purchase Rate, MRR Growth Rate, Sales Cycle Length, Engagement Rate (48 in total)",
+  "uz": "+5 ta metrika: AOV, Repeat Purchase Rate, MRR Growth Rate, Sales Cycle Length, Engagement Rate (jami 48 ta)"
+ },
+ "Newsletter signup в About modal + footer": {
+  "en": "Newsletter signup in the About modal and footer",
+  "uz": "About modal va futerda yangiliklarga obuna"
+ },
+ "3 языка": {
+  "en": "3 languages",
+  "uz": "3 ta til"
+ },
+ ": RU / EN / UZ — UI, метрики, инсайты, бенчмарки полностью локализованы": {
+  "en": ": RU / EN / UZ — UI, metrics, insights and benchmarks are fully localised",
+  "uz": ": RU / EN / UZ — UI, metrikalar, insaytlar va benchmarklar toʻliq lokalizatsiya qilingan"
+ },
+ ": обратный расчёт для 14 метрик × 21 сценарий": {
+  "en": ": reverse calculation for 14 metrics × 21 scenarios",
+  "uz": ": 14 ta metrika × 21 ssenariy uchun teskari hisob"
+ },
+ "What-If слайдеры для live-моделирования": {
+  "en": "What-If sliders for live modelling",
+  "uz": "Jonli modellashtirish uchun What-If slayderlari"
+ },
+ "Embed mode (?embed=1) для встраивания в блоги": {
+  "en": "Embed mode (?embed=1) for embedding into blogs",
+  "uz": "Bloglarga joylash uchun embed rejimi (?embed=1)"
+ },
+ "+8 B2B SaaS метрик: Burn Multiple (David Sacks), Magic Number, Rule of 40, Quick Ratio (Mamoon Hamid), Sales Velocity, Win Rate, Pipeline Coverage, Time to Value": {
+  "en": "+8 B2B SaaS metrics: Burn Multiple (David Sacks), Magic Number, Rule of 40, Quick Ratio (Mamoon Hamid), Sales Velocity, Win Rate, Pipeline Coverage, Time to Value",
+  "uz": "+8 ta B2B SaaS metrikasi: Burn Multiple (David Sacks), Magic Number, Rule of 40, Quick Ratio (Mamoon Hamid), Sales Velocity, Win Rate, Pipeline Coverage, Time to Value"
+ },
+ "Industry бенчмарки с источниками: OpenView, Bessemer, Sacks, Hamid, Bain": {
+  "en": "Industry benchmarks with sources: OpenView, Bessemer, Sacks, Hamid, Bain",
+  "uz": "Manbalari koʻrsatilgan soha benchmarklari: OpenView, Bessemer, Sacks, Hamid, Bain"
+ },
+ "Финансовая секция: Gross Margin, Runway, Burn Rate": {
+  "en": "Finance section: Gross Margin, Runway, Burn Rate",
+  "uz": "Moliya boʻlimi: Gross Margin, Runway, Burn Rate"
+ },
+ "30 продуктовых метрик в 7 разделах: B2C, B2B SaaS, AARRR, Growth, QA, Support": {
+  "en": "30 product metrics in 7 sections: B2C, B2B SaaS, AARRR, Growth, QA, Support",
+  "uz": "7 boʻlimda 30 ta mahsulot metrikasi: B2C, B2B SaaS, AARRR, Growth, QA, Support"
+ },
+ "Формулы + отраслевые пороги + плейн-language интерпретация": {
+  "en": "Formulas + industry thresholds + plain-language interpretation",
+  "uz": "Formulalar + soha chegaralari + sodda tildagi talqin"
+ },
+ "4 валюты ($/€/₽/£)": {
+  "en": "4 currencies ($/€/₽/£)",
+  "uz": "4 ta valyuta ($/€/₽/£)"
+ },
+ "Открытый source MIT": {
+  "en": "Open source, MIT",
+  "uz": "Ochiq kod, MIT"
+ },
+ "Главная": {
+  "en": "Home",
+  "uz": "Bosh sahifa"
+ },
+ "Русский": {
+  "en": "Russian",
+  "uz": "Ruscha"
+ }
+}

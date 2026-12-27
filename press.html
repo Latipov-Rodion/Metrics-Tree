@@ -6,6 +6,10 @@
 <title>Press Kit — MetricsTree | Free 69-metric calculator</title>
 <meta name="description" content="Press kit для MetricsTree: founder bio, скриншоты, logos, цитаты, технические факты. Для журналистов, блогеров, ProductHunt hunters, инвесторов.">
 <link rel="canonical" href="https://metrics.rodion.uz/press">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/press">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/press">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/press">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/press">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <meta property="og:title" content="MetricsTree — Press Kit">
 <meta property="og:description" content="Everything journalists, bloggers and hunters need to write about MetricsTree.">
@@ -52,7 +56,7 @@ table td:first-child { color: var(--text-3); width: 30%; }
 <body>
 <nav class="nav">
   <a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a>
-  <div><a href="/">Калькулятор →</a></div>
+  <div><span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn active" data-lang="ru" href="/press" hreflang="ru" title="Русский" aria-label="Русский"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn" data-lang="uz" href="/uz/press" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn" data-lang="en" href="/en/press" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span> <a href="/">Калькулятор →</a></div>
 </nav>
 
 <main class="wrap">
@@ -125,12 +129,12 @@ table td:first-child { color: var(--text-3); width: 30%; }
 <div class="card">
   <table>
     <tr><td>Stack</td><td>Vanilla JavaScript (no framework), Vercel Edge Functions</td></tr>
-    <tr><td>Build</td><td>Single index.html (~580 KB) + Node.js generator (build.mjs) для per-metric SEO pages</td></tr>
+    <tr><td>Build</td><td>Статические страницы с одним app.js + генератор на Node.js (build.mjs) для SEO-страниц по каждой метрике</td></tr>
     <tr><td>Хостинг</td><td>Vercel (auto-deploy на push в main)</td></tr>
-    <tr><td>SEO</td><td>49 per-metric pages × 3 langs = 147 URL, FAQ JSON-LD на top-12 (4 Q&A каждая), hreflang, Schema.org WebApp+Organization+WebSite</td></tr>
+    <tr><td>SEO</td><td>69 страниц метрик × 3 языка = 207 URL, FAQ JSON-LD, hreflang, Schema.org WebApp+Organization+WebSite</td></tr>
     <tr><td>Repo</td><td><a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">github.com/Latipov-Rodion/Metrics-Tree</a></td></tr>
     <tr><td>License</td><td>MIT — free for commercial use, modification, distribution</td></tr>
-    <tr><td>Privacy</td><td>No signup, no tracking cookies. Vercel Analytics для aggregate counts (no PII)</td></tr>
+    <tr><td>Privacy</td><td>Без регистрации. Vercel Analytics и Яндекс.Метрика для общих счётчиков</td></tr>
   </table>
 </div>
 

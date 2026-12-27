@@ -1,0 +1,515 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Find your weakest metric in 90 seconds — Quiz | MetricsTree</title>
+<meta name="description" content="7 questions to find which metric of your startup is critically below the benchmark. Personal recommendations plus a free PDF report by email.">
+<link rel="canonical" href="https://metrics.rodion.uz/en/quiz">
+<link rel="alternate" hreflang="ru" href="https://metrics.rodion.uz/quiz">
+<link rel="alternate" hreflang="en" href="https://metrics.rodion.uz/en/quiz">
+<link rel="alternate" hreflang="uz" href="https://metrics.rodion.uz/uz/quiz">
+<link rel="alternate" hreflang="x-default" href="https://metrics.rodion.uz/quiz">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:title" content="Find your weakest metric in 90 seconds">
+<meta property="og:description" content="7 questions: we find your startup’s weakest metric and give personal recommendations. Free, no signup.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://metrics.rodion.uz/en/quiz">
+<meta property="og:image" content="https://metrics.rodion.uz/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "name": "Find your weakest metric",
+  "description": "7-question diagnostic that identifies your startup's weakest metric category and provides personalized recommendations",
+  "url": "https://metrics.rodion.uz/en/quiz"
+}
+</script>
+<style>
+:root{color-scheme:light dark;--bg:#0A0C0E;--bg-card:#1A1C1F;--border:#2C2F33;--text-1:#E8EAED;--text-2:#B0B3B8;--text-3:#85898f;--accent:#2A6DF4;--green:#4CAF50;--red:#F44336;--yellow:#FFC107}
+html[data-theme="light"]{--bg:#F0F2F5;--bg-card:#fff;--border:#E1E4E8;--text-1:#1A1C1F;--text-2:#4A4E55;--text-3:#6e6e6e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text-1);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;line-height:1.6;min-height:100vh}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:1rem 1.25rem;max-width:780px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:.5rem;font-weight:700;font-size:1.05rem;text-decoration:none;color:var(--text-1)}
+.brand-mark{width:24px;height:24px;background:var(--accent);border-radius:6px}
+.nav a{color:var(--text-2);text-decoration:none}
+.wrap{max-width:780px;margin:0 auto;padding:1.5rem 1.25rem 4rem;min-height:calc(100vh - 120px)}
+
+/* Intro screen */
+.intro{text-align:center;padding:2.5rem 1rem 1rem}
+.intro h1{font-size:2.4rem;line-height:1.15;letter-spacing:-.02em;margin:.4rem 0 .8rem}
+.intro .lede{font-size:1.1rem;color:var(--text-2);margin:0 auto 1.5rem;max-width:560px}
+.intro .start-btn{display:inline-block;background:var(--accent);color:#fff;padding:.85rem 2rem;border-radius:.6rem;font-weight:700;font-size:1rem;text-decoration:none;border:0;cursor:pointer;transition:transform .15s}
+.intro .start-btn:hover{transform:translateY(-1px)}
+.intro .meta{margin-top:1.2rem;color:var(--text-3);font-size:.85rem}
+
+/* Progress bar */
+.progress-wrap{margin:1.5rem 0 2rem}
+.progress-bar{height:6px;background:var(--bg-card);border-radius:999px;overflow:hidden;border:1px solid var(--border)}
+.progress-fill{height:100%;background:var(--accent);transition:width .4s ease-out;border-radius:999px}
+.progress-text{text-align:center;font-size:.78rem;color:var(--text-3);margin-top:.5rem;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+
+/* Question */
+.q-block{background:var(--bg-card);border:1px solid var(--border);border-radius:1rem;padding:1.8rem 1.8rem 1.5rem;animation:slideIn .35s ease-out}
+@keyframes slideIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.q-block h2{font-size:1.35rem;margin:0 0 .35rem;line-height:1.3}
+.q-block .subtitle{color:var(--text-3);font-size:.88rem;margin:0 0 1.5rem}
+.options{display:flex;flex-direction:column;gap:.55rem}
+.opt{background:var(--bg);border:1px solid var(--border);border-radius:.6rem;padding:.9rem 1rem;cursor:pointer;text-align:left;color:var(--text-1);font-size:.95rem;font-family:inherit;transition:all .15s;display:flex;align-items:center;gap:.7rem}
+.opt:hover{border-color:var(--accent);background:rgba(42,109,244,.06)}
+.opt .opt-letter{display:inline-flex;width:24px;height:24px;background:var(--border);color:var(--text-2);border-radius:50%;align-items:center;justify-content:center;font-weight:700;font-size:.78rem;flex-shrink:0}
+.opt:hover .opt-letter{background:var(--accent);color:#fff}
+
+.back-btn{background:transparent;border:0;color:var(--text-3);font-size:.85rem;cursor:pointer;margin-top:1rem;padding:.4rem .8rem;font-family:inherit}
+.back-btn:hover{color:var(--text-1)}
+
+/* Result screen */
+.result{padding:1rem 0}
+.result h1{font-size:1.6rem;margin:.3rem 0 .3rem;line-height:1.25}
+.result .verdict{background:var(--bg-card);border:1px solid var(--border);border-radius:.85rem;padding:1.2rem 1.4rem;margin:1.2rem 0;border-left:4px solid var(--red)}
+.result .verdict h2{margin:0 0 .3rem;font-size:1.05rem;text-transform:uppercase;letter-spacing:.05em;color:var(--red);font-weight:700}
+.result .verdict h2.warning{color:var(--yellow)}
+.result .verdict h2.healthy{color:var(--green)}
+.result .verdict.healthy{border-left-color:var(--green)}
+.result .verdict.warning{border-left-color:var(--yellow)}
+.result .verdict .metric-name{font-size:1.5rem;font-weight:700;color:var(--text-1);margin:.3rem 0}
+.result .verdict p{margin:.5rem 0;font-size:.94rem;color:var(--text-2)}
+
+.recommendations{background:var(--bg-card);border:1px solid var(--border);border-radius:.85rem;padding:1.2rem 1.4rem;margin:1.2rem 0}
+.recommendations h2{margin:0 0 .8rem;font-size:1rem;text-transform:uppercase;letter-spacing:.05em;color:var(--text-3);font-weight:700}
+.recommendations ol{margin:0;padding-left:1.4rem;line-height:1.65}
+.recommendations li{margin-bottom:.6rem}
+.recommendations a{color:var(--accent-text,var(--accent));font-weight:600;text-decoration:none}
+.recommendations a:hover{text-decoration:underline}
+
+/* Email capture */
+.email-capture{background:linear-gradient(135deg, rgba(42,109,244,.12), rgba(76,175,80,.08));border:1px solid var(--border);border-radius:.85rem;padding:1.4rem 1.5rem;margin:1.5rem 0}
+.email-capture h2{margin:0 0 .5rem;font-size:1.15rem}
+.email-capture p{margin:0 0 .9rem;color:var(--text-2);font-size:.9rem}
+.email-capture form{display:flex;gap:.55rem;flex-wrap:wrap}
+.email-capture input{flex:1;min-width:220px;padding:.65rem .85rem;background:var(--bg);border:1px solid var(--border);border-radius:.5rem;color:var(--text-1);font-size:.95rem;font-family:inherit}
+.email-capture input:focus{outline:none;border-color:var(--accent)}
+.email-capture button{background:var(--accent);color:#fff;border:0;padding:.65rem 1.4rem;border-radius:.5rem;font-weight:700;cursor:pointer;font-size:.92rem;font-family:inherit}
+.email-capture button:hover{opacity:.92}
+.email-capture .success{display:none;background:rgba(76,175,80,.12);color:var(--green);padding:.7rem 1rem;border-radius:.5rem;font-weight:600;margin-top:.5rem}
+.email-capture .hint{color:var(--text-3);font-size:.78rem;margin-top:.5rem}
+
+.share-result{margin:1.5rem 0;display:flex;gap:.5rem;flex-wrap:wrap}
+.share-result a{padding:.55rem 1rem;border:1px solid var(--border);border-radius:.5rem;color:var(--text-2);text-decoration:none;font-size:.85rem;background:var(--bg-card)}
+.share-result a:hover{border-color:var(--accent);color:var(--accent-text,var(--accent))}
+
+.next-steps{margin-top:1.5rem}
+.next-steps h2{font-size:1.05rem;margin:0 0 .8rem;text-transform:uppercase;letter-spacing:.05em;color:var(--text-3);font-weight:700}
+.next-steps .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:.7rem}
+.next-steps a.card{background:var(--bg-card);border:1px solid var(--border);border-radius:.6rem;padding:.85rem 1rem;text-decoration:none;color:var(--text-1);font-size:.88rem;transition:border-color .15s}
+.next-steps a.card:hover{border-color:var(--accent)}
+.next-steps a.card strong{display:block;color:var(--accent-text,var(--accent));font-size:.95rem;margin-bottom:.2rem}
+
+.footer{text-align:center;color:var(--text-3);margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--border);font-size:.82rem}
+.footer a{color:var(--accent-text,var(--accent));text-decoration:none}
+
+.retake-btn{background:transparent;border:1px solid var(--border);color:var(--text-2);padding:.5rem 1rem;border-radius:.4rem;cursor:pointer;font-size:.85rem;font-family:inherit;margin-top:1rem}
+.retake-btn:hover{border-color:var(--accent);color:var(--accent-text,var(--accent))}
+</style>
+
+<script src="/theme-sync.js?v=3e31c542" defer></script>
+<script src="/ab-test.js?v=f286f6bf" defer></script>
+<script src="/metrika.js?v=255a0070" defer></script>
+<link rel="stylesheet" href="/brand.css?v=a0b14769">
+</head>
+<body>
+<nav class="nav">
+  <a href="/en" class="brand"><span class="brand-mark"></span> MetricsTree</a>
+  <div><span class="lang-toggle" role="group" aria-label="Language"><a class="lang-btn" data-lang="ru" href="/quiz" hreflang="ru" title="Russian" aria-label="Russian"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect y="6.67" width="30" height="6.67" fill="#0039a6"/><rect y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg></a><a class="lang-btn" data-lang="uz" href="/uz/quiz" hreflang="uz" title="Oʻzbekcha" aria-label="Oʻzbekcha"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.4" fill="#0099b5"/><rect y="13.6" width="30" height="6.4" fill="#1eb53a"/><rect y="6.4" width="30" height=".6" fill="#ce1126"/><rect y="13" width="30" height=".6" fill="#ce1126"/><circle cx="4.6" cy="3.2" r="2.3" fill="#fff"/><circle cx="5.5" cy="3.2" r="2.1" fill="#0099b5"/><g fill="#fff"><circle cx="8.6" cy="4.6" r=".42"/><circle cx="10" cy="4.6" r=".42"/><circle cx="11.4" cy="4.6" r=".42"/><circle cx="10" cy="3.2" r=".42"/><circle cx="11.4" cy="3.2" r=".42"/><circle cx="11.4" cy="1.8" r=".42"/></g></svg></a><a class="lang-btn active" data-lang="en" href="/en/quiz" hreflang="en" title="English" aria-label="English"><svg class="lang-flag" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.6"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6.5"/><path d="M15 0v20M0 10h30" stroke="#c8102e" stroke-width="3.8"/></svg></a></span> <a href="/en/blog">Blog</a> · <a href="/en">Calculator →</a></div>
+</nav>
+
+<main class="wrap" id="app">
+  <!-- Dynamic content injected by JS -->
+</main>
+
+<div class="footer" id="page-footer">
+  Made by <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Rodion Latipov</a> · Open source <a href="https://github.com/Latipov-Rodion/Metrics-Tree" target="_blank">MIT</a> · <a href="/en">Calculator</a>
+</div>
+
+<script>
+// 7 questions designed to surface metric category weakness via behavior signals
+// (not direct "what's your X?" — users don't know their numbers off the top).
+const QUESTIONS = [
+  {
+    title: 'What stage is your business at?',
+    subtitle: 'This determines which benchmarks apply.',
+    options: [
+      { label: 'Pre-revenue / pre-PMF', weight: { activation: 2, retention: 1 } },
+      { label: 'Post-PMF, $0-10k MRR', weight: { acquisition: 2, retention: 1 } },
+      { label: '$10k-100k MRR (seed)', weight: { unit: 2, capital: 1 } },
+      { label: '$100k-1M MRR (Series A+)', weight: { capital: 2, sales: 1 } },
+      { label: '$1M+ MRR (growth stage)', weight: { sales: 2, capital: 1 } }
+    ]
+  },
+  {
+    title: 'What is growing fastest for you?',
+    subtitle: 'Compare MoM (month over month).',
+    options: [
+      { label: 'New users / leads', weight: { retention: 2, revenue: 1 } },
+      { label: 'Revenue (MRR / GMV)', weight: { capital: 1, sales: 1 } },
+      { label: 'Existing-customer expansion (NRR)', weight: { acquisition: 2 } },
+      { label: 'Nothing is growing / stagnation', weight: { acquisition: 2, retention: 2 } },
+      { label: 'Burn rate grows faster than revenue 😬', weight: { capital: 3 } }
+    ]
+  },
+  {
+    title: 'What % of new users reach first value?',
+    subtitle: 'Activation rate: do they reach the "aha moment".',
+    options: [
+      { label: '<10% (most leave right away)', weight: { activation: 3 } },
+      { label: '10-30% (room to grow)', weight: { activation: 2 } },
+      { label: '30-50% (normal)', weight: { retention: 1 } },
+      { label: '>50% (excellent)', weight: { acquisition: 1 } },
+      { label: 'We do not track it 😅', weight: { activation: 2 } }
+    ]
+  },
+  {
+    title: 'What does your Churn Rate say?',
+    subtitle: 'Customer churn per month.',
+    options: [
+      { label: '<2%/mo (top decile)', weight: { acquisition: 1 } },
+      { label: '2-5%/mo (normal for SaaS)', weight: { unit: 1 } },
+      { label: '5-10%/mo (high, needs fixing)', weight: { retention: 3 } },
+      { label: '>10%/mo (critical)', weight: { retention: 4 } },
+      { label: 'We do not measure it', weight: { retention: 2, activation: 1 } }
+    ]
+  },
+  {
+    title: 'What is your LTV : CAC?',
+    subtitle: 'The ratio of lifetime value to acquisition cost.',
+    options: [
+      { label: '<1 (we lose money on every customer)', weight: { unit: 4 } },
+      { label: '1-3 (weak unit economics)', weight: { unit: 3 } },
+      { label: '3-5 (healthy SaaS)', weight: { capital: 1 } },
+      { label: '>5 (excellent, or we underinvest in growth)', weight: { acquisition: 2 } },
+      { label: 'I have not calculated it', weight: { unit: 2 } }
+    ]
+  },
+  {
+    title: 'How many months of runway?',
+    subtitle: 'Cash on the balance / monthly burn.',
+    options: [
+      { label: '<6 mo (critical)', weight: { capital: 4 } },
+      { label: '6-12 mo (time to fundraise)', weight: { capital: 2 } },
+      { label: '12-18 mo (healthy)', weight: { sales: 1 } },
+      { label: '>18 mo (strong)', weight: { sales: 2 } },
+      { label: 'Cash positive ✓', weight: { acquisition: 1 } }
+    ]
+  },
+  {
+    title: 'What keeps you up at night the most?',
+    subtitle: 'This is your real pain.',
+    options: [
+      { label: 'Marketing brings no leads', weight: { acquisition: 3 } },
+      { label: 'Users try once and leave', weight: { activation: 3 } },
+      { label: 'Customers leave after a month or two', weight: { retention: 3 } },
+      { label: 'I do not see how to make money', weight: { revenue: 3, unit: 1 } },
+      { label: 'Sales cycle is too long / low close rate', weight: { sales: 3 } },
+      { label: 'Cash is burning, we are running out of time', weight: { capital: 3 } }
+    ]
+  }
+];
+
+// Weakness category → recommended primary metric + actions
+const RESULTS = {
+  acquisition: {
+    title: 'ACQUISITION',
+    metric: 'CAC',
+    metric_url: '/cac',
+    summary: 'Your bottleneck is customer acquisition. Marketing is inefficient (CAC is too high) OR channel-market fit has not been found.',
+    severity_words: ['critical', 'high', 'above the norm'],
+    recommendations: [
+      'Calculate <a href="/en/cac">CAC</a> + <a href="/en/ltv_cac">LTV:CAC</a> ratio. If LTV:CAC is <3, scaling means accelerating losses.',
+      'Audit your channels. Which one gives the lowest <a href="/en/cac">CAC</a>? Double down on it and pause the rest.',
+      'Organic is 3-10× cheaper than paid. Launch SEO, content and referrals before raising paid budgets.',
+      'Conversion rate optimization. Every +10% in funnel CR means -10% CAC.',
+      'See the industry benchmarks: <a href="/industries/saas/">SaaS</a> · <a href="/industries/ecommerce/">E-com</a> · <a href="/industries/mobile/">Mobile</a>'
+    ]
+  },
+  activation: {
+    title: 'ACTIVATION',
+    metric: 'Activation Rate + Time to Value',
+    metric_url: '/activation',
+    summary: 'Users sign up but never reach the aha moment. 80% of future churn is decided in the first week.',
+    severity_words: ['critical', 'low', 'below the norm'],
+    recommendations: [
+      'Shorten <a href="/en/timeToValue">Time to Value</a>. PLG products should deliver value in <1 day, SMB SaaS within a week.',
+      'Audit the onboarding flow. Where do users drop off? Heatmaps and session recordings (FullStory, Hotjar) will give the answer in 1 week.',
+      'Preload sample data: a user should not start from a blank state. Example: <a href="/en">our auto-prefill</a> in the calculator.',
+      'An email cadence for the first 7 days with a single CTA each day (“Try X in 30 seconds”).',
+      'Track <a href="/en/activation">Activation rate</a> + <a href="/en/retention">D1/D7 retention</a> by cohort: is each cohort better than the previous one.'
+    ]
+  },
+  retention: {
+    title: 'RETENTION',
+    metric: 'Churn / NRR',
+    metric_url: '/churn',
+    summary: 'A leaky bucket. Any growth is washed out by high churn. The product is not sticky enough or does not solve a real problem.',
+    severity_words: ['critical', 'above the norm', 'painful'],
+    recommendations: [
+      'Urgent: <a href="/en/churn">Customer Churn</a> and <a href="/en/nrr">NRR</a>. If NRR is <100%, the company loses revenue even with no change in new customers.',
+      'Cohort retention curves. D1, D7 and D30 retention by cohort: does it improve with each one?',
+      'Customer Success function. Hire 1 CSM for every $500k-1M of ARR. Their KPI is the NRR of those accounts.',
+      'Annual prepaid contracts. They mathematically cut monthly churn by 12× and bring cash forward.',
+      'Health scoring and proactive outreach. 5-10 product usage signals, a red zone, and CSM intervention 30 days before churn.',
+      'Read more: <a href="/blog/nrr-vs-grr">NRR vs GRR: what sets a $10B SaaS apart</a>'
+    ]
+  },
+  revenue: {
+    title: 'REVENUE / MONETIZATION',
+    metric: 'ARPU / AOV / MRR',
+    metric_url: '/mrr',
+    summary: 'You have users, but monetisation does not work. Low ARPU/AOV OR the pricing model does not fit the segment.',
+    severity_words: ['weak', 'under-monetisation'],
+    recommendations: [
+      'Pricing review (every 12 months). If you have not raised prices for 18+ months, raise them by 15% tomorrow.',
+      'Bundling and premium tiers. Self-service upgrade paths.',
+      'Track <a href="/en/arpu">ARPU</a> / <a href="/en/aov">AOV</a> + <a href="/en/repeatPurchaseRate">Repeat Purchase Rate</a>.',
+      'Annual prepay with a 15% discount: an instant +5-15% MRR.',
+      'Expansion revenue. NRR >115% gives +10% growth "for free" with no new customers.'
+    ]
+  },
+  unit: {
+    title: 'UNIT ECONOMICS',
+    metric: 'LTV:CAC + CAC Payback',
+    metric_url: '/ltv_cac',
+    summary: 'A bottom-line problem. Growth now means bigger losses because unit economics are negative or weak.',
+    severity_words: ['broken', 'critically weak'],
+    recommendations: [
+      'Stop scaling. Any growth with broken unit economics accelerates bankruptcy.',
+      'Goal: <a href="/en/ltv_cac">LTV:CAC ≥ 3</a> + <a href="/en/cacPayback">CAC Payback <18 mo</a>. If only one of the two is fine, there is a problem.',
+      'A 20% price increase often gives +18-20% Net New ARR with no proportional rise in CAC.',
+      'Gross margin audit. +10pp of gross margin means -12% CAC payback time.',
+      'Read more: <a href="/blog/ltv-cac-unit-economics">LTV vs CAC: a step-by-step calculation</a>'
+    ]
+  },
+  capital: {
+    title: 'CAPITAL EFFICIENCY',
+    metric: 'Burn Multiple + Runway',
+    metric_url: '/burnMultiple',
+    summary: 'You burn capital faster than you generate growth. In 2026 (post-ZIRP) this is the first metric a VC will calculate.',
+    severity_words: ['inefficient', 'critical', 'requires action'],
+    recommendations: [
+      'Track <a href="/en/burnMultiple">Burn Multiple</a> today. <1.5× for Series A/B is healthy. >3× is bad.',
+      'Track <a href="/en/runway">Runway</a>. If it is <9 months, start fundraising immediately (the process takes 3-6 months).',
+      'Annual prepay (-15% discount) gives +20-30% immediate cash and +6-12 months of runway.',
+      'Cost cuts: a hiring freeze and selective layoffs (-30% burn is realistic). 70% of a SaaS budget is payroll.',
+      'Pricing +10-15% brings revenue with no new customers.',
+      'Read more: <a href="/blog/burn-multiple-saas-2026">Burn Multiple: the key SaaS metric of 2026</a> + <a href="/blog/runway-when-fundraise">Runway: when to fundraise</a>'
+    ]
+  },
+  sales: {
+    title: 'SALES VELOCITY',
+    metric: 'Sales Velocity + Pipeline Coverage',
+    metric_url: '/salesVelocity',
+    summary: 'The B2B sales machine is not working: a long cycle, low win rate or thin pipeline. Forecasting is unreliable.',
+    severity_words: ['slowed down', 'needs speeding up'],
+    recommendations: [
+      'Track <a href="/en/salesVelocity">Sales Velocity</a> = (Opps × ACV × WinRate) / Cycle. All 4 factors are actionable.',
+      '<a href="/en/pipelineCoverage">Pipeline Coverage</a> should be 3-4× of quota. <2× = quarter at risk.',
+      '<a href="/en/winRate">Win Rate</a> benchmark: 25% for B2B SaaS, 35%+ is excellent. If <20% — review ICP fit.',
+      'Shorten <a href="/en/salesCycleLength">cycle length</a>. -20% cycle = +25% velocity.',
+      'Pricing review every 12 months. A 20% ACV increase means +20% velocity.',
+      'Read more: <a href="/blog/sales-velocity-b2b">Sales Velocity: the formula and 4 levers</a>'
+    ]
+  }
+};
+
+const PRIMARY_ORDER = ['capital', 'unit', 'retention', 'sales', 'activation', 'acquisition', 'revenue'];
+
+// === STATE ===
+let state = { step: 'intro', answers: [], current: 0, scores: {} };
+
+function render() {
+  const app = document.getElementById('app');
+  if (state.step === 'intro') app.innerHTML = renderIntro();
+  else if (state.step === 'quiz') app.innerHTML = renderQuestion();
+  else if (state.step === 'result') app.innerHTML = renderResult();
+  attachHandlers();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function renderIntro() {
+  return `<div class="intro">
+    <h1>🎯 Find your weakest metric</h1>
+    <p class="lede">7 questions about your startup: we find your weakest spot and give concrete recommendations on what to fix.</p>
+    <button class="start-btn" id="start-btn">Start (90 seconds)</button>
+    <div class="meta">No signup. You can leave your email at the end for an extended PDF report.</div>
+  </div>`;
+}
+
+function renderQuestion() {
+  const q = QUESTIONS[state.current];
+  const pct = Math.round(((state.current) / QUESTIONS.length) * 100);
+  return `<div class="progress-wrap">
+    <div class="progress-bar"><div class="progress-fill" style="width:${pct}%"></div></div>
+    <div class="progress-text">Question ${state.current + 1} of ${QUESTIONS.length}</div>
+  </div>
+  <div class="q-block">
+    <h2>${q.title}</h2>
+    <p class="subtitle">${q.subtitle}</p>
+    <div class="options">
+      ${q.options.map((opt, i) => `<button class="opt" data-idx="${i}"><span class="opt-letter">${String.fromCharCode(65 + i)}</span><span>${opt.label}</span></button>`).join('')}
+    </div>
+    ${state.current > 0 ? '<button class="back-btn" id="back-btn">← Back</button>' : ''}
+  </div>`;
+}
+
+function renderResult() {
+  const winner = pickWinner();
+  const r = RESULTS[winner.category] || RESULTS.acquisition;
+  const severityWord = r.severity_words[Math.min(2, Math.floor(winner.score / 2))];
+
+  const shareText = encodeURIComponent(`I took the MetricsTree quiz: my weakest metric is ${r.metric}. Opening the calculator: ${r.metric_url}`);
+
+  return `<div class="result">
+    <h1>📊 Your weak spot is identified</h1>
+
+    <div class="verdict">
+      <h2>${r.title}</h2>
+      <div class="metric-name">${r.metric}</div>
+      <p>${r.summary}</p>
+      <p style="font-size:.85rem;color:var(--text-3);">Severity: <strong style="color:var(--red);">${severityWord}</strong> (based on your answers)</p>
+    </div>
+
+    <div class="recommendations">
+      <h2>🛠 What to do (order matters)</h2>
+      <ol>${r.recommendations.map(rec => '<li>' + rec + '</li>').join('')}</ol>
+    </div>
+
+    <div class="email-capture" id="email-capture">
+      <h2>📧 Get the extended report and weekly tips</h2>
+      <p>One email report with a detailed breakdown of your weak spot, board-meeting templates and weekly product metric tips (1 per week, unsubscribe any time).</p>
+      <form id="email-form">
+        <input type="email" id="email-input" placeholder="your@email.com" required autocomplete="email">
+        <button type="submit">Get it</button>
+      </form>
+      <div class="success" id="email-success">✓ Thank you! The email will arrive within an hour.</div>
+      <div class="hint">No spam. You can unsubscribe in one tap.</div>
+    </div>
+
+    <div class="share-result">
+      <a href="https://twitter.com/intent/tweet?text=${shareText}" target="_blank" rel="noopener">𝕏 Share</a>
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(location.href)}" target="_blank" rel="noopener">in LinkedIn</a>
+      <a href="https://t.me/share/url?url=${encodeURIComponent(location.href)}&text=${shareText}" target="_blank" rel="noopener">Telegram</a>
+    </div>
+
+    <div class="next-steps">
+      <h2>Next steps</h2>
+      <div class="card-grid">
+        <a class="card" href="${r.metric_url}"><strong>Open the calculator</strong>Calculate ${r.metric}</a>
+        <a class="card" href="/en"><strong>69 metrics</strong>Main calculator</a>
+        <a class="card" href="/industries/"><strong>Industry benchmarks</strong>Compare yourself with your segment</a>
+        <a class="card" href="/en/blog"><strong>Blog</strong>In-depth posts</a>
+      </div>
+    </div>
+
+    <button class="retake-btn" id="retake-btn">↻ Start over</button>
+  </div>`;
+}
+
+function pickWinner() {
+  const sorted = Object.entries(state.scores).sort((a, b) => b[1] - a[1]);
+  if (!sorted.length) return { category: 'acquisition', score: 0 };
+  // tie-breaker: use PRIMARY_ORDER preference
+  const topScore = sorted[0][1];
+  const tied = sorted.filter(([, s]) => s === topScore);
+  if (tied.length === 1) return { category: tied[0][0], score: topScore };
+  for (const cat of PRIMARY_ORDER) {
+    if (tied.find(([c]) => c === cat)) return { category: cat, score: topScore };
+  }
+  return { category: tied[0][0], score: topScore };
+}
+
+function attachHandlers() {
+  const startBtn = document.getElementById('start-btn');
+  if (startBtn) {
+    startBtn.addEventListener('click', () => {
+      // A/B conversion: user actually started the quiz
+      if (window.ABTest) window.ABTest.convert('quiz_intro_cta', 'start_quiz');
+      state.step = 'quiz'; render();
+    });
+    // A/B test the CTA text on the intro screen — first running experiment for proof-of-concept.
+    if (window.ABTest) {
+      window.ABTest.experiment('quiz_intro_cta', {
+        variants: [
+          'Start (90 seconds)',
+          'Find my weak spot →',
+          'Take it for free'
+        ],
+        apply: function (variant) { startBtn.textContent = variant; }
+      });
+    }
+  }
+
+  const backBtn = document.getElementById('back-btn');
+  if (backBtn) backBtn.addEventListener('click', () => {
+    if (state.current > 0) {
+      state.current--;
+      // Reverse the last answer's weights
+      const lastAns = state.answers.pop();
+      if (lastAns) {
+        Object.entries(lastAns.weight || {}).forEach(([k, v]) => { state.scores[k] = (state.scores[k] || 0) - v; });
+      }
+      render();
+    }
+  });
+
+  const retakeBtn = document.getElementById('retake-btn');
+  if (retakeBtn) retakeBtn.addEventListener('click', () => {
+    state = { step: 'intro', answers: [], current: 0, scores: {} };
+    render();
+  });
+
+  document.querySelectorAll('.opt').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const idx = parseInt(btn.dataset.idx, 10);
+      const q = QUESTIONS[state.current];
+      const opt = q.options[idx];
+      state.answers.push(opt);
+      Object.entries(opt.weight || {}).forEach(([k, v]) => { state.scores[k] = (state.scores[k] || 0) + v; });
+      state.current++;
+      if (state.current >= QUESTIONS.length) state.step = 'result';
+      render();
+    });
+  });
+
+  const form = document.getElementById('email-form');
+  if (form) form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const email = document.getElementById('email-input').value.trim();
+    if (!email) return;
+    const winner = pickWinner();
+    try {
+      await fetch('/api/lead', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          email,
+          source: 'quiz',
+          tier: 'quiz',
+          weakest_metric: winner.category,
+          weakest_score: winner.score,
+          answers: state.answers.map((a, i) => `${QUESTIONS[i].title}: ${a.label}`).join(' | ')
+        })
+      });
+    } catch (e) {}
+    // A/B: quiz completion + email submitted = deep funnel conversion
+    if (window.ABTest) window.ABTest.convert('quiz_intro_cta', 'email_submitted');
+    // Show success regardless (graceful: maybe Resend not configured, but lead saved in KV / sent to Telegram)
+    form.style.display = 'none';
+    document.getElementById('email-success').style.display = 'block';
+  });
+}
+
+render();
+</script>
+</body>
+</html>

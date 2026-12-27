@@ -24,6 +24,9 @@ const LANGS = { en: { locale: 'en_US' }, uz: { locale: 'uz_UZ' } };
 const PAGES = [
   { file: 'unit.html', route: '/unit' },
   { file: 'embed.html', route: '/embed' },
+  { file: 'press.html', route: '/press' },
+  { file: 'changelog.html', route: '/changelog' },
+  { file: 'quiz.html', route: '/quiz' },
 ];
 
 const CYR = /[А-Яа-яЁё]/;
