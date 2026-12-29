@@ -108,13 +108,13 @@
 ADMIN_SECRET = <твой 24+ char случайный токен>
 ```
 
-Можешь использовать этот: `8Cz0BO-IR8-4LsmAoweC2632xG8wdULB` (я сгенерил его при создании файлов — но лучше свой, через https://1password.com/password-generator/).
+Сгенерируйте свой токен (например, `openssl rand -base64 24`). Пример токена, который раньше стоял в этом файле, использовать нельзя: он опубликован в репозитории.
 
 ### 5c. Redeploy
 Vercel → Deployments → ⋯ → Redeploy
 
 ### 5d. Открой
-**https://metrics.rodion.uz/admin?secret=&lt;твой_токен&gt;**
+**https://metrics.rodion.uz/admin** и введите токен в поле. Вход по ссылке `?secret=` отключён (29.12.2026): адрес с токеном оставался в истории браузера.
 
 Дашборд:
 - Все leads с фильтрами (по tier, source, search)

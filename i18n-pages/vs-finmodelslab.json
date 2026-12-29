@@ -9,7 +9,7 @@
  },
  "Сравнение по фичам": {
   "en": "Feature comparison",
-  "uz": "Imkoniyatlar boʻyicha taqqoslash"
+  "uz": "Imkoniyatlar bo‘yicha taqqoslash"
  },
  "Фича": {
   "en": "Feature",
@@ -81,7 +81,7 @@
  },
  ": «какой max CAC при target LTV:CAC = 3?»": {
   "en": ": “what is the max CAC at a target LTV:CAC of 3?”",
-  "uz": ": «maqsadli LTV:CAC = 3 boʻlsa, maksimal CAC qancha?»"
+  "uz": ": «maqsadli LTV:CAC = 3 bo‘lsa, maksimal CAC qancha?»"
  },
  "Команда": {
   "en": "Your team",
@@ -93,7 +93,7 @@
  },
  "— нужен русский или узбекский": {
   "en": "— you need Russian or Uzbek",
-  "uz": "— rus yoki oʻzbek tili kerak"
+  "uz": "— rus yoki o‘zbek tili kerak"
  },
  "69 метрик, embed, 3 языка": {
   "en": "69 metrics, embed, 3 languages",
@@ -101,7 +101,7 @@
  },
  "Попробуй прямо сейчас:": {
   "en": "Try it right now:",
-  "uz": "Hoziroq sinab koʻring:"
+  "uz": "Hoziroq sinab ko‘ring:"
  },
  "Да, MIT-лицензия. Код на": {
   "en": "Yes, it is MIT-licensed. The code is on",
@@ -109,7 +109,7 @@
  },
  ". Можно self-host на свой домен.": {
   "en": ". You can self-host it on your own domain.",
-  "uz": ". Oʻz domeningizda self-host qilish mumkin."
+  "uz": ". O‘z domeningizda self-host qilish mumkin."
  },
  "MetricsTree vs Finmodelslab: бесплатный онлайн-калькулятор vs Excel-шаблоны | MetricsTree": {
   "en": "MetricsTree vs Finmodelslab: a free online calculator vs Excel templates | MetricsTree",
@@ -121,7 +121,7 @@
  },
  "Finmodelslab продаёт Excel-шаблоны фин-моделей. MetricsTree — бесплатный онлайн-калькулятор 69 метрик с бенчмарками, без скачивания и регистрации.": {
   "en": "Finmodelslab sells Excel financial model templates. MetricsTree is a free online calculator of 69 metrics with benchmarks, no download and no signup.",
-  "uz": "Finmodelslab moliyaviy modellarning Excel shablonlarini sotadi. MetricsTree — benchmarklarga ega 69 ta metrikaning bepul onlayn kalkulyatori, yuklab olish va roʻyxatdan oʻtishsiz."
+  "uz": "Finmodelslab moliyaviy modellarning Excel shablonlarini sotadi. MetricsTree — benchmarklarga ega 69 ta metrikaning bepul onlayn kalkulyatori, yuklab olish va ro‘yxatdan o‘tishsiz."
  },
  "Чем MetricsTree отличается от Finmodelslab?": {
   "en": "How is MetricsTree different from Finmodelslab?",
@@ -129,7 +129,7 @@
  },
  "MetricsTree — бесплатный онлайн-калькулятор 69 продуктовых метрик: открыл, ввёл числа, мгновенно получил результат, бенчмарк и интерпретацию, без скачивания и регистрации, на 3 языках. Finmodelslab продаёт платные Excel/Google Sheets шаблоны финансовых моделей под конкретные типы бизнеса — их нужно купить, скачать и заполнять вручную в таблице.": {
   "en": "MetricsTree is a free online calculator of 69 product metrics: open it, enter the numbers and instantly get the result, a benchmark and an interpretation, with no download and no signup, in 3 languages. Finmodelslab sells paid Excel/Google Sheets financial model templates for specific business types: you have to buy them, download them and fill them in by hand in a spreadsheet.",
-  "uz": "MetricsTree — 69 ta mahsulot metrikasining bepul onlayn kalkulyatori: ochasiz, raqamlarni kiritasiz va bir zumda natija, benchmark va izohni olasiz — yuklab olish va roʻyxatdan oʻtishsiz, 3 tilda. Finmodelslab muayyan biznes turlari uchun moliyaviy modellarning pulli Excel/Google Sheets shablonlarini sotadi — ularni sotib olish, yuklab olish va jadvalda qoʻlda toʻldirish kerak."
+  "uz": "MetricsTree — 69 ta mahsulot metrikasining bepul onlayn kalkulyatori: ochasiz, raqamlarni kiritasiz va bir zumda natija, benchmark va izohni olasiz — yuklab olish va ro‘yxatdan o‘tishsiz, 3 tilda. Finmodelslab muayyan biznes turlari uchun moliyaviy modellarning pulli Excel/Google Sheets shablonlarini sotadi — ularni sotib olish, yuklab olish va jadvalda qo‘lda to‘ldirish kerak."
  },
  "Нужно ли что-то скачивать для MetricsTree?": {
   "en": "Do I need to download anything for MetricsTree?",
@@ -137,7 +137,7 @@
  },
  "Нет. MetricsTree работает прямо в браузере, без скачивания, установки Excel и регистрации. Finmodelslab — это файлы-шаблоны, которые требуют покупки и Excel/Google Sheets.": {
   "en": "No. MetricsTree works right in the browser, with no download, no Excel installation and no signup. Finmodelslab is template files that require a purchase and Excel/Google Sheets.",
-  "uz": "Yoʻq. MetricsTree toʻgʻridan-toʻgʻri brauzerda ishlaydi — yuklab olish, Excel oʻrnatish va roʻyxatdan oʻtishsiz. Finmodelslab — sotib olish va Excel/Google Sheets talab qiladigan shablon fayllar."
+  "uz": "Yo‘q. MetricsTree to‘g‘ridan-to‘g‘ri brauzerda ishlaydi — yuklab olish, Excel o‘rnatish va ro‘yxatdan o‘tishsiz. Finmodelslab — sotib olish va Excel/Google Sheets talab qiladigan shablon fayllar."
  },
  "Даёт ли MetricsTree отраслевые бенчмарки?": {
   "en": "Does MetricsTree give industry benchmarks?",
@@ -145,15 +145,15 @@
  },
  "Да, для каждой метрики MetricsTree показывает порог (плохо/средне/хорошо) и цитирует источники бенчмарков (David Sacks, Mamoon Hamid, OpenView, Bessemer, Bain). Excel-шаблоны обычно дают структуру расчёта, но не встроенные бенчмарки с интерпретацией.": {
   "en": "Yes, for every metric MetricsTree shows the threshold (bad/average/good) and cites benchmark sources (David Sacks, Mamoon Hamid, OpenView, Bessemer, Bain). Excel templates usually give the calculation structure, but not built-in benchmarks with interpretation.",
-  "uz": "Ha, MetricsTree har bir metrika uchun chegarani (yomon/oʻrtacha/yaxshi) koʻrsatadi va benchmark manbalarini keltiradi (David Sacks, Mamoon Hamid, OpenView, Bessemer, Bain). Excel shablonlari odatda hisob tuzilmasini beradi, lekin izohli ichki benchmarklarni emas."
+  "uz": "Ha, MetricsTree har bir metrika uchun chegarani (yomon/o‘rtacha/yaxshi) ko‘rsatadi va benchmark manbalarini keltiradi (David Sacks, Mamoon Hamid, OpenView, Bessemer, Bain). Excel shablonlari odatda hisob tuzilmasini beradi, lekin izohli ichki benchmarklarni emas."
  },
  "Что выбрать для полной финансовой модели?": {
   "en": "What to choose for a full financial model?",
-  "uz": "Toʻliq moliyaviy model uchun nimani tanlash kerak?"
+  "uz": "To‘liq moliyaviy model uchun nimani tanlash kerak?"
  },
  "Если нужна полноценная многолетняя финансовая модель с P&L, cash flow и сценариями для инвесторов — Excel-шаблон Finmodelslab подойдёт лучше. Если нужно быстро посчитать отдельную метрику (LTV, CAC, MRR, Burn Multiple, Runway) и понять норму — MetricsTree быстрее и бесплатен.": {
   "en": "If you need a full multi-year financial model with P&L, cash flow and scenarios for investors, a Finmodelslab Excel template is the better fit. If you need to quickly calculate a single metric (LTV, CAC, MRR, Burn Multiple, Runway) and understand the norm, MetricsTree is faster and free.",
-  "uz": "Investorlar uchun P&L, cash flow va ssenariylarga ega toʻlaqonli koʻp yillik moliyaviy model kerak boʻlsa — Finmodelslab Excel shabloni koʻproq mos keladi. Alohida metrikani (LTV, CAC, MRR, Burn Multiple, Runway) tez hisoblab, meʼyorni tushunish kerak boʻlsa — MetricsTree tezroq va bepul."
+  "uz": "Investorlar uchun P&L, cash flow va ssenariylarga ega to‘laqonli ko‘p yillik moliyaviy model kerak bo‘lsa — Finmodelslab Excel shabloni ko‘proq mos keladi. Alohida metrikani (LTV, CAC, MRR, Burn Multiple, Runway) tez hisoblab, me’yorni tushunish kerak bo‘lsa — MetricsTree tezroq va bepul."
  },
  "MetricsTree vs Finmodelslab — онлайн-калькулятор vs Excel-шаблоны": {
   "en": "MetricsTree vs Finmodelslab — an online calculator vs Excel templates",
@@ -161,11 +161,11 @@
  },
  "Finmodelslab продаёт платные Excel/Google Sheets шаблоны финансовых моделей. MetricsTree — бесплатный онлайн-калькулятор 69 метрик: открыл, посчитал, получил бенчмарк — без скачивания, Excel и регистрации.": {
   "en": "Finmodelslab sells paid Excel/Google Sheets financial model templates. MetricsTree is a free online calculator of 69 metrics: open it, calculate, get a benchmark, with no download, no Excel and no signup.",
-  "uz": "Finmodelslab moliyaviy modellarning pulli Excel/Google Sheets shablonlarini sotadi. MetricsTree — 69 ta metrikaning bepul onlayn kalkulyatori: ochasiz, hisoblaysiz, benchmarkni olasiz — yuklab olish, Excel va roʻyxatdan oʻtishsiz."
+  "uz": "Finmodelslab moliyaviy modellarning pulli Excel/Google Sheets shablonlarini sotadi. MetricsTree — 69 ta metrikaning bepul onlayn kalkulyatori: ochasiz, hisoblaysiz, benchmarkni olasiz — yuklab olish, Excel va ro‘yxatdan o‘tishsiz."
  },
  "Нужно быстро посчитать отдельную метрику (LTV, CAC, MRR, Burn Multiple, Runway) и понять, нормальный ли результат — MetricsTree сделает это за секунды бесплатно. Нужна полноценная многолетняя финмодель с P&L и cash flow для инвесторов — Excel-шаблон Finmodelslab подойдёт лучше.": {
   "en": "Need to quickly calculate a single metric (LTV, CAC, MRR, Burn Multiple, Runway) and see whether the result is normal? MetricsTree does it in seconds for free. Need a full multi-year financial model with P&L and cash flow for investors? A Finmodelslab Excel template is the better fit.",
-  "uz": "Alohida metrikani (LTV, CAC, MRR, Burn Multiple, Runway) tez hisoblab, natija meʼyorda yoki yoʻqligini bilish kerakmi — MetricsTree buni bir necha soniyada bepul bajaradi. Investorlar uchun P&L va cash flow’ga ega toʻlaqonli koʻp yillik moliyaviy model kerakmi — Finmodelslab Excel shabloni koʻproq mos keladi."
+  "uz": "Alohida metrikani (LTV, CAC, MRR, Burn Multiple, Runway) tez hisoblab, natija me’yorda yoki yo‘qligini bilish kerakmi — MetricsTree buni bir necha soniyada bepul bajaradi. Investorlar uchun P&L va cash flow’ga ega to‘laqonli ko‘p yillik moliyaviy model kerakmi — Finmodelslab Excel shabloni ko‘proq mos keladi."
  },
  "Бесплатно": {
   "en": "Free",
@@ -193,7 +193,7 @@
  },
  "после заполнения": {
   "en": "after filling in",
-  "uz": "toʻldirgandan keyin"
+  "uz": "to‘ldirgandan keyin"
  },
  "✓ за секунды": {
   "en": "✓ in seconds",
@@ -205,7 +205,7 @@
  },
  "зависит от шаблона": {
   "en": "depends on the template",
-  "uz": "shablonga bogʻliq"
+  "uz": "shablonga bog‘liq"
  },
  "Отраслевые бенчмарки + источники": {
   "en": "Industry benchmarks + sources",
@@ -213,11 +213,11 @@
  },
  "вручную в Excel": {
   "en": "by hand in Excel",
-  "uz": "Excel’da qoʻlda"
+  "uz": "Excel’da qo‘lda"
  },
  "Полная многолетняя фин-модель (P&L, cash flow)": {
   "en": "Full multi-year financial model (P&L, cash flow)",
-  "uz": "Toʻliq koʻp yillik moliyaviy model (P&L, cash flow)"
+  "uz": "To‘liq ko‘p yillik moliyaviy model (P&L, cash flow)"
  },
  "(точечные метрики)": {
   "en": "(individual metrics)",
@@ -225,11 +225,11 @@
  },
  "Кастомизация под свой бизнес в таблице": {
   "en": "Customising for your business in a spreadsheet",
-  "uz": "Jadvalda oʻz biznesingizga moslashtirish"
+  "uz": "Jadvalda o‘z biznesingizga moslashtirish"
  },
  "фикс. формулы": {
   "en": "fixed formulas",
-  "uz": "qatʼiy formulalar"
+  "uz": "qat’iy formulalar"
  },
  "быстрый расчёт": {
   "en": "a quick calculation",
@@ -249,7 +249,7 @@
  },
  ": «нормальный ли это LTV:CAC?»": {
   "en": ": “is this LTV:CAC normal?”",
-  "uz": ": «bu LTV:CAC meʼyordami?»"
+  "uz": ": «bu LTV:CAC me’yordami?»"
  },
  "в блог или Notion как виджет": {
   "en": "in a blog or Notion as a widget",
@@ -257,7 +257,7 @@
  },
  "Не хочешь платить за шаблон ради одной-двух формул": {
   "en": "You do not want to pay for a template for the sake of one or two formulas",
-  "uz": "Bir-ikki formula uchun shablonga pul toʻlashni istamaysiz"
+  "uz": "Bir-ikki formula uchun shablonga pul to‘lashni istamaysiz"
  },
  "Когда выбирать Finmodelslab": {
   "en": "When to choose Finmodelslab",
@@ -269,7 +269,7 @@
  },
  "полная финансовая модель": {
   "en": "a full financial model",
-  "uz": "toʻliq moliyaviy model"
+  "uz": "to‘liq moliyaviy model"
  },
  "на 3-5 лет с P&L, cash flow, балансом": {
   "en": "for 3-5 years with P&L, cash flow and a balance sheet",
@@ -289,11 +289,11 @@
  },
  "править формулы вручную": {
   "en": "to edit formulas by hand",
-  "uz": "formulalarni qoʻlda tahrirlash"
+  "uz": "formulalarni qo‘lda tahrirlash"
  },
  "и строить свои сценарии в Excel": {
   "en": "and build your own scenarios in Excel",
-  "uz": "va Excel’da oʻz ssenariylaringizni qurish"
+  "uz": "va Excel’da o‘z ssenariylaringizni qurish"
  },
  "офлайн-файл": {
   "en": "an offline file",
@@ -305,7 +305,7 @@
  },
  "Инструменты дополняют друг друга: MetricsTree — чтобы быстро проверить отдельную метрику и норму, Excel-шаблон — чтобы собрать полную модель.": {
   "en": "The tools complement each other: MetricsTree to quickly check a single metric and the norm, an Excel template to assemble the full model.",
-  "uz": "Vositalar bir-birini toʻldiradi: MetricsTree — alohida metrika va meʼyorni tez tekshirish uchun, Excel shabloni — toʻliq modelni yigʻish uchun."
+  "uz": "Vositalar bir-birini to‘ldiradi: MetricsTree — alohida metrika va me’yorni tez tekshirish uchun, Excel shabloni — to‘liq modelni yig‘ish uchun."
  },
  "разовая покупка за шаблон": {
   "en": "one-off purchase per template",
@@ -317,23 +317,23 @@
  },
  "калькулятор уже заполнен примерными значениями — увидишь результат + инсайт за 1 секунду, без скачивания.": {
   "en": "the calculator is already filled with sample values, so you will see a result + insight in 1 second, with no download.",
-  "uz": "kalkulyator namunaviy qiymatlar bilan toʻldirilgan — natija + insaytni 1 soniyada, yuklab olmasdan koʻrasiz."
+  "uz": "kalkulyator namunaviy qiymatlar bilan to‘ldirilgan — natija + insaytni 1 soniyada, yuklab olmasdan ko‘rasiz."
  },
  "MetricsTree — бесплатный онлайн-калькулятор 69 метрик с бенчмарками и интерпретацией, прямо в браузере, на 3 языках. Finmodelslab продаёт платные Excel/Sheets шаблоны фин-моделей, которые нужно купить, скачать и заполнять вручную.": {
   "en": "MetricsTree is a free online calculator of 69 metrics with benchmarks and interpretation, right in the browser, in 3 languages. Finmodelslab sells paid Excel/Sheets financial model templates that you have to buy, download and fill in by hand.",
-  "uz": "MetricsTree — benchmarklar va izohlarga ega 69 ta metrikaning bepul onlayn kalkulyatori, toʻgʻridan-toʻgʻri brauzerda, 3 tilda. Finmodelslab moliyaviy modellarning pulli Excel/Sheets shablonlarini sotadi — ularni sotib olish, yuklab olish va qoʻlda toʻldirish kerak."
+  "uz": "MetricsTree — benchmarklar va izohlarga ega 69 ta metrikaning bepul onlayn kalkulyatori, to‘g‘ridan-to‘g‘ri brauzerda, 3 tilda. Finmodelslab moliyaviy modellarning pulli Excel/Sheets shablonlarini sotadi — ularni sotib olish, yuklab olish va qo‘lda to‘ldirish kerak."
  },
  "Нет, всё работает в браузере без установки, Excel и регистрации. Finmodelslab — это файлы-шаблоны.": {
   "en": "No, everything works in the browser with no installation, no Excel and no signup. Finmodelslab is template files.",
-  "uz": "Yoʻq, hammasi brauzerda oʻrnatishsiz, Excel’siz va roʻyxatdan oʻtishsiz ishlaydi. Finmodelslab — shablon fayllar."
+  "uz": "Yo‘q, hammasi brauzerda o‘rnatishsiz, Excel’siz va ro‘yxatdan o‘tishsiz ishlaydi. Finmodelslab — shablon fayllar."
  },
  "Да, для каждой метрики показан порог (плохо/средне/хорошо) и цитируются источники (Sacks, Hamid, OpenView, Bessemer, Bain).": {
   "en": "Yes, every metric shows the threshold (bad/average/good) and cites the sources (Sacks, Hamid, OpenView, Bessemer, Bain).",
-  "uz": "Ha, har bir metrika uchun chegara (yomon/oʻrtacha/yaxshi) koʻrsatilgan va manbalar keltirilgan (Sacks, Hamid, OpenView, Bessemer, Bain)."
+  "uz": "Ha, har bir metrika uchun chegara (yomon/o‘rtacha/yaxshi) ko‘rsatilgan va manbalar keltirilgan (Sacks, Hamid, OpenView, Bessemer, Bain)."
  },
  "Для многолетней модели с P&L и cash flow лучше Excel-шаблон. Для быстрого расчёта отдельной метрики и нормы — MetricsTree.": {
   "en": "For a multi-year model with P&L and cash flow an Excel template is better. For a quick calculation of a single metric and the norm, MetricsTree.",
-  "uz": "P&L va cash flow’ga ega koʻp yillik model uchun Excel shabloni yaxshiroq. Alohida metrika va meʼyorni tez hisoblash uchun — MetricsTree."
+  "uz": "P&L va cash flow’ga ega ko‘p yillik model uchun Excel shabloni yaxshiroq. Alohida metrika va me’yorni tez hisoblash uchun — MetricsTree."
  },
  "Русский": {
   "en": "Russian",

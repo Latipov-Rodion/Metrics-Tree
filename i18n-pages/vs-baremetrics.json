@@ -5,7 +5,7 @@
  },
  "Baremetrics — платный SaaS-дашборд от $129/мес с auto-tracking. MetricsTree — бесплатный калькулятор 69 метрик без signup, на 3 языках, с Goal mode и embed. Когда что выбирать.": {
   "en": "Baremetrics is a paid SaaS dashboard from $129/mo with auto-tracking. MetricsTree is a free calculator of 69 metrics with no signup, in 3 languages, with Goal mode and embed. When to choose which.",
-  "uz": "Baremetrics — oyiga $129 dan boshlanadigan, auto-tracking bilan ishlaydigan pulli SaaS-dashbord. MetricsTree — roʻyxatdan oʻtishsiz, 3 tilda, Goal mode va embed bilan 69 ta metrikaning bepul kalkulyatori. Qachon qaysi birini tanlash kerak."
+  "uz": "Baremetrics — oyiga $129 dan boshlanadigan, auto-tracking bilan ishlaydigan pulli SaaS-dashbord. MetricsTree — ro‘yxatdan o‘tishsiz, 3 tilda, Goal mode va embed bilan 69 ta metrikaning bepul kalkulyatori. Qachon qaysi birini tanlash kerak."
  },
  "Baremetrics — $129+/мес. MetricsTree — $0 с 69 метриками, embed, Goal mode, 3 языками.": {
   "en": "Baremetrics: $129+/mo. MetricsTree: $0 with 69 metrics, embed, Goal mode and 3 languages.",
@@ -17,23 +17,23 @@
  },
  "Baremetrics — платный SaaS-дашборд с auto-tracking из Stripe/Braintree (от $129/мес). MetricsTree — бесплатный калькулятор 69 метрик без signup и подключения биллинга. Используй MetricsTree когда нужен разовый расчёт или ты не хочешь подключать Stripe; используй Baremetrics для постоянного мониторинга на реальных данных.": {
   "en": "Baremetrics is a paid SaaS dashboard with auto-tracking from Stripe/Braintree (from $129/mo). MetricsTree is a free calculator of 69 metrics with no signup and no billing connection. Use MetricsTree when you need a one-off calculation or do not want to connect Stripe; use Baremetrics for ongoing monitoring on real data.",
-  "uz": "Baremetrics — Stripe/Braintree’dan auto-tracking qiladigan pulli SaaS-dashbord (oyiga $129 dan). MetricsTree — roʻyxatdan oʻtishsiz va billingni ulamasdan ishlaydigan 69 ta metrikaning bepul kalkulyatori. Bir martalik hisob kerak boʻlsa yoki Stripe’ni ulashni istamasangiz, MetricsTree’dan foydalaning; real maʼlumotlar boʻyicha doimiy monitoring uchun Baremetrics mos."
+  "uz": "Baremetrics — Stripe/Braintree’dan auto-tracking qiladigan pulli SaaS-dashbord (oyiga $129 dan). MetricsTree — ro‘yxatdan o‘tishsiz va billingni ulamasdan ishlaydigan 69 ta metrikaning bepul kalkulyatori. Bir martalik hisob kerak bo‘lsa yoki Stripe’ni ulashni istamasangiz, MetricsTree’dan foydalaning; real ma’lumotlar bo‘yicha doimiy monitoring uchun Baremetrics mos."
  },
  "Можно ли заменить Baremetrics на MetricsTree?": {
   "en": "Can MetricsTree replace Baremetrics?",
-  "uz": "Baremetrics’ni MetricsTree bilan almashtirsa boʻladimi?"
+  "uz": "Baremetrics’ni MetricsTree bilan almashtirsa bo‘ladimi?"
  },
  "Не полностью — это разные инструменты. Baremetrics показывает реальные SaaS-метрики автоматически из биллинга. MetricsTree считает по введённым числам. Но если нужны только формулы + бенчмарки + сценарное моделирование (а не daily-tracking), MetricsTree покрывает 80% use-cases при $0.": {
   "en": "Not entirely: these are different tools. Baremetrics shows real SaaS metrics automatically from billing. MetricsTree calculates from the numbers you enter. But if you only need formulas + benchmarks + scenario modelling (not daily tracking), MetricsTree covers 80% of use cases at $0.",
-  "uz": "Toʻliq emas — bular turli vositalar. Baremetrics real SaaS metrikalarini billingdan avtomatik koʻrsatadi. MetricsTree siz kiritgan raqamlar boʻyicha hisoblaydi. Ammo faqat formulalar + benchmarklar + ssenariy modellashtirish kerak boʻlsa (kundalik tracking emas), MetricsTree $0 ga holatlarning 80 foizini qoplaydi."
+  "uz": "To‘liq emas — bular turli vositalar. Baremetrics real SaaS metrikalarini billingdan avtomatik ko‘rsatadi. MetricsTree siz kiritgan raqamlar bo‘yicha hisoblaydi. Ammo faqat formulalar + benchmarklar + ssenariy modellashtirish kerak bo‘lsa (kundalik tracking emas), MetricsTree $0 ga holatlarning 80 foizini qoplaydi."
  },
  "Поддерживает ли MetricsTree forecasting как Baremetrics?": {
   "en": "Does MetricsTree support forecasting like Baremetrics?",
-  "uz": "MetricsTree Baremetrics kabi forecasting’ni qoʻllab-quvvatlaydimi?"
+  "uz": "MetricsTree Baremetrics kabi forecasting’ni qo‘llab-quvvatlaydimi?"
  },
  "Да, MetricsTree включает Forecast charts с SVG-проекцией на 6, 12, 18, 24 месяца для MRR, ARR, Runway, Churn и других time-series метрик. Baremetrics forecast работает на исторических данных, MetricsTree — на твоих gross/churn assumptions.": {
   "en": "Yes, MetricsTree includes Forecast charts with an SVG projection for 6, 12, 18 and 24 months for MRR, ARR, Runway, Churn and other time-series metrics. The Baremetrics forecast runs on historical data, MetricsTree runs on your growth/churn assumptions.",
-  "uz": "Ha, MetricsTree’da MRR, ARR, Runway, Churn va boshqa vaqt qatori metrikalari uchun 6, 12, 18, 24 oylik SVG-proyeksiyali Forecast grafiklari bor. Baremetrics prognozi tarixiy maʼlumotlarga, MetricsTree esa sizning oʻsish/churn farazlaringizga tayanadi."
+  "uz": "Ha, MetricsTree’da MRR, ARR, Runway, Churn va boshqa vaqt qatori metrikalari uchun 6, 12, 18, 24 oylik SVG-proyeksiyali Forecast grafiklari bor. Baremetrics prognozi tarixiy ma’lumotlarga, MetricsTree esa sizning o‘sish/churn farazlaringizga tayanadi."
  },
  "Калькулятор →": {
   "en": "Calculator →",
@@ -45,7 +45,7 @@
  },
  "Baremetrics — платный дашборд от $129/мес с автотрекингом из Stripe. MetricsTree — бесплатный калькулятор 69 метрик без signup и подключения биллинга.": {
   "en": "Baremetrics is a paid dashboard from $129/mo with auto-tracking from Stripe. MetricsTree is a free calculator of 69 metrics with no signup and no billing connection.",
-  "uz": "Baremetrics — Stripe’dan avtotreking qiladigan, oyiga $129 dan boshlanadigan pulli dashbord. MetricsTree — roʻyxatdan oʻtishsiz va billingni ulamasdan ishlaydigan 69 ta metrikaning bepul kalkulyatori."
+  "uz": "Baremetrics — Stripe’dan avtotreking qiladigan, oyiga $129 dan boshlanadigan pulli dashbord. MetricsTree — ro‘yxatdan o‘tishsiz va billingni ulamasdan ishlaydigan 69 ta metrikaning bepul kalkulyatori."
  },
  "Это разные инструменты.": {
   "en": "These are different tools.",
@@ -53,11 +53,11 @@
  },
  "— для постоянного мониторинга на реальных данных из Stripe.": {
   "en": "— for ongoing monitoring on real data from Stripe.",
-  "uz": "— Stripe’dagi real maʼlumotlar boʻyicha doimiy monitoring uchun."
+  "uz": "— Stripe’dagi real ma’lumotlar bo‘yicha doimiy monitoring uchun."
  },
  "— для разовых расчётов, моделирования, презентаций и обучения. 80% юзеров Baremetrics могли бы обойтись MetricsTree.": {
   "en": "— for one-off calculations, modelling, presentations and learning. 80% of Baremetrics users could get by with MetricsTree.",
-  "uz": "— bir martalik hisoblar, modellashtirish, taqdimotlar va oʻrganish uchun. Baremetrics foydalanuvchilarining 80 foiziga MetricsTree yetarli boʻlardi."
+  "uz": "— bir martalik hisoblar, modellashtirish, taqdimotlar va o‘rganish uchun. Baremetrics foydalanuvchilarining 80 foiziga MetricsTree yetarli bo‘lardi."
  },
  "Открыть MetricsTree →": {
   "en": "Open MetricsTree →",
@@ -65,7 +65,7 @@
  },
  "Сравнение по фичам": {
   "en": "Feature comparison",
-  "uz": "Imkoniyatlar boʻyicha taqqoslash"
+  "uz": "Imkoniyatlar bo‘yicha taqqoslash"
  },
  "Фича": {
   "en": "Feature",
@@ -89,7 +89,7 @@
  },
  "(ручной ввод)": {
   "en": "(manual input)",
-  "uz": "(qoʻlda kiritish)"
+  "uz": "(qo‘lda kiritish)"
  },
  "Cohort retention графики": {
   "en": "Cohort retention charts",
@@ -113,11 +113,11 @@
  },
  "Без signup": {
   "en": "No signup",
-  "uz": "Roʻyxatdan oʻtishsiz"
+  "uz": "Ro‘yxatdan o‘tishsiz"
  },
  "Open-Startups (publish метрики)": {
   "en": "Open Startups (publishing metrics)",
-  "uz": "Open Startups (metrikalarni eʼlon qilish)"
+  "uz": "Open Startups (metrikalarni e’lon qilish)"
  },
  "Когда выбирать MetricsTree": {
   "en": "When to choose MetricsTree",
@@ -125,7 +125,7 @@
  },
  "Pre-revenue / pre-PMF — ещё нет данных в Stripe для трекинга": {
   "en": "Pre-revenue / pre-PMF: there is no Stripe data to track yet",
-  "uz": "Pre-revenue / pre-PMF — Stripe’da kuzatish uchun hali maʼlumot yoʻq"
+  "uz": "Pre-revenue / pre-PMF — Stripe’da kuzatish uchun hali ma’lumot yo‘q"
  },
  "Считаешь метрики": {
   "en": "You calculate metrics",
@@ -141,11 +141,11 @@
  },
  "Не хочешь платить $129/мес ради 3-5 формул": {
   "en": "You do not want to pay $129/mo for 3-5 formulas",
-  "uz": "3-5 ta formula uchun oyiga $129 toʻlashni istamaysiz"
+  "uz": "3-5 ta formula uchun oyiga $129 to‘lashni istamaysiz"
  },
  "Команда RU/UZ-speaking — Baremetrics только англоязычный": {
   "en": "Your team speaks Russian or Uzbek, and Baremetrics is English-only",
-  "uz": "Jamoa rus yoki oʻzbek tilida ishlaydi — Baremetrics esa faqat ingliz tilida"
+  "uz": "Jamoa rus yoki o‘zbek tilida ishlaydi — Baremetrics esa faqat ingliz tilida"
  },
  "Нужен": {
   "en": "You need",
@@ -157,7 +157,7 @@
  },
  ": «при target Burn Multiple = 1.5 какой max burn для $2M ARR?»": {
   "en": ": “at a target Burn Multiple of 1.5, what is the max burn for $2M ARR?”",
-  "uz": ": «maqsadli Burn Multiple = 1.5 boʻlsa, $2M ARR uchun maksimal burn qancha?»"
+  "uz": ": «maqsadli Burn Multiple = 1.5 bo‘lsa, $2M ARR uchun maksimal burn qancha?»"
  },
  "Делаешь": {
   "en": "You are working on",
@@ -169,7 +169,7 @@
  },
  ": «что будет если NRR вырастет с 105% до 115%?» (What-If sliders)": {
   "en": ": “what happens if NRR grows from 105% to 115%?” (What-If sliders)",
-  "uz": ": «NRR 105% dan 115% ga oʻssa nima boʻladi?» (What-If slayderlari)"
+  "uz": ": «NRR 105% dan 115% ga o‘ssa nima bo‘ladi?» (What-If slayderlari)"
  },
  "Хочешь": {
   "en": "You want",
@@ -197,15 +197,15 @@
  },
  "Cohort-анализ на реальных юзерах": {
   "en": "Cohort analysis on real users",
-  "uz": "Real foydalanuvchilar boʻyicha kogorta tahlili"
+  "uz": "Real foydalanuvchilar bo‘yicha kogorta tahlili"
  },
  "Recover (dunning) для failed payments — отдельный продукт Baremetrics": {
   "en": "Recover (dunning) for failed payments, a separate Baremetrics product",
-  "uz": "Oʻtmagan toʻlovlar uchun Recover (dunning) — Baremetrics’ning alohida mahsuloti"
+  "uz": "O‘tmagan to‘lovlar uchun Recover (dunning) — Baremetrics’ning alohida mahsuloti"
  },
  "Open Startups для PR (публикация метрик публично)": {
   "en": "Open Startups for PR (publishing your metrics openly)",
-  "uz": "PR uchun Open Startups (metrikalarni ochiq eʼlon qilish)"
+  "uz": "PR uchun Open Startups (metrikalarni ochiq e’lon qilish)"
  },
  "Hybrid стратегия:": {
   "en": "Hybrid strategy:",
@@ -225,11 +225,11 @@
  },
  "Попробовать MetricsTree →": {
   "en": "Try MetricsTree →",
-  "uz": "MetricsTree’ni sinab koʻrish →"
+  "uz": "MetricsTree’ni sinab ko‘rish →"
  },
  "Не полностью. Baremetrics auto-tracks реальные данные. MetricsTree считает по введённым числам. Но если нужны формулы + бенчмарки + моделирование (а не daily-tracking) — MetricsTree покрывает 80% use-cases при $0.": {
   "en": "Not entirely. Baremetrics auto-tracks real data. MetricsTree calculates from the numbers you enter. But if you need formulas + benchmarks + modelling (not daily tracking), MetricsTree covers 80% of use cases at $0.",
-  "uz": "Toʻliq emas. Baremetrics real maʼlumotlarni avtomatik kuzatadi. MetricsTree siz kiritgan raqamlar boʻyicha hisoblaydi. Ammo formulalar + benchmarklar + modellashtirish kerak boʻlsa (kundalik tracking emas), MetricsTree $0 ga holatlarning 80 foizini qoplaydi."
+  "uz": "To‘liq emas. Baremetrics real ma’lumotlarni avtomatik kuzatadi. MetricsTree siz kiritgan raqamlar bo‘yicha hisoblaydi. Ammo formulalar + benchmarklar + modellashtirish kerak bo‘lsa (kundalik tracking emas), MetricsTree $0 ga holatlarning 80 foizini qoplaydi."
  },
  "Есть ли в MetricsTree forecasting как в Baremetrics?": {
   "en": "Does MetricsTree have forecasting like Baremetrics?",
@@ -237,7 +237,7 @@
  },
  "Да, Forecast charts с SVG-проекцией на 6/12/18/24 мес для MRR, ARR, Runway, Churn. Baremetrics forecast работает на исторических данных, MetricsTree — на твоих growth/churn assumptions (more flexible для сценариев).": {
   "en": "Yes: Forecast charts with an SVG projection for 6/12/18/24 months for MRR, ARR, Runway and Churn. The Baremetrics forecast runs on historical data, MetricsTree runs on your growth/churn assumptions (more flexible for scenarios).",
-  "uz": "Ha, MRR, ARR, Runway, Churn uchun 6/12/18/24 oylik SVG-proyeksiyali Forecast grafiklari bor. Baremetrics prognozi tarixiy maʼlumotlarga, MetricsTree esa sizning oʻsish/churn farazlaringizga tayanadi (ssenariylar uchun moslashuvchanroq)."
+  "uz": "Ha, MRR, ARR, Runway, Churn uchun 6/12/18/24 oylik SVG-proyeksiyali Forecast grafiklari bor. Baremetrics prognozi tarixiy ma’lumotlarga, MetricsTree esa sizning o‘sish/churn farazlaringizga tayanadi (ssenariylar uchun moslashuvchanroq)."
  },
  "Сколько стоит MetricsTree?": {
   "en": "How much does MetricsTree cost?",
@@ -245,11 +245,11 @@
  },
  "$0 навсегда, open-source MIT. PDF-отчёт по вашим цифрам тоже бесплатный, за email.": {
   "en": "$0 forever, open-source MIT. The PDF report on your numbers is free too, in exchange for an email.",
-  "uz": "$0, har doim, open-source MIT. Raqamlaringiz boʻyicha PDF-hisobot ham bepul, email evaziga."
+  "uz": "$0, har doim, open-source MIT. Raqamlaringiz bo‘yicha PDF-hisobot ham bepul, email evaziga."
  },
  "Можно ли self-host MetricsTree?": {
   "en": "Can I self-host MetricsTree?",
-  "uz": "MetricsTree’ni self-host qilsa boʻladimi?"
+  "uz": "MetricsTree’ni self-host qilsa bo‘ladimi?"
  },
  "Да, MIT-лицензия. Forkни": {
   "en": "Yes, it is MIT-licensed. Fork the",

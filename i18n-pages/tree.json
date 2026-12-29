@@ -1,0 +1,38 @@
+{
+ "Дерево Метрик — интерактивный driver-tree | MetricsTree": {
+  "en": "Metric Tree — interactive driver tree | MetricsTree",
+  "uz": "Metrikalar daraxti — interaktiv driver-tree | MetricsTree"
+ },
+ "Интерактивное дерево метрик (driver-tree): North-Star метрика раскладывается на драйверы, пересчёт каскадом в реальном времени. 3 готовых дерева.": {
+  "en": "Interactive metric tree (driver tree): the North Star metric breaks down into drivers and recalculates up to the root in real time. 3 ready-made trees.",
+  "uz": "Interaktiv metrikalar daraxti (driver-tree): North Star metrika drayverlarga ajraladi va real vaqtda ildizgacha qayta hisoblanadi. 3 ta tayyor daraxt."
+ },
+ "дерево метрик, driver tree, дерево драйверов, North Star метрика, декомпозиция метрик, выручка визиты конверсия AOV, Net New MRR ARR, LTV CAC, unit economics, MetricsTree": {
+  "en": "metric tree, driver tree, KPI tree, North Star metric, metric decomposition, revenue visits conversion AOV, Net New MRR ARR, LTV CAC, unit economics, MetricsTree",
+  "uz": "metrikalar daraxti, driver tree, drayverlar daraxti, North Star metrika, metrikalar dekompozitsiyasi, tushum tashriflar konversiya AOV, Net New MRR ARR, LTV CAC, unit economics, MetricsTree"
+ },
+ "Родион Латыпов": {
+  "en": "Rodion Latipov",
+  "uz": "Rodion Latipov"
+ },
+ "North-Star метрика раскладывается на драйверы. Меняйте листовые показатели — пересчёт каскадом вверх до корня в реальном времени. 3 готовых дерева: e-commerce выручка, Net New MRR → ARR, LTV:CAC.": {
+  "en": "The North Star metric breaks down into drivers. Change the leaf values and everything recalculates up to the root in real time. 3 ready-made trees: e-commerce revenue, Net New MRR → ARR, LTV:CAC.",
+  "uz": "North Star metrika drayverlarga ajraladi. Barg ko‘rsatkichlarni o‘zgartiring — hammasi real vaqtda ildizgacha qayta hisoblanadi. 3 ta tayyor daraxt: e-commerce tushumi, Net New MRR → ARR, LTV:CAC."
+ },
+ "Дерево Метрик — интерактивный driver-tree MetricsTree": {
+  "en": "Metric Tree — the interactive driver tree by MetricsTree",
+  "uz": "Metrikalar daraxti — MetricsTree interaktiv driver-tree"
+ },
+ "North-Star метрика раскладывается на драйверы. Меняйте листы — пересчёт каскадом вверх до корня в реальном времени.": {
+  "en": "The North Star metric breaks down into drivers. Change the leaves and everything recalculates up to the root in real time.",
+  "uz": "North Star metrika drayverlarga ajraladi. Barglarni o‘zgartiring — hammasi real vaqtda ildizgacha qayta hisoblanadi."
+ },
+ "Дерево Метрик — MetricsTree": {
+  "en": "Metric Tree — MetricsTree",
+  "uz": "Metrikalar daraxti — MetricsTree"
+ },
+ "Интерактивное дерево метрик (driver-tree): North-Star метрика раскладывается на драйверы с пересчётом каскадом вверх до корня.": {
+  "en": "Interactive metric tree (driver tree): the North Star metric breaks down into drivers and recalculates up to the root.",
+  "uz": "Interaktiv metrikalar daraxti (driver-tree): North Star metrika drayverlarga ajraladi va ildizgacha qayta hisoblanadi."
+ }
+}

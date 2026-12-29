@@ -1,6 +1,6 @@
 """
-Generate PWA / Apple-touch icons — a brand-colored bar-chart mark on the dark
-MetricsTree background. Run once locally; commit the resulting PNGs.
+Generate PWA / Apple-touch icons and favicon.ico — the bar-chart mark from
+favicon.svg on the site background (colors: og_brand.py). Run once locally; commit the resulting PNGs.
 
     python generate_icons.py
 
@@ -8,40 +8,28 @@ Produces (at repo root):
   icon-192.png         — PWA manifest icon (any + maskable)
   icon-512.png         — PWA manifest icon (any + maskable)
   apple-touch-icon.png — 180x180 for iOS home screen
+  favicon.ico          — 16/32/48 for old browsers
 
 No external SVG converter needed — drawn directly with Pillow.
 """
 from PIL import Image, ImageDraw
 import os
+from og_brand import BG as BRAND_BG, logo_mark
 
 ROOT = os.path.dirname(__file__)
 
-BG = (10, 12, 14, 255)        # #0A0C0E
-ACCENT = (42, 109, 244, 255)  # #2A6DF4
-WHITE = (255, 255, 255, 255)
+BG = BRAND_BG + (255,)
 
 
 def render(size):
     """Render the icon at the given square size."""
-    # Draw at 512 then downscale for crisp edges.
-    S = 512
+    # Draw at 1024 then downscale for crisp edges.
+    S = 1024
     img = Image.new('RGBA', (S, S), BG)
     d = ImageDraw.Draw(img)
-
-    # Accent rounded square, kept inside the maskable safe zone (center ~80%).
-    pad = 96
-    d.rounded_rectangle([pad, pad, S - pad, S - pad], radius=72, fill=ACCENT)
-
-    # Three ascending white bars (a metrics / chart motif).
-    baseline = 360
-    bar_w, gap = 48, 28
-    heights = [70, 120, 170]
-    group_w = len(heights) * bar_w + (len(heights) - 1) * gap
-    x = pad + ((S - 2 * pad) - group_w) // 2
-    for h in heights:
-        d.rounded_rectangle([x, baseline - h, x + bar_w, baseline], radius=10, fill=WHITE)
-        x += bar_w + gap
-
+    # Знак — как favicon.svg, внутри безопасной зоны maskable-иконки (центр ~80%).
+    pad = 152
+    logo_mark(d, pad, pad, S - 2 * pad)
     if size != S:
         img = img.resize((size, size), Image.LANCZOS)
     return img
@@ -58,9 +46,13 @@ def main():
         render(size).save(out, 'PNG')
         print(f'  wrote {name} ({size}x{size})')
 
-    # Multi-resolution favicon.ico (index.html references /favicon.ico).
-    render(256).save(os.path.join(ROOT, 'favicon.ico'),
-                     sizes=[(16, 16), (32, 32), (48, 48)])
+    # Multi-resolution favicon.ico (index.html references /favicon.ico): знак во весь
+    # квадрат, без полей maskable-иконки, иначе в 16 px он неразличим.
+    S = 512
+    ico = Image.new('RGBA', (S, S), (0, 0, 0, 0))
+    logo_mark(ImageDraw.Draw(ico), 0, 0, S)
+    ico.resize((256, 256), Image.LANCZOS).save(os.path.join(ROOT, 'favicon.ico'),
+                                               sizes=[(16, 16), (32, 32), (48, 48)])
     print('  wrote favicon.ico (16/32/48)')
 
 

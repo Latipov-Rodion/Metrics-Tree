@@ -9,7 +9,7 @@
  },
  "Всё что нужно журналистам, блогерам, ProductHunt-hunters, инвесторам и подкастерам чтобы написать или рассказать про MetricsTree. Используйте всё свободно, ссылка на metrics.rodion.uz приветствуется.": {
   "en": "Everything journalists, bloggers, Product Hunt hunters, investors and podcasters need to write or talk about MetricsTree. Use it all freely; a link to metrics.rodion.uz is welcome.",
-  "uz": "Jurnalistlar, blogerlar, Product Hunt ishtirokchilari, investorlar va podkastchilarga MetricsTree haqida yozish yoki gapirish uchun kerak boʻlgan hamma narsa. Barchasidan erkin foydalaning, metrics.rodion.uz havolasi maʼqullanadi."
+  "uz": "Jurnalistlar, blogerlar, Product Hunt ishtirokchilari, investorlar va podkastchilarga MetricsTree haqida yozish yoki gapirish uchun kerak bo‘lgan hamma narsa. Barchasidan erkin foydalaning, metrics.rodion.uz havolasi ma’qullanadi."
  },
  "Расширенное описание (для статей)": {
   "en": "Extended description (for articles)",
@@ -21,11 +21,11 @@
  },
  "В отличие от Profitwell (6 калькуляторов за signup) и Baremetrics ($129/мес дашборд), MetricsTree открывается без регистрации и предоставляет уникальные функции:": {
   "en": "Unlike Profitwell (6 calculators behind a signup) and Baremetrics (a $129/month dashboard), MetricsTree opens without registration and offers unique features:",
-  "uz": "Profitwell (roʻyxatdan oʻtgandan keyin 6 ta kalkulyator) va Baremetrics’dan (oyiga $129 lik dashbord) farqli ravishda, MetricsTree roʻyxatdan oʻtmasdan ochiladi va noyob imkoniyatlar beradi:"
+  "uz": "Profitwell (ro‘yxatdan o‘tgandan keyin 6 ta kalkulyator) va Baremetrics’dan (oyiga $129 lik dashbord) farqli ravishda, MetricsTree ro‘yxatdan o‘tmasdan ochiladi va noyob imkoniyatlar beradi:"
  },
  "(обратный расчёт — «при target LTV:CAC = 3, какой max CAC?»),": {
   "en": "(reverse calculation: “with a target LTV:CAC of 3, what is the maximum CAC?”),",
-  "uz": "(teskari hisob — «LTV:CAC maqsadi 3 boʻlsa, maksimal CAC qancha?»),"
+  "uz": "(teskari hisob — «LTV:CAC maqsadi 3 bo‘lsa, maksimal CAC qancha?»),"
  },
  "What-If слайдеры": {
   "en": "What-If sliders",
@@ -45,7 +45,7 @@
  },
  "(batch fill 50+ полей) и": {
   "en": "(batch fill of 50+ fields) and",
-  "uz": "(50+ maydonni birdaniga toʻldirish) va"
+  "uz": "(50+ maydonni birdaniga to‘ldirish) va"
  },
  "embed-режим": {
   "en": "embed mode",
@@ -57,7 +57,7 @@
  },
  "Поддерживает 3 языка (русский, английский, узбекский), 4 валюты ($, €, ₽, £), темный/светлый режим, и предоставляет industry-бенчмарки с цитированием источников (David Sacks для Burn Multiple, Mamoon Hamid для Quick Ratio, OpenView и Bessemer для SaaS-метрик).": {
   "en": "It supports 3 languages (Russian, English, Uzbek), 4 currencies ($, €, ₽, £), dark and light themes, and provides industry benchmarks with cited sources (David Sacks for Burn Multiple, Mamoon Hamid for Quick Ratio, OpenView and Bessemer for SaaS metrics).",
-  "uz": "3 ta til (rus, ingliz, oʻzbek), 4 ta valyuta ($, €, ₽, £), qorongʻi va yorugʻ rejimni qoʻllab-quvvatlaydi hamda manbalari koʻrsatilgan soha benchmarklarini beradi (Burn Multiple uchun David Sacks, Quick Ratio uchun Mamoon Hamid, SaaS metrikalari uchun OpenView va Bessemer)."
+  "uz": "3 ta til (rus, ingliz, o‘zbek), 4 ta valyuta ($, €, ₽, £), qorong‘i va yorug‘ rejimni qo‘llab-quvvatlaydi hamda manbalari ko‘rsatilgan soha benchmarklarini beradi (Burn Multiple uchun David Sacks, Quick Ratio uchun Mamoon Hamid, SaaS metrikalari uchun OpenView va Bessemer)."
  },
  "Open-source MIT-лицензия. Разработан и поддерживается Родионом Латыповым (LinkedIn) — CEO Boxette Uzbekistan, ведущим подкаста «PRO Финансы».": {
   "en": "Open source under the MIT license. Built and maintained by Rodion Latipov (LinkedIn), CEO of Boxette Uzbekistan and host of the PRO Finansy podcast.",
@@ -109,7 +109,7 @@
  },
  "Ташкент, Узбекистан": {
   "en": "Tashkent, Uzbekistan",
-  "uz": "Toshkent, Oʻzbekiston"
+  "uz": "Toshkent, O‘zbekiston"
  },
  "Цитаты для статей": {
   "en": "Quotes for articles",
@@ -117,7 +117,7 @@
  },
  "Каждую неделю я гуглил одно и то же: какой Burn Multiple норма, какое LTV:CAC threshold для seed-стадии SaaS. Десятки калькуляторов в Google — каждый знает 5 формул, и никто не знает всё. Поэтому я собрал 69 метрик в одном месте, бесплатно, без регистрации.": {
   "en": "Every week I googled the same things: what Burn Multiple is normal, what LTV:CAC threshold fits a seed-stage SaaS. There are dozens of calculators on Google; each knows 5 formulas and none knows them all. So I put 69 metrics in one place, free, with no signup.",
-  "uz": "Har hafta bir xil narsani qidirardim: Burn Multiple meʼyori qancha, seed bosqichidagi SaaS uchun LTV:CAC chegarasi qanday. Google’da oʻnlab kalkulyatorlar bor — har biri 5 ta formulani biladi, hech biri hammasini bilmaydi. Shuning uchun 69 ta metrikani bir joyga, bepul va roʻyxatdan oʻtmasdan yigʻdim."
+  "uz": "Har hafta bir xil narsani qidirardim: Burn Multiple me’yori qancha, seed bosqichidagi SaaS uchun LTV:CAC chegarasi qanday. Google’da o‘nlab kalkulyatorlar bor — har biri 5 ta formulani biladi, hech biri hammasini bilmaydi. Shuning uchun 69 ta metrikani bir joyga, bepul va ro‘yxatdan o‘tmasdan yig‘dim."
  },
  "— Родион Латыпов, creator of MetricsTree": {
   "en": "— Rodion Latipov, creator of MetricsTree",
@@ -125,7 +125,7 @@
  },
  "Goal mode появился потому, что инвесторы в pitch-meeting спрашивают не «какой у тебя LTV», а «при текущем CAC, какой LTV тебе нужен чтобы LTV:CAC = 3 — это реалистично?». Обратный расчёт меняет диалог.": {
   "en": "Goal mode exists because investors in a pitch meeting do not ask “what is your LTV”; they ask “at your current CAC, what LTV do you need for LTV:CAC of 3, and is that realistic?”. Reverse calculation changes the conversation.",
-  "uz": "Goal mode shuning uchun paydo boʻldiki, investorlar pitch-uchrashuvda «LTV’ing qancha» deb emas, «joriy CAC bilan LTV:CAC = 3 boʻlishi uchun qanday LTV kerak va bu realmi?» deb soʻraydi. Teskari hisob suhbatni oʻzgartiradi."
+  "uz": "Goal mode shuning uchun paydo bo‘ldiki, investorlar pitch-uchrashuvda «LTV’ing qancha» deb emas, «joriy CAC bilan LTV:CAC = 3 bo‘lishi uchun qanday LTV kerak va bu realmi?» deb so‘raydi. Teskari hisob suhbatni o‘zgartiradi."
  },
  "— Родион Латыпов": {
   "en": "— Rodion Latipov",
@@ -133,7 +133,7 @@
  },
  "3 языка появились случайно. Я работаю в Узбекистане, у нас команда говорит на русском и узбекском. Локализация заняла 2 вечера — but the CIS-сегмент таких инструментов вообще не имел. Это конкурентное преимущество мирового калькулятора, который понимает локальный рынок.": {
   "en": "The 3 languages happened by accident. I work in Uzbekistan and our team speaks Russian and Uzbek. Localisation took 2 evenings, yet the CIS segment had no such tools at all. That is the competitive edge of a global calculator that understands the local market.",
-  "uz": "3 ta til tasodifan paydo boʻldi. Men Oʻzbekistonda ishlayman, jamoamiz rus va oʻzbek tillarida gaplashadi. Lokalizatsiya 2 oqshom vaqt oldi, biroq MDH segmentida bunday vositalar umuman yoʻq edi. Bu mahalliy bozorni tushunadigan jahon darajasidagi kalkulyatorning raqobat ustunligi."
+  "uz": "3 ta til tasodifan paydo bo‘ldi. Men O‘zbekistonda ishlayman, jamoamiz rus va o‘zbek tillarida gaplashadi. Lokalizatsiya 2 oqshom vaqt oldi, biroq MDH segmentida bunday vositalar umuman yo‘q edi. Bu mahalliy bozorni tushunadigan jahon darajasidagi kalkulyatorning raqobat ustunligi."
  },
  "Скриншоты + assets": {
   "en": "Screenshots and assets",
@@ -141,7 +141,7 @@
  },
  "Все ниже — free to use в статьях, презентациях, видео. Атрибуция «metrics.rodion.uz» желательна, но не требуется.": {
   "en": "Everything below is free to use in articles, presentations and videos. Attribution to metrics.rodion.uz is appreciated but not required.",
-  "uz": "Quyidagilarning barchasidan maqola, taqdimot va videolarda bepul foydalanish mumkin. «metrics.rodion.uz» manbasini koʻrsatish maʼqul, lekin majburiy emas."
+  "uz": "Quyidagilarning barchasidan maqola, taqdimot va videolarda bepul foydalanish mumkin. «metrics.rodion.uz» manbasini ko‘rsatish ma’qul, lekin majburiy emas."
  },
  "Главная (для скриншотов)": {
   "en": "Home page (for screenshots)",
@@ -173,7 +173,7 @@
  },
  "Без регистрации. Vercel Analytics и Яндекс.Метрика для общих счётчиков": {
   "en": "No signup. Vercel Analytics and Yandex Metrica for aggregate counts",
-  "uz": "Roʻyxatdan oʻtish yoʻq. Umumiy hisoblar uchun Vercel Analytics va Yandex Metrika"
+  "uz": "Ro‘yxatdan o‘tish yo‘q. Umumiy hisoblar uchun Vercel Analytics va Yandex Metrika"
  },
  "Готовые блоки для статей": {
   "en": "Ready-made blocks for articles",
@@ -197,11 +197,11 @@
  },
  "Каждую неделю я гуглил одни и те же формулы: какой Burn Multiple норма? Какой LTV:CAC threshold для seed-стадии? Десятки калькуляторов знают по 5 формул, никто не знает всё.": {
   "en": "Every week I googled the same formulas: what Burn Multiple is normal? What LTV:CAC threshold fits the seed stage? Dozens of calculators know 5 formulas each, and none knows them all.",
-  "uz": "Har hafta bir xil formulalarni qidirardim: Burn Multiple meʼyori qancha? Seed bosqichi uchun LTV:CAC chegarasi qanday? Oʻnlab kalkulyatorlar 5 tadan formula biladi, hech biri hammasini bilmaydi."
+  "uz": "Har hafta bir xil formulalarni qidirardim: Burn Multiple me’yori qancha? Seed bosqichi uchun LTV:CAC chegarasi qanday? O‘nlab kalkulyatorlar 5 tadan formula biladi, hech biri hammasini bilmaydi."
  },
  "Поэтому собрал 69 метрик в одном open-source калькуляторе: LTV, CAC, MRR, NRR, NPS, Burn Multiple (David Sacks), Rule of 40, Sales Velocity, Quick Ratio (Mamoon Hamid), и далее.": {
   "en": "So I put 69 metrics into one open-source calculator: LTV, CAC, MRR, NRR, NPS, Burn Multiple (David Sacks), Rule of 40, Sales Velocity, Quick Ratio (Mamoon Hamid) and more.",
-  "uz": "Shuning uchun 69 ta metrikani bitta ochiq kodli kalkulyatorga yigʻdim: LTV, CAC, MRR, NRR, NPS, Burn Multiple (David Sacks), Rule of 40, Sales Velocity, Quick Ratio (Mamoon Hamid) va boshqalar."
+  "uz": "Shuning uchun 69 ta metrikani bitta ochiq kodli kalkulyatorga yig‘dim: LTV, CAC, MRR, NRR, NPS, Burn Multiple (David Sacks), Rule of 40, Sales Velocity, Quick Ratio (Mamoon Hamid) va boshqalar."
  },
  "🎯 Goal mode — реверсный расчёт": {
   "en": "🎯 Goal mode: reverse calculation",
@@ -225,7 +225,7 @@
  },
  "🔒 Без signup, бесплатно навсегда, MIT-лицензия": {
   "en": "🔒 No signup, free forever, MIT license",
-  "uz": "🔒 Roʻyxatdan oʻtmasdan, doimo bepul, MIT litsenziyasi"
+  "uz": "🔒 Ro‘yxatdan o‘tmasdan, doimo bepul, MIT litsenziyasi"
  },
  "Embed для статьи": {
   "en": "Embed for an article",

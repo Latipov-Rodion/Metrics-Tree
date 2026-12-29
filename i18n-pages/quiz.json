@@ -13,7 +13,7 @@
  },
  "7 вопросов: находим самую слабую метрику стартапа и даём персональные рекомендации. Бесплатно, без регистрации.": {
   "en": "7 questions: we find your startup’s weakest metric and give personal recommendations. Free, no signup.",
-  "uz": "7 ta savol: startapingizning eng zaif metrikasini topamiz va shaxsiy tavsiyalar beramiz. Bepul, roʻyxatdan oʻtmasdan."
+  "uz": "7 ta savol: startapingizning eng zaif metrikasini topamiz va shaxsiy tavsiyalar beramiz. Bepul, ro‘yxatdan o‘tmasdan."
  },
  "Калькулятор →": {
   "en": "Calculator →",
@@ -37,7 +37,7 @@
  },
  "Что у тебя растёт быстрее всего?": {
   "en": "What is growing fastest for you?",
-  "uz": "Sizda nima eng tez oʻsmoqda?"
+  "uz": "Sizda nima eng tez o‘smoqda?"
  },
  "Сравни МоM (месяц к месяцу).": {
   "en": "Compare MoM (month over month).",
@@ -53,11 +53,11 @@
  },
  "Ничего не растёт / стагнация": {
   "en": "Nothing is growing / stagnation",
-  "uz": "Hech narsa oʻsmayapti / turgʻunlik"
+  "uz": "Hech narsa o‘smayapti / turg‘unlik"
  },
  "Burn rate растёт быстрее выручки 😬": {
   "en": "Burn rate grows faster than revenue 😬",
-  "uz": "Burn rate tushumdan tezroq oʻsmoqda 😬"
+  "uz": "Burn rate tushumdan tezroq o‘smoqda 😬"
  },
  "Какой % новых юзеров достигает первой ценности?": {
   "en": "What % of new users reach first value?",
@@ -69,19 +69,19 @@
  },
  "10% (большинство уходит сразу)": {
   "en": "10% (most leave right away)",
-  "uz": "10% (koʻpchilik darhol ketadi)"
+  "uz": "10% (ko‘pchilik darhol ketadi)"
  },
  "10-30% (есть куда расти)": {
   "en": "10-30% (room to grow)",
-  "uz": "10-30% (oʻsish uchun joy bor)"
+  "uz": "10-30% (o‘sish uchun joy bor)"
  },
  "30-50% (норма)": {
   "en": "30-50% (normal)",
-  "uz": "30-50% (meʼyor)"
+  "uz": "30-50% (me’yor)"
  },
  "50% (отлично)": {
   "en": "50% (excellent)",
-  "uz": "50% (aʼlo)"
+  "uz": "50% (a’lo)"
  },
  "Не отслеживаем 😅": {
   "en": "We do not track it 😅",
@@ -101,7 +101,7 @@
  },
  "2-5%/мес (норма SaaS)": {
   "en": "2-5%/mo (normal for SaaS)",
-  "uz": "2-5%/oy (SaaS meʼyori)"
+  "uz": "2-5%/oy (SaaS me’yori)"
  },
  "5-10%/мес (high — нужно чинить)": {
   "en": "5-10%/mo (high, needs fixing)",
@@ -125,7 +125,7 @@
  },
  "1 (теряем деньги на каждом клиенте)": {
   "en": "1 (we lose money on every customer)",
-  "uz": "1 (har bir mijozda pul yoʻqotamiz)"
+  "uz": "1 (har bir mijozda pul yo‘qotamiz)"
  },
  "1-3 (слабая unit-экономика)": {
   "en": "1-3 (weak unit economics)",
@@ -133,7 +133,7 @@
  },
  "5 (отлично, или недоинвестируем в рост)": {
   "en": "5 (excellent, or we underinvest in growth)",
-  "uz": "5 (aʼlo yoki oʻsishga kam sarmoya kiritamiz)"
+  "uz": "5 (a’lo yoki o‘sishga kam sarmoya kiritamiz)"
  },
  "Не считал": {
   "en": "I have not calculated it",
@@ -157,7 +157,7 @@
  },
  "12-18 мес (healthy)": {
   "en": "12-18 mo (healthy)",
-  "uz": "12-18 oy (sogʻlom)"
+  "uz": "12-18 oy (sog‘lom)"
  },
  "18 мес (strong)": {
   "en": "18 mo (strong)",
@@ -165,11 +165,11 @@
  },
  "Что больше всего держит тебя ночью?": {
   "en": "What keeps you up at night the most?",
-  "uz": "Sizni tunda eng koʻp nima bezovta qiladi?"
+  "uz": "Sizni tunda eng ko‘p nima bezovta qiladi?"
  },
  "Это твоя реальная боль.": {
   "en": "This is your real pain.",
-  "uz": "Bu sizning haqiqiy ogʻriqingiz."
+  "uz": "Bu sizning haqiqiy og‘riqingiz."
  },
  "Маркетинг не приносит leads": {
   "en": "Marketing brings no leads",
@@ -209,7 +209,7 @@
  },
  "выше нормы": {
   "en": "above the norm",
-  "uz": "meʼyordan yuqori"
+  "uz": "me’yordan yuqori"
  },
  "Посчитай": {
   "en": "Calculate",
@@ -221,15 +221,15 @@
  },
  "3 — масштабировать = ускорять убытки.": {
   "en": "3, scaling means accelerating losses.",
-  "uz": "3 boʻlsa — kengaytirish zararni tezlashtiradi."
+  "uz": "3 bo‘lsa — kengaytirish zararni tezlashtiradi."
  },
  "Аудит каналов. Какой даёт самый низкий": {
   "en": "Audit your channels. Which one gives the lowest",
-  "uz": "Kanallar auditi. Qaysi biri eng past koʻrsatkich beradi:"
+  "uz": "Kanallar auditi. Qaysi biri eng past ko‘rsatkich beradi:"
  },
  "? Удвой его, остальные паузируй.": {
   "en": "? Double down on it and pause the rest.",
-  "uz": "? Uni ikki baravar oshiring, qolganlarini toʻxtating."
+  "uz": "? Uni ikki baravar oshiring, qolganlarini to‘xtating."
  },
  "Органика дешевле paid в 3-10×. Запусти SEO/content/referrals прежде чем поднимать paid-budgets.": {
   "en": "Organic is 3-10× cheaper than paid. Launch SEO, content and referrals before raising paid budgets.",
@@ -241,11 +241,11 @@
  },
  "Посмотри industry-бенчмарки:": {
   "en": "See the industry benchmarks:",
-  "uz": "Soha benchmarklarini koʻring:"
+  "uz": "Soha benchmarklarini ko‘ring:"
  },
  "Юзеры регистрируются, но не доходят до aha-моменту. 80% future churn определяется первой неделей.": {
   "en": "Users sign up but never reach the aha moment. 80% of future churn is decided in the first week.",
-  "uz": "Foydalanuvchilar roʻyxatdan oʻtadi, lekin aha-lahzaga yetmaydi. Kelajakdagi ketishning 80% birinchi haftada hal boʻladi."
+  "uz": "Foydalanuvchilar ro‘yxatdan o‘tadi, lekin aha-lahzaga yetmaydi. Kelajakdagi ketishning 80% birinchi haftada hal bo‘ladi."
  },
  "критична": {
   "en": "critical",
@@ -257,7 +257,7 @@
  },
  "ниже нормы": {
   "en": "below the norm",
-  "uz": "meʼyordan past"
+  "uz": "me’yordan past"
  },
  "Сокращай": {
   "en": "Shorten",
@@ -277,11 +277,11 @@
  },
  "Sample data preloaded — юзер не должен начинать с blank state. Пример:": {
   "en": "Preload sample data: a user should not start from a blank state. Example:",
-  "uz": "Namuna maʼlumotlarni oldindan yuklang — foydalanuvchi boʻsh holatdan boshlamasligi kerak. Misol:"
+  "uz": "Namuna ma’lumotlarni oldindan yuklang — foydalanuvchi bo‘sh holatdan boshlamasligi kerak. Misol:"
  },
  "наш авто-prefill": {
   "en": "our auto-prefill",
-  "uz": "bizning avto-toʻldirish"
+  "uz": "bizning avto-to‘ldirish"
  },
  "на калькуляторе.": {
   "en": "in the calculator.",
@@ -297,15 +297,15 @@
  },
  "по cohorts — улучшается ли когорта-к-когорте.": {
   "en": "by cohort: is each cohort better than the previous one.",
-  "uz": "kogortalar boʻyicha — kogortadan kogortaga yaxshilanyaptimi."
+  "uz": "kogortalar bo‘yicha — kogortadan kogortaga yaxshilanyaptimi."
  },
  "Leaky bucket. Любой growth washed out высоким churn-ом. Продукт не достаточно sticky или не решает реальную проблему.": {
   "en": "A leaky bucket. Any growth is washed out by high churn. The product is not sticky enough or does not solve a real problem.",
-  "uz": "Teshik chelak. Har qanday oʻsishni yuqori ketish yuvib ketadi. Mahsulot yetarlicha yopishqoq emas yoki haqiqiy muammoni hal qilmaydi."
+  "uz": "Teshik chelak. Har qanday o‘sishni yuqori ketish yuvib ketadi. Mahsulot yetarlicha yopishqoq emas yoki haqiqiy muammoni hal qilmaydi."
  },
  "болезненный": {
   "en": "painful",
-  "uz": "ogʻriqli"
+  "uz": "og‘riqli"
  },
  "Срочно:": {
   "en": "Urgent:",
@@ -321,11 +321,11 @@
  },
  "100% — компания теряет выручку даже без новых клиентов.": {
   "en": "100%, the company loses revenue even with no change in new customers.",
-  "uz": "100% boʻlsa — kompaniya yangi mijozlarsiz ham tushum yoʻqotadi."
+  "uz": "100% bo‘lsa — kompaniya yangi mijozlarsiz ham tushum yo‘qotadi."
  },
  "Cohort retention curves. D1, D7, D30 retention по когортам — улучшается ли с каждой?": {
   "en": "Cohort retention curves. D1, D7 and D30 retention by cohort: does it improve with each one?",
-  "uz": "Kogorta retention egri chiziqlari. Kogortalar boʻyicha D1, D7, D30 retention — har birida yaxshilanyaptimi?"
+  "uz": "Kogorta retention egri chiziqlari. Kogortalar bo‘yicha D1, D7, D30 retention — har birida yaxshilanyaptimi?"
  },
  "Customer Success function. Нанимай 1 CSM на каждые $500k-1M ARR. Их KPI = NRR этих accounts.": {
   "en": "Customer Success function. Hire 1 CSM for every $500k-1M of ARR. Their KPI is the NRR of those accounts.",
@@ -333,7 +333,7 @@
  },
  "Annual prepay контракты. Mathematically снижает monthly churn ×12 + cash forward.": {
   "en": "Annual prepaid contracts. They mathematically cut monthly churn by 12× and bring cash forward.",
-  "uz": "Yillik oldindan toʻlov shartnomalari. Oylik ketishni matematik jihatdan 12× kamaytiradi va pulni oldinga suradi."
+  "uz": "Yillik oldindan to‘lov shartnomalari. Oylik ketishni matematik jihatdan 12× kamaytiradi va pulni oldinga suradi."
  },
  "Health scoring + proactive outreach. 5-10 product usage signals → красная зона → CSM intervention за 30 дней до churn.": {
   "en": "Health scoring and proactive outreach. 5-10 product usage signals, a red zone, and CSM intervention 30 days before churn.",
@@ -361,19 +361,19 @@
  },
  "Pricing review (every 12 мес). Если не повышал цены 18+ мес — поднимай +15% завтра.": {
   "en": "Pricing review (every 12 months). If you have not raised prices for 18+ months, raise them by 15% tomorrow.",
-  "uz": "Narxlarni qayta koʻrib chiqish (har 12 oyda). 18+ oy narx oshirmagan boʻlsangiz — ertaga +15% oshiring."
+  "uz": "Narxlarni qayta ko‘rib chiqish (har 12 oyda). 18+ oy narx oshirmagan bo‘lsangiz — ertaga +15% oshiring."
  },
  "Bundling + premium tiers. Self-service пути для upgrade.": {
   "en": "Bundling and premium tiers. Self-service upgrade paths.",
-  "uz": "Paketlash va premium tariflar. Mustaqil upgrade yoʻllari."
+  "uz": "Paketlash va premium tariflar. Mustaqil upgrade yo‘llari."
  },
  "Annual prepay с дисконтом 15% — instant +5-15% MRR.": {
   "en": "Annual prepay with a 15% discount: an instant +5-15% MRR.",
-  "uz": "15% chegirma bilan yillik oldindan toʻlov — darhol +5-15% MRR."
+  "uz": "15% chegirma bilan yillik oldindan to‘lov — darhol +5-15% MRR."
  },
  "115% даёт +10% growth": {
   "en": "115% gives +10% growth",
-  "uz": "115% +10% oʻsish beradi"
+  "uz": "115% +10% o‘sish beradi"
  },
  "бесплатно": {
   "en": "for free",
@@ -385,7 +385,7 @@
  },
  "Bottom-line проблема. Сейчас рост = увеличение убытков, потому что unit-экономика отрицательная или слабая.": {
   "en": "A bottom-line problem. Growth now means bigger losses because unit economics are negative or weak.",
-  "uz": "Yakuniy natija muammosi. Hozir oʻsish = zararning oshishi, chunki yunit-iqtisodiyot manfiy yoki zaif."
+  "uz": "Yakuniy natija muammosi. Hozir o‘sish = zararning oshishi, chunki yunit-iqtisodiyot manfiy yoki zaif."
  },
  "сломана": {
   "en": "broken",
@@ -397,7 +397,7 @@
  },
  "Stop scaling. Любой growth с broken unit-econ = ускорение к банкротству.": {
   "en": "Stop scaling. Any growth with broken unit economics accelerates bankruptcy.",
-  "uz": "Kengaytirishni toʻxtating. Buzilgan yunit-iqtisodiyot bilan har qanday oʻsish bankrotlikni tezlashtiradi."
+  "uz": "Kengaytirishni to‘xtating. Buzilgan yunit-iqtisodiyot bilan har qanday o‘sish bankrotlikni tezlashtiradi."
  },
  "Цель:": {
   "en": "Goal:",
@@ -409,15 +409,15 @@
  },
  ". Если только одна метрика OK — есть проблема.": {
   "en": ". If only one of the two is fine, there is a problem.",
-  "uz": ". Agar faqat bitta metrika joyida boʻlsa — muammo bor."
+  "uz": ". Agar faqat bitta metrika joyida bo‘lsa — muammo bor."
  },
  "Pricing увеличение +20% часто даёт +18-20% к Net New ARR без proportional CAC roi.": {
   "en": "A 20% price increase often gives +18-20% Net New ARR with no proportional rise in CAC.",
-  "uz": "Narxni +20% oshirish koʻpincha Net New ARR ga +18-20% beradi, CAC mutanosib oshmaydi."
+  "uz": "Narxni +20% oshirish ko‘pincha Net New ARR ga +18-20% beradi, CAC mutanosib oshmaydi."
  },
  "Gross margin аудит. +10pp gross margin → -12% CAC payback time.": {
   "en": "Gross margin audit. +10pp of gross margin means -12% CAC payback time.",
-  "uz": "Yalpi marja auditi. Yalpi marja +10pp → CAC oʻzini oqlash muddati -12%."
+  "uz": "Yalpi marja auditi. Yalpi marja +10pp → CAC o‘zini oqlash muddati -12%."
  },
  "LTV vs CAC — пошаговый расчёт": {
   "en": "LTV vs CAC: a step-by-step calculation",
@@ -425,7 +425,7 @@
  },
  "Сжигаешь капитал быстрее чем генерируешь рост. В 2026 (post-ZIRP) это первая метрика которую VC посчитает.": {
   "en": "You burn capital faster than you generate growth. In 2026 (post-ZIRP) this is the first metric a VC will calculate.",
-  "uz": "Kapitalni oʻsish yaratganingizdan tezroq yoqyapsiz. 2026-yilda (post-ZIRP) bu VC hisoblaydigan birinchi metrika."
+  "uz": "Kapitalni o‘sish yaratganingizdan tezroq yoqyapsiz. 2026-yilda (post-ZIRP) bu VC hisoblaydigan birinchi metrika."
  },
  "неэффективна": {
   "en": "inefficient",
@@ -437,7 +437,7 @@
  },
  "1.5× для Series A/B = healthy.": {
   "en": "1.5× for Series A/B is healthy.",
-  "uz": "1.5× Series A/B uchun sogʻlom."
+  "uz": "1.5× Series A/B uchun sog‘lom."
  },
  "3× = плохо.": {
   "en": "3× is bad.",
@@ -449,15 +449,15 @@
  },
  "9 мес — начинай fundraise немедленно (процесс 3-6 мес).": {
   "en": "9 months, start fundraising immediately (the process takes 3-6 months).",
-  "uz": "9 oy boʻlsa — darhol sarmoya jalb qilishni boshlang (jarayon 3-6 oy)."
+  "uz": "9 oy bo‘lsa — darhol sarmoya jalb qilishni boshlang (jarayon 3-6 oy)."
  },
  "Annual prepay (-15% discount) → +20-30% immediate cash → +6-12 мес runway.": {
   "en": "Annual prepay (-15% discount) gives +20-30% immediate cash and +6-12 months of runway.",
-  "uz": "Yillik oldindan toʻlov (-15% chegirma) → darhol +20-30% pul → runway +6-12 oy."
+  "uz": "Yillik oldindan to‘lov (-15% chegirma) → darhol +20-30% pul → runway +6-12 oy."
  },
  "Cost-cuts: hire freeze + selective layoffs (-30% burn realistic). 70% бюджета SaaS = payroll.": {
   "en": "Cost cuts: a hiring freeze and selective layoffs (-30% burn is realistic). 70% of a SaaS budget is payroll.",
-  "uz": "Xarajatlarni qisqartirish: yollashni toʻxtatish va tanlab qisqartirish (burn -30% real). SaaS byudjetining 70% — ish haqi."
+  "uz": "Xarajatlarni qisqartirish: yollashni to‘xtatish va tanlab qisqartirish (burn -30% real). SaaS byudjetining 70% — ish haqi."
  },
  "Pricing +10-15% даёт revenue без новых customers.": {
   "en": "Pricing +10-15% brings revenue with no new customers.",
@@ -485,19 +485,19 @@
  },
  "= (Opps × ACV × WinRate) / Cycle. Все 4 фактора actionable.": {
   "en": "= (Opps × ACV × WinRate) / Cycle. All 4 factors are actionable.",
-  "uz": "= (Opps × ACV × WinRate) / Cycle. Barcha 4 omilga taʼsir qilish mumkin."
+  "uz": "= (Opps × ACV × WinRate) / Cycle. Barcha 4 omilga ta’sir qilish mumkin."
  },
  "должен быть 3-4× от quota.": {
   "en": "should be 3-4× of quota.",
-  "uz": "kvotadan 3-4× boʻlishi kerak."
+  "uz": "kvotadan 3-4× bo‘lishi kerak."
  },
  "бенчмарк: 25% B2B SaaS, 35%+ excellent. Если": {
   "en": "benchmark: 25% for B2B SaaS, 35%+ is excellent. If",
-  "uz": "benchmarki: B2B SaaS uchun 25%, 35%+ — aʼlo. Agar"
+  "uz": "benchmarki: B2B SaaS uchun 25%, 35%+ — a’lo. Agar"
  },
  "Pricing review каждые 12 мес. ACV-увеличение +20% = velocity +20%.": {
   "en": "Pricing review every 12 months. A 20% ACV increase means +20% velocity.",
-  "uz": "Har 12 oyda narxlarni qayta koʻrib chiqish. ACV +20% = velocity +20%."
+  "uz": "Har 12 oyda narxlarni qayta ko‘rib chiqish. ACV +20% = velocity +20%."
  },
  "Sales Velocity — формула + 4 рычага": {
   "en": "Sales Velocity: the formula and 4 levers",
@@ -509,7 +509,7 @@
  },
  "7 вопросов про твой стартап → определим где у тебя самое слабое место + конкретные рекомендации что чинить.": {
   "en": "7 questions about your startup: we find your weakest spot and give concrete recommendations on what to fix.",
-  "uz": "Startapingiz haqida 7 ta savol → eng zaif joyingizni aniqlaymiz va nimani tuzatish boʻyicha aniq tavsiyalar beramiz."
+  "uz": "Startapingiz haqida 7 ta savol → eng zaif joyingizni aniqlaymiz va nimani tuzatish bo‘yicha aniq tavsiyalar beramiz."
  },
  "Начать (90 секунд)": {
   "en": "Start (90 seconds)",
@@ -517,7 +517,7 @@
  },
  "Без регистрации. Email можно оставить в конце для расширенного PDF-репорта.": {
   "en": "No signup. You can leave your email at the end for an extended PDF report.",
-  "uz": "Roʻyxatdan oʻtmasdan. Kengaytirilgan PDF-hisobot uchun oxirida email qoldirishingiz mumkin."
+  "uz": "Ro‘yxatdan o‘tmasdan. Kengaytirilgan PDF-hisobot uchun oxirida email qoldirishingiz mumkin."
  },
  "Вопрос ${state.current + 1} из ${QUESTIONS.length}": {
   "en": "Question ${state.current + 1} of ${QUESTIONS.length}",
@@ -529,7 +529,7 @@
  },
  "Прошёл quiz на MetricsTree: моя слабая метрика — ${r.metric}. Открываю калькулятор: ${r.metric_url}": {
   "en": "I took the MetricsTree quiz: my weakest metric is ${r.metric}. Opening the calculator: ${r.metric_url}",
-  "uz": "MetricsTree quiz’idan oʻtdim: zaif metrikam — ${r.metric}. Kalkulyatorni ochyapman: ${r.metric_url}"
+  "uz": "MetricsTree quiz’idan o‘tdim: zaif metrikam — ${r.metric}. Kalkulyatorni ochyapman: ${r.metric_url}"
  },
  "📊 Твоя слабая зона определена": {
   "en": "📊 Your weak spot is identified",
@@ -549,7 +549,7 @@
  },
  "Один email-репорт с детальным разбором твоей слабой зоны, шаблонами для board-meeting, и weekly product-metric tips (1 в неделю, можно отписаться).": {
   "en": "One email report with a detailed breakdown of your weak spot, board-meeting templates and weekly product metric tips (1 per week, unsubscribe any time).",
-  "uz": "Zaif zonangizning batafsil tahlili, board-meeting shablonlari va haftalik mahsulot metrikalari boʻyicha maslahatlar bilan bitta email-hisobot (haftasiga 1 ta, obunani bekor qilish mumkin)."
+  "uz": "Zaif zonangizning batafsil tahlili, board-meeting shablonlari va haftalik mahsulot metrikalari bo‘yicha maslahatlar bilan bitta email-hisobot (haftasiga 1 ta, obunani bekor qilish mumkin)."
  },
  "Получить": {
   "en": "Get it",
@@ -561,7 +561,7 @@
  },
  "Не спамим. Можешь отписаться в одно касание.": {
   "en": "No spam. You can unsubscribe in one tap.",
-  "uz": "Spam yoʻq. Bir bosishda obunani bekor qilishingiz mumkin."
+  "uz": "Spam yo‘q. Bir bosishda obunani bekor qilishingiz mumkin."
  },
  "𝕏 Поделиться": {
   "en": "𝕏 Share",
@@ -593,7 +593,7 @@
  },
  "Сравни себя с сегментом": {
   "en": "Compare yourself with your segment",
-  "uz": "Oʻzingizni segment bilan solishtiring"
+  "uz": "O‘zingizni segment bilan solishtiring"
  },
  "Блог": {
   "en": "Blog",
@@ -605,7 +605,7 @@
  },
  "↻ Пройти заново": {
   "en": "↻ Start over",
-  "uz": "↻ Qayta oʻtish"
+  "uz": "↻ Qayta o‘tish"
  },
  "Найти моё слабое место →": {
   "en": "Find my weak spot →",
@@ -613,7 +613,7 @@
  },
  "Пройти бесплатно": {
   "en": "Take it for free",
-  "uz": "Bepul oʻtish"
+  "uz": "Bepul o‘tish"
  },
  "Русский": {
   "en": "Russian",
