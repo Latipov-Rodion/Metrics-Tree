@@ -29,7 +29,7 @@
  },
  "Поддержка legacy KV_REST_API_* и new UPSTASH_REDIS_REST_* env names": {
   "en": "Support for legacy KV_REST_API_* and new UPSTASH_REDIS_REST_* env names",
-  "uz": "Eski KV_REST_API_* va yangi UPSTASH_REDIS_REST_* env nomlarini qoʻllab-quvvatlash"
+  "uz": "Eski KV_REST_API_* va yangi UPSTASH_REDIS_REST_* env nomlarini qo‘llab-quvvatlash"
  },
  "4 уровня lead-защиты: Telegram + Email + KV + mailto fallback": {
   "en": "4 levels of lead protection: Telegram + Email + KV + mailto fallback",
@@ -45,7 +45,7 @@
  },
  "по top SaaS-метрикам (Burn Multiple, Rule of 40, LTV:CAC, Quick Ratio, Magic Number, NRR, Sales Velocity, Runway, MRR Growth, CAC Payback, ARPDAU, AOV, Pipeline Coverage, 10 PM metrics)": {
   "en": "on top SaaS metrics (Burn Multiple, Rule of 40, LTV:CAC, Quick Ratio, Magic Number, NRR, Sales Velocity, Runway, MRR Growth, CAC Payback, ARPDAU, AOV, Pipeline Coverage, 10 PM metrics)",
-  "uz": "eng muhim SaaS metrikalari boʻyicha (Burn Multiple, Rule of 40, LTV:CAC, Quick Ratio, Magic Number, NRR, Sales Velocity, Runway, MRR Growth, CAC Payback, ARPDAU, AOV, Pipeline Coverage, 10 PM metrics)"
+  "uz": "eng muhim SaaS metrikalari bo‘yicha (Burn Multiple, Rule of 40, LTV:CAC, Quick Ratio, Magic Number, NRR, Sales Velocity, Runway, MRR Growth, CAC Payback, ARPDAU, AOV, Pipeline Coverage, 10 PM metrics)"
  },
  "3 vs-comparison landing-страницы (vs-profitwell, vs-baremetrics, vs-causal)": {
   "en": "3 vs-comparison landing pages (vs-profitwell, vs-baremetrics, vs-causal)",
@@ -73,7 +73,7 @@
  },
  "с pre-filled tweet (metric name + result + insight + URL)": {
   "en": "with a pre-filled tweet (metric name + result + insight + URL)",
-  "uz": "oldindan toʻldirilgan tvit bilan (metrika nomi + natija + insayt + URL)"
+  "uz": "oldindan to‘ldirilgan tvit bilan (metrika nomi + natija + insayt + URL)"
  },
  "FAQ JSON-LD schema расширена до 4 Q&A на top-12 метрик": {
   "en": "FAQ JSON-LD schema extended to 4 Q&A for the top 12 metrics",
@@ -81,7 +81,7 @@
  },
  "Auto-prefill example values на первой загрузке (instant aha &lt;1с)": {
   "en": "Auto-prefill of example values on first load (instant aha in under 1s)",
-  "uz": "Birinchi yuklanishda namuna qiymatlarini avtomatik toʻldirish (1 soniyadan tez aha)"
+  "uz": "Birinchi yuklanishda namuna qiymatlarini avtomatik to‘ldirish (1 soniyadan tez aha)"
  },
  "Organization + WebSite + SearchAction Schema.org на homepage": {
   "en": "Organization + WebSite + SearchAction Schema.org on the homepage",
@@ -109,11 +109,11 @@
  },
  "Deep content для top-10 метрик с цитированием источников": {
   "en": "Deep content for the top 10 metrics with cited sources",
-  "uz": "Eng muhim 10 ta metrika uchun manbalari koʻrsatilgan chuqur kontent"
+  "uz": "Eng muhim 10 ta metrika uchun manbalari ko‘rsatilgan chuqur kontent"
  },
  "CSV import — paste numbers, autofill 50+ полей": {
   "en": "CSV import: paste numbers, autofill 50+ fields",
-  "uz": "CSV import — raqamlarni qoʻying, 50+ maydon avtomatik toʻladi"
+  "uz": "CSV import — raqamlarni qo‘ying, 50+ maydon avtomatik to‘ladi"
  },
  "Forecast SVG графики на 6/12/18/24 мес": {
   "en": "Forecast SVG charts for 6/12/18/24 months",
@@ -133,7 +133,7 @@
  },
  ": RU / EN / UZ — UI, метрики, инсайты, бенчмарки полностью локализованы": {
   "en": ": RU / EN / UZ — UI, metrics, insights and benchmarks are fully localised",
-  "uz": ": RU / EN / UZ — UI, metrikalar, insaytlar va benchmarklar toʻliq lokalizatsiya qilingan"
+  "uz": ": RU / EN / UZ — UI, metrikalar, insaytlar va benchmarklar to‘liq lokalizatsiya qilingan"
  },
  ": обратный расчёт для 14 метрик × 21 сценарий": {
   "en": ": reverse calculation for 14 metrics × 21 scenarios",
@@ -153,15 +153,15 @@
  },
  "Industry бенчмарки с источниками: OpenView, Bessemer, Sacks, Hamid, Bain": {
   "en": "Industry benchmarks with sources: OpenView, Bessemer, Sacks, Hamid, Bain",
-  "uz": "Manbalari koʻrsatilgan soha benchmarklari: OpenView, Bessemer, Sacks, Hamid, Bain"
+  "uz": "Manbalari ko‘rsatilgan soha benchmarklari: OpenView, Bessemer, Sacks, Hamid, Bain"
  },
  "Финансовая секция: Gross Margin, Runway, Burn Rate": {
   "en": "Finance section: Gross Margin, Runway, Burn Rate",
-  "uz": "Moliya boʻlimi: Gross Margin, Runway, Burn Rate"
+  "uz": "Moliya bo‘limi: Gross Margin, Runway, Burn Rate"
  },
  "30 продуктовых метрик в 7 разделах: B2C, B2B SaaS, AARRR, Growth, QA, Support": {
   "en": "30 product metrics in 7 sections: B2C, B2B SaaS, AARRR, Growth, QA, Support",
-  "uz": "7 boʻlimda 30 ta mahsulot metrikasi: B2C, B2B SaaS, AARRR, Growth, QA, Support"
+  "uz": "7 bo‘limda 30 ta mahsulot metrikasi: B2C, B2B SaaS, AARRR, Growth, QA, Support"
  },
  "Формулы + отраслевые пороги + плейн-language интерпретация": {
   "en": "Formulas + industry thresholds + plain-language interpretation",

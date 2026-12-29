@@ -300,7 +300,7 @@
     { "source": "/en/revenue", "destination": "/en/revenue.html" },
     { "source": "/en/testCoverage", "destination": "/en/testCoverage.html" },
     { "source": "/en/defectDensity", "destination": "/en/defectDensity.html" },
-    { "source": "/en/tree", "destination": "/tree.html" },
+    { "source": "/en/tree", "destination": "/en/tree.html" },
     { "source": "/en/unit", "destination": "/en/unit.html" },
     { "source": "/en/glossary", "destination": "/en/glossary.html" },
     { "source": "/uz/glossary", "destination": "/uz/glossary.html" },
@@ -398,7 +398,7 @@
     { "source": "/uz/revenue", "destination": "/uz/revenue.html" },
     { "source": "/uz/testCoverage", "destination": "/uz/testCoverage.html" },
     { "source": "/uz/defectDensity", "destination": "/uz/defectDensity.html" },
-    { "source": "/uz/tree", "destination": "/tree.html" },
+    { "source": "/uz/tree", "destination": "/uz/tree.html" },
     { "source": "/uz/embed", "destination": "/uz/embed.html" },
     { "source": "/uz/unit", "destination": "/uz/unit.html" }
   ],

@@ -9,7 +9,7 @@
 // Cyrillic, trimmed. The build FAILS if a segment has no translation, so a new or
 // edited Russian string can never silently ship untranslated: add it to the JSON.
 // Translations must not contain < > " ' ` \ (they land inside attributes and JS
-// strings) — use typographic quotes “ ” ’ and Uzbek ʻ.
+// strings) — use typographic quotes “ ” ’ and Uzbek ‘.
 //
 // Run before inject-theme-sync.mjs (it stamps asset versions into the output).
 
@@ -37,6 +37,10 @@ const PAGES = [
   { file: 'vs-profitwell.html', route: '/vs-profitwell' },
   // glossary.html is itself generated (build-glossary.mjs runs earlier in the chain).
   { file: 'glossary.html', route: '/glossary' },
+  // /tree переводит своё тело на клиенте (словарь UI в tree.html), поэтому здесь
+  // переводится только <head>: title, description, og/twitter, JSON-LD — то, что видят
+  // поисковики и превью ссылок до запуска скрипта.
+  { file: 'tree.html', route: '/tree', headOnly: true },
 ];
 
 const CYR = /[А-Яа-яЁё]/;
@@ -69,7 +73,15 @@ function build(page, lang, routes) {
     if (typeof v !== 'string' || !v) throw new Error(`${dictPath}: no "${lang}" for «${ru}»`);
     if (FORBIDDEN.test(v) || CYR.test(v)) throw new Error(`${dictPath}: bad characters in ${lang} «${v}»`);
   }
-  let html = stripRussianComments(fs.readFileSync(path.join(ROOT, page.file), 'utf8'));
+  let html = fs.readFileSync(path.join(ROOT, page.file), 'utf8');
+  let tail = '';
+  if (page.headOnly) {
+    const cut = html.indexOf('</head>');
+    if (cut < 0) throw new Error(`${page.file}: no </head>`);
+    tail = html.slice(cut);
+    html = html.slice(0, cut);
+  }
+  html = stripRussianComments(html);
 
   const missing = new Set();
   html = html.replace(SEGMENT, seg => {
@@ -104,6 +116,7 @@ function build(page, lang, routes) {
 
   const left = html.match(/[^\n]{0,40}[А-Яа-яЁё][^\n]{0,40}/);
   if (left) throw new Error(`${page.file} → ${lang}: Cyrillic left in output near «${left[0]}»`);
+  html += tail;
   const out = path.join(ROOT, lang, page.file);
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, html);

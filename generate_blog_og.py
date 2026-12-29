@@ -4,30 +4,23 @@ a branded share card with its own title instead of the generic og-image.png.
 
     python generate_blog_og.py
 
-Reads the `title:` frontmatter from blog-src/*.md (RU) and blog-src/en/*.md (EN)
-and writes:
+Reads the `title:` frontmatter from blog-src/*.md (RU), blog-src/en/*.md (EN) and
+blog-src/uz/*.md (UZ) and writes:
   blog-og/<slug>.png        — RU posts  → used as og:image for /blog/<slug>
   blog-og/en/<slug>.png      — EN posts  → used as og:image for /en/blog/<slug>
 
-build-blog.mjs picks these up automatically when present. Uses DejaVu (Cyrillic).
+  blog-og/uz/<slug>.png      — UZ posts  → used as og:image for /uz/blog/<slug>
+
+build-blog.mjs picks these up automatically when present. Colors and fonts: og_brand.py.
 """
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 import os, re
+from og_brand import BG, VIOLET, LAVENDER, TEXT, MUTED, draw_text, wrap, logo_mark
 
-ROOT = os.path.dirname(__file__)
+ROOT = os.path.dirname(os.path.abspath(__file__))
 W, H = 1200, 630
-BG = (10, 12, 14)
-ACCENT = (42, 109, 244)
-TEXT = (232, 234, 237)
-MUTED = (107, 111, 117)
-
-
-def font(size, bold=True):
-    name = 'DejaVuSans-Bold.ttf' if bold else 'DejaVuSans.ttf'
-    try:
-        return ImageFont.truetype(name, size)
-    except OSError:
-        return ImageFont.load_default()
+SS = 2  # рисуем в 2 раза крупнее и уменьшаем — ровные края
+LABEL = {'ru': 'Гайд по продуктовым метрикам', 'en': 'Product metrics guide', 'uz': 'Mahsulot metrikalari bo‘yicha qo‘llanma'}
 
 
 def parse_title(path):
@@ -37,62 +30,46 @@ def parse_title(path):
     return m.group(1).strip() if m else None
 
 
-def wrap(draw, text, fnt, max_w):
-    lines, cur = [], ''
-    for word in text.split():
-        trial = (cur + ' ' + word).strip()
-        if draw.textlength(trial, font=fnt) <= max_w:
-            cur = trial
-        else:
-            if cur:
-                lines.append(cur)
-            cur = word
-    if cur:
-        lines.append(cur)
-    return lines
-
-
 def render(title, lang):
-    img = Image.new('RGB', (W, H), BG)
+    img = Image.new('RGB', (W * SS, H * SS), BG)
     d = ImageDraw.Draw(img)
+    s = lambda v: int(round(v * SS))
     pad = 80
 
-    d.rectangle([0, 0, 12, H], fill=ACCENT)                       # left accent stripe
-    d.rounded_rectangle([pad, 64, pad + 30, 94], radius=7, fill=ACCENT)
-    d.text((pad + 44, 64), 'METRICSTREE', fill=MUTED, font=font(28, True))
+    d.rectangle([0, 0, s(12), s(H)], fill=VIOLET)                 # left accent stripe
+    logo_mark(d, s(pad), s(56), s(48))
+    draw_text(d, (s(pad + 62), s(64)), 'MetricsTree', s(30), TEXT, weight=700)
 
-    size = 64 if len(title) <= 46 else 54 if len(title) <= 72 else 46
-    fnt = font(size, True)
-    lines = wrap(d, title, fnt, W - 2 * pad)[:4]
-    line_h = size + 14
-    y = 200
+    # Заголовок статьи — узкий заглавный, как h1 на сайте
+    up = title.upper()
+    size = 92 if len(up) <= 46 else 78 if len(up) <= 72 else 64
+    lines = wrap(d, up, s(size), s(W - 2 * pad), kind='head', weight=900)[:4]
+    y = 170
     for ln in lines:
-        d.text((pad, y), ln, fill=TEXT, font=fnt)
-        y += line_h
+        draw_text(d, (s(pad), s(y)), ln, s(size), TEXT, kind='head', weight=900)
+        y += size + 4
 
-    d.text((pad, H - 80), 'metrics.rodion.uz', fill=ACCENT, font=font(30, True))
-    label = 'Product metrics guide' if lang == 'en' else 'Гайд по продуктовым метрикам'
-    d.text((pad, H - 42), label, fill=MUTED, font=font(24, False))
-    return img
+    draw_text(d, (s(pad), s(H - 88)), 'metrics.rodion.uz', s(30), LAVENDER, weight=700)
+    draw_text(d, (s(pad), s(H - 48)), LABEL[lang], s(24), MUTED)
+    return img.resize((W, H), Image.LANCZOS)
 
 
 def main():
     out = os.path.join(ROOT, 'blog-og')
-    os.makedirs(os.path.join(out, 'en'), exist_ok=True)
     n = 0
-    for sub, lang in [('blog-src', 'ru'), (os.path.join('blog-src', 'en'), 'en')]:
-        src = os.path.join(ROOT, sub)
+    for lang in ('ru', 'en', 'uz'):
+        src = os.path.join(ROOT, 'blog-src') if lang == 'ru' else os.path.join(ROOT, 'blog-src', lang)
+        dest_dir = out if lang == 'ru' else os.path.join(out, lang)
         if not os.path.isdir(src):
             continue
+        os.makedirs(dest_dir, exist_ok=True)
         for f in sorted(os.listdir(src)):
             if not f.endswith('.md'):
                 continue
             title = parse_title(os.path.join(src, f))
             if not title:
                 continue
-            slug = f[:-3]
-            dest = os.path.join(out, 'en', slug + '.png') if lang == 'en' else os.path.join(out, slug + '.png')
-            render(title, lang).save(dest, 'PNG')
+            render(title, lang).save(os.path.join(dest_dir, f[:-3] + '.png'), 'PNG', optimize=True)
             n += 1
     print(f'  generated {n} blog OG images → /blog-og/')
 

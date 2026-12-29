@@ -1,7 +1,9 @@
 # MetricsTree — ProductHunt Launch Kit
 
 > Internal launch playbook. Target: Top-5 of the day, 1,000+ upvotes,
-> 5,000+ first-day visits, 100+ newsletter waitlist signups.
+> 5,000+ first-day visits, 20+ requests for a free unit-economics review.
+>
+> Updated 2026-12-29: no paid tiers (the Pro/Team waitlist was removed in 2026-12), the call to action is the free review on `/unit`. The site uses Yandex Metrica and Vercel Web Analytics and asks for an email for the PDF report, so do not claim «no tracking».
 
 ---
 
@@ -12,7 +14,7 @@
 **Backup:**
 - `LTV, CAC, MRR, NRR, Burn Multiple — calculate any metric in 1 click`
 - `The unit-economics calculator I always wanted. 69 metrics, no signup.`
-- `Calculate any product metric. Reverse it. Embed it. Free forever.`
+- `Calculate any product metric. Reverse it. Embed it. Free.`
 
 ---
 
@@ -27,7 +29,7 @@
 > **What it does:**
 > - **69 product metrics** in 7 sections (B2C, B2B SaaS, AARRR, Finance & Sales, Growth, QA, Support)
 > - Each metric has a **formula**, **industry benchmarks** with **source citations** (OpenView, Bessemer, David Sacks, Mamoon Hamid, Bain), and a **plain-language insight** when you enter your numbers
-> - **🎯 Goal mode** — reverse calculations: «I want LTV:CAC = 3, my LTV is $15k — what's the max CAC?» (14 metrics × ~21 reverse scenarios)
+> - **🎯 Goal mode** — reverse calculations: «I want LTV:CAC = 3, my LTV is $15k — what's the max CAC?» (26 metrics)
 > - **💡 What-if sliders** — drag inputs in real time
 > - **📈 Forecast charts** — project MRR, ARR, Churn 6/12/24 months
 > - **🔀 Compare 2 metrics** — side-by-side view of any two metrics
@@ -36,14 +38,16 @@
 > - **📊 Dashboard** — all your filled metrics on one page, color-coded
 > - **🔗 Embed mode** — drop any calculator into your blog/Notion via iframe (one-click code copy)
 > - **💱 4 currencies** — $ / € / ₽ / £
-> - **🌐 3 languages** — English, Русский, Oʻzbekcha (with per-language URLs for SEO)
+> - **🌐 3 languages** — English, Русский, O‘zbekcha (with per-language URLs for SEO)
 > - **🔗 Clean per-metric URLs** — `metrics.rodion.uz/ltv`, `/burnMultiple`, `/runway`...
 > - **🤖 Telegram bot** companion — `/ltv 2500 4 3` from your phone
 > - **♿ A11y, dark/light theme, keyboard shortcuts (press `?` for the cheat sheet)**
 >
-> **Free, no signup, no tracking.** Single-page static SPA, MIT license, [open-source on GitHub](https://github.com/Latipov-Rodion/Metrics-Tree).
+> - **🧮 Unit economics in 6 minutes** — `metrics.rodion.uz/unit`: 6 numbers in, LTV, CAC, payback, break-even, a verdict and 3 next steps out, plus a one-page PDF report
 >
-> Pro tier coming with PDF reports, account sync, custom-branded embed, API. Founders' tier waitlist gives -50% on first year.
+> **Free, no signup to calculate.** All calculations run in your browser. Static site, MIT license, [open-source on GitHub](https://github.com/Latipov-Rodion/Metrics-Tree).
+>
+> No paid tiers. If you want a second pair of eyes on your numbers, there is a free unit-economics review on `/unit`: send your figures and I reply with 1-2 growth levers.
 >
 > Would love your feedback — and if you spot a metric I'm missing, drop it in the comments.
 
@@ -148,7 +152,7 @@ DM template:
 >
 > So I built it: LTV, CAC, MRR, NRR, NPS, Burn Multiple, Runway, Rule of 40, Sales Velocity, Pipeline Coverage, Magic Number, AOV, RPR, Engagement Rate — every metric a PM/founder/CFO uses, with industry benchmarks (cited from OpenView, Bessemer, David Sacks, Mamoon Hamid) and Goal mode (reverse calculations: «what's max CAC for LTV:CAC=3?»).
 >
-> Free, open-source, no tracking. EN / RU / UZ. Embed mode for blogs. CSV import. Telegram bot. Per-metric URLs (metrics.rodion.uz/ltv).
+> Free, open-source, no signup. EN / RU / UZ. Embed mode for blogs. CSV import. Telegram bot. Per-metric URLs (metrics.rodion.uz/ltv).
 >
 > 🚀 Just shipped to ProductHunt: [link]
 >
@@ -190,7 +194,7 @@ It doesn't just compute — it tells you if you're crushing it, on track, or in 
 
 «I want LTV:CAC = 3, my LTV is $15k — what's max CAC?»
 
-Click the 🎯 icon, type 3, get $5000. 14 metrics × 21 reverse scenarios.
+Click the 🎯 icon, type 3, get $5000. Works for 26 metrics.
 
 4/ Other extras nobody asked for but everyone needs:
 - 📈 Forecast charts (6–24 mo SVG)
@@ -200,7 +204,7 @@ Click the 🎯 icon, type 3, get $5000. 14 metrics × 21 reverse scenarios.
 - 🔗 Embed mode (one click → iframe in Notion)
 - 🤖 Telegram bot
 
-5/ Free forever, MIT-licensed, no tracking, no signup, 3 languages.
+5/ Free, MIT-licensed, no signup, 3 languages.
 
 Made it for myself. Sharing in case it helps you.
 
@@ -216,7 +220,7 @@ Feedback in replies 🙏
 - Day 2: write blog post «Why I built MetricsTree» on Substack/Medium
 - Day 3: submit to AlternativeTo, GetApp, Toolfinder, BetaList
 - Day 4: pitch Lenny's Newsletter (for «tools» roundup)
-- Day 7: send waitlist email to everyone signed up — share Day-1 stats + ask for early Pro access feedback
+- Day 7: reply to everyone who requested a unit-economics review — share Day-1 stats and ask for feedback
 
 ---
 
@@ -227,10 +231,10 @@ Feedback in replies 🙏
 | Upvotes | 500+ (good) / 1,000+ (great) / 2,000+ (top-3) |
 | Visits day-1 | 3,000+ |
 | Visits day-7 | 8,000+ |
-| Waitlist signups | 100+ |
+| Review requests (`/unit`) | 20+ |
 | Backlinks (Ahrefs) | 10+ from blogs/newsletters citing PH leaderboard |
 | Stars on GitHub | 50+ |
-| Direct messages | 5+ from potential pilot Pro users |
+| Direct messages | 5+ from founders asking for consulting |
 
 ---
 
@@ -244,7 +248,8 @@ Feedback in replies 🙏
 - [ ] Embed iframe renders cleanly in Notion + Substack test pages
 - [ ] CSV import parses `key,value` and `key=value` formats
 - [ ] EN/UZ language switches without page reload
-- [ ] Formspree waitlist form submits to real form ID (test with throwaway email)
+- [ ] Review request form on `/unit` delivers the lead (`/api/lead`, test with throwaway email)
+- [ ] PDF report opens from the calculator and from `/unit`
 - [ ] Telegram bot live with `/start` `/ltv` `/cac` working
 - [ ] og-image.png renders correctly in Slack/Telegram/X link preview
 - [ ] PageSpeed Insights score >85 mobile, >95 desktop

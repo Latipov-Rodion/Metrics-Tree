@@ -110,4 +110,4 @@ Free calculator for product, SaaS and unit-economics metrics with formulas and i
 - [Полная версия для LLM](https://metrics.rodion.uz/llms-full.txt): все метрики с формулой, описанием, нормами и FAQ в одном файле.
 - [Блог](https://metrics.rodion.uz/blog): разборы метрик и бенчмарков.
 - [English version](https://metrics.rodion.uz/en)
-- [Oʻzbekcha versiya](https://metrics.rodion.uz/uz)
+- [O‘zbekcha versiya](https://metrics.rodion.uz/uz)

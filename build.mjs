@@ -99,8 +99,8 @@ const L10N = {
       ['Compare with the benchmark', () => 'Check the result against the industry benchmark and the interpretation shown next to it.'],
     ],
     home: {
-      title: 'MetricsTree — Product Metrics Calculator: 69 metrics incl. LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
-      desc: 'Free online calculator for 69 product metrics: LTV, CAC, MRR, ARR, churn rate, DAU, ROAS, NPS, Burn Multiple, Magic Number, Rule of 40 — with formulas, industry benchmarks and plain-language interpretation.',
+      title: 'Calculator for 69 Product Metrics: LTV, CAC — MetricsTree',
+      desc: 'Free calculator for 69 product metrics: LTV, CAC, MRR, churn, ROAS, NPS, Runway. Formulas, industry benchmarks and plain-language interpretation. No signup.',
       ogTitle: 'MetricsTree — Calculator for 69 product metrics: LTV, CAC, MRR, NRR, Burn Multiple',
       twTitle: 'MetricsTree — Product Metrics Calculator',
     },
@@ -123,8 +123,8 @@ const L10N = {
       ['Benchmark bilan solishtiring', () => 'Natijani soha benchmarki va yonidagi talqin bilan solishtiring.'],
     ],
     home: {
-      title: 'MetricsTree — 69 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NPS, Burn Multiple, Rule of 40',
-      desc: 'Bepul onlayn kalkulyator: 69 ta mahsulot metrikasi — LTV, CAC, MRR, ARR, Churn, DAU, ROAS, NPS, Burn Multiple, Magic Number, Rule of 40. Formulalar, soha benchmarklari va natija talqini bilan.',
+      title: 'Mahsulot metrikalari kalkulyatori: LTV, CAC — MetricsTree',
+      desc: '69 ta mahsulot metrikasi uchun bepul kalkulyator: LTV, CAC, MRR, Churn, ROAS, NPS. Formulalar, soha benchmarklari va natija talqini. Ro‘yxatdan o‘tmasdan.',
       ogTitle: 'MetricsTree — 69 ta mahsulot metrikasi kalkulyatori: LTV, CAC, MRR, NRR, Burn Multiple',
       twTitle: 'MetricsTree — Mahsulot metrikalari kalkulyatori',
     },
@@ -163,6 +163,15 @@ const clip = (s, max = 200) => {
   const cut = s.slice(0, max - 1);
   return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:—–-]+$/, '') + '…';
 };
+
+// EN/UZ meta description: поисковики режут сниппет после ~160 знаков. Хвост
+// «Free online calculator…» добавляем, только если всё помещается целиком.
+const DESC_MAX = 160;
+function localizedDesc(name, m, L) {
+  const base = `${name}: ${m.formula}. ${m.description}`;
+  const full = `${base} ${L.descTail}`;
+  return full.length <= DESC_MAX ? full : clip(base, DESC_MAX);
+}
 
 const META = {
   // — Batch +10 (CPA, CPL, CPI, ARPPU, Open Rate, CTOR, Feature Adoption, LVR, Cash Conversion Score, Avg Resolution Time) —
@@ -582,7 +591,7 @@ function localizedMeta(dataSrc, id, lang, i18n) {
     name, formula: m.formula, description: m.description, threshold,
     faq: (ov.faq && ov.faq.length) ? ov.faq : faq,
     title: ov.title || L.title(name),
-    desc: ov.desc || clip(`${name}: ${m.formula}. ${m.description} ${L.descTail}`),
+    desc: ov.desc || localizedDesc(name, m, L),
     h1: ov.h1 || '',
   };
 }
@@ -934,7 +943,7 @@ const BENCH_L10N = {
     foot: n => `a free calculator of ${n} product metrics\n    with formulas, thresholds and interpretation. RU / EN / UZ. © Rodion Latipov.` },
   uz: { title: n => `${n} ta mahsulot metrikasi: formulalar va benchmarklar — shpargalka`,
     desc: n => `Bepul PDF-shpargalka: ${n} ta mahsulot metrikasi (LTV, CAC, MRR, NRR, Burn Multiple, Rule of 40 va boshqalar) uchun formulalar va soha chegaralari. MetricsTree’dan.`,
-    ogDesc: n => `${n} ta mahsulot metrikasi uchun formulalar va soha meʼyorlari bitta sahifada. PDF qilib saqlash mumkin.`,
+    ogDesc: n => `${n} ta mahsulot metrikasi uchun formulalar va soha me’yorlari bitta sahifada. PDF qilib saqlash mumkin.`,
     h1: n => `${n} ta mahsulot metrikasi: formulalar va benchmarklar`, updated: 'yangilangan', print: 'PDF qilib saqlash / chop etish',
     metric: 'Metrika', formula: 'Formula', bench: 'Soha chegarasi', source: 'Manba:',
     foot: n => `${n} ta mahsulot metrikasining bepul kalkulyatori:\n    formulalar, chegaralar va izohlar bilan. RU / EN / UZ. © Rodion Latipov.` },
@@ -945,7 +954,7 @@ function langSwitcher(route, lang) {
   const shell = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   const flag = l => (shell.match(new RegExp(`data-lang="${l}"[^>]*>(<svg class="lang-flag"[\\s\\S]*?</svg>)`)) || [])[1] || l.toUpperCase();
   const item = (l, title) => `<a class="lang-btn${l === lang ? ' active' : ''}" data-lang="${l}" href="${l === 'ru' ? '' : '/' + l}${route}" hreflang="${l}" title="${title}" aria-label="${title}">${flag(l)}</a>`;
-  return `<span class="lang-toggle" role="group" aria-label="Language">${item('ru', 'Русский')}${item('uz', 'Oʻzbekcha')}${item('en', 'English')}</span>`;
+  return `<span class="lang-toggle" role="group" aria-label="Language">${item('ru', 'Русский')}${item('uz', 'O‘zbekcha')}${item('en', 'English')}</span>`;
 }
 
 function generateBenchmarksPage(dataSrc, i18n, lang = 'ru') {
@@ -1148,7 +1157,7 @@ function generateLlmsTxt(dataSrc, i18n) {
     `- [Полная версия для LLM](${SITE_URL}/llms-full.txt): все метрики с формулой, описанием, нормами и FAQ в одном файле.`,
     `- [Блог](${SITE_URL}/blog): разборы метрик и бенчмарков.`,
     `- [English version](${SITE_URL}/en)`,
-    `- [Oʻzbekcha versiya](${SITE_URL}/uz)`,
+    `- [O‘zbekcha versiya](${SITE_URL}/uz)`,
     '',
   );
   fs.writeFileSync(path.join(ROOT, 'llms.txt'), parts.join('\n'));

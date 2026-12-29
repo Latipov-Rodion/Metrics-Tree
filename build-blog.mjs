@@ -182,7 +182,7 @@ const SHELL = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 function langSwitcher(lang, hrefFor) {
   const flag = l => (SHELL.match(new RegExp(`data-lang="${l}"[^>]*>(<svg class="lang-flag"[\\s\\S]*?</svg>)`)) || [])[1] || l.toUpperCase();
   const item = (l, title) => `<a class="lang-btn${l === lang ? ' active' : ''}" data-lang="${l}" href="${hrefFor(l)}" hreflang="${l}" title="${title}" aria-label="${title}">${flag(l)}</a>`;
-  return `<span class="lang-toggle" role="group" aria-label="Language">${item('ru', 'Русский')}${item('uz', 'Oʻzbekcha')}${item('en', 'English')}</span>`;
+  return `<span class="lang-toggle" role="group" aria-label="Language">${item('ru', 'Русский')}${item('uz', 'O‘zbekcha')}${item('en', 'English')}</span>`;
 }
 
 const TEMPLATE = (meta, html, slug, lang, altLinks, ogImage, slugLangs = [lang]) => {

@@ -36,7 +36,7 @@
 - 🔗 **Share** копирует URL c пресетами полей; виральные кнопки **X / LinkedIn** с готовым твитом
 - 🖼️ **PNG-экспорт** карточки, CSV-экспорт всех
 - 🤖 **Telegram бот**: `/ltv 2500 4 3` (см. [TELEGRAM_BOT_SETUP.md](TELEGRAM_BOT_SETUP.md))
-- 🌐 **3 языка**: Русский, English, Oʻzbekcha (с per-language URLs + hreflang)
+- 🌐 **3 языка**: Русский, English, O‘zbekcha (с per-language URLs + hreflang)
 - 🌗 **Тёмная / светлая** тема (auto detect)
 - 🔍 **Глобальный поиск** по 69 метрикам
 - 🧠 **Deep content** + ссылки на источники (OpenView, Bessemer, David Sacks, Mamoon Hamid, Bain) на top-10 метриках

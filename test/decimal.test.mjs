@@ -32,3 +32,14 @@ test('несколько запятых — разделители тысяч', 
   assert.strictEqual(sanitizeNumber('1,234.5'), 1234.5);
   assert.strictEqual(normDecimal('7,5'), '7.5');
 });
+
+// Вывод: в RU и UZ десятичный знак — запятая, в EN — точка.
+test('вывод: запятая в RU/UZ, точка в EN', () => {
+  const mk = lang => vm.runInNewContext(`let currentLang = '${lang}';\n` + pick('locNum') + '\nlocNum;');
+  assert.strictEqual(mk('ru')('7.5'), '7,5');
+  assert.strictEqual(mk('uz')('12\u00A0500.75'), '12\u00A0500,75');
+  assert.strictEqual(mk('ru')('12.5K'), '12,5K');
+  assert.strictEqual(mk('ru')('15\u00A0000'), '15\u00A0000');
+  assert.strictEqual(mk('en')('7.5'), '7.5');
+  assert.strictEqual(mk('ru')(null), null);
+});

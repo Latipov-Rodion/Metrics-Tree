@@ -1,14 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="MetricsTree">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#2A6DF4"/>
-      <stop offset="100%" stop-color="#1A56DB"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="14" fill="#0A0C0E"/>
-  <path d="M14 48 L14 28 L24 28 L24 48 Z" fill="url(#g)"/>
-  <path d="M27 48 L27 18 L37 18 L37 48 Z" fill="url(#g)" opacity=".85"/>
-  <path d="M40 48 L40 36 L50 36 L50 48 Z" fill="url(#g)" opacity=".7"/>
-  <path d="M10 50 L54 50" stroke="#2C2F33" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="50" cy="14" r="6" fill="#4CAF50"/>
+  <rect width="64" height="64" rx="14" fill="#100e26"/>
+  <rect x="14" y="28" width="10" height="20" rx="2" fill="#2f4bff"/>
+  <rect x="27" y="18" width="10" height="30" rx="2" fill="#7c5cff"/>
+  <rect x="40" y="36" width="10" height="12" rx="2" fill="#cfd3ff"/>
+  <rect x="10" y="50" width="44" height="2" rx="1" fill="#2a2560"/>
 </svg>

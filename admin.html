@@ -57,37 +57,37 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
 <body>
 <nav class="nav">
   <a href="/" class="brand"><span class="brand-mark"></span> MetricsTree</a>
-  <span class="pill">Admin</span>
+  <span class="pill">Админка</span>
 </nav>
 
 <main class="wrap">
 <div id="auth-screen">
   <div class="auth-form">
-    <h2>🔐 Lead Dashboard</h2>
-    <p style="color:var(--text-2); font-size:0.9rem; margin-bottom: 1rem;">Введи secret token (из Vercel env var <code>ADMIN_SECRET</code>):</p>
-    <input type="password" id="secret-input" placeholder="Secret token" autocomplete="off">
+    <h2>🔐 Заявки</h2>
+    <p style="color:var(--text-2); font-size:0.9rem; margin-bottom: 1rem;">Введите токен доступа (переменная <code>ADMIN_SECRET</code> в Vercel):</p>
+    <input type="password" id="secret-input" placeholder="Токен доступа" autocomplete="off">
     <button id="auth-btn">Войти</button>
-    <div class="hint">Or open with <code>?secret=&lt;token&gt;</code> in URL. Token saved locally — не нужно вводить каждый раз.</div>
+    <div class="hint" id="auth-hint">Токен хранится только в этом браузере, вводить его каждый раз не нужно. Вход по ссылке с токеном отключён: адрес остаётся в истории браузера.</div>
   </div>
 </div>
 
 <div id="app" style="display:none;">
-  <h1>Leads</h1>
+  <h1>Заявки</h1>
   <div id="error-area"></div>
   <div class="stats" id="stats"></div>
   <div class="controls">
-    <input type="search" id="search" placeholder="Search email / source / tier...">
-    <select id="filter-tier"><option value="">All tiers</option></select>
-    <a class="btn" id="csv-export" href="#" download>📥 Export CSV</a>
-    <a class="btn" id="refresh-btn" href="#">↻ Refresh</a>
-    <a class="btn" id="debug-btn" href="#" title="Show which env vars Vercel sees">🔍 Debug</a>
-    <a class="btn" id="logout-btn" href="#">Logout</a>
+    <input type="search" id="search" placeholder="Поиск: email, источник, тип...">
+    <select id="filter-tier"><option value="">Все типы</option></select>
+    <a class="btn" id="csv-export" href="#" download>📥 Выгрузить CSV</a>
+    <a class="btn" id="refresh-btn" href="#">↻ Обновить</a>
+    <a class="btn" id="debug-btn" href="#" title="Какие переменные окружения видит Vercel">🔍 Диагностика</a>
+    <a class="btn" id="logout-btn" href="#">Выйти</a>
   </div>
   <div id="leads-area" style="overflow-x:auto;"></div>
 </div>
 
 <div class="footer">
-  Cached locally (no server logs). Vercel Edge Function reads from KV. <a href="/">← Main calculator</a>
+  Токен хранится в браузере, заявки читаются из Vercel KV. <a href="/">← Калькулятор</a>
 </div>
 </main>
 
@@ -96,12 +96,10 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
   const LS_KEY = 'metricstree_admin_secret';
   const $ = id => document.getElementById(id);
 
-  // Read secret from URL → save to LS, OR from LS
-  const urlSecret = new URL(location.href).searchParams.get('secret');
-  if (urlSecret) {
-    localStorage.setItem(LS_KEY, urlSecret);
-    history.replaceState(null, '', location.pathname);
-  }
+  // Токен из адреса (?secret=) больше не принимаем: он оставался в истории браузера.
+  // Если по старой закладке он всё же пришёл — сразу убираем его из адресной строки.
+  const cameWithUrlSecret = new URL(location.href).searchParams.has('secret');
+  if (cameWithUrlSecret) history.replaceState(null, '', location.pathname);
   let secret = localStorage.getItem(LS_KEY) || '';
 
   function showAuth() { $('auth-screen').style.display = 'block'; $('app').style.display = 'none'; }
@@ -112,7 +110,7 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
   async function loadLeads() {
     if (!secret) return showAuth();
     showApp();
-    $('error-area').innerHTML = '<p style="color:var(--text-3);">Loading...</p>';
+    $('error-area').innerHTML = '<p style="color:var(--text-3);">Загрузка...</p>';
     try {
       const r = await fetch('/api/leads', { headers: { Authorization: 'Bearer ' + secret } });
       const j = await r.json();
@@ -128,7 +126,7 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
       allLeads = j.leads || [];
       render();
     } catch (e) {
-      $('error-area').innerHTML = `<div class="error-box">Network error: ${e.message}</div>`;
+      $('error-area').innerHTML = `<div class="error-box">Ошибка сети: ${escapeHtml(e.message)}</div>`;
     }
   }
 
@@ -147,9 +145,9 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
     allLeads.forEach(l => { const k = l.tier || l.source || 'unknown'; tiers[k] = (tiers[k] || 0) + 1; });
     const since = allLeads.length ? new Date(Math.min(...allLeads.map(l => new Date(l.ts || 0)))).toLocaleDateString() : '—';
     $('stats').innerHTML = `
-      <div class="stat"><div class="label">Total</div><div class="value">${allLeads.length}</div></div>
+      <div class="stat"><div class="label">Всего</div><div class="value">${allLeads.length}</div></div>
       ${Object.entries(tiers).map(([k,v]) => `<div class="stat"><div class="label">${escapeHtml(k)}</div><div class="value">${v}</div></div>`).join('')}
-      <div class="stat"><div class="label">Since</div><div class="value" style="font-size:1rem;">${since}</div></div>
+      <div class="stat"><div class="label">С даты</div><div class="value" style="font-size:1rem;">${since}</div></div>
     `;
 
     // Tier filter options
@@ -164,11 +162,11 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
 
     // Table
     if (!filtered.length) {
-      $('leads-area').innerHTML = `<div class="empty-state">📭 ${allLeads.length ? 'No leads match filter' : 'No leads yet — share metrics.rodion.uz and check back'}</div>`;
+      $('leads-area').innerHTML = `<div class="empty-state">📭 ${allLeads.length ? 'По фильтру ничего не найдено' : 'Заявок пока нет'}</div>`;
       return;
     }
     const html = `<table>
-      <thead><tr><th>When</th><th>Email</th><th>Tier / Source</th><th>Contact</th><th>Details</th><th>URL</th></tr></thead>
+      <thead><tr><th>Когда</th><th>Email</th><th>Тип / источник</th><th>Контакт</th><th>Детали</th><th>Страница</th></tr></thead>
       <tbody>
       ${filtered.map(l => {
         const tier = l.tier || l.source || '';
@@ -205,7 +203,7 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
     if (!secret) return;
     try {
       const r = await fetch('/api/leads?csv=1', { headers: { Authorization: 'Bearer ' + secret } });
-      if (!r.ok) { $('error-area').innerHTML = `<div class="error-box">CSV export failed (${r.status})</div>`; return; }
+      if (!r.ok) { $('error-area').innerHTML = `<div class="error-box">Не удалось выгрузить CSV (${r.status})</div>`; return; }
       const blob = await r.blob();
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
@@ -213,7 +211,7 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
       document.body.appendChild(a); a.click(); a.remove();
       URL.revokeObjectURL(a.href);
     } catch (err) {
-      $('error-area').innerHTML = `<div class="error-box">CSV export failed: ${err.message}</div>`;
+      $('error-area').innerHTML = `<div class="error-box">Не удалось выгрузить CSV: ${escapeHtml(err.message)}</div>`;
     }
   });
   $('debug-btn').addEventListener('click', async e => {
@@ -222,16 +220,16 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
       const r = await fetch('/api/leads?debug=1', { headers: { Authorization: 'Bearer ' + secret } });
       const j = await r.json();
       const summary = `<div class="error-box" style="background:rgba(42,109,244,0.08);border-color:rgba(42,109,244,0.3);">
-        <strong>Diagnostic:</strong><br>
-        KV detected: <strong style="color:${j.kv_detected ? 'var(--green)' : 'var(--red)'}">${j.kv_detected ? 'YES ✓' : 'NO ✗'}</strong><br>
-        KV URL present: ${j.kv_url_present ? '✓' : '✗'}<br>
-        KV Token present: ${j.kv_token_present ? '✓' : '✗'}<br>
-        Relevant env vars: <code>${(j.relevant_env_vars || []).join(', ') || '(none)'}</code><br>
+        <strong>Диагностика:</strong><br>
+        KV подключено: <strong style="color:${j.kv_detected ? 'var(--green)' : 'var(--red)'}">${j.kv_detected ? 'да ✓' : 'нет ✗'}</strong><br>
+        Адрес KV задан: ${j.kv_url_present ? '✓' : '✗'}<br>
+        Токен KV задан: ${j.kv_token_present ? '✓' : '✗'}<br>
+        Переменные окружения: <code>${(j.relevant_env_vars || []).join(', ') || '(нет)'}</code><br>
         <div class="hint">${j.hint || ''}</div>
       </div>`;
       $('error-area').innerHTML = summary;
     } catch (err) {
-      $('error-area').innerHTML = `<div class="error-box">Debug failed: ${err.message}</div>`;
+      $('error-area').innerHTML = `<div class="error-box">Диагностика не удалась: ${escapeHtml(err.message)}</div>`;
     }
   });
   $('logout-btn').addEventListener('click', e => {
@@ -242,6 +240,7 @@ td .ts { color: var(--text-3); font-size: 0.75rem; white-space: nowrap; }
 
   // Initial load
   if (secret) loadLeads(); else showAuth();
+  if (cameWithUrlSecret && !secret) $('auth-hint').textContent = 'Вход по ссылке с токеном отключён: адрес остаётся в истории браузера. Введите токен в поле выше, он сохранится в этом браузере.';
 })();
 </script>
 </body>
