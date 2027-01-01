@@ -7917,7 +7917,7 @@ window._tGoal = function(ruText) {
     // Generic Formspree submit with mailto+localStorage fallback for max reliability.
     // If Formspree endpoint is unregistered (404) or any network error, we still capture
     // the email locally AND open a pre-filled mailto so the lead is never lost.
-    const FALLBACK_EMAIL = 'rodion.121093@gmail.com';
+    const FALLBACK_EMAIL = 'rodion.uz@gmail.com';
 
     function saveLeadLocally(source, formData) {
         try {

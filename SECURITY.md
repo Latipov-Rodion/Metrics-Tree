@@ -5,7 +5,7 @@
 If you find a security issue in MetricsTree, please **do not open a public issue**.
 Instead, report it privately:
 
-- Email: **rodion.121093@gmail.com** (subject: `MetricsTree security`)
+- Email: **rodion.uz@gmail.com** (subject: `MetricsTree security`)
 - Or use GitHub's [private vulnerability reporting](https://github.com/Latipov-Rodion/Metrics-Tree/security/advisories/new).
 
 Please include steps to reproduce, the affected URL/endpoint, and the impact.
