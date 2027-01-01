@@ -19,9 +19,9 @@
   "en": "MetricsTree is a free calculator of 69 product metrics: LTV, CAC, MRR, NRR, NPS, Burn Multiple, Runway, Rule of 40, Sales Velocity, Quick Ratio and others that product managers, marketers, founders and CFOs use every week.",
   "uz": "MetricsTree — 69 ta mahsulot metrikasining bepul kalkulyatori: LTV, CAC, MRR, NRR, NPS, Burn Multiple, Runway, Rule of 40, Sales Velocity, Quick Ratio va mahsulot menejerlari, marketologlar, asoschilar hamda CFO’lar har hafta ishlatadigan boshqa metrikalar."
  },
- "В отличие от Profitwell (6 калькуляторов за signup) и Baremetrics ($129/мес дашборд), MetricsTree открывается без регистрации и предоставляет уникальные функции:": {
-  "en": "Unlike Profitwell (6 calculators behind a signup) and Baremetrics (a $129/month dashboard), MetricsTree opens without registration and offers unique features:",
-  "uz": "Profitwell (ro‘yxatdan o‘tgandan keyin 6 ta kalkulyator) va Baremetrics’dan (oyiga $129 lik dashbord) farqli ravishda, MetricsTree ro‘yxatdan o‘tmasdan ochiladi va noyob imkoniyatlar beradi:"
+ "В отличие от Profitwell (6 калькуляторов за signup) и Baremetrics (платный дашборд), MetricsTree открывается без регистрации и предоставляет уникальные функции:": {
+  "en": "Unlike Profitwell (6 calculators behind a signup) and Baremetrics (a paid dashboard), MetricsTree opens without registration and offers unique features:",
+  "uz": "Profitwell (ro‘yxatdan o‘tgandan keyin 6 ta kalkulyator) va Baremetrics’dan (pulli dashbord) farqli ravishda, MetricsTree ro‘yxatdan o‘tmasdan ochiladi va noyob imkoniyatlar beradi:"
  },
  "(обратный расчёт — «при target LTV:CAC = 3, какой max CAC?»),": {
   "en": "(reverse calculation: “with a target LTV:CAC of 3, what is the maximum CAC?”),",

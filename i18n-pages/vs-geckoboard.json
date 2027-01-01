@@ -231,9 +231,9 @@
   "en": "MetricsTree is a free calculator of 69 product metrics with formulas, industry benchmarks and interpretation, with no signup, in 3 languages. Geckoboard is a paid dashboard platform that connects to data sources (Stripe, Google Analytics, spreadsheets) and puts KPIs on TV screens for monitoring. MetricsTree answers “how to calculate it and what is normal”, Geckoboard answers “how to show the team live metrics”.",
   "uz": "MetricsTree — formulalar, soha benchmarklari va izohlarga ega 69 ta mahsulot metrikasining bepul kalkulyatori, ro‘yxatdan o‘tishsiz, 3 tilda. Geckoboard — ma’lumot manbalariga (Stripe, Google Analytics, jadvallar) ulanadigan va KPI’larni monitoring uchun TV-ekranlarga chiqaradigan pulli dashbord-platforma. MetricsTree «qanday hisoblash va me’yor qanday» degan savolga, Geckoboard esa «jamoaga jonli metrikalarni qanday ko‘rsatish» degan savolga javob beradi."
  },
- "Да, MetricsTree полностью бесплатный навсегда, open-source MIT. Регистрация и подключение биллинга не требуются. Geckoboard — подписка от ~$49/мес за дашборды.": {
-  "en": "Yes, MetricsTree is completely free forever, open-source MIT. No signup or billing connection is required. Geckoboard is a subscription from about $49/mo for dashboards.",
-  "uz": "Ha, MetricsTree butunlay bepul, har doim, open-source MIT. Ro‘yxatdan o‘tish va billingni ulash talab qilinmaydi. Geckoboard — dashbordlar uchun oyiga ~$49 dan boshlanadigan obuna."
+ "Да, MetricsTree полностью бесплатный навсегда, open-source MIT. Регистрация и подключение биллинга не требуются. Geckoboard — платная подписка за дашборды.": {
+  "en": "Yes, MetricsTree is completely free forever, open-source MIT. No signup or billing connection is required. Geckoboard is a paid subscription for dashboards.",
+  "uz": "Ha, MetricsTree butunlay bepul, har doim, open-source MIT. Ro‘yxatdan o‘tish va billingni ulash talab qilinmaydi. Geckoboard — dashbordlar uchun pulli obuna."
  },
  "Считает ли Geckoboard метрики по формулам?": {
   "en": "Does Geckoboard calculate metrics by formulas?",
@@ -259,9 +259,9 @@
   "en": "Need to calculate LTV, CAC, NRR, Burn Multiple or Rule of 40 and see whether the result is normal? Open MetricsTree without connecting anything. Need to put metrics from Stripe/GA on a dashboard in the office? That is Geckoboard. The tools do not compete directly: one calculates “on paper”, the other monitors data.",
   "uz": "LTV, CAC, NRR, Burn Multiple yoki Rule of 40’ni hisoblab, natija me’yorda yoki yo‘qligini bilish kerakmi — hech narsa ulamasdan MetricsTree’ni oching. Stripe/GA’dagi metrikalarni ofisdagi dashbordga chiqarish kerakmi — bu Geckoboard. Vositalar bevosita raqobat qilmaydi: biri «qog‘ozda» hisoblaydi, ikkinchisi ma’lumotlarni kuzatadi."
  },
- "от ~$49/мес": {
-  "en": "from ~$49/mo",
-  "uz": "oyiga ~$49 dan"
+ "платная подписка": {
+  "en": "paid subscription",
+  "uz": "pulli obuna"
  },
  "Формулы + бенчмарки": {
   "en": "Formulas + benchmarks",
@@ -315,9 +315,9 @@
   "en": "MetricsTree is a free calculator of 69 metrics with formulas, benchmarks and interpretation, with no signup, in 3 languages. Geckoboard is a paid dashboard platform for putting live KPIs on screens. MetricsTree answers “how to calculate it and what is normal”, Geckoboard answers “how to show the team the data”.",
   "uz": "MetricsTree — formulalar, benchmarklar va izohlarga ega 69 ta metrikaning bepul kalkulyatori, ro‘yxatdan o‘tishsiz, 3 tilda. Geckoboard — jonli KPI’larni ekranlarga chiqarish uchun pulli dashbord-platforma. MetricsTree «qanday hisoblash va me’yor qanday» degan savolga, Geckoboard esa «jamoaga ma’lumotlarni qanday ko‘rsatish» degan savolga javob beradi."
  },
- "Да, полностью бесплатно навсегда, open-source MIT. Без подключения биллинга. Geckoboard — подписка от ~$49/мес.": {
-  "en": "Yes, completely free forever, open-source MIT. No billing connection. Geckoboard is a subscription from about $49/mo.",
-  "uz": "Ha, butunlay bepul, har doim, open-source MIT. Billingni ulamasdan. Geckoboard — oyiga ~$49 dan boshlanadigan obuna."
+ "Да, полностью бесплатно навсегда, open-source MIT. Без подключения биллинга. Geckoboard — платная подписка.": {
+  "en": "Yes, completely free forever, open-source MIT. No billing connection. Geckoboard is a paid subscription.",
+  "uz": "Ha, butunlay bepul, har doim, open-source MIT. Billingni ulamasdan. Geckoboard — pulli obuna."
  },
  "Нет, Geckoboard визуализирует уже посчитанные данные из источников. Формулы, пороги и бенчмарки даёт MetricsTree.": {
   "en": "No, Geckoboard visualises data from sources that has already been calculated. Formulas, thresholds and benchmarks come from MetricsTree.",

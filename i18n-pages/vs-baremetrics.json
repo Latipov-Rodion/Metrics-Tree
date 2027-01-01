@@ -3,21 +3,21 @@
   "en": "MetricsTree vs Baremetrics: a free alternative for calculating SaaS metrics | MetricsTree",
   "uz": "MetricsTree vs Baremetrics: SaaS metrikalarini hisoblash uchun bepul muqobil | MetricsTree"
  },
- "Baremetrics — платный SaaS-дашборд от $129/мес с auto-tracking. MetricsTree — бесплатный калькулятор 69 метрик без signup, на 3 языках, с Goal mode и embed. Когда что выбирать.": {
-  "en": "Baremetrics is a paid SaaS dashboard from $129/mo with auto-tracking. MetricsTree is a free calculator of 69 metrics with no signup, in 3 languages, with Goal mode and embed. When to choose which.",
-  "uz": "Baremetrics — oyiga $129 dan boshlanadigan, auto-tracking bilan ishlaydigan pulli SaaS-dashbord. MetricsTree — ro‘yxatdan o‘tishsiz, 3 tilda, Goal mode va embed bilan 69 ta metrikaning bepul kalkulyatori. Qachon qaysi birini tanlash kerak."
+ "Baremetrics — платный SaaS-дашборд с auto-tracking. MetricsTree — бесплатный калькулятор 69 метрик без signup, на 3 языках, с Goal mode и embed. Когда что выбирать.": {
+  "en": "Baremetrics is a paid SaaS dashboard with auto-tracking. MetricsTree is a free calculator of 69 metrics with no signup, in 3 languages, with Goal mode and embed. When to choose which.",
+  "uz": "Baremetrics — auto-tracking bilan ishlaydigan pulli SaaS-dashbord. MetricsTree — ro‘yxatdan o‘tishsiz, 3 tilda, Goal mode va embed bilan 69 ta metrikaning bepul kalkulyatori. Qachon qaysi birini tanlash kerak."
  },
- "Baremetrics — $129+/мес. MetricsTree — $0 с 69 метриками, embed, Goal mode, 3 языками.": {
-  "en": "Baremetrics: $129+/mo. MetricsTree: $0 with 69 metrics, embed, Goal mode and 3 languages.",
-  "uz": "Baremetrics — oyiga $129+. MetricsTree — $0, 69 ta metrika, embed, Goal mode, 3 til."
+ "Baremetrics — платная подписка. MetricsTree — $0 с 69 метриками, embed, Goal mode, 3 языками.": {
+  "en": "Baremetrics: a paid subscription. MetricsTree: $0 with 69 metrics, embed, Goal mode and 3 languages.",
+  "uz": "Baremetrics — pulli obuna. MetricsTree — $0, 69 ta metrika, embed, Goal mode, 3 til."
  },
  "Чем MetricsTree отличается от Baremetrics?": {
   "en": "How is MetricsTree different from Baremetrics?",
   "uz": "MetricsTree Baremetrics’dan nimasi bilan farq qiladi?"
  },
- "Baremetrics — платный SaaS-дашборд с auto-tracking из Stripe/Braintree (от $129/мес). MetricsTree — бесплатный калькулятор 69 метрик без signup и подключения биллинга. Используй MetricsTree когда нужен разовый расчёт или ты не хочешь подключать Stripe; используй Baremetrics для постоянного мониторинга на реальных данных.": {
-  "en": "Baremetrics is a paid SaaS dashboard with auto-tracking from Stripe/Braintree (from $129/mo). MetricsTree is a free calculator of 69 metrics with no signup and no billing connection. Use MetricsTree when you need a one-off calculation or do not want to connect Stripe; use Baremetrics for ongoing monitoring on real data.",
-  "uz": "Baremetrics — Stripe/Braintree’dan auto-tracking qiladigan pulli SaaS-dashbord (oyiga $129 dan). MetricsTree — ro‘yxatdan o‘tishsiz va billingni ulamasdan ishlaydigan 69 ta metrikaning bepul kalkulyatori. Bir martalik hisob kerak bo‘lsa yoki Stripe’ni ulashni istamasangiz, MetricsTree’dan foydalaning; real ma’lumotlar bo‘yicha doimiy monitoring uchun Baremetrics mos."
+ "Baremetrics — платный SaaS-дашборд с auto-tracking из Stripe/Braintree. MetricsTree — бесплатный калькулятор 69 метрик без signup и подключения биллинга. Используй MetricsTree когда нужен разовый расчёт или ты не хочешь подключать Stripe; используй Baremetrics для постоянного мониторинга на реальных данных.": {
+  "en": "Baremetrics is a paid SaaS dashboard with auto-tracking from Stripe/Braintree. MetricsTree is a free calculator of 69 metrics with no signup and no billing connection. Use MetricsTree when you need a one-off calculation or do not want to connect Stripe; use Baremetrics for ongoing monitoring on real data.",
+  "uz": "Baremetrics — Stripe/Braintree’dan auto-tracking qiladigan pulli SaaS-dashbord. MetricsTree — ro‘yxatdan o‘tishsiz va billingni ulamasdan ishlaydigan 69 ta metrikaning bepul kalkulyatori. Bir martalik hisob kerak bo‘lsa yoki Stripe’ni ulashni istamasangiz, MetricsTree’dan foydalaning; real ma’lumotlar bo‘yicha doimiy monitoring uchun Baremetrics mos."
  },
  "Можно ли заменить Baremetrics на MetricsTree?": {
   "en": "Can MetricsTree replace Baremetrics?",
@@ -43,9 +43,9 @@
   "en": "MetricsTree vs Baremetrics — a free alternative for SaaS metrics",
   "uz": "MetricsTree vs Baremetrics — SaaS metrikalari uchun bepul muqobil"
  },
- "Baremetrics — платный дашборд от $129/мес с автотрекингом из Stripe. MetricsTree — бесплатный калькулятор 69 метрик без signup и подключения биллинга.": {
-  "en": "Baremetrics is a paid dashboard from $129/mo with auto-tracking from Stripe. MetricsTree is a free calculator of 69 metrics with no signup and no billing connection.",
-  "uz": "Baremetrics — Stripe’dan avtotreking qiladigan, oyiga $129 dan boshlanadigan pulli dashbord. MetricsTree — ro‘yxatdan o‘tishsiz va billingni ulamasdan ishlaydigan 69 ta metrikaning bepul kalkulyatori."
+ "Baremetrics — платный дашборд с автотрекингом из Stripe. MetricsTree — бесплатный калькулятор 69 метрик без signup и подключения биллинга.": {
+  "en": "Baremetrics is a paid dashboard with auto-tracking from Stripe. MetricsTree is a free calculator of 69 metrics with no signup and no billing connection.",
+  "uz": "Baremetrics — Stripe’dan avtotreking qiladigan pulli dashbord. MetricsTree — ro‘yxatdan o‘tishsiz va billingni ulamasdan ishlaydigan 69 ta metrikaning bepul kalkulyatori."
  },
  "Это разные инструменты.": {
   "en": "These are different tools.",
@@ -75,9 +75,9 @@
   "en": "Price",
   "uz": "Narx"
  },
- "$129–$229/мес": {
-  "en": "$129–$229/mo",
-  "uz": "oyiga $129–$229"
+ "Платная подписка": {
+  "en": "Paid subscription",
+  "uz": "Pulli obuna"
  },
  "$0 навсегда": {
   "en": "$0 forever",
@@ -139,9 +139,9 @@
   "en": "— you need benchmarks and formulas, not daily monitoring",
   "uz": "— kundalik monitoring emas, benchmarklar va formulalar kerak"
  },
- "Не хочешь платить $129/мес ради 3-5 формул": {
-  "en": "You do not want to pay $129/mo for 3-5 formulas",
-  "uz": "3-5 ta formula uchun oyiga $129 to‘lashni istamaysiz"
+ "Не хочешь платить за подписку ради 3-5 формул": {
+  "en": "You do not want to pay for a subscription for 3-5 formulas",
+  "uz": "3-5 ta formula uchun obunaga pul to‘lashni istamaysiz"
  },
  "Команда RU/UZ-speaking — Baremetrics только англоязычный": {
   "en": "Your team speaks Russian or Uzbek, and Baremetrics is English-only",
