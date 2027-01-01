@@ -27,7 +27,7 @@ Killer features:
 
 3/ Уникальное:
 ✗ Profitwell — 6 калькуляторов за signup
-✗ Baremetrics — $129/мес для дашборда
+✗ Baremetrics — платная подписка на дашборд
 ✗ Causal — полная фин-модель платформа
 ✓ MetricsTree — $0 навсегда, 69 метрик, MIT open source
 
