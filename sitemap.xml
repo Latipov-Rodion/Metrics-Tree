@@ -214,9 +214,9 @@
 <url><loc>https://metrics.rodion.uz/embed</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://metrics.rodion.uz/changelog</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://metrics.rodion.uz/api-docs</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-<url><loc>https://metrics.rodion.uz/benchmarks</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-<url><loc>https://metrics.rodion.uz/en/benchmarks</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://metrics.rodion.uz/uz/benchmarks</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://metrics.rodion.uz/benchmarks</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<url><loc>https://metrics.rodion.uz/en/benchmarks</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://metrics.rodion.uz/uz/benchmarks</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
 <url><loc>https://metrics.rodion.uz/vs-profitwell</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://metrics.rodion.uz/vs-baremetrics</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 <url><loc>https://metrics.rodion.uz/vs-causal</loc><lastmod>2027-01-02</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>

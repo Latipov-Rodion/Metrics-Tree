@@ -5311,6 +5311,7 @@ window._tGoal = function(ruText) {
         if (isNavigation && typeof window.ym === 'function' && window.YM_ID) {
             try { window.ym(window.YM_ID, 'hit', window.location.href, { title: document.title }); } catch (e) {}
         }
+        if (isNavigation && typeof window.gaPage === 'function') window.gaPage();
     }
 
     function restoreFromURL() {
