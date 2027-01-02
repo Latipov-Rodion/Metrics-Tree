@@ -89,6 +89,16 @@ h1 {
     font-size: clamp(2.3rem, 5.4vw, 3.6rem) !important;
     overflow-wrap: anywhere;
 }
+/* Шапка калькулятора — рабочий инструмент, а не лендинг: заголовок компактный,
+   не выше ряда кнопок справа. Без этого общий размер h1 раздувал шапку на четыре строки. */
+.header-left h1 {
+    font-size: clamp(1.45rem, 2vw, 1.8rem) !important;
+    line-height: 1 !important;
+    margin-bottom: 0.3rem;
+    text-wrap: balance;
+}
+/* На планшете ряд кнопок не помещался в одну строку и обрезался справа. */
+.header-right { flex-wrap: wrap !important; flex-shrink: 1 !important; min-width: 0; row-gap: 0.5rem; }
 h2, h3, h4 { font-weight: 800; letter-spacing: 0; }
 
 /* ---------- Формы: кнопки и переключатели — пилюли ---------- */
