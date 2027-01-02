@@ -51,6 +51,8 @@ const VERIFICATION_FILE = /^(?:google[0-9a-f]{16}|yandex_[0-9a-f]{16})\.html$/;
 const INJECTION = '\n<script src="/theme-sync.js" defer></script>';
 // Yandex.Metrika goes into every page (app shell included), except the admin pages.
 const METRIKA_TAG = '<script src="/metrika.js" defer></script>';
+// Vercel Web Analytics: the app shell and /unit carry the tag themselves, the rest get it here.
+const VERCEL_TAG = '<script defer src="/_vercel/insights/script.js"></script>';
 const NO_METRIKA = /^(?:admin|experiments)\.html$/;
 
 // Shared brand layer (rodion.uz style tokens + fonts). Goes LAST in <head> of every
@@ -95,6 +97,9 @@ function processFile(file) {
   }
   if (!NO_METRIKA.test(rel) && !html.includes('/metrika.js') && html.includes('</head>')) {
     html = html.replace('</head>', METRIKA_TAG + '\n</head>');
+  }
+  if (!NO_METRIKA.test(rel) && !html.includes('/_vercel/insights/script.js') && html.includes('</head>')) {
+    html = html.replace('</head>', VERCEL_TAG + '\n</head>');
   }
   if (!html.includes('/brand.css') && html.includes('</head>')) {
     html = html.replace('</head>', BRAND_TAG + '\n</head>');

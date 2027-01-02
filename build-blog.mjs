@@ -224,6 +224,17 @@ ${JSON.stringify({
   inLanguage: lang
 }, null, 2)}
 </script>
+<script type="application/ld+json">
+${JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'MetricsTree', item: new URL(L.homeHref, SITE).href },
+    { '@type': 'ListItem', position: 2, name: 'Blog', item: new URL(L.blogHref, SITE).href.replace(/\/$/, '') },
+    { '@type': 'ListItem', position: 3, name: meta.title, item: url }
+  ]
+}, null, 2)}
+</script>
 <style>
 :root { color-scheme: light dark; --bg:#0A0C0E; --bg-card:#1A1C1F; --border:#2C2F33; --text-1:#E8EAED; --text-2:#B0B3B8; --text-3:#85898f; --accent:#2A6DF4; --green:#4CAF50; }
 html[data-theme="light"] { --bg:#F0F2F5; --bg-card:#fff; --border:#E1E4E8; --text-1:#1A1C1F; --text-2:#4A4E55; --text-3:#6e6e6e; }
@@ -236,6 +247,7 @@ body { margin:0; background:var(--bg); color:var(--text-1); font-family:-apple-s
 article { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
 h1 { font-size: 2.2rem; line-height:1.2; margin: 0.5rem 0 0.5rem; letter-spacing:-0.02em; }
 .meta { color: var(--text-3); font-size: 0.9rem; margin-bottom: 2rem; }
+.lead { font-size: 1.1rem; font-weight: 600; margin: 0 0 1.5rem; }
 h2 { font-size: 1.4rem; margin: 2rem 0 0.75rem; }
 h3 { font-size: 1.1rem; margin: 1.4rem 0 0.4rem; }
 p { margin: 0.85rem 0; }
@@ -272,6 +284,7 @@ em { color: var(--text-1); }
 <article>
 <h1>${meta.title}</h1>
 <div class="meta">${showDate(lang, meta.date)} · ${L.metaBy} <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">${L.author}</a></div>
+<p class="lead">${meta.description}</p>
 ${html}
 ${meta.embed ? `
 <div class="embed-cta">

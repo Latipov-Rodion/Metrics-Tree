@@ -53,6 +53,32 @@
   "inLanguage": "ru"
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "MetricsTree",
+      "item": "https://metrics.rodion.uz/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://metrics.rodion.uz/blog"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "NRR vs GRR — что отличает $10B от $100M SaaS-компании",
+      "item": "https://metrics.rodion.uz/blog/nrr-vs-grr"
+    }
+  ]
+}
+</script>
 <style>
 :root { color-scheme: light dark; --bg:#0A0C0E; --bg-card:#1A1C1F; --border:#2C2F33; --text-1:#E8EAED; --text-2:#B0B3B8; --text-3:#85898f; --accent:#2A6DF4; --green:#4CAF50; }
 html[data-theme="light"] { --bg:#F0F2F5; --bg-card:#fff; --border:#E1E4E8; --text-1:#1A1C1F; --text-2:#4A4E55; --text-3:#6e6e6e; }
@@ -65,6 +91,7 @@ body { margin:0; background:var(--bg); color:var(--text-1); font-family:-apple-s
 article { max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
 h1 { font-size: 2.2rem; line-height:1.2; margin: 0.5rem 0 0.5rem; letter-spacing:-0.02em; }
 .meta { color: var(--text-3); font-size: 0.9rem; margin-bottom: 2rem; }
+.lead { font-size: 1.1rem; font-weight: 600; margin: 0 0 1.5rem; }
 h2 { font-size: 1.4rem; margin: 2rem 0 0.75rem; }
 h3 { font-size: 1.1rem; margin: 1.4rem 0 0.4rem; }
 p { margin: 0.85rem 0; }
@@ -93,6 +120,7 @@ em { color: var(--text-1); }
 </style>
 <script src="/theme-sync.js?v=3e31c542" defer></script>
 <script src="/metrika.js?v=255a0070" defer></script>
+<script defer src="/_vercel/insights/script.js"></script>
 <link rel="stylesheet" href="/brand.css?v=ec2ad99f">
 </head>
 <body>
@@ -103,6 +131,7 @@ em { color: var(--text-1); }
 <article>
 <h1>NRR vs GRR — что отличает $10B от $100M SaaS-компании</h1>
 <div class="meta">2026-04-27 · автор: <a href="https://www.linkedin.com/in/rodion-latipov" target="_blank">Родион Латыпов</a></div>
+<p class="lead">Net Revenue Retention vs Gross Revenue Retention — формулы, бенчмарки top decile (>130%), и почему NRR — самый сильный indicator product-market fit.</p>
 <p>Из всех SaaS-метрик именно <strong>NRR</strong> (Net Revenue Retention) определяет, станет ли твоя компания unicorn или останется в средней лиге. Snowflake торгуется с premium-multiples потому что у них NRR ~158%. Datadog — 130%. У среднего public SaaS — 105-110%.</p>
 
 <p>Это не корреляция. Это причина.</p>
