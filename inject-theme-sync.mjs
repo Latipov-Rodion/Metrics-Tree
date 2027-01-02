@@ -51,6 +51,8 @@ const VERIFICATION_FILE = /^(?:google[0-9a-f]{16}|yandex_[0-9a-f]{16})\.html$/;
 const INJECTION = '\n<script src="/theme-sync.js" defer></script>';
 // Yandex.Metrika goes into every page (app shell included), except the admin pages.
 const METRIKA_TAG = '<script src="/metrika.js" defer></script>';
+// Google Analytics 4: same pages as Metrika.
+const GA_TAG = '<script src="/ga.js" defer></script>';
 // Vercel Web Analytics: the app shell and /unit carry the tag themselves, the rest get it here.
 const VERCEL_TAG = '<script defer src="/_vercel/insights/script.js"></script>';
 const NO_METRIKA = /^(?:admin|experiments)\.html$/;
@@ -59,14 +61,14 @@ const NO_METRIKA = /^(?:admin|experiments)\.html$/;
 // page, app shell included, so it overrides app.css and each page's inline <style>.
 const BRAND_TAG = '<link rel="stylesheet" href="/brand.css">';
 
-const VERSIONED_ASSETS = ['app.js', 'app.css', 'theme-sync.js', 'ab-test.js', 'metrika.js', 'brand.css'];
+const VERSIONED_ASSETS = ['app.js', 'app.css', 'theme-sync.js', 'ab-test.js', 'metrika.js', 'ga.js', 'brand.css'];
 const ASSET_HASH = Object.fromEntries(VERSIONED_ASSETS.map(name => [
   name,
   crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, name))).digest('hex').slice(0, 8),
 ]));
 // Only quoted, root-absolute references in attributes/strings: "/app.js" or
 // "/app.js?v=deadbeef" (an existing stamp is replaced).
-const ASSET_REF = /(["'])\/(app\.js|app\.css|theme-sync\.js|ab-test\.js|metrika\.js|brand\.css)(?:\?v=[0-9a-f]{8})?\1/g;
+const ASSET_REF = /(["'])\/(app\.js|app\.css|theme-sync\.js|ab-test\.js|metrika\.js|ga\.js|brand\.css)(?:\?v=[0-9a-f]{8})?\1/g;
 
 function walk(dir, list = []) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -97,6 +99,9 @@ function processFile(file) {
   }
   if (!NO_METRIKA.test(rel) && !html.includes('/metrika.js') && html.includes('</head>')) {
     html = html.replace('</head>', METRIKA_TAG + '\n</head>');
+  }
+  if (!NO_METRIKA.test(rel) && !html.includes('/ga.js') && html.includes('</head>')) {
+    html = html.replace('</head>', GA_TAG + '\n</head>');
   }
   if (!NO_METRIKA.test(rel) && !html.includes('/_vercel/insights/script.js') && html.includes('</head>')) {
     html = html.replace('</head>', VERCEL_TAG + '\n</head>');
