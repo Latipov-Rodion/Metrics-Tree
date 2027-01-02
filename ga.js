@@ -19,8 +19,9 @@
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
   window.gtag = window.gtag || gtag;
-  window.gtag('js', new Date());
   window.gtag('set', { page_location: pageUrl(), page_referrer: ref, allow_google_signals: false, allow_ad_personalization_signals: false });
+  // Порядок важен: первый просмотр уходит на команде js, адрес должен быть задан до неё.
+  window.gtag('js', new Date());
   window.gtag('config', ID);
   window.gaPage = function () {
     window.gtag('set', { page_location: pageUrl(), page_title: document.title });

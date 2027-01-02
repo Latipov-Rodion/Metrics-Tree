@@ -17,6 +17,8 @@ function run(url) {
 test('ga.js: введённые цифры из адреса в Google не уходят, UTM остаётся', () => {
   const { window, added, calls } = run('https://metrics.rodion.uz/ltv?aov=2500&freq=4&utm_source=tg');
   assert.ok(added[0].startsWith('https://www.googletagmanager.com/gtag/js?id=G-'));
+  // Адрес задан раньше команды js: иначе первый просмотр уходит с полным адресом.
+  assert.strictEqual(calls[0][0], 'set');
   assert.strictEqual(calls.find((c) => c[0] === 'set')[1].page_location, 'https://metrics.rodion.uz/ltv?utm_source=tg');
   window.gaPage();
   window.track('calc', { metric: 'ltv' });
